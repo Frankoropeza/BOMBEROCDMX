@@ -61,7 +61,7 @@ test("el corte editorial solo se emite en preview", async () => {
   const preview = publicables(manifiesto, true);
   assert.equal(preview.length, 40);
   assert.equal(preview.filter(e => e.preview?.guia).length, 4);
-  assert.equal(preview.filter(e => e.preview?.inmueble).length, 5);
+  assert.equal(preview.filter(e => e.ruta.startsWith("/soluciones/") && e.preview?.bloques).length, 5);
   assert.equal(preview.filter(e => e.ruta.startsWith("/servicios/")).length, 10);
   assert.ok(preview.some(e => e.ruta === "/servicios"));
   assert.equal(publicables(manifiesto, false).length, 0);
@@ -107,9 +107,9 @@ test("las guías de normativa en HTML conservan la estructura CON-07", () => {
     const html = paginas.find(p => p.ruta === entrada.ruta)?.raiz;
     assert.ok(html?.querySelector("main .intro")?.text.trim(), entrada.ruta);
     const articulo = html.querySelector("article.lectura");
-    assert.equal(articulo?.querySelector("aside h2")?.text.trim(), "En corto");
+    assert.equal(articulo?.querySelector("aside strong")?.text.trim(), "En corto");
     assert.equal(articulo.querySelectorAll("tbody tr").length, entrada.preview.guia.pasajes.length);
-    assert.ok(articulo.querySelectorAll("section h2").some(h => h.text === "Fuentes"));
+    assert.ok(articulo.querySelectorAll("section h3").some(h => h.text === "Fuentes"));
     assert.ok(articulo.querySelector("li a[data-fuente]"));
     assert.ok(html.querySelectorAll(".faq__item").length >= 8);
   }

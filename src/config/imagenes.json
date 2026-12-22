@@ -203,5 +203,60 @@
     "alt": "Dos especialistas con chalecos neutros y portapapeles en recorrido preventivo junto a puerta antipánico, extintor rojo y señal verde pictográfica",
     "origen": "ia",
     "licencia": "generada-para-BOMBEROCDMX"
+  },
+  "catalogo/normativa-cdmx": {
+    "alt": "Carpetas técnicas lisas y portapapeles sobre escritorio luminoso con extintor rojo montado en muro blanco al fondo",
+    "origen": "ia",
+    "licencia": "generada-para-BOMBEROCDMX"
+  },
+  "catalogo/ley-proteccion-civil-cdmx": {
+    "alt": "Pasillo luminoso de edificio corporativo con extintor rojo instalado, señal verde pictográfica de salida y carpeta lisa sobre consola",
+    "origen": "ia",
+    "licencia": "generada-para-BOMBEROCDMX"
+  },
+  "catalogo/establecimientos-mercantiles-cdmx": {
+    "alt": "Acceso interior despejado de local comercial con puerta de barra antipánico, señal verde pictográfica de salida y extintor rojo",
+    "origen": "ia",
+    "licencia": "generada-para-BOMBEROCDMX"
+  },
+  "catalogo/nom-002-stps": {
+    "alt": "Estación contra incendio en centro de trabajo con extintor rojo con manómetro en verde, gabinete metálico liso y detector en techo",
+    "origen": "ia",
+    "licencia": "generada-para-BOMBEROCDMX"
+  },
+  "catalogo/nom-003-segob": {
+    "alt": "Muro interior claro con señal verde pictográfica de ruta de evacuación y señal roja pictográfica de extintor sin texto",
+    "origen": "ia",
+    "licencia": "generada-para-BOMBEROCDMX"
+  },
+  "catalogo/soluciones": {
+    "alt": "Vestíbulo interior moderno y luminoso equipado con extintor rojo montado, lámpara de emergencia LED encendida y señal verde pictográfica",
+    "origen": "ia",
+    "licencia": "generada-para-BOMBEROCDMX"
+  },
+  "catalogo/oficinas-y-corporativos": {
+    "alt": "Pasillo luminoso de oficinas con divisiones de cristal, detector de humo blanco en plafón y extintor rojo instalado en muro",
+    "origen": "ia",
+    "licencia": "generada-para-BOMBEROCDMX"
+  },
+  "catalogo/restaurantes-y-cocinas": {
+    "alt": "Cocina comercial limpia de acero inoxidable con extintor metálico clase K de lanza fina montado en muro de azulejo blanco",
+    "origen": "ia",
+    "licencia": "generada-para-BOMBEROCDMX"
+  },
+  "catalogo/condominios-y-edificios": {
+    "alt": "Área común y estacionamiento techado de edificio residencial con gabinete rojo de manguera contra incendio y extintor en columna",
+    "origen": "ia",
+    "licencia": "generada-para-BOMBEROCDMX"
+  },
+  "catalogo/industria-y-bodegas": {
+    "alt": "Pasillo principal despejado de nave logística luminosa con columna metálica equipada con gabinete rojo de manguera y extintor portátil",
+    "origen": "ia",
+    "licencia": "generada-para-BOMBEROCDMX"
+  },
+  "catalogo/escuelas-y-guarderias": {
+    "alt": "Pasillo escolar vacío y luminoso junto a puerta de aula con extintor rojo en muro, señal verde pictográfica y lámpara de emergencia",
+    "origen": "ia",
+    "licencia": "generada-para-BOMBEROCDMX"
   }
 }

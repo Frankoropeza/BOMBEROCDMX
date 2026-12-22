@@ -33,9 +33,9 @@ export const pagina = z
       }).strict().optional(),
       guia: z.object({
         pasajes: z.array(z.enum(Object.keys(citas.pasajes) as [keyof typeof citas.pasajes, ...(keyof typeof citas.pasajes)[]])).min(1),
-        corto: texto, lectura: texto, preparacion: texto,
+        corto: texto,
       }).strict().optional(),
-      inmueble: z.object({ espacios: texto, equipo: texto, recorrido: texto, preparacion: texto }).strict().optional(),
+      bloques: z.array(z.object({ texto, rutas: z.array(ruta).optional() }).strict()).length(5).optional(),
       foto: z.object({ direccion: texto, nombre: texto }).strict().optional(),
       resumen: texto,
       h1: texto,

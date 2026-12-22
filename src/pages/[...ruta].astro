@@ -35,9 +35,7 @@ const enlaces = [['/catalogo','Catálogo'], ['/servicios','Servicios'], ['/extin
 const h2 = entrada.preview?.secciones ?? []
 const relacionados = (entrada.preview?.enlaces ?? []).filter(([ruta]) => disponibles.has(ruta))
 const indice = ['/normativa-cdmx', '/soluciones'].includes(entrada.ruta)
-const hijas = indice ? paginas.filter(p => p.ruta.startsWith(entrada.ruta + '/')) : []
 const padre = paginas.find(p => ['/normativa-cdmx','/soluciones'].includes(p.ruta) && entrada.ruta.startsWith(p.ruta + '/'))
-const inmueble = entrada.preview?.inmueble
 const indiceServicios = entrada.ruta === '/servicios'
 const esServicio = entrada.ruta.startsWith('/servicios/')
 const servicio = entrada.preview?.servicio
@@ -90,15 +88,14 @@ const agentes = [
     <h1>{entrada.consulta}</h1><p class="intro">{entrada.contenido}</p>
     {foto && <figure class="foto-interior"><Foto {...foto} sizes="(max-width: 888px) 90vw, 800px"/><figcaption>Ilustración generada con IA.</figcaption></figure>}
   </>}
-  {indice && <section class="lectura"><h2>{entrada.ruta === '/soluciones' ? 'Equipo y servicios por inmueble' : 'Guías por tema'}</h2>
-    <ul>{hijas.map(p => <li><a href={p.ruta}>{p.consulta}</a><p>{p.contenido}</p></li>)}</ul>
-  </section>}
-  {entrada.preview?.guia && <GuiaNormativa guia={entrada.preview.guia} titulos={h2}/>}
-  {inmueble && <article class="lectura">
-    <section><h2>{h2[0]}</h2><p>Organiza el recorrido por {inmueble.espacios}.</p></section>
-    <section><h2>{h2[1]}</h2><p>{inmueble.equipo}</p></section>
-    <section><h2>{h2[2]}</h2><p>{inmueble.recorrido}</p></section>
-    <section><h2>{h2[3]}</h2><p>{inmueble.preparacion}</p></section>
+  {entrada.preview?.bloques && <article class="lectura">
+    {entrada.preview.bloques.map((bloque, i) => <section>
+      <h2>{h2[i]}</h2><p>{bloque.texto}</p>
+      {bloque.rutas && <ul>{bloque.rutas.map(r => paginas.find(p => p.ruta === r)).map(p =>
+        p && <li><a href={p.ruta}>{p.consulta}</a></li>
+      )}</ul>}
+      {i === 0 && entrada.preview?.guia && <GuiaNormativa guia={entrada.preview.guia}/>}
+    </section>)}
   </article>}
   {indiceServicios && <ServiciosSeccion titulo={h2[0]}/>}
   {servicio && <article class="lectura">
