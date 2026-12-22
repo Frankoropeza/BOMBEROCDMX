@@ -59,7 +59,9 @@ test("la tripleta exige los tres módulos aprobados en título y descripción", 
 test("el corte editorial solo se emite en preview", async () => {
   const { manifiesto } = await import("../../src/lib/rutas.ts");
   const preview = publicables(manifiesto, true);
-  assert.equal(preview.length, 29);
+  assert.equal(preview.length, 40);
+  assert.equal(preview.filter(e => e.preview?.guia).length, 4);
+  assert.equal(preview.filter(e => e.preview?.inmueble).length, 5);
   assert.equal(preview.filter(e => e.ruta.startsWith("/servicios/")).length, 10);
   assert.ok(preview.some(e => e.ruta === "/servicios"));
   assert.equal(publicables(manifiesto, false).length, 0);
@@ -97,4 +99,18 @@ test("la barra se renderiza con NAP de prueba y se omite en las páginas sin NAP
   const links = html.querySelectorAll(".contacto-movil a").map(a => a.getAttribute("href"));
   assert.deepEqual(links, ["tel:+12025550100", "https://wa.me/12025550101"]);
   for (const pagina of cargarPaginas()) assert.equal(pagina.raiz.querySelector(".contacto-movil"), null);
+});
+
+test("las guías de normativa en HTML conservan la estructura CON-07", () => {
+  const paginas = cargarPaginas();
+  for (const entrada of publicables(undefined, true).filter(e => e.preview?.guia)) {
+    const html = paginas.find(p => p.ruta === entrada.ruta)?.raiz;
+    assert.ok(html?.querySelector("main .intro")?.text.trim(), entrada.ruta);
+    const articulo = html.querySelector("article.lectura");
+    assert.equal(articulo?.querySelector("aside h2")?.text.trim(), "En corto");
+    assert.equal(articulo.querySelectorAll("tbody tr").length, entrada.preview.guia.pasajes.length);
+    assert.ok(articulo.querySelectorAll("section h2").some(h => h.text === "Fuentes"));
+    assert.ok(articulo.querySelector("li a[data-fuente]"));
+    assert.ok(html.querySelectorAll(".faq__item").length >= 8);
+  }
 });

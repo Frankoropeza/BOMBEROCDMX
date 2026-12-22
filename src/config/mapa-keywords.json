@@ -1700,7 +1700,7 @@
           ]
         ],
         "parrafos": [
-          "La prueba hidrostática es un servicio para cilindros de extintores. Identifica la unidad para la que solicitas la prueba.",
+          "La prueba hidrostática es un servicio para cilindros de extintores. Identifica la unidad para la que solicitas la prueba. Pregunta al prestador cómo evalúa la integridad del cilindro bajo presión hidráulica y cómo identifica el resultado de esa unidad.",
           "Indica que si los equipos no cuentan con una marca clara de la fecha de la prueba hidrostática, el prestador del servicio debe efectuar la prueba al cilindro y colocar una placa permanente.",
           "Los responsables de extintores en oficinas, comercios y otros inmuebles pueden preparar la solicitud por cilindro.",
           "Identifica el cilindro por sus marcas y reúne los antecedentes de pruebas disponibles.",
@@ -2031,6 +2031,10 @@
           [
             "/brigadas-y-primeros-auxilios",
             "Equipo para brigadas y primeros auxilios en CDMX"
+          ],
+          [
+            "/normativa-cdmx/ley-proteccion-civil-cdmx",
+            "Programa interno por tipo de inmueble: artículo 58 de la ley de protección civil"
           ]
         ],
         "parrafos": [
@@ -2062,19 +2066,340 @@
   },
   {
     "ruta": "/normativa-cdmx",
-    "consulta": "normativa contra incendios cdmx"
+    "consulta": "normativa contra incendios cdmx",
+    "preview": {
+      "fuente": "DATOS-BOMBEROCDMX-F1-L6",
+      "h1": "Normativa de protección civil en CDMX",
+      "resumen": "Elige una guía según la pregunta que necesitas resolver: programa interno, brigadas, señales o mantenimiento de extintores.",
+      "modulos": [
+        "Normativa CDMX",
+        "Guías por tema",
+        "Bombero CDMX"
+      ],
+      "descripcion": "Normativa CDMX con guías por tema sobre programa interno, brigadas, señales y mantenimiento de extintores. Bombero CDMX enlaza las fuentes oficiales.",
+      "secciones": [
+        "Guías por tema",
+        "Áreas",
+        "Equipos",
+        "Documentos",
+        "Servicios",
+        "Preguntas frecuentes"
+      ],
+      "enlaces": [
+        [
+          "/soluciones",
+          "Soluciones contra incendio por inmueble"
+        ],
+        [
+          "/catalogo",
+          "Catálogo de equipo contra incendio en CDMX"
+        ],
+        [
+          "/servicios",
+          "Servicios contra incendio en CDMX"
+        ],
+        [
+          "/contacto",
+          "Contacto de Bombero CDMX"
+        ]
+      ],
+      "faq": [
+        [
+          "¿Dónde comparo vigencias del programa interno?",
+          "La guía de la ley de protección civil reúne los supuestos del artículo 58."
+        ],
+        [
+          "¿Qué guía consulto para un local mercantil?",
+          "La guía de establecimientos mercantiles reúne las fracciones sobre giro, aforo y programa interno."
+        ],
+        [
+          "¿Qué documento trata las brigadas del centro de trabajo?",
+          "La guía de la NOM-002-STPS-2010 remite al numeral 9.1."
+        ],
+        [
+          "¿Dónde consulto la capacitación sobre incendios?",
+          "El numeral 11.1 se encuentra en la guía de la NOM-002-STPS-2010."
+        ],
+        [
+          "¿Qué guía trata las señales de protección civil?",
+          "La guía de la NOM-003-SEGOB-2011 presenta el objetivo y campo de aplicación."
+        ],
+        [
+          "¿Dónde leo sobre la etiqueta de mantenimiento?",
+          "La guía de la NOM-154-SCFI-2005 explica qué revisar en la etiqueta del servicio."
+        ],
+        [
+          "¿Cómo identifico la versión citada de una ley?",
+          "La sección de fuentes de cada guía identifica la versión de la Consejería Jurídica que se consultó."
+        ],
+        [
+          "¿Con quién confirmo un plazo para mi inmueble?",
+          "Confírmalo con tu Alcaldía o la SGIRPC llevando el tipo de inmueble y los artículos que deseas comparar."
+        ]
+      ]
+    }
   },
   {
     "ruta": "/normativa-cdmx/ley-proteccion-civil-cdmx",
-    "consulta": "ley de gestion integral de riesgos y proteccion civil cdmx"
+    "consulta": "ley de gestion integral de riesgos y proteccion civil cdmx",
+    "preview": {
+      "fuente": "DATOS-BOMBEROCDMX-F1-L6",
+      "h1": "Programa interno por tipo de inmueble",
+      "resumen": "El artículo 58 distingue el uso del inmueble. Localiza su fracción antes de comparar la vigencia con la revalidación prevista en la ley mercantil.",
+      "modulos": [
+        "Ley de protección civil",
+        "Programa interno",
+        "Bombero CDMX"
+      ],
+      "descripcion": "La ley de protección civil distingue el programa interno por tipo de inmueble. Compara artículos, vigencias y fuentes de la CDMX con Bombero CDMX.",
+      "secciones": [
+        "En corto",
+        "Apartados del texto consultado",
+        "Vigencia y revalidación",
+        "Para preparar tu consulta",
+        "Fuentes",
+        "Preguntas frecuentes"
+      ],
+      "enlaces": [
+        [
+          "/normativa-cdmx",
+          "Normativa de protección civil en CDMX"
+        ],
+        [
+          "/servicios/programa-interno-proteccion-civil",
+          "Apoyo para programa interno de protección civil en CDMX"
+        ],
+        [
+          "/soluciones",
+          "Soluciones contra incendio por inmueble"
+        ],
+        [
+          "/normativa-cdmx/establecimientos-mercantiles-cdmx",
+          "Protección civil en establecimientos mercantiles"
+        ]
+      ],
+      "faq": [
+        [
+          "¿Qué versión de la ley se cita?",
+          "Se cita el texto de la Consejería Jurídica con última reforma del 28 de abril de 2023."
+        ],
+        [
+          "¿Dónde aparecen los condominios?",
+          "Las unidades habitacionales y conjuntos condominales aparecen en el artículo 58, fracción I."
+        ],
+        [
+          "¿Qué apartado se refiere al servicio público?",
+          "La fracción II del artículo 58 se refiere a los inmuebles destinados al servicio público."
+        ],
+        [
+          "¿Qué distingue a las fracciones IV y IV BIS?",
+          "La IV trata de establecimientos mercantiles y la IV BIS, de industriales. Ambas se refieren al mediano y alto riesgo según el cuestionario clasificatorio."
+        ],
+        [
+          "¿Qué documento menciona el artículo 62?",
+          "Menciona una póliza de seguro de responsabilidad civil no cancelable para los obligados a contar con un programa interno."
+        ],
+        [
+          "¿Por qué aparecen plazos distintos?",
+          "Los textos citados hablan de vigencia por tipo de inmueble y de revalidación para establecimientos mercantiles. Confirma el plazo aplicable con la Alcaldía o la SGIRPC."
+        ],
+        [
+          "¿Qué llevo a esa consulta?",
+          "Lleva la descripción del uso del inmueble y la versión de cada artículo que estás comparando."
+        ],
+        [
+          "¿Dónde consulto el registro del programa?",
+          "La ficha Registro de Programa Interno de Protección Civil está en el portal de trámites de la Ciudad de México."
+        ]
+      ],
+      "guia": {
+        "pasajes": [
+          "habitacional",
+          "publico",
+          "mercantil",
+          "industrial",
+          "seguro",
+          "revalidacion"
+        ],
+        "corto": "Identifica primero la fracción del artículo 58 que describe el inmueble y lee su vigencia en esa versión de la ley.",
+        "lectura": "La ley mercantil habla de revalidación cada dos años. La ley de gestión de riesgos indica vigencias de cinco, tres o dos años según el supuesto. Confirma con tu Alcaldía o con la SGIRPC qué disposición y versión corresponden a tu inmueble.",
+        "preparacion": "Lleva la descripción del uso del inmueble y la versión de cada artículo que estás comparando."
+      }
+    }
   },
   {
     "ruta": "/normativa-cdmx/establecimientos-mercantiles-cdmx",
-    "consulta": "ley de establecimientos mercantiles cdmx proteccion civil"
+    "consulta": "ley de establecimientos mercantiles cdmx proteccion civil",
+    "preview": {
+      "fuente": "DATOS-BOMBEROCDMX-F1-L6",
+      "h1": "Protección civil en establecimientos mercantiles",
+      "resumen": "Para ubicar el supuesto de un local, identifica su giro, su aforo y si requiere programa interno. Los artículos 8 y 10 distinguen esas situaciones.",
+      "modulos": [
+        "Ley mercantil CDMX",
+        "Protección civil",
+        "Bombero CDMX"
+      ],
+      "descripcion": "La ley mercantil CDMX aborda protección civil por giro y aforo. Bombero CDMX reúne las fracciones sobre programa interno y su revalidación.",
+      "secciones": [
+        "En corto",
+        "Apartados del texto consultado",
+        "Vigencia y revalidación",
+        "Para preparar tu consulta",
+        "Fuentes",
+        "Preguntas frecuentes"
+      ],
+      "enlaces": [
+        [
+          "/normativa-cdmx",
+          "Normativa de protección civil en CDMX"
+        ],
+        [
+          "/servicios/programa-interno-proteccion-civil",
+          "Apoyo para programa interno de protección civil en CDMX"
+        ],
+        [
+          "/soluciones",
+          "Soluciones contra incendio por inmueble"
+        ],
+        [
+          "/normativa-cdmx/ley-proteccion-civil-cdmx",
+          "Programa interno por tipo de inmueble"
+        ]
+      ],
+      "faq": [
+        [
+          "¿Qué versión de la ley mercantil se consultó?",
+          "La versión consultada indica como última reforma el 21 de agosto de 2026."
+        ],
+        [
+          "¿A qué establecimientos se refiere el artículo 8, fracción VI?",
+          "Se refiere a establecimientos con giro de impacto zonal y aforo superior a cien personas."
+        ],
+        [
+          "¿Cuándo menciona esa fracción el programa interno?",
+          "Lo menciona como previo a la solicitud de permiso al sistema, en el supuesto específico de la fracción VI."
+        ],
+        [
+          "¿Qué plazo de revalidación menciona la fracción XI?",
+          "La fracción XI del artículo 10 menciona dos años cuando se requiere el programa interno."
+        ],
+        [
+          "¿Qué número aparece en la fracción XII?",
+          "El 911 aparece en la indicación para establecimientos que no requieren programa interno."
+        ],
+        [
+          "¿Qué acciones deben figurar en la señalización citada?",
+          "La fracción XII menciona al menos las acciones en caso de sismos e incendios para ese supuesto."
+        ],
+        [
+          "¿Cómo comparo la revalidación con la vigencia?",
+          "Consulta también el artículo 58 de la ley de gestión de riesgos y confirma con la Alcaldía o la SGIRPC qué corresponde a tu establecimiento."
+        ],
+        [
+          "¿Qué datos conviene llevar a la consulta?",
+          "Lleva el giro del local, el aforo y los antecedentes del programa para identificar el supuesto que deseas aclarar."
+        ]
+      ],
+      "guia": {
+        "pasajes": [
+          "revalidacion",
+          "numero",
+          "acciones",
+          "aforo",
+          "habitacional",
+          "publico",
+          "mercantil",
+          "industrial"
+        ],
+        "corto": "El giro y el aforo permiten ubicar el supuesto del artículo 8. El artículo 10 distingue el programa interno de las indicaciones para locales que no lo requieren.",
+        "lectura": "La ley mercantil habla de revalidación cada dos años. La ley de gestión de riesgos indica vigencias de cinco, tres o dos años según el supuesto. Confirma con tu Alcaldía o con la SGIRPC qué disposición y versión corresponden a tu inmueble.",
+        "preparacion": "Lleva el giro del local, el aforo y los antecedentes del programa para identificar el supuesto que deseas aclarar."
+      }
+    }
   },
   {
     "ruta": "/normativa-cdmx/nom-002-stps",
-    "consulta": "nom 002 stps 2010 resumen y cumplimiento"
+    "consulta": "nom 002 stps 2010 resumen y cumplimiento",
+    "preview": {
+      "fuente": "DATOS-BOMBEROCDMX-F1-L6",
+      "h1": "Brigadas y capacitación en la NOM-002-STPS-2010",
+      "resumen": "Al preparar la capacitación de un centro de trabajo, separa dos preguntas: cómo se integra la brigada y qué riesgos enfrenta el personal en su área.",
+      "modulos": [
+        "NOM-002-STPS-2010",
+        "Brigadas",
+        "Bombero CDMX"
+      ],
+      "descripcion": "La NOM-002-STPS-2010 trata las brigadas y la capacitación en el centro de trabajo. Bombero CDMX enlaza los numerales para consultar el texto oficial.",
+      "secciones": [
+        "En corto",
+        "Apartados del texto consultado",
+        "Lectura por tema",
+        "Para preparar tu consulta",
+        "Fuentes",
+        "Preguntas frecuentes"
+      ],
+      "enlaces": [
+        [
+          "/normativa-cdmx",
+          "Normativa de protección civil en CDMX"
+        ],
+        [
+          "/servicios/capacitacion-de-brigadas",
+          "Capacitación de brigadas contra incendio en CDMX"
+        ],
+        [
+          "/soluciones",
+          "Soluciones contra incendio por inmueble"
+        ],
+        [
+          "/catalogo",
+          "Catálogo de equipo contra incendio en CDMX"
+        ]
+      ],
+      "faq": [
+        [
+          "¿Qué versión de la NOM-002 se cita?",
+          "Se cita la NOM-002-STPS-2010 publicada en el Diario Oficial de la Federación el 9 de diciembre de 2010."
+        ],
+        [
+          "¿Dónde se trata el número de brigadistas?",
+          "El numeral 9.1 aborda cómo determinar el número de integrantes de la brigada del centro de trabajo."
+        ],
+        [
+          "¿Qué numeral habla de capacitación?",
+          "El numeral 11.1 aborda la capacitación de los trabajadores para prevenir incendios."
+        ],
+        [
+          "¿Qué riesgos se toman en cuenta para la capacitación?",
+          "El numeral 11.1 se refiere a los riesgos de incendio de las áreas o puestos de trabajo."
+        ],
+        [
+          "¿Cómo organizo una consulta sobre varios puestos?",
+          "Describe por separado las actividades de cada puesto y las áreas donde se realizan."
+        ],
+        [
+          "¿Qué información preparo sobre la brigada?",
+          "Prepara la relación de integrantes y anota a qué turno y área pertenece cada persona."
+        ],
+        [
+          "¿Qué servicio puedo consultar para el personal?",
+          "Puedes consultar el servicio de capacitación de brigadas y preguntar por el contenido para tu centro de trabajo."
+        ],
+        [
+          "¿Dónde puedo leer ambos numerales completos?",
+          "El Diario Oficial de la Federación publica el texto completo de la NOM-002-STPS-2010."
+        ]
+      ],
+      "guia": {
+        "pasajes": [
+          "brigada",
+          "capacitacion"
+        ],
+        "corto": "El numeral 9.1 se ocupa de la integración de la brigada. El 11.1 se refiere a la capacitación del personal según los riesgos de incendio de su área o puesto.",
+        "lectura": "Para consultar sobre el tamaño de la brigada, lleva tus preguntas al numeral 9.1. Para preparar la capacitación por puesto, revisa el 11.1.",
+        "preparacion": "Prepara la relación de integrantes y anota a qué turno y área pertenece cada persona."
+      }
+    }
   },
   {
     "ruta": "/normativa-cdmx/nom-154-scfi",
@@ -2160,31 +2485,567 @@
   },
   {
     "ruta": "/normativa-cdmx/nom-003-segob",
-    "consulta": "nom 003 segob sspc señalizacion"
+    "consulta": "nom 003 segob sspc señalizacion",
+    "preview": {
+      "fuente": "DATOS-BOMBEROCDMX-F1-L6",
+      "h1": "Señales y avisos en la NOM-003-SEGOB-2011",
+      "resumen": "Al revisar un aviso de protección civil, identifica qué mensaje debe comunicar y en qué espacio se usará. El objetivo y el campo de aplicación orientan esa lectura.",
+      "modulos": [
+        "NOM-003-SEGOB-2011",
+        "Señalización",
+        "Bombero CDMX"
+      ],
+      "descripcion": "La NOM-003-SEGOB-2011 aborda la señalización de protección civil. Bombero CDMX reúne el objetivo y el campo de aplicación del texto oficial.",
+      "secciones": [
+        "En corto",
+        "Apartados del texto consultado",
+        "Lectura por tema",
+        "Para preparar tu consulta",
+        "Fuentes",
+        "Preguntas frecuentes"
+      ],
+      "enlaces": [
+        [
+          "/normativa-cdmx",
+          "Normativa de protección civil en CDMX"
+        ],
+        [
+          "/senalizacion-proteccion-civil",
+          "Señalización de protección civil en CDMX"
+        ],
+        [
+          "/soluciones",
+          "Soluciones contra incendio por inmueble"
+        ],
+        [
+          "/catalogo",
+          "Catálogo de equipo contra incendio en CDMX"
+        ]
+      ],
+      "faq": [
+        [
+          "¿Qué documento se consultó para esta guía?",
+          "Se consultó la NOM-003-SEGOB-2011 publicada en el Diario Oficial de la Federación el 23 de diciembre de 2011."
+        ],
+        [
+          "¿Qué busca homologar esta norma?",
+          "Su objetivo es homologar las señales y avisos de protección civil para que la población comprenda sus mensajes."
+        ],
+        [
+          "¿Qué mensajes enumera el objetivo?",
+          "Enumera mensajes de información, precaución, prohibición y obligación."
+        ],
+        [
+          "¿En qué numeral se identifica el alcance?",
+          "El numeral 2 contiene el campo de aplicación."
+        ],
+        [
+          "¿Qué sectores aparecen en el campo de aplicación?",
+          "Aparecen los sectores público, social y privado cuando la normativa aplicable exige implementar un sistema de señalización de protección civil."
+        ],
+        [
+          "¿Qué anoto antes de consultar el catálogo?",
+          "Anota qué mensaje se necesita comunicar, dónde se leerá y qué señal existe actualmente."
+        ],
+        [
+          "¿Qué familia del catálogo reúne estos avisos?",
+          "La familia de señalización de protección civil reúne las opciones para identificar el aviso que buscas."
+        ],
+        [
+          "¿Dónde reviso el texto oficial sobre señales?",
+          "Puedes leer el objetivo y el campo de aplicación en la publicación del DOF enlazada en las fuentes de esta guía."
+        ]
+      ],
+      "guia": {
+        "pasajes": [
+          "objetivo",
+          "campo"
+        ],
+        "corto": "El numeral 1 explica qué mensajes buscan comunicar las señales. El numeral 2 acota los espacios a los que se refiere la norma.",
+        "lectura": "Identifica el mensaje que debe entender la persona que ve la señal. Al consultar el campo de aplicación, conserva la condición sobre la normativa aplicable.",
+        "preparacion": "Anota qué mensaje se necesita comunicar, dónde se leerá y qué señal existe actualmente."
+      }
+    }
   },
   {
     "ruta": "/soluciones",
-    "consulta": "equipo contra incendio para empresas cdmx"
+    "consulta": "equipo contra incendio para empresas cdmx",
+    "preview": {
+      "fuente": "DATOS-BOMBEROCDMX-F1-L6",
+      "h1": "Soluciones contra incendio por inmueble",
+      "resumen": "Elige el uso del inmueble para organizar el inventario, identificar el equipo y preparar una consulta con el servicio correspondiente.",
+      "modulos": [
+        "Soluciones",
+        "Tipos de inmueble",
+        "Bombero CDMX"
+      ],
+      "descripcion": "Soluciones por tipos de inmueble para organizar equipo contra incendio y preparar consultas en oficinas, cocinas y edificios con Bombero CDMX.",
+      "secciones": [
+        "Guías por tema",
+        "Áreas",
+        "Equipos",
+        "Documentos",
+        "Servicios",
+        "Preguntas frecuentes"
+      ],
+      "enlaces": [
+        [
+          "/normativa-cdmx",
+          "Normativa de protección civil en CDMX"
+        ],
+        [
+          "/catalogo",
+          "Catálogo de equipo contra incendio en CDMX"
+        ],
+        [
+          "/servicios",
+          "Servicios contra incendio en CDMX"
+        ],
+        [
+          "/contacto",
+          "Contacto de Bombero CDMX"
+        ]
+      ],
+      "faq": [
+        [
+          "¿Qué opción corresponde a un piso de oficinas?",
+          "Oficinas y corporativos distingue el equipo de las oficinas y el de las áreas compartidas."
+        ],
+        [
+          "¿Dónde reviso el equipo de una cocina comercial?",
+          "Restaurantes y cocinas reúne preguntas sobre el equipo de cocina y comedor."
+        ],
+        [
+          "¿Qué opción contempla las áreas comunes de una torre?",
+          "Condominios y edificios organiza equipos por torre, nivel y área común."
+        ],
+        [
+          "¿Dónde se consideran los andenes de carga?",
+          "Industria y bodegas distingue andenes, zonas de almacenamiento y producción."
+        ],
+        [
+          "¿Qué guía sirve para organizar el inventario de un plantel?",
+          "Escuelas y guarderías propone registrar el equipo por área y considerar los turnos del personal."
+        ],
+        [
+          "¿Cómo organizo un inmueble con varios usos?",
+          "Divide el inventario por actividad y consulta la página de cada uso."
+        ],
+        [
+          "¿Dónde comparo familias de equipo?",
+          "El catálogo reúne las familias de equipo que aparecen en estas páginas."
+        ],
+        [
+          "¿Cómo encuentro el servicio que corresponde?",
+          "Cada página por inmueble enlaza servicios relacionados con el equipo y las actividades que describe."
+        ]
+      ]
+    }
   },
   {
     "ruta": "/soluciones/restaurantes-y-cocinas",
-    "consulta": "extintores y proteccion civil para restaurantes cdmx"
+    "consulta": "extintores y proteccion civil para restaurantes cdmx",
+    "preview": {
+      "fuente": "DATOS-BOMBEROCDMX-F1-L6",
+      "h1": "Restaurantes y cocinas",
+      "resumen": "Separa la cocina del comedor al preparar una consulta de equipo contra incendio. Describe los aparatos de cocción y transcribe la etiqueta de cada extintor.",
+      "modulos": [
+        "Restaurantes",
+        "Equipo contra incendio",
+        "Bombero CDMX"
+      ],
+      "descripcion": "Restaurantes con equipo contra incendio en cocina y comedor. Bombero CDMX reúne extintores, señalización y servicios para consultar por área.",
+      "secciones": [
+        "Espacios del inmueble",
+        "Equipo en el inventario",
+        "Recorrido por área",
+        "Antes de solicitar el servicio",
+        "Equipo y servicios relacionados",
+        "Preguntas frecuentes"
+      ],
+      "enlaces": [
+        [
+          "/extintores/co2-y-clase-k",
+          "Extintores de CO₂ y clase K en CDMX"
+        ],
+        [
+          "/senalizacion-proteccion-civil",
+          "Señalización de protección civil en CDMX"
+        ],
+        [
+          "/servicios/recarga-y-mantenimiento-de-extintores",
+          "Recarga y mantenimiento de extintores en CDMX"
+        ],
+        [
+          "/servicios/asesoria-tecnica",
+          "Asesoría técnica contra incendio en CDMX"
+        ]
+      ],
+      "faq": [
+        [
+          "¿Qué espacios conviene distinguir en el inventario?",
+          "Distingue cocina, comedor y área de recepción de insumos y registra los equipos de cada espacio por separado."
+        ],
+        [
+          "¿Qué dato registro sobre el equipo existente?",
+          "Anota qué extintor está en la cocina y si su etiqueta indica clase K."
+        ],
+        [
+          "¿Qué avisos comparo en el recorrido?",
+          "Registra los avisos que ve el personal en cocina y los que ve un comensal desde su mesa."
+        ],
+        [
+          "¿Qué preparo antes de pedir el servicio?",
+          "Indica al prestador qué equipos necesitas revisar y qué dice su última etiqueta de servicio."
+        ],
+        [
+          "¿Qué anoto de un extintor de cocina?",
+          "Copia el agente, la clase indicada en la etiqueta y la ubicación del cilindro."
+        ],
+        [
+          "¿Cómo identifico el equipo del comedor?",
+          "Relaciona su ubicación con una referencia reconocible del salón y anota su identificación."
+        ],
+        [
+          "¿Dónde consulto el mantenimiento de los extintores?",
+          "La página de recarga y mantenimiento explica qué información pedir al prestador."
+        ],
+        [
+          "¿Qué describo si cambia la distribución de la cocina?",
+          "Describe qué aparatos se movieron y dónde quedaron respecto de los equipos del inventario."
+        ]
+      ],
+      "inmueble": {
+        "espacios": "cocina, comedor y área de recepción de insumos",
+        "equipo": "Anota qué extintor está en la cocina y si su etiqueta indica clase K.",
+        "recorrido": "Registra los avisos que ve el personal en cocina y los que ve un comensal desde su mesa.",
+        "preparacion": "Indica al prestador qué equipos necesitas revisar y qué dice su última etiqueta de servicio."
+      }
+    }
   },
   {
     "ruta": "/soluciones/oficinas-y-corporativos",
-    "consulta": "extintores para oficinas cdmx"
+    "consulta": "extintores para oficinas cdmx",
+    "preview": {
+      "fuente": "DATOS-BOMBEROCDMX-F1-L6",
+      "h1": "Oficinas y corporativos",
+      "resumen": "Identifica qué equipos administra el edificio y cuáles corresponden a los espacios de la oficina. Usa esa división al solicitar una revisión.",
+      "modulos": [
+        "Oficinas",
+        "Equipo contra incendio",
+        "Bombero CDMX"
+      ],
+      "descripcion": "Oficinas con equipo contra incendio por piso y área. Bombero CDMX reúne familias de detección y señalización y servicios para oficinas corporativas.",
+      "secciones": [
+        "Espacios del inmueble",
+        "Equipo en el inventario",
+        "Recorrido por área",
+        "Antes de solicitar el servicio",
+        "Equipo y servicios relacionados",
+        "Preguntas frecuentes"
+      ],
+      "enlaces": [
+        [
+          "/deteccion-y-alarma",
+          "Detección y alarma contra incendio en CDMX"
+        ],
+        [
+          "/senalizacion-proteccion-civil",
+          "Señalización de protección civil en CDMX"
+        ],
+        [
+          "/servicios/instalacion-de-sistemas",
+          "Instalación de sistemas contra incendio en CDMX"
+        ],
+        [
+          "/servicios/capacitacion-de-brigadas",
+          "Capacitación de brigadas contra incendio en CDMX"
+        ]
+      ],
+      "faq": [
+        [
+          "¿Qué espacios conviene distinguir en el inventario?",
+          "Distingue recepción, salas de juntas y áreas de trabajo y registra los equipos de cada espacio por separado."
+        ],
+        [
+          "¿Qué dato registro sobre el equipo existente?",
+          "Anota el piso y el área de cada detector o alarma."
+        ],
+        [
+          "¿Qué detalle conviene revisar durante el recorrido?",
+          "Distingue las señales de los pasillos comunes de las que están dentro de cada oficina."
+        ],
+        [
+          "¿Qué preparo antes de pedir el servicio?",
+          "Pregunta a la administración qué parte de la instalación atiende y conserva esa respuesta con el inventario."
+        ],
+        [
+          "¿Qué información solicito al administrador?",
+          "Solicita los planos de las áreas comunes y el nombre de quien da seguimiento a sus equipos."
+        ],
+        [
+          "¿Cómo identifico dos equipos del mismo modelo?",
+          "Añade el piso, el área y el número de identificación de cada unidad."
+        ],
+        [
+          "¿Qué servicio trata la colocación de sistemas?",
+          "La instalación de sistemas es el servicio para consultar el alcance de una intervención en las oficinas."
+        ],
+        [
+          "¿Cómo separo las necesidades de capacitación?",
+          "Agrupa a las personas por piso y turno, y describe las áreas que utilizan."
+        ]
+      ],
+      "inmueble": {
+        "espacios": "recepción, salas de juntas y áreas de trabajo",
+        "equipo": "Anota el piso y el área de cada detector o alarma.",
+        "recorrido": "Distingue las señales de los pasillos comunes de las que están dentro de cada oficina.",
+        "preparacion": "Pregunta a la administración qué parte de la instalación atiende y conserva esa respuesta con el inventario."
+      }
+    }
   },
   {
     "ruta": "/soluciones/condominios-y-edificios",
-    "consulta": "extintores y proteccion civil para condominios cdmx"
+    "consulta": "extintores y proteccion civil para condominios cdmx",
+    "preview": {
+      "fuente": "DATOS-BOMBEROCDMX-F1-L6",
+      "h1": "Condominios y edificios",
+      "resumen": "Organiza el inventario de áreas comunes por torre y nivel. Indica qué equipos comparte todo el conjunto y cuáles pertenecen a una sola sección.",
+      "modulos": [
+        "Condominios",
+        "Equipo contra incendio",
+        "Bombero CDMX"
+      ],
+      "descripcion": "Condominios con equipo contra incendio en áreas comunes. Bombero CDMX reúne gabinetes, señalización y servicios para la administración del edificio.",
+      "secciones": [
+        "Espacios del inmueble",
+        "Equipo en el inventario",
+        "Recorrido por área",
+        "Antes de solicitar el servicio",
+        "Equipo y servicios relacionados",
+        "Preguntas frecuentes"
+      ],
+      "enlaces": [
+        [
+          "/hidrantes-y-mangueras/gabinetes",
+          "Gabinetes contra incendio para hidrantes en CDMX"
+        ],
+        [
+          "/senalizacion-proteccion-civil",
+          "Señalización de protección civil en CDMX"
+        ],
+        [
+          "/servicios/programa-interno-proteccion-civil",
+          "Apoyo para programa interno de protección civil en CDMX"
+        ],
+        [
+          "/servicios/instalacion-de-sistemas",
+          "Instalación de sistemas contra incendio en CDMX"
+        ]
+      ],
+      "faq": [
+        [
+          "¿Qué espacios conviene distinguir en el inventario?",
+          "Distingue vestíbulos, escaleras y estacionamientos comunes y registra los equipos de cada espacio por separado."
+        ],
+        [
+          "¿Qué dato registro sobre el equipo existente?",
+          "Identifica cada gabinete por torre, nivel y referencia de ubicación."
+        ],
+        [
+          "¿Qué detalle conviene revisar durante el recorrido?",
+          "Anota desde qué acceso se ve cada señal y si corresponde al recorrido de esa torre."
+        ],
+        [
+          "¿Qué preparo antes de pedir el servicio?",
+          "Reúne el plano de áreas comunes y los antecedentes del programa para la consulta de la administración."
+        ],
+        [
+          "¿Cómo registro un gabinete compartido?",
+          "Anota la torre o zona a la que da servicio y quién conserva su documentación."
+        ],
+        [
+          "¿Qué separo de las áreas comunes?",
+          "Separa las unidades privativas para que quede claro qué espacios abarca la consulta de la administración."
+        ],
+        [
+          "¿Dónde consulto el artículo sobre conjuntos condominales?",
+          "La guía de la ley de protección civil identifica el artículo 58, fracción I, y la versión consultada."
+        ],
+        [
+          "¿Qué archivo conviene llevar a una reunión de seguimiento?",
+          "Lleva una copia del inventario por torre con los pendientes de cada área común."
+        ]
+      ],
+      "inmueble": {
+        "espacios": "vestíbulos, escaleras y estacionamientos comunes",
+        "equipo": "Identifica cada gabinete por torre, nivel y referencia de ubicación.",
+        "recorrido": "Anota desde qué acceso se ve cada señal y si corresponde al recorrido de esa torre.",
+        "preparacion": "Reúne el plano de áreas comunes y los antecedentes del programa para la consulta de la administración."
+      }
+    }
   },
   {
     "ruta": "/soluciones/industria-y-bodegas",
-    "consulta": "equipo contra incendio para industria y bodegas cdmx"
+    "consulta": "equipo contra incendio para industria y bodegas cdmx",
+    "preview": {
+      "fuente": "DATOS-BOMBEROCDMX-F1-L6",
+      "h1": "Industria y bodegas",
+      "resumen": "Distingue las zonas de almacenamiento, producción y carga. Un inventario por nave ayuda a plantear consultas de equipo distintas para cada operación.",
+      "modulos": [
+        "Industria y bodegas",
+        "Equipo contra incendio",
+        "Bombero CDMX"
+      ],
+      "descripcion": "Industria y bodegas con equipo contra incendio por nave. Bombero CDMX reúne hidrantes, extintores y servicios de asesoría y prueba hidrostática.",
+      "secciones": [
+        "Espacios del inmueble",
+        "Equipo en el inventario",
+        "Recorrido por área",
+        "Antes de solicitar el servicio",
+        "Equipo y servicios relacionados",
+        "Preguntas frecuentes"
+      ],
+      "enlaces": [
+        [
+          "/hidrantes-y-mangueras",
+          "Hidrantes y mangueras contra incendio en CDMX"
+        ],
+        [
+          "/extintores",
+          "Extintores en CDMX: tipos de agente y selección por uso"
+        ],
+        [
+          "/servicios/asesoria-tecnica",
+          "Asesoría técnica contra incendio en CDMX"
+        ],
+        [
+          "/servicios/prueba-hidrostatica",
+          "Prueba hidrostática de extintores en CDMX"
+        ]
+      ],
+      "faq": [
+        [
+          "¿Qué espacios conviene distinguir en el inventario?",
+          "Distingue naves, andenes y zonas de almacenamiento y registra los equipos de cada espacio por separado."
+        ],
+        [
+          "¿Qué dato registro sobre el equipo existente?",
+          "Identifica en el plano los puntos con hidrantes o mangueras y registra su ubicación."
+        ],
+        [
+          "¿Qué detalle conviene revisar durante el recorrido?",
+          "Agrupa los extintores por zona y copia el agente y la identificación de cada unidad."
+        ],
+        [
+          "¿Qué preparo antes de pedir el servicio?",
+          "Describe los materiales que se manejan y los cambios de uso de la nave antes de pedir asesoría."
+        ],
+        [
+          "¿Cómo distingo equipos de naves similares?",
+          "Usa la clave de la nave y una referencia de ubicación independiente del modelo del equipo."
+        ],
+        [
+          "¿Qué datos identifican un cilindro para una consulta?",
+          "Sus marcas y los antecedentes de pruebas permiten identificar la unidad sobre la que preguntas."
+        ],
+        [
+          "¿Cómo separo almacenamiento y producción?",
+          "Registra en apartados distintos los materiales almacenados y las actividades del área de producción."
+        ],
+        [
+          "¿Qué servicio puedo consultar sobre la selección de equipo?",
+          "Puedes consultar asesoría técnica con la descripción de la nave y el inventario de equipos existentes."
+        ]
+      ],
+      "inmueble": {
+        "espacios": "naves, andenes y zonas de almacenamiento",
+        "equipo": "Identifica en el plano los puntos con hidrantes o mangueras y registra su ubicación.",
+        "recorrido": "Agrupa los extintores por zona y copia el agente y la identificación de cada unidad.",
+        "preparacion": "Describe los materiales que se manejan y los cambios de uso de la nave antes de pedir asesoría."
+      }
+    }
   },
   {
     "ruta": "/soluciones/escuelas-y-guarderias",
-    "consulta": "proteccion civil y extintores para escuelas cdmx"
+    "consulta": "proteccion civil y extintores para escuelas cdmx",
+    "preview": {
+      "fuente": "DATOS-BOMBEROCDMX-F1-L6",
+      "h1": "Escuelas y guarderías",
+      "resumen": "Prepara una relación de los espacios que utiliza cada grupo y de los equipos que tiene a su alcance el personal responsable. Distingue aulas y áreas compartidas.",
+      "modulos": [
+        "Escuelas y guarderías",
+        "Equipo del plantel",
+        "Bombero CDMX"
+      ],
+      "descripcion": "Escuelas y guarderías pueden organizar el equipo del plantel por aula y turno. Bombero CDMX reúne señalización, botiquines y capacitación para el personal.",
+      "secciones": [
+        "Espacios del inmueble",
+        "Equipo en el inventario",
+        "Recorrido por área",
+        "Antes de solicitar el servicio",
+        "Equipo y servicios relacionados",
+        "Preguntas frecuentes"
+      ],
+      "enlaces": [
+        [
+          "/brigadas-y-primeros-auxilios/botiquines-y-camillas",
+          "Botiquines y camillas de rescate en CDMX"
+        ],
+        [
+          "/senalizacion-proteccion-civil",
+          "Señalización de protección civil en CDMX"
+        ],
+        [
+          "/servicios/capacitacion-de-brigadas",
+          "Capacitación de brigadas contra incendio en CDMX"
+        ],
+        [
+          "/servicios/programa-interno-proteccion-civil",
+          "Apoyo para programa interno de protección civil en CDMX"
+        ]
+      ],
+      "faq": [
+        [
+          "¿Qué espacios conviene distinguir en el inventario?",
+          "Distingue aulas, patios y accesos del plantel y registra los equipos de cada espacio por separado."
+        ],
+        [
+          "¿Qué dato registro sobre el equipo existente?",
+          "Registra la ubicación de cada botiquín y quién puede identificarlo durante la jornada."
+        ],
+        [
+          "¿Qué detalle conviene revisar durante el recorrido?",
+          "Revisa con el personal qué señales se observan desde los accesos y pasillos."
+        ],
+        [
+          "¿Qué preparo antes de pedir el servicio?",
+          "Distingue los turnos al pedir capacitación y describe las áreas que atiende cada grupo de personal."
+        ],
+        [
+          "¿Cómo identifico un botiquín compartido?",
+          "Registra su ubicación habitual y las áreas que comparten el equipo."
+        ],
+        [
+          "¿Qué información sirve para organizar los turnos?",
+          "Una relación de horarios, personal responsable y áreas ocupadas permite preparar la consulta."
+        ],
+        [
+          "¿Dónde consulto el apoyo para el programa interno?",
+          "El servicio de programa interno reúne información para preparar una consulta sobre el plantel."
+        ],
+        [
+          "¿Cómo documento una señal difícil de ubicar?",
+          "Anota el mensaje de la señal y el acceso desde el que resulta difícil identificarla."
+        ]
+      ],
+      "inmueble": {
+        "espacios": "aulas, patios y accesos del plantel",
+        "equipo": "Registra la ubicación de cada botiquín y quién puede identificarlo durante la jornada.",
+        "recorrido": "Revisa con el personal qué señales se observan desde los accesos y pasillos.",
+        "preparacion": "Distingue los turnos al pedir capacitación y describe las áreas que atiende cada grupo de personal."
+      }
+    }
   },
   {
     "ruta": "/nosotros",

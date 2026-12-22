@@ -1,3 +1,4 @@
+import citas from "../config/pasajes-normativos.json" with { type: "json" };
 import normasCatalogo from "../config/normas-catalogo.json" with { type: "json" };
 import { z } from "astro/zod";
 export const fuente = z
@@ -30,6 +31,11 @@ export const pagina = z
         familias: z.array(z.tuple([ruta, texto])),
         referencias: z.array(z.enum(Object.keys(normasCatalogo) as [keyof typeof normasCatalogo, ...(keyof typeof normasCatalogo)[]])),
       }).strict().optional(),
+      guia: z.object({
+        pasajes: z.array(z.enum(Object.keys(citas.pasajes) as [keyof typeof citas.pasajes, ...(keyof typeof citas.pasajes)[]])).min(1),
+        corto: texto, lectura: texto, preparacion: texto,
+      }).strict().optional(),
+      inmueble: z.object({ espacios: texto, equipo: texto, recorrido: texto, preparacion: texto }).strict().optional(),
       foto: z.object({ direccion: texto, nombre: texto }).strict().optional(),
       resumen: texto,
       h1: texto,

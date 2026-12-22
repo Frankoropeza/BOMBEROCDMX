@@ -1,0 +1,117 @@
+{
+  "fuentes": {
+    "G": {
+      "titulo": "Ley de Gestión Integral de Riesgos y Protección Civil de la Ciudad de México",
+      "version": "Texto consultado: versión de la Consejería Jurídica con última reforma del 28/04/2023.",
+      "url": "https://data.consejeria.cdmx.gob.mx/images/leyes/leyes/LEY_DE_GESTION_INTEGRAL_DE_RIESGOS_Y_PROTECCION_CIVIL_DE_LA_CDMX_4.pdf"
+    },
+    "L": {
+      "titulo": "Ley de Establecimientos Mercantiles para la Ciudad de México",
+      "version": "Texto consultado: versión de la Consejería Jurídica con última reforma del 21/08/2026.",
+      "url": "https://data.consejeria.cdmx.gob.mx/images/leyes/leyes/LEY_DE_ESTABLECIMIENTOS_MERCANTILES_PARA_LA_CDMX_5.7.pdf"
+    },
+    "T": {
+      "titulo": "NOM-002-STPS-2010",
+      "version": "Texto consultado: publicación del DOF del 09/12/2010.",
+      "url": "https://dof.gob.mx/normasOficiales/4228/stps/stps.htm"
+    },
+    "S": {
+      "titulo": "NOM-003-SEGOB-2011",
+      "version": "Texto consultado: publicación del DOF del 23/12/2011.",
+      "url": "https://dof.gob.mx/nota_detalle.php?codigo=5226545&fecha=23/12/2011"
+    }
+  },
+  "pasajes": {
+    "habitacional": {
+      "fuente": "G",
+      "apartado": "Art. 58, fr. I",
+      "pagina": 31,
+      "tema": "Unidades habitacionales y conjuntos condominales",
+      "texto": "Unidades Habitacionales y conjuntos condominales, por parte de las personas propietarias, poseedoras y/o personas administradoras, cuya vigencia será de 5 años"
+    },
+    "publico": {
+      "fuente": "G",
+      "apartado": "Art. 58, fr. II",
+      "pagina": 31,
+      "tema": "Inmuebles destinados al servicio público",
+      "texto": "Inmuebles destinados al servicio público, por parte de la persona servidora pública que designe la persona titular de la dependencia, cuya vigencia será de 3 años"
+    },
+    "mercantil": {
+      "fuente": "G",
+      "apartado": "Art. 58, fr. IV",
+      "pagina": 31,
+      "tema": "Establecimientos mercantiles",
+      "texto": "Establecimientos mercantiles de mediano y alto riesgo, conforme al resultado que arroje el cuestionario clasificatorio de nivel de riesgo, por parte de la persona propietaria, poseedora o representante legal, cuya vigencia será de 5 años"
+    },
+    "industrial": {
+      "fuente": "G",
+      "apartado": "Art. 58, fr. IV BIS",
+      "pagina": 31,
+      "tema": "Establecimientos industriales",
+      "texto": "Establecimientos industriales de mediano y alto riesgo, conforme al resultado que arroje el cuestionario clasificatorio de nivel de riesgo, por parte de la persona propietaria, poseedora o representante legal, cuya vigencia será de 2 años"
+    },
+    "seguro": {
+      "fuente": "G",
+      "apartado": "Art. 62",
+      "pagina": 34,
+      "tema": "Seguro",
+      "texto": "Los obligados a contar con un Programa Interno, deberán contratar una Póliza de Seguro de Responsabilidad Civil no cancelable"
+    },
+    "revalidacion": {
+      "fuente": "L",
+      "apartado": "Art. 10, fr. XI",
+      "pagina": 10,
+      "tema": "Revalidación",
+      "texto": "Contar en su caso y cuando así se requiera con un programa interno de protección civil, de conformidad con la normativa en gestión integral de riesgos y protección civil; dicho programa deberá ser revalidado cada dos años."
+    },
+    "numero": {
+      "fuente": "L",
+      "apartado": "Art. 10, fr. XII",
+      "pagina": 11,
+      "tema": "Número de emergencia",
+      "texto": "Exhibir el número de emergencia 911"
+    },
+    "acciones": {
+      "fuente": "L",
+      "apartado": "Art. 10, fr. XII",
+      "pagina": 11,
+      "tema": "Acciones en emergencias",
+      "texto": "Colocar en un lugar visible, la señalización de las acciones a seguir en caso de emergencias, cuando menos en lo referente a los casos de sismos e incendios"
+    },
+    "aforo": {
+      "fuente": "L",
+      "apartado": "Art. 8, fr. VI",
+      "pagina": 8,
+      "tema": "Giro de impacto zonal",
+      "texto": "Los establecimientos con giro de impacto zonal que tengan un aforo superior a cien personas, deberán contar con programa interno de protección civil, previo a la Solicitud de Permiso al Sistema."
+    },
+    "brigada": {
+      "fuente": "T",
+      "apartado": "Numeral 9.1",
+      "pagina": 11,
+      "tema": "Integración de la brigada",
+      "texto": "Para determinar el número de integrantes de la(s) brigada(s) del centro de trabajo"
+    },
+    "capacitacion": {
+      "fuente": "T",
+      "apartado": "Numeral 11.1",
+      "pagina": 12,
+      "tema": "Capacitación por área o puesto",
+      "texto": "Los trabajadores deberán ser capacitados para prevenir incendios en el centro de trabajo, de acuerdo con los riesgos de incendio que se pueden presentar en sus áreas o puestos de trabajo"
+    },
+    "objetivo": {
+      "fuente": "S",
+      "apartado": "Numeral 1",
+      "pagina": 3,
+      "tema": "Objetivo",
+      "texto": "Especificar y homologar las señales y avisos que en materia de protección civil, permitan a la población identificar y comprender los mensajes de información, precaución, prohibición y obligación"
+    },
+    "campo": {
+      "fuente": "S",
+      "apartado": "Numeral 2",
+      "pagina": 3,
+      "tema": "Campo de aplicación",
+      "texto": "Esta Norma Oficial Mexicana rige en todo el territorio nacional y aplica en todos los inmuebles, establecimientos y espacios de los sectores público, social y privado, en los que, conforme a leyes, reglamentos y normatividad aplicables en materia de prevención de riesgos, deba implementarse un sistema de señalización sobre protección civil"
+    }
+  }
+}

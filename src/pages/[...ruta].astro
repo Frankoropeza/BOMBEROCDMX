@@ -11,6 +11,7 @@ import FamiliaCatalogo from '../components/FamiliaCatalogo.astro'
 import Foto from '../components/Foto.astro'
 import Preguntas from '../components/Preguntas.astro'
 import BarraContacto from '../components/BarraContacto.astro'
+import GuiaNormativa from "../components/GuiaNormativa.astro"
 import RequisitosNom from '../components/RequisitosNom.astro'
 import '../styles/sitio.css'
 
@@ -33,6 +34,10 @@ const disponibles = new Set(paginas.map(e => e.ruta))
 const enlaces = [['/catalogo','Catálogo'], ['/servicios','Servicios'], ['/extintores','Extintores'], [recarga,'Recarga'], [norma,'NOM-154'], ['/contacto','Contacto']].filter(([ruta]) => disponibles.has(ruta))
 const h2 = entrada.preview?.secciones ?? []
 const relacionados = (entrada.preview?.enlaces ?? []).filter(([ruta]) => disponibles.has(ruta))
+const indice = ['/normativa-cdmx', '/soluciones'].includes(entrada.ruta)
+const hijas = indice ? paginas.filter(p => p.ruta.startsWith(entrada.ruta + '/')) : []
+const padre = paginas.find(p => ['/normativa-cdmx','/soluciones'].includes(p.ruta) && entrada.ruta.startsWith(p.ruta + '/'))
+const inmueble = entrada.preview?.inmueble
 const indiceServicios = entrada.ruta === '/servicios'
 const esServicio = entrada.ruta.startsWith('/servicios/')
 const servicio = entrada.preview?.servicio
@@ -76,14 +81,25 @@ const agentes = [
   {fichaCatalogo ? <FamiliaCatalogo entrada={entrada} paginas={paginas}>
     {foto && <figure class="foto-interior"><Foto {...foto} sizes="(max-width: 888px) 90vw, 800px"/><figcaption>Ilustración generada con IA.</figcaption></figure>}
   </FamiliaCatalogo> : <>
-    {(esServicio || indiceServicios) && <nav class="migas" aria-label="Ruta de navegación"><ol>
+    {(esServicio || indiceServicios || indice || padre) && <nav class="migas" aria-label="Ruta de navegación"><ol>
       <li><a href="/">Bombero CDMX</a></li>
+      {padre && <li><a href={padre.ruta}>{padre.consulta}</a></li>}
       {esServicio && disponibles.has('/servicios') && <li><a href="/servicios">Servicios contra incendio</a></li>}
       <li aria-current="page">{entrada.consulta}</li>
     </ol></nav>}
     <h1>{entrada.consulta}</h1><p class="intro">{entrada.contenido}</p>
     {foto && <figure class="foto-interior"><Foto {...foto} sizes="(max-width: 888px) 90vw, 800px"/><figcaption>Ilustración generada con IA.</figcaption></figure>}
   </>}
+  {indice && <section class="lectura"><h2>{entrada.ruta === '/soluciones' ? 'Equipo y servicios por inmueble' : 'Guías por tema'}</h2>
+    <ul>{hijas.map(p => <li><a href={p.ruta}>{p.consulta}</a><p>{p.contenido}</p></li>)}</ul>
+  </section>}
+  {entrada.preview?.guia && <GuiaNormativa guia={entrada.preview.guia} titulos={h2}/>}
+  {inmueble && <article class="lectura">
+    <section><h2>{h2[0]}</h2><p>Organiza el recorrido por {inmueble.espacios}.</p></section>
+    <section><h2>{h2[1]}</h2><p>{inmueble.equipo}</p></section>
+    <section><h2>{h2[2]}</h2><p>{inmueble.recorrido}</p></section>
+    <section><h2>{h2[3]}</h2><p>{inmueble.preparacion}</p></section>
+  </article>}
   {indiceServicios && <ServiciosSeccion titulo={h2[0]}/>}
   {servicio && <article class="lectura">
     {servicio.parrafos.map((parrafo,i) => (!indiceServicios || i > 0) && <section>
@@ -122,6 +138,7 @@ const agentes = [
     <li>Revisa el collarín cuando el extintor sea de polvo químico seco de presión contenida con manómetro.</li>
   </ul>}
 </Preguntas>
-</main><footer><div class="wrap">BOMBERO CDMX · Ciudad de México</div></footer>
+</main><footer><div class="wrap">BOMBERO CDMX · Ciudad de México
+  <nav aria-label="Guías para inmuebles">{paginas.filter(p => ['/normativa-cdmx','/soluciones'].includes(p.ruta)).map(p => <a href={p.ruta}>{p.consulta}</a>)}</nav></div></footer>
 <BarraContacto/>
 </body></html>

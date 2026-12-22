@@ -1,0 +1,26 @@
+---
+import citas from '../config/pasajes-normativos.json'
+import type { Entrada } from '../lib/rutas'
+type Guia = NonNullable<NonNullable<Entrada['preview']>['guia']>
+interface Props { guia: Guia; titulos: string[] }
+const { guia, titulos } = Astro.props
+const pasajes = guia.pasajes.map(id => citas.pasajes[id])
+const fuenteDe = (clave: string) => citas.fuentes[clave as keyof typeof citas.fuentes]
+const fuentes = [...new Set(pasajes.map(p => p.fuente))].map(fuenteDe)
+---
+<article class="lectura">
+  <aside><h2>{titulos[0]}</h2><p>{guia.corto}</p></aside>
+  <section><h2>{titulos[1]}</h2>
+    <table><caption>Referencias por tema</caption>
+      <thead><tr><th scope="col">Tema</th><th scope="col">Artículo o numeral</th></tr></thead>
+      <tbody>{pasajes.map(p => <tr><th scope="row">{p.tema}</th><td>{p.apartado}</td></tr>)}</tbody>
+    </table>
+    {pasajes.map(p => <section><h3>{p.tema}</h3><p><strong>{p.apartado}.</strong>
+      {p.apartado === 'Art. 10, fr. XII' && ' Para establecimientos que no requieren programa interno:'}
+      {' '}«{p.texto}»</p><a data-fuente href={fuenteDe(p.fuente).url}>{fuenteDe(p.fuente).titulo} · pág. {p.pagina}</a>
+    </section>)}
+  </section>
+  <section><h2>{titulos[2]}</h2><p>{guia.lectura}</p></section>
+  <section><h2>{titulos[3]}</h2><p>{guia.preparacion}</p></section>
+  <section><h2>{titulos[4]}</h2><ul>{fuentes.map(f => <li><a data-fuente href={f.url}>{f.titulo}</a>. {f.version}</li>)}</ul></section>
+</article>
