@@ -18,7 +18,7 @@ export const familias = [
   },
   {
     nombre: "Equipo para brigadas",
-    id: "equipo-para-brigadas",
+    id: "brigadas-y-primeros-auxilios",
     detalle: "Botiquines y camillas para brigadas de primeros auxilios.",
   },
 ] as const;

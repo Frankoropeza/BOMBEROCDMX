@@ -76,3 +76,6 @@ footer { background: var(--texto); color: white; padding-block: 2rem }
 .aplicaciones h2 { font-size: 1.6rem }
 .relacionados { padding-block: 1rem 2rem }
 .relacionados ul { display: flex; flex-wrap: wrap; gap: .5rem 2rem; padding-inline-start: 1.2rem }
+
+.migas ol { display: flex; flex-wrap: wrap; gap: .35em .6em; padding: 0; list-style: none }
+.migas li + li::before { content: "›" / ""; margin-inline-end: .6em }

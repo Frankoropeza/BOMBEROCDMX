@@ -58,7 +58,7 @@ test("la tripleta exige los tres módulos aprobados en título y descripción", 
 
 test("el corte editorial solo se emite en preview", async () => {
   const { manifiesto } = await import("../../src/lib/rutas.ts");
-  assert.equal(publicables(manifiesto, true).length, 5);
+  assert.equal(publicables(manifiesto, true).length, 19);
   assert.equal(publicables(manifiesto, false).length, 0);
 });
 

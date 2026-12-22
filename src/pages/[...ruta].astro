@@ -5,6 +5,7 @@ import { familias, servicios } from '../config/catalogo'
 import { buildMeta } from '../lib/seo'
 import Marca from '../components/Marca.astro'
 import IconosMarca from '../components/IconosMarca.astro'
+import FamiliaCatalogo from '../components/FamiliaCatalogo.astro'
 import Foto from '../components/Foto.astro'
 import Preguntas from '../components/Preguntas.astro'
 import BarraContacto from '../components/BarraContacto.astro'
@@ -23,8 +24,11 @@ const nodos = [
 const portada = entrada.ruta === '/'
 const recarga = '/servicios/recarga-y-mantenimiento-de-extintores'
 const norma = '/normativa-cdmx/nom-154-scfi'
-const disponibles = new Set(publicables().map(e => e.ruta))
-const enlaces = [['/extintores','Extintores'], [recarga,'Recarga'], [norma,'NOM-154'], ['/contacto','Contacto']].filter(([ruta]) => disponibles.has(ruta))
+const paginas = publicables()
+const fichaCatalogo = entrada.preview?.familia || entrada.ruta === '/extintores'
+const foto = entrada.preview?.foto
+const disponibles = new Set(paginas.map(e => e.ruta))
+const enlaces = [['/catalogo','Catálogo'], ['/extintores','Extintores'], [recarga,'Recarga'], [norma,'NOM-154'], ['/contacto','Contacto']].filter(([ruta]) => disponibles.has(ruta))
 const h2 = entrada.preview?.secciones ?? []
 const relacionados = (entrada.preview?.enlaces ?? []).filter(([ruta]) => disponibles.has(ruta))
 const agentes = [
@@ -62,7 +66,13 @@ const agentes = [
   <section class="wrap bloque"><h2>{h2[3]}</h2><ul class="servicios">
     {servicios.map(s => <li>{s === 'Recarga y mantenimiento de extintores' && disponibles.has(recarga) ? <a href={recarga}>{s}</a> : s}</li>)}
   </ul></section>
-</> : <div class="wrap bloque"><h1>{entrada.consulta}</h1><p class="intro">{entrada.contenido}</p>
+</> : <div class="wrap bloque">
+  {fichaCatalogo ? <FamiliaCatalogo entrada={entrada} paginas={paginas}>
+    {foto && <Foto {...foto} sizes="(max-width: 800px) 92vw, 800px"/>}
+  </FamiliaCatalogo> : <>
+    <h1>{entrada.consulta}</h1><p class="intro">{entrada.contenido}</p>
+    {foto && <Foto {...foto} sizes="(max-width: 800px) 92vw, 800px"/>}
+  </>}
   {entrada.ruta === '/extintores' && <article class="lectura">
     <h2>{h2[0]}</h2><p>El tipo de agente y la clasificación de la etiqueta permiten distinguir las opciones del catálogo.</p>
     <section><h2>{h2[1]}</h2><p>{agentes[0][1]}</p></section>

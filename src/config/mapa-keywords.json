@@ -8,10 +8,10 @@
       "resumen": "Equipo para bomberos y brigadas, detección, señalización y servicios para inmuebles en la Ciudad de México.",
       "modulos": [
         "Equipo Contra Incendio",
-        "Extintores en CDMX",
+        "Catálogo y Servicios",
         "Bombero CDMX"
       ],
-      "descripcion": "Bombero CDMX reúne equipo contra incendio, extintores en CDMX, sistemas de detección y alarma, señalización y equipo para brigadas y bomberos.",
+      "descripcion": "Bombero CDMX reúne equipo contra incendio en su catálogo y servicios para inmuebles de CDMX, desde detección y alarma hasta recarga de extintores.",
       "faq": [
         [
           "¿Qué alcance geográfico atiende Bombero CDMX?",
@@ -151,55 +151,1030 @@
   },
   {
     "ruta": "/extintores/pqs",
-    "consulta": "extintores pqs abc cdmx"
+    "consulta": "extintores pqs abc cdmx",
+    "preview": {
+      "fuente": "DATOS-BOMBEROCDMX-F1-L4 · Páginas y alcance del catálogo",
+      "h1": "Extintores de polvo químico seco",
+      "resumen": "El polvo químico seco es el agente de estos extintores. La etiqueta del modelo identifica las clases de fuego previstas.",
+      "modulos": [
+        "Extintores PQS",
+        "Polvo químico seco",
+        "Bombero CDMX"
+      ],
+      "descripcion": "Extintores PQS y polvo químico seco en Bombero CDMX. Revisa el uso previsto y qué pedir al fabricante para comparar modelos para tu inmueble al cotizar.",
+      "faq": [
+        [
+          "¿Qué equipo describe esta página?",
+          "El polvo químico seco es el agente de estos extintores. La etiqueta del modelo identifica las clases de fuego previstas."
+        ],
+        [
+          "¿Qué información del inmueble conviene reunir?",
+          "Para oficinas o talleres, describe los materiales presentes en el área donde se ubicará el extintor."
+        ],
+        [
+          "¿Qué detalles incluyo en la solicitud?",
+          "Pide que la propuesta identifique el agente y la clasificación indicada en la etiqueta del modelo."
+        ],
+        [
+          "¿Cómo identifico el modelo propuesto?",
+          "Pide la referencia del fabricante junto al nombre de cada equipo."
+        ],
+        [
+          "¿Qué documento permite comparar dos opciones?",
+          "Consulta las fichas técnicas de ambos modelos y compara sus aplicaciones y limitaciones."
+        ],
+        [
+          "¿Qué instrucciones debo pedir?",
+          "Solicita el manual de uso y cuidado correspondiente a la referencia cotizada."
+        ],
+        [
+          "¿Cómo distingo los accesorios incluidos?",
+          "Pide que la propuesta enumere las piezas del conjunto y señale los accesorios opcionales."
+        ],
+        [
+          "¿Dónde consulto las condiciones de cobertura?",
+          "Solicita las condiciones escritas del fabricante para el modelo concreto."
+        ]
+      ],
+      "secciones": [
+        "Aplicación en el inmueble",
+        "Qué indicar al cotizar",
+        "Ficha técnica del modelo",
+        "Instrucciones del fabricante",
+        "Cobertura del fabricante",
+        "Preguntas frecuentes sobre extintores de polvo químico seco"
+      ],
+      "enlaces": [
+        [
+          "/catalogo",
+          "Catálogo de equipo contra incendio"
+        ],
+        [
+          "/extintores",
+          "Extintores"
+        ],
+        [
+          "/equipo-para-bomberos",
+          "Equipo para bomberos"
+        ],
+        [
+          "/contacto",
+          "Contacto"
+        ]
+      ],
+      "familia": {
+        "aplicacion": "Para oficinas o talleres, describe los materiales presentes en el área donde se ubicará el extintor.",
+        "cotizacion": "Pide que la propuesta identifique el agente y la clasificación indicada en la etiqueta del modelo."
+      }
+    }
   },
   {
     "ruta": "/extintores/co2-y-clase-k",
-    "consulta": "extintores co2 cdmx"
+    "consulta": "extintores co2 cdmx",
+    "preview": {
+      "fuente": "DATOS-BOMBEROCDMX-F1-L4 · Páginas y alcance del catálogo",
+      "h1": "Extintores de CO₂ y de clase K",
+      "resumen": "CO₂ identifica al dióxido de carbono, un agente extintor. Clase K identifica fuegos de aceites y grasas de cocina.",
+      "modulos": [
+        "Extintores de CO₂",
+        "Clase K",
+        "Bombero CDMX"
+      ],
+      "descripcion": "Extintores de CO₂ y clase k en Bombero CDMX. Revisa el uso previsto y qué pedir al fabricante para comparar modelos para tu inmueble al cotizar.",
+      "faq": [
+        [
+          "¿Qué equipo describe esta página?",
+          "CO₂ identifica al dióxido de carbono, un agente extintor. Clase K identifica fuegos de aceites y grasas de cocina."
+        ],
+        [
+          "¿Qué información del inmueble conviene reunir?",
+          "Al describir un restaurante, distingue el área de cocción de los espacios con equipo eléctrico."
+        ],
+        [
+          "¿Qué detalles incluyo en la solicitud?",
+          "Solicita el agente y las clases de fuego indicadas para cada modelo propuesto."
+        ],
+        [
+          "¿Cómo identifico el modelo propuesto?",
+          "Pide la referencia del fabricante junto al nombre de cada equipo."
+        ],
+        [
+          "¿Qué documento permite comparar dos opciones?",
+          "Consulta las fichas técnicas de ambos modelos y compara sus aplicaciones y limitaciones."
+        ],
+        [
+          "¿Qué instrucciones debo pedir?",
+          "Solicita el manual de uso y cuidado correspondiente a la referencia cotizada."
+        ],
+        [
+          "¿Cómo distingo los accesorios incluidos?",
+          "Pide que la propuesta enumere las piezas del conjunto y señale los accesorios opcionales."
+        ],
+        [
+          "¿Dónde consulto las condiciones de cobertura?",
+          "Solicita las condiciones escritas del fabricante para el modelo concreto."
+        ]
+      ],
+      "secciones": [
+        "Aplicación en el inmueble",
+        "Qué indicar al cotizar",
+        "Ficha técnica del modelo",
+        "Instrucciones del fabricante",
+        "Cobertura del fabricante",
+        "Preguntas frecuentes sobre extintores de CO₂ y de clase K"
+      ],
+      "enlaces": [
+        [
+          "/catalogo",
+          "Catálogo de equipo contra incendio"
+        ],
+        [
+          "/extintores",
+          "Extintores"
+        ],
+        [
+          "/equipo-para-bomberos",
+          "Equipo para bomberos"
+        ],
+        [
+          "/contacto",
+          "Contacto"
+        ]
+      ],
+      "familia": {
+        "aplicacion": "Al describir un restaurante, distingue el área de cocción de los espacios con equipo eléctrico.",
+        "cotizacion": "Solicita el agente y las clases de fuego indicadas para cada modelo propuesto."
+      }
+    }
   },
   {
     "ruta": "/equipo-para-bomberos",
-    "consulta": "equipo para bomberos cdmx"
+    "consulta": "equipo para bomberos cdmx",
+    "preview": {
+      "fuente": "DATOS-BOMBEROCDMX-F1-L4 · Páginas y alcance del catálogo",
+      "h1": "Equipo para bomberos",
+      "resumen": "Esta familia reúne los trajes estructurales, cascos y equipos de respiración autónoma para bomberos.",
+      "modulos": [
+        "Equipo para bomberos",
+        "Protección personal",
+        "Bombero CDMX"
+      ],
+      "descripcion": "Equipo para bomberos y protección personal en Bombero CDMX. Revisa el uso previsto y qué pedir al fabricante para comparar modelos al cotizar.",
+      "faq": [
+        [
+          "¿Qué equipo describe esta página?",
+          "Esta familia reúne los trajes estructurales, cascos y equipos de respiración autónoma para bomberos."
+        ],
+        [
+          "¿Qué información del inmueble conviene reunir?",
+          "Al equipar una estación, distingue las prendas personales de los conjuntos respiratorios."
+        ],
+        [
+          "¿Qué detalles incluyo en la solicitud?",
+          "Indica las prendas, tallas y equipos respiratorios que deseas comparar."
+        ],
+        [
+          "¿Cómo identifico el modelo propuesto?",
+          "Pide la referencia del fabricante junto al nombre de cada equipo."
+        ],
+        [
+          "¿Qué documento permite comparar dos opciones?",
+          "Consulta las fichas técnicas de ambos modelos y compara sus aplicaciones y limitaciones."
+        ],
+        [
+          "¿Qué instrucciones debo pedir?",
+          "Solicita el manual de uso y cuidado correspondiente a la referencia cotizada."
+        ],
+        [
+          "¿Cómo distingo los accesorios incluidos?",
+          "Pide que la propuesta enumere las piezas del conjunto y señale los accesorios opcionales."
+        ],
+        [
+          "¿Dónde consulto las condiciones de cobertura?",
+          "Solicita las condiciones escritas del fabricante para el modelo concreto."
+        ]
+      ],
+      "secciones": [
+        "Aplicación en el inmueble",
+        "Qué indicar al cotizar",
+        "Ficha técnica del modelo",
+        "Instrucciones del fabricante",
+        "Cobertura del fabricante",
+        "Preguntas frecuentes sobre equipo para bomberos"
+      ],
+      "enlaces": [
+        [
+          "/catalogo",
+          "Catálogo de equipo contra incendio"
+        ],
+        [
+          "/extintores",
+          "Extintores"
+        ],
+        [
+          "/deteccion-y-alarma",
+          "Detección y alarma"
+        ],
+        [
+          "/contacto",
+          "Contacto"
+        ]
+      ],
+      "familia": {
+        "aplicacion": "Al equipar una estación, distingue las prendas personales de los conjuntos respiratorios.",
+        "cotizacion": "Indica las prendas, tallas y equipos respiratorios que deseas comparar."
+      }
+    }
   },
   {
     "ruta": "/equipo-para-bomberos/trajes-y-cascos",
-    "consulta": "trajes estructurales y cascos de bombero cdmx"
+    "consulta": "trajes estructurales y cascos de bombero cdmx",
+    "preview": {
+      "fuente": "DATOS-BOMBEROCDMX-F1-L4 · Páginas y alcance del catálogo",
+      "h1": "Trajes y cascos para bomberos",
+      "resumen": "El traje estructural y el casco son piezas de protección personal para bomberos.",
+      "modulos": [
+        "Trajes y cascos",
+        "Equipo estructural",
+        "Bombero CDMX"
+      ],
+      "descripcion": "Trajes y cascos y equipo estructural en Bombero CDMX. Revisa el uso previsto y qué pedir al fabricante para comparar modelos para tu inmueble al cotizar.",
+      "faq": [
+        [
+          "¿Qué equipo describe esta página?",
+          "El traje estructural y el casco son piezas de protección personal para bomberos."
+        ],
+        [
+          "¿Qué información del inmueble conviene reunir?",
+          "Al equipar al personal de una estación, registra las tallas y las prendas que se usarán en conjunto."
+        ],
+        [
+          "¿Qué detalles incluyo en la solicitud?",
+          "Solicita la guía de tallas y el detalle de las piezas incluidas en cada conjunto."
+        ],
+        [
+          "¿Cómo identifico el modelo propuesto?",
+          "Pide la referencia del fabricante junto al nombre de cada equipo."
+        ],
+        [
+          "¿Qué documento permite comparar dos opciones?",
+          "Consulta las fichas técnicas de ambos modelos y compara sus aplicaciones y limitaciones."
+        ],
+        [
+          "¿Qué instrucciones debo pedir?",
+          "Solicita el manual de uso y cuidado correspondiente a la referencia cotizada."
+        ],
+        [
+          "¿Cómo distingo los accesorios incluidos?",
+          "Pide que la propuesta enumere las piezas del conjunto y señale los accesorios opcionales."
+        ],
+        [
+          "¿Dónde consulto las condiciones de cobertura?",
+          "Solicita las condiciones escritas del fabricante para el modelo concreto."
+        ]
+      ],
+      "secciones": [
+        "Aplicación en el inmueble",
+        "Qué indicar al cotizar",
+        "Ficha técnica del modelo",
+        "Instrucciones del fabricante",
+        "Cobertura del fabricante",
+        "Preguntas frecuentes sobre trajes y cascos para bomberos"
+      ],
+      "enlaces": [
+        [
+          "/catalogo",
+          "Catálogo de equipo contra incendio"
+        ],
+        [
+          "/extintores",
+          "Extintores"
+        ],
+        [
+          "/equipo-para-bomberos",
+          "Equipo para bomberos"
+        ],
+        [
+          "/contacto",
+          "Contacto"
+        ]
+      ],
+      "familia": {
+        "aplicacion": "Al equipar al personal de una estación, registra las tallas y las prendas que se usarán en conjunto.",
+        "cotizacion": "Solicita la guía de tallas y el detalle de las piezas incluidas en cada conjunto."
+      }
+    }
   },
   {
     "ruta": "/equipo-para-bomberos/respiracion-autonoma-scba",
-    "consulta": "equipos de respiracion autonoma scba cdmx"
+    "consulta": "equipos de respiracion autonoma scba cdmx",
+    "preview": {
+      "fuente": "DATOS-BOMBEROCDMX-F1-L4 · Páginas y alcance del catálogo",
+      "h1": "Equipo de respiración autónoma SCBA",
+      "resumen": "El equipo de respiración autónoma suministra aire al usuario desde un cilindro que forma parte del conjunto.",
+      "modulos": [
+        "Respiración autónoma",
+        "Equipos SCBA",
+        "Bombero CDMX"
+      ],
+      "descripcion": "Respiración autónoma y equipos scba en Bombero CDMX. Revisa el uso previsto y qué pedir al fabricante para comparar modelos para tu inmueble al cotizar.",
+      "faq": [
+        [
+          "¿Qué equipo describe esta página?",
+          "El equipo de respiración autónoma suministra aire al usuario desde un cilindro que forma parte del conjunto."
+        ],
+        [
+          "¿Qué información del inmueble conviene reunir?",
+          "Si una brigada industrial ya cuenta con equipos respiratorios, identifica sus modelos y componentes."
+        ],
+        [
+          "¿Qué detalles incluyo en la solicitud?",
+          "Pide el desglose de mascarilla, cilindro y arnés y las combinaciones previstas por el fabricante."
+        ],
+        [
+          "¿Cómo identifico el modelo propuesto?",
+          "Pide la referencia del fabricante junto al nombre de cada equipo."
+        ],
+        [
+          "¿Qué documento permite comparar dos opciones?",
+          "Consulta las fichas técnicas de ambos modelos y compara sus aplicaciones y limitaciones."
+        ],
+        [
+          "¿Qué instrucciones debo pedir?",
+          "Solicita el manual de uso y cuidado correspondiente a la referencia cotizada."
+        ],
+        [
+          "¿Cómo distingo los accesorios incluidos?",
+          "Pide que la propuesta enumere las piezas del conjunto y señale los accesorios opcionales."
+        ],
+        [
+          "¿Dónde consulto las condiciones de cobertura?",
+          "Solicita las condiciones escritas del fabricante para el modelo concreto."
+        ]
+      ],
+      "secciones": [
+        "Aplicación en el inmueble",
+        "Qué indicar al cotizar",
+        "Ficha técnica del modelo",
+        "Instrucciones del fabricante",
+        "Cobertura del fabricante",
+        "Preguntas frecuentes sobre equipo de respiración autónoma SCBA"
+      ],
+      "enlaces": [
+        [
+          "/catalogo",
+          "Catálogo de equipo contra incendio"
+        ],
+        [
+          "/extintores",
+          "Extintores"
+        ],
+        [
+          "/equipo-para-bomberos",
+          "Equipo para bomberos"
+        ],
+        [
+          "/contacto",
+          "Contacto"
+        ]
+      ],
+      "familia": {
+        "aplicacion": "Si una brigada industrial ya cuenta con equipos respiratorios, identifica sus modelos y componentes.",
+        "cotizacion": "Pide el desglose de mascarilla, cilindro y arnés y las combinaciones previstas por el fabricante."
+      }
+    }
   },
   {
     "ruta": "/deteccion-y-alarma",
-    "consulta": "detectores de humo cdmx"
+    "consulta": "detectores de humo cdmx",
+    "preview": {
+      "fuente": "DATOS-BOMBEROCDMX-F1-L4 · Páginas y alcance del catálogo",
+      "h1": "Detección y alarma contra incendio",
+      "resumen": "Los detectores identifican indicios de incendio. El panel recibe señales y los dispositivos de alarma avisan a los ocupantes.",
+      "modulos": [
+        "Detección y alarma",
+        "Detectores",
+        "Bombero CDMX"
+      ],
+      "descripcion": "Detección y alarma y detectores en Bombero CDMX. Revisa el uso previsto y qué pedir al fabricante para comparar modelos para tu inmueble al cotizar.",
+      "faq": [
+        [
+          "¿Qué equipo describe esta página?",
+          "Los detectores identifican indicios de incendio. El panel recibe señales y los dispositivos de alarma avisan a los ocupantes."
+        ],
+        [
+          "¿Qué información del inmueble conviene reunir?",
+          "En oficinas o bodegas, identifica las áreas que requieren detección y aquellas donde debe percibirse el aviso."
+        ],
+        [
+          "¿Qué detalles incluyo en la solicitud?",
+          "Si ya existe un panel, incluye su modelo para que el proveedor documente la compatibilidad de los dispositivos."
+        ],
+        [
+          "¿Cómo identifico el modelo propuesto?",
+          "Pide la referencia del fabricante junto al nombre de cada equipo."
+        ],
+        [
+          "¿Qué documento permite comparar dos opciones?",
+          "Consulta las fichas técnicas de ambos modelos y compara sus aplicaciones y limitaciones."
+        ],
+        [
+          "¿Qué instrucciones debo pedir?",
+          "Solicita el manual de uso y cuidado correspondiente a la referencia cotizada."
+        ],
+        [
+          "¿Cómo distingo los accesorios incluidos?",
+          "Pide que la propuesta enumere las piezas del conjunto y señale los accesorios opcionales."
+        ],
+        [
+          "¿Dónde consulto las condiciones de cobertura?",
+          "Solicita las condiciones escritas del fabricante para el modelo concreto."
+        ]
+      ],
+      "secciones": [
+        "Aplicación en el inmueble",
+        "Qué indicar al cotizar",
+        "Ficha técnica del modelo",
+        "Instrucciones del fabricante",
+        "Cobertura del fabricante",
+        "Preguntas frecuentes sobre detección y alarma contra incendio"
+      ],
+      "enlaces": [
+        [
+          "/catalogo",
+          "Catálogo de equipo contra incendio"
+        ],
+        [
+          "/extintores",
+          "Extintores"
+        ],
+        [
+          "/equipo-para-bomberos",
+          "Equipo para bomberos"
+        ],
+        [
+          "/contacto",
+          "Contacto"
+        ]
+      ],
+      "familia": {
+        "aplicacion": "En oficinas o bodegas, identifica las áreas que requieren detección y aquellas donde debe percibirse el aviso.",
+        "cotizacion": "Si ya existe un panel, incluye su modelo para que el proveedor documente la compatibilidad de los dispositivos."
+      }
+    }
   },
   {
     "ruta": "/senalizacion-proteccion-civil",
-    "consulta": "señalizacion proteccion civil cdmx"
+    "consulta": "señalizacion proteccion civil cdmx",
+    "preview": {
+      "fuente": "DATOS-BOMBEROCDMX-F1-L4 · Páginas y alcance del catálogo",
+      "h1": "Señalización de protección civil",
+      "resumen": "Las señales identifican rutas, salidas y ubicaciones de equipo. Las lámparas de emergencia iluminan el recorrido.",
+      "modulos": [
+        "Señalización",
+        "Protección civil",
+        "Bombero CDMX"
+      ],
+      "descripcion": "Señalización y protección civil en Bombero CDMX. Revisa el uso previsto y qué pedir al fabricante para comparar modelos para tu inmueble al cotizar.",
+      "faq": [
+        [
+          "¿Qué equipo describe esta página?",
+          "Las señales identifican rutas, salidas y ubicaciones de equipo. Las lámparas de emergencia iluminan el recorrido."
+        ],
+        [
+          "¿Qué información del inmueble conviene reunir?",
+          "En oficinas y comercios, ubica los cambios de dirección y las salidas que deben poder reconocerse."
+        ],
+        [
+          "¿Qué detalles incluyo en la solicitud?",
+          "Distingue las señales de las luminarias e indica el lugar previsto para cada pieza."
+        ],
+        [
+          "¿Cómo identifico el modelo propuesto?",
+          "Pide la referencia del fabricante junto al nombre de cada equipo."
+        ],
+        [
+          "¿Qué documento permite comparar dos opciones?",
+          "Consulta las fichas técnicas de ambos modelos y compara sus aplicaciones y limitaciones."
+        ],
+        [
+          "¿Qué instrucciones debo pedir?",
+          "Solicita el manual de uso y cuidado correspondiente a la referencia cotizada."
+        ],
+        [
+          "¿Cómo distingo los accesorios incluidos?",
+          "Pide que la propuesta enumere las piezas del conjunto y señale los accesorios opcionales."
+        ],
+        [
+          "¿Dónde consulto las condiciones de cobertura?",
+          "Solicita las condiciones escritas del fabricante para el modelo concreto."
+        ]
+      ],
+      "secciones": [
+        "Aplicación en el inmueble",
+        "Qué indicar al cotizar",
+        "Ficha técnica del modelo",
+        "Instrucciones del fabricante",
+        "Cobertura del fabricante",
+        "Preguntas frecuentes sobre señalización de protección civil"
+      ],
+      "enlaces": [
+        [
+          "/catalogo",
+          "Catálogo de equipo contra incendio"
+        ],
+        [
+          "/extintores",
+          "Extintores"
+        ],
+        [
+          "/equipo-para-bomberos",
+          "Equipo para bomberos"
+        ],
+        [
+          "/contacto",
+          "Contacto"
+        ]
+      ],
+      "familia": {
+        "aplicacion": "En oficinas y comercios, ubica los cambios de dirección y las salidas que deben poder reconocerse.",
+        "cotizacion": "Distingue las señales de las luminarias e indica el lugar previsto para cada pieza."
+      }
+    }
   },
   {
     "ruta": "/hidrantes-y-mangueras",
-    "consulta": "hidrantes y mangueras contra incendio cdmx"
+    "consulta": "hidrantes y mangueras contra incendio cdmx",
+    "preview": {
+      "fuente": "DATOS-BOMBEROCDMX-F1-L4 · Páginas y alcance del catálogo",
+      "h1": "Hidrantes y mangueras contra incendio",
+      "resumen": "Los hidrantes ofrecen puntos de conexión a la red contra incendio. Las mangueras conducen el agua desde esa conexión.",
+      "modulos": [
+        "Hidrantes y mangueras",
+        "Red de agua",
+        "Bombero CDMX"
+      ],
+      "descripcion": "Hidrantes y mangueras y red de agua en Bombero CDMX. Revisa el uso previsto y qué pedir al fabricante para comparar modelos para tu inmueble al cotizar.",
+      "faq": [
+        [
+          "¿Qué equipo describe esta página?",
+          "Los hidrantes ofrecen puntos de conexión a la red contra incendio. Las mangueras conducen el agua desde esa conexión."
+        ],
+        [
+          "¿Qué información del inmueble conviene reunir?",
+          "Para una bodega o un edificio con red de agua contra incendio, identifica el punto de conexión existente."
+        ],
+        [
+          "¿Qué detalles incluyo en la solicitud?",
+          "Describe las conexiones, la manguera y sus accesorios para pedir una propuesta compatible."
+        ],
+        [
+          "¿Cómo identifico el modelo propuesto?",
+          "Pide la referencia del fabricante junto al nombre de cada equipo."
+        ],
+        [
+          "¿Qué documento permite comparar dos opciones?",
+          "Consulta las fichas técnicas de ambos modelos y compara sus aplicaciones y limitaciones."
+        ],
+        [
+          "¿Qué instrucciones debo pedir?",
+          "Solicita el manual de uso y cuidado correspondiente a la referencia cotizada."
+        ],
+        [
+          "¿Cómo distingo los accesorios incluidos?",
+          "Pide que la propuesta enumere las piezas del conjunto y señale los accesorios opcionales."
+        ],
+        [
+          "¿Dónde consulto las condiciones de cobertura?",
+          "Solicita las condiciones escritas del fabricante para el modelo concreto."
+        ]
+      ],
+      "secciones": [
+        "Aplicación en el inmueble",
+        "Qué indicar al cotizar",
+        "Ficha técnica del modelo",
+        "Instrucciones del fabricante",
+        "Cobertura del fabricante",
+        "Preguntas frecuentes sobre hidrantes y mangueras contra incendio"
+      ],
+      "enlaces": [
+        [
+          "/catalogo",
+          "Catálogo de equipo contra incendio"
+        ],
+        [
+          "/extintores",
+          "Extintores"
+        ],
+        [
+          "/equipo-para-bomberos",
+          "Equipo para bomberos"
+        ],
+        [
+          "/contacto",
+          "Contacto"
+        ]
+      ],
+      "familia": {
+        "aplicacion": "Para una bodega o un edificio con red de agua contra incendio, identifica el punto de conexión existente.",
+        "cotizacion": "Describe las conexiones, la manguera y sus accesorios para pedir una propuesta compatible."
+      }
+    }
   },
   {
     "ruta": "/brigadas-y-primeros-auxilios",
-    "consulta": "equipo para brigadas contra incendio cdmx"
+    "consulta": "equipo para brigadas contra incendio cdmx",
+    "preview": {
+      "fuente": "DATOS-BOMBEROCDMX-F1-L4 · Páginas y alcance del catálogo",
+      "h1": "Equipo para brigadas y primeros auxilios",
+      "resumen": "Los botiquines reúnen insumos para la atención inicial. Las camillas sirven para el traslado de personas.",
+      "modulos": [
+        "Equipo para brigadas",
+        "Primeros auxilios",
+        "Bombero CDMX"
+      ],
+      "descripcion": "Equipo para brigadas y primeros auxilios en Bombero CDMX. Revisa el uso previsto y qué pedir al fabricante para comparar modelos al cotizar.",
+      "faq": [
+        [
+          "¿Qué equipo describe esta página?",
+          "Los botiquines reúnen insumos para la atención inicial. Las camillas sirven para el traslado de personas."
+        ],
+        [
+          "¿Qué información del inmueble conviene reunir?",
+          "En un centro de trabajo, identifica el puesto de primeros auxilios y el espacio de resguardo del equipo."
+        ],
+        [
+          "¿Qué detalles incluyo en la solicitud?",
+          "Pide el desglose del botiquín y los accesorios incluidos con la camilla."
+        ],
+        [
+          "¿Cómo identifico el modelo propuesto?",
+          "Pide la referencia del fabricante junto al nombre de cada equipo."
+        ],
+        [
+          "¿Qué documento permite comparar dos opciones?",
+          "Consulta las fichas técnicas de ambos modelos y compara sus aplicaciones y limitaciones."
+        ],
+        [
+          "¿Qué instrucciones debo pedir?",
+          "Solicita el manual de uso y cuidado correspondiente a la referencia cotizada."
+        ],
+        [
+          "¿Cómo distingo los accesorios incluidos?",
+          "Pide que la propuesta enumere las piezas del conjunto y señale los accesorios opcionales."
+        ],
+        [
+          "¿Dónde consulto las condiciones de cobertura?",
+          "Solicita las condiciones escritas del fabricante para el modelo concreto."
+        ]
+      ],
+      "secciones": [
+        "Aplicación en el inmueble",
+        "Qué indicar al cotizar",
+        "Ficha técnica del modelo",
+        "Instrucciones del fabricante",
+        "Cobertura del fabricante",
+        "Preguntas frecuentes sobre equipo para brigadas y primeros auxilios"
+      ],
+      "enlaces": [
+        [
+          "/catalogo",
+          "Catálogo de equipo contra incendio"
+        ],
+        [
+          "/extintores",
+          "Extintores"
+        ],
+        [
+          "/equipo-para-bomberos",
+          "Equipo para bomberos"
+        ],
+        [
+          "/contacto",
+          "Contacto"
+        ]
+      ],
+      "familia": {
+        "aplicacion": "En un centro de trabajo, identifica el puesto de primeros auxilios y el espacio de resguardo del equipo.",
+        "cotizacion": "Pide el desglose del botiquín y los accesorios incluidos con la camilla."
+      }
+    }
   },
   {
     "ruta": "/extintores/agentes-limpios",
-    "consulta": "extintores de agentes limpios cdmx"
+    "consulta": "extintores de agentes limpios cdmx",
+    "preview": {
+      "fuente": "DATOS-BOMBEROCDMX-F1-L4 · Páginas y alcance del catálogo",
+      "h1": "Extintores de agentes limpios",
+      "resumen": "Esta familia agrupa extintores por tipo de agente. Las aplicaciones dependen del agente específico y del modelo.",
+      "modulos": [
+        "Agentes limpios",
+        "Extintores portátiles",
+        "Bombero CDMX"
+      ],
+      "descripcion": "Agentes limpios y extintores portátiles en Bombero CDMX. Revisa el uso previsto y qué pedir al fabricante para comparar modelos para el inmueble.",
+      "faq": [
+        [
+          "¿Qué equipo describe esta página?",
+          "Esta familia agrupa extintores por tipo de agente. Las aplicaciones dependen del agente específico y del modelo."
+        ],
+        [
+          "¿Qué información del inmueble conviene reunir?",
+          "Si el inmueble alberga equipos sensibles, describe el espacio y los materiales al solicitar opciones."
+        ],
+        [
+          "¿Qué detalles incluyo en la solicitud?",
+          "Pide el nombre del agente, sus aplicaciones y las limitaciones indicadas por el fabricante."
+        ],
+        [
+          "¿Cómo identifico el modelo propuesto?",
+          "Pide la referencia del fabricante junto al nombre de cada equipo."
+        ],
+        [
+          "¿Qué documento permite comparar dos opciones?",
+          "Consulta las fichas técnicas de ambos modelos y compara sus aplicaciones y limitaciones."
+        ],
+        [
+          "¿Qué instrucciones debo pedir?",
+          "Solicita el manual de uso y cuidado correspondiente a la referencia cotizada."
+        ],
+        [
+          "¿Cómo distingo los accesorios incluidos?",
+          "Pide que la propuesta enumere las piezas del conjunto y señale los accesorios opcionales."
+        ],
+        [
+          "¿Dónde consulto las condiciones de cobertura?",
+          "Solicita las condiciones escritas del fabricante para el modelo concreto."
+        ]
+      ],
+      "secciones": [
+        "Aplicación en el inmueble",
+        "Qué indicar al cotizar",
+        "Ficha técnica del modelo",
+        "Instrucciones del fabricante",
+        "Cobertura del fabricante",
+        "Preguntas frecuentes sobre extintores de agentes limpios"
+      ],
+      "enlaces": [
+        [
+          "/catalogo",
+          "Catálogo de equipo contra incendio"
+        ],
+        [
+          "/extintores",
+          "Extintores"
+        ],
+        [
+          "/equipo-para-bomberos",
+          "Equipo para bomberos"
+        ],
+        [
+          "/contacto",
+          "Contacto"
+        ]
+      ],
+      "familia": {
+        "aplicacion": "Si el inmueble alberga equipos sensibles, describe el espacio y los materiales al solicitar opciones.",
+        "cotizacion": "Pide el nombre del agente, sus aplicaciones y las limitaciones indicadas por el fabricante."
+      }
+    }
   },
   {
     "ruta": "/hidrantes-y-mangueras/gabinetes",
-    "consulta": "gabinetes y accesorios para extintores cdmx"
+    "consulta": "gabinetes y accesorios para extintores cdmx",
+    "preview": {
+      "fuente": "DATOS-BOMBEROCDMX-F1-L4 · Páginas y alcance del catálogo",
+      "h1": "Gabinetes para mangueras contra incendio",
+      "resumen": "El gabinete aloja la manguera y los accesorios del punto de conexión para mantenerlos juntos e identificables.",
+      "modulos": [
+        "Gabinetes",
+        "Resguardo de mangueras",
+        "Bombero CDMX"
+      ],
+      "descripcion": "Gabinetes y resguardo de mangueras en Bombero CDMX. Revisa el uso previsto y qué pedir al fabricante para comparar modelos para tu inmueble al cotizar.",
+      "faq": [
+        [
+          "¿Qué equipo describe esta página?",
+          "El gabinete aloja la manguera y los accesorios del punto de conexión para mantenerlos juntos e identificables."
+        ],
+        [
+          "¿Qué información del inmueble conviene reunir?",
+          "En un inmueble con hidrantes, registra la ubicación y el espacio destinado al gabinete."
+        ],
+        [
+          "¿Qué detalles incluyo en la solicitud?",
+          "Indica qué piezas debe alojar y pide las dimensiones de montaje en la ficha del fabricante."
+        ],
+        [
+          "¿Cómo identifico el modelo propuesto?",
+          "Pide la referencia del fabricante junto al nombre de cada equipo."
+        ],
+        [
+          "¿Qué documento permite comparar dos opciones?",
+          "Consulta las fichas técnicas de ambos modelos y compara sus aplicaciones y limitaciones."
+        ],
+        [
+          "¿Qué instrucciones debo pedir?",
+          "Solicita el manual de uso y cuidado correspondiente a la referencia cotizada."
+        ],
+        [
+          "¿Cómo distingo los accesorios incluidos?",
+          "Pide que la propuesta enumere las piezas del conjunto y señale los accesorios opcionales."
+        ],
+        [
+          "¿Dónde consulto las condiciones de cobertura?",
+          "Solicita las condiciones escritas del fabricante para el modelo concreto."
+        ]
+      ],
+      "secciones": [
+        "Aplicación en el inmueble",
+        "Qué indicar al cotizar",
+        "Ficha técnica del modelo",
+        "Instrucciones del fabricante",
+        "Cobertura del fabricante",
+        "Preguntas frecuentes sobre gabinetes para mangueras contra incendio"
+      ],
+      "enlaces": [
+        [
+          "/catalogo",
+          "Catálogo de equipo contra incendio"
+        ],
+        [
+          "/extintores",
+          "Extintores"
+        ],
+        [
+          "/equipo-para-bomberos",
+          "Equipo para bomberos"
+        ],
+        [
+          "/contacto",
+          "Contacto"
+        ]
+      ],
+      "familia": {
+        "aplicacion": "En un inmueble con hidrantes, registra la ubicación y el espacio destinado al gabinete.",
+        "cotizacion": "Indica qué piezas debe alojar y pide las dimensiones de montaje en la ficha del fabricante."
+      }
+    }
   },
   {
     "ruta": "/senalizacion-proteccion-civil/lamparas-de-emergencia",
-    "consulta": "lamparas de emergencia proteccion civil cdmx"
+    "consulta": "lamparas de emergencia proteccion civil cdmx",
+    "preview": {
+      "fuente": "DATOS-BOMBEROCDMX-F1-L4 · Páginas y alcance del catálogo",
+      "h1": "Lámparas de emergencia",
+      "resumen": "Las lámparas de emergencia iluminan espacios de circulación cuando se interrumpe el alumbrado habitual.",
+      "modulos": [
+        "Lámparas de emergencia",
+        "Iluminación",
+        "Bombero CDMX"
+      ],
+      "descripcion": "Lámparas de emergencia y iluminación en Bombero CDMX. Revisa el uso previsto y qué pedir al fabricante para comparar modelos para tu inmueble al cotizar.",
+      "faq": [
+        [
+          "¿Qué equipo describe esta página?",
+          "Las lámparas de emergencia iluminan espacios de circulación cuando se interrumpe el alumbrado habitual."
+        ],
+        [
+          "¿Qué información del inmueble conviene reunir?",
+          "Identifica los pasillos, escaleras y salidas donde se prevé instalar las luminarias."
+        ],
+        [
+          "¿Qué detalles incluyo en la solicitud?",
+          "Solicita las condiciones de montaje, alimentación y autonomía documentadas para el modelo."
+        ],
+        [
+          "¿Cómo identifico el modelo propuesto?",
+          "Pide la referencia del fabricante junto al nombre de cada equipo."
+        ],
+        [
+          "¿Qué documento permite comparar dos opciones?",
+          "Consulta las fichas técnicas de ambos modelos y compara sus aplicaciones y limitaciones."
+        ],
+        [
+          "¿Qué instrucciones debo pedir?",
+          "Solicita el manual de uso y cuidado correspondiente a la referencia cotizada."
+        ],
+        [
+          "¿Cómo distingo los accesorios incluidos?",
+          "Pide que la propuesta enumere las piezas del conjunto y señale los accesorios opcionales."
+        ],
+        [
+          "¿Dónde consulto las condiciones de cobertura?",
+          "Solicita las condiciones escritas del fabricante para el modelo concreto."
+        ]
+      ],
+      "secciones": [
+        "Aplicación en el inmueble",
+        "Qué indicar al cotizar",
+        "Ficha técnica del modelo",
+        "Instrucciones del fabricante",
+        "Cobertura del fabricante",
+        "Preguntas frecuentes sobre lámparas de emergencia"
+      ],
+      "enlaces": [
+        [
+          "/catalogo",
+          "Catálogo de equipo contra incendio"
+        ],
+        [
+          "/extintores",
+          "Extintores"
+        ],
+        [
+          "/equipo-para-bomberos",
+          "Equipo para bomberos"
+        ],
+        [
+          "/contacto",
+          "Contacto"
+        ]
+      ],
+      "familia": {
+        "aplicacion": "Identifica los pasillos, escaleras y salidas donde se prevé instalar las luminarias.",
+        "cotizacion": "Solicita las condiciones de montaje, alimentación y autonomía documentadas para el modelo."
+      }
+    }
   },
   {
     "ruta": "/brigadas-y-primeros-auxilios/botiquines-y-camillas",
-    "consulta": "botiquin primeros auxilios empresa cdmx"
+    "consulta": "botiquin primeros auxilios empresa cdmx",
+    "preview": {
+      "fuente": "DATOS-BOMBEROCDMX-F1-L4 · Páginas y alcance del catálogo",
+      "h1": "Botiquines y camillas para brigadas",
+      "resumen": "El botiquín reúne insumos de primeros auxilios. La camilla apoya el traslado de personas.",
+      "modulos": [
+        "Botiquines y camillas",
+        "Equipo de traslado",
+        "Bombero CDMX"
+      ],
+      "descripcion": "Botiquines y camillas y equipo de traslado en Bombero CDMX. Revisa el uso previsto y qué pedir al fabricante para comparar modelos al cotizar.",
+      "faq": [
+        [
+          "¿Qué equipo describe esta página?",
+          "El botiquín reúne insumos de primeros auxilios. La camilla apoya el traslado de personas."
+        ],
+        [
+          "¿Qué información del inmueble conviene reunir?",
+          "En escuelas y centros de trabajo, identifica dónde se guardará el botiquín y por dónde pasaría la camilla."
+        ],
+        [
+          "¿Qué detalles incluyo en la solicitud?",
+          "Pide la lista de insumos y las dimensiones de la camilla para el espacio disponible."
+        ],
+        [
+          "¿Cómo identifico el modelo propuesto?",
+          "Pide la referencia del fabricante junto al nombre de cada equipo."
+        ],
+        [
+          "¿Qué documento permite comparar dos opciones?",
+          "Consulta las fichas técnicas de ambos modelos y compara sus aplicaciones y limitaciones."
+        ],
+        [
+          "¿Qué instrucciones debo pedir?",
+          "Solicita el manual de uso y cuidado correspondiente a la referencia cotizada."
+        ],
+        [
+          "¿Cómo distingo los accesorios incluidos?",
+          "Pide que la propuesta enumere las piezas del conjunto y señale los accesorios opcionales."
+        ],
+        [
+          "¿Dónde consulto las condiciones de cobertura?",
+          "Solicita las condiciones escritas del fabricante para el modelo concreto."
+        ]
+      ],
+      "secciones": [
+        "Aplicación en el inmueble",
+        "Qué indicar al cotizar",
+        "Ficha técnica del modelo",
+        "Instrucciones del fabricante",
+        "Cobertura del fabricante",
+        "Preguntas frecuentes sobre botiquines y camillas para brigadas"
+      ],
+      "enlaces": [
+        [
+          "/catalogo",
+          "Catálogo de equipo contra incendio"
+        ],
+        [
+          "/extintores",
+          "Extintores"
+        ],
+        [
+          "/equipo-para-bomberos",
+          "Equipo para bomberos"
+        ],
+        [
+          "/contacto",
+          "Contacto"
+        ]
+      ],
+      "familia": {
+        "aplicacion": "En escuelas y centros de trabajo, identifica dónde se guardará el botiquín y por dónde pasaría la camilla.",
+        "cotizacion": "Pide la lista de insumos y las dimensiones de la camilla para el espacio disponible."
+      }
+    }
   },
   {
     "ruta": "/servicios",
@@ -533,7 +1508,82 @@
   },
   {
     "ruta": "/catalogo",
-    "consulta": "mapa del sitio / catálogo general"
+    "consulta": "mapa del sitio / catálogo general",
+    "preview": {
+      "fuente": "DATOS-BOMBEROCDMX-F1-L4 · Páginas y alcance del catálogo",
+      "h1": "Catálogo de equipo contra incendio",
+      "resumen": "El catálogo organiza el equipo por función, desde la detección de humo hasta el traslado de personas.",
+      "modulos": [
+        "Catálogo de equipo",
+        "Familias",
+        "Bombero CDMX"
+      ],
+      "descripcion": "Catálogo de equipo y familias en Bombero CDMX. Revisa el uso previsto y qué pedir al fabricante para comparar modelos para tu inmueble al cotizar.",
+      "faq": [
+        [
+          "¿Qué equipo describe esta página?",
+          "El catálogo organiza el equipo por función, desde la detección de humo hasta el traslado de personas."
+        ],
+        [
+          "¿Qué información del inmueble conviene reunir?",
+          "Distingue el equipo destinado al inmueble del que llevará una brigada o un bombero."
+        ],
+        [
+          "¿Qué detalles incluyo en la solicitud?",
+          "Separa los equipos por área y función para identificar cada modelo en la propuesta."
+        ],
+        [
+          "¿Cómo identifico el modelo propuesto?",
+          "Pide la referencia del fabricante junto al nombre de cada equipo."
+        ],
+        [
+          "¿Qué documento permite comparar dos opciones?",
+          "Consulta las fichas técnicas de ambos modelos y compara sus aplicaciones y limitaciones."
+        ],
+        [
+          "¿Qué instrucciones debo pedir?",
+          "Solicita el manual de uso y cuidado correspondiente a la referencia cotizada."
+        ],
+        [
+          "¿Cómo distingo los accesorios incluidos?",
+          "Pide que la propuesta enumere las piezas del conjunto y señale los accesorios opcionales."
+        ],
+        [
+          "¿Dónde consulto las condiciones de cobertura?",
+          "Solicita las condiciones escritas del fabricante para el modelo concreto."
+        ]
+      ],
+      "secciones": [
+        "Aplicación en el inmueble",
+        "Qué indicar al cotizar",
+        "Ficha técnica del modelo",
+        "Instrucciones del fabricante",
+        "Cobertura del fabricante",
+        "Preguntas frecuentes sobre catálogo de equipo contra incendio"
+      ],
+      "enlaces": [
+        [
+          "/deteccion-y-alarma",
+          "Detección y alarma"
+        ],
+        [
+          "/extintores",
+          "Extintores"
+        ],
+        [
+          "/equipo-para-bomberos",
+          "Equipo para bomberos"
+        ],
+        [
+          "/contacto",
+          "Contacto"
+        ]
+      ],
+      "familia": {
+        "aplicacion": "Distingue el equipo destinado al inmueble del que llevará una brigada o un bombero.",
+        "cotizacion": "Separa los equipos por área y función para identificar cada modelo en la propuesta."
+      }
+    }
   },
   {
     "ruta": "/servicios/asesoria-tecnica",

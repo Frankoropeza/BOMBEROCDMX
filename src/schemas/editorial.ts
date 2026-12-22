@@ -22,6 +22,8 @@ export const pagina = z
     consulta: texto,
     preview: z.object({
       fuente: texto,
+      familia: z.object({ aplicacion: texto, cotizacion: texto }).strict().optional(),
+      foto: z.object({ direccion: texto, nombre: texto }).strict().optional(),
       resumen: texto,
       h1: texto,
       modulos: z.tuple([texto, texto, texto]),

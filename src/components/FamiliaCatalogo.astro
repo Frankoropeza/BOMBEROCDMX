@@ -1,0 +1,36 @@
+---
+import type { Entrada } from '../lib/rutas'
+interface Props { entrada: Entrada; paginas: Entrada[] }
+const { entrada, paginas } = Astro.props
+const catalogo = '/catalogo'
+const indice = entrada.ruta === catalogo
+const fichas = paginas.filter(p => p.ruta === '/extintores' || p.preview?.familia)
+const familias = fichas.filter(p => p.ruta !== catalogo && p.ruta.lastIndexOf('/') === 0)
+const hijos = (ruta: string) => fichas.filter(p => p.ruta.startsWith(ruta + '/'))
+const padre = familias.find(p => entrada.ruta.startsWith(p.ruta + '/'))
+const nombre = (p: Entrada) => p.ruta === '/extintores' ? 'Extintores' : p.preview?.h1 ?? p.consulta
+const ficha = entrada.preview?.familia
+const titulos = entrada.preview?.secciones ?? []
+---
+<nav class="migas" aria-label="Ruta de navegación"><ol>
+  <li><a href="/">Bombero CDMX</a></li>
+  {!indice && paginas.some(p => p.ruta === catalogo) && <li><a href={catalogo}>Catálogo de equipo</a></li>}
+  {padre && <li><a href={padre.ruta}>{nombre(padre)}</a></li>}
+  <li aria-current="page">{nombre(entrada)}</li>
+</ol></nav>
+<h1>{entrada.consulta}</h1><p class="intro">{entrada.contenido}</p>
+<slot/>
+{indice ? <section><h2>Familias de equipo</h2><div class="familias">
+  {familias.map(f => <article><h3><a href={f.ruta}>{nombre(f)}</a></h3><p>{f.contenido}</p>
+    {hijos(f.ruta).length > 0 && <ul>{hijos(f.ruta).map(h => <li><a href={h.ruta}>{nombre(h)}</a></li>)}</ul>}
+  </article>)}
+</div></section> : hijos(entrada.ruta).length > 0 && <section><h2>Tipos de equipo</h2>
+  <ul>{hijos(entrada.ruta).map(h => <li><a href={h.ruta}>{nombre(h)}</a></li>)}</ul>
+</section>}
+{ficha && <article class="lectura">
+  <section><h2>{titulos[0]}</h2><p>{ficha.aplicacion}</p></section>
+  <section><h2>{titulos[1]}</h2><p>{ficha.cotizacion}</p></section>
+  <section><h2>{titulos[2]}</h2><p>Comprueba que la ficha técnica identifique el modelo cotizado. Contrasta la referencia del documento con la de cada pieza de la propuesta.</p></section>
+  <section><h2>{titulos[3]}</h2><p>Solicita las instrucciones de uso y cuidado correspondientes a la referencia que aparece en la propuesta.</p></section>
+  <section><h2>{titulos[4]}</h2><p>Pide al fabricante las condiciones de cobertura por escrito, las piezas incluidas y el procedimiento para solicitar atención.</p></section>
+</article>}
