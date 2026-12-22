@@ -28,7 +28,7 @@ const titulos = entrada.preview?.secciones ?? []
   {ficha.parrafos.map((parrafo, i) => <section>
     <h2>{titulos[i]}</h2><p>{parrafo}</p>
     {i === 0 && <p>{ficha.aplicacion}</p>}
-    {i === 0 && indice && <section aria-label="Familias de equipo"><div class="familias">
+    {i === 0 && indice && <section aria-label="Familias de equipo"><div class="familias catalogo">
   {familias.map(f => <article><h3><a href={f.ruta}>{nombre(f)}</a></h3><p>{f.contenido}</p>
     {hijos(f.ruta).length > 0 && <ul>{hijos(f.ruta).map(h => <li><a href={h.ruta}>{nombre(h)}</a></li>)}</ul>}
   </article>)}

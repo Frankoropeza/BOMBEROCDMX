@@ -1,4 +1,21 @@
 ---
-import { servicios } from '../config/catalogo'
+import { publicables } from '../lib/rutas'
+import Foto from './Foto.astro'
+interface Props { titulo?: string }
+const { titulo = 'Servicios contra incendio' } = Astro.props
+const paginas = publicables()
+const servicios = paginas.filter(p => p.ruta.startsWith('/servicios/'))
+const enlazarIndice = Astro.url.pathname !== '/servicios' && paginas.some(p => p.ruta === '/servicios')
 ---
-<section class="wrap bloque"><p class="kicker">Ciudad de México</p><h2 id="servicios">Servicios contra incendio</h2><ul class="servicios">{servicios.map(nombre => <li><h3>{nombre}</h3></li>)}</ul></section>
+{servicios.length > 0 && <section class="wrap bloque" aria-labelledby="servicios"><h2 id="servicios">{titulo}</h2>
+  {enlazarIndice && <a href="/servicios">Catálogo de servicios contra incendio</a>}
+  <ul class="servicios tarjetas-servicios">{servicios.map(s => <li>
+    {s.preview?.foto && <figure><Foto {...s.preview.foto} sizes="(max-width:600px) 90vw, 30vw"/><figcaption>Ilustración generada con IA.</figcaption></figure>}
+    <h3><a href={s.ruta}>{s.consulta}</a></h3>
+    <p>{s.preview?.servicio?.alcance ?? s.contenido}</p>
+  </li>)}</ul>
+  {servicios.map(s => s.preview?.servicio && <article class="detalle-servicio">
+    <div><h3>{s.consulta}</h3><p>{s.preview.servicio.preparacion}</p></div>
+    <div><p>{s.preview.servicio.documento}</p><a href={s.ruta}>{s.consulta}</a></div>
+  </article>)}
+</section>}

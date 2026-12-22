@@ -882,7 +882,7 @@
         ],
         [
           "¿Qué tema aborda la norma para centros de trabajo?",
-          "Se refiere a las condiciones de seguridad para la prevención y protección contra incendios en centros de trabajo."
+          "La NOM-002-STPS-2010 se refiere a las condiciones de seguridad para la prevención y protección contra incendios en centros de trabajo."
         ]
       ],
       "secciones": [
@@ -1074,11 +1074,11 @@
         ],
         [
           "¿A qué servicio se refiere la referencia del DOF?",
-          "Trata del mantenimiento y la recarga de extintores portátiles."
+          "La NOM-154-SCFI-2005 trata del mantenimiento y la recarga de extintores portátiles."
         ],
         [
           "¿Se combinan los agentes limpios con detección temprana?",
-          "Con frecuencia se instalan junto con sistemas de detección de humo para alertar de forma temprana en cuartos críticos."
+          "Sí, con frecuencia se instalan junto con sistemas de detección de humo para alertar de forma temprana en cuartos críticos."
         ],
         [
           "¿Dónde se pueden comparar otras familias de extintores?",
@@ -1421,7 +1421,50 @@
   },
   {
     "ruta": "/servicios",
-    "consulta": "servicios contra incendio cdmx"
+    "consulta": "servicios contra incendio cdmx",
+    "preview": {
+      "fuente": "DATOS-BOMBEROCDMX-F1-L5 · Servicios confirmados por Frank",
+      "h1": "Servicios contra incendio",
+      "resumen": "El índice reúne los servicios disponibles para inmuebles y brigadas.",
+      "modulos": [
+        "Servicios contra incendio",
+        "Equipo y brigadas",
+        "Bombero CDMX"
+      ],
+      "descripcion": "Servicios contra incendio en Bombero CDMX. Revisa la información sobre equipo y brigadas y qué preparar al solicitar el servicio en la Ciudad de México.",
+      "secciones": [
+        "Alcance del servicio",
+        "Información para la solicitud",
+        "Documentación al cierre",
+        "Equipo relacionado",
+        "Servicios contra incendio",
+        "Preguntas frecuentes sobre servicios contra incendio"
+      ],
+      "faq": null,
+      "enlaces": [
+        [
+          "/catalogo",
+          "Catálogo de equipo contra incendio en CDMX"
+        ],
+        [
+          "/extintores",
+          "Extintores en CDMX: tipos de agente y selección por uso"
+        ],
+        [
+          "/deteccion-y-alarma",
+          "Detección y alarma contra incendio en CDMX"
+        ],
+        [
+          "/contacto",
+          "Contacto de Bombero CDMX"
+        ]
+      ],
+      "servicio": {
+        "alcance": "El índice reúne los servicios disponibles para inmuebles y brigadas.",
+        "preparacion": "Identifica el inmueble, el equipo o el grupo que requiere atención.",
+        "documento": "Pide por escrito el alcance del servicio y los documentos que corresponden a tu solicitud."
+      }
+    }
   },
   {
     "ruta": "/servicios/recarga-y-mantenimiento-de-extintores",
@@ -1511,19 +1554,323 @@
   },
   {
     "ruta": "/servicios/prueba-hidrostatica",
-    "consulta": "prueba hidrostatica de extintores cdmx"
+    "consulta": "prueba hidrostatica de extintores cdmx",
+    "preview": {
+      "fuente": "DATOS-BOMBEROCDMX-F1-L5 · Servicios confirmados por Frank",
+      "h1": "Prueba hidrostática",
+      "resumen": "BOMBERO CDMX ofrece prueba hidrostática en la Ciudad de México.",
+      "modulos": [
+        "Prueba hidrostática",
+        "Cilindros",
+        "Bombero CDMX"
+      ],
+      "descripcion": "Prueba hidrostática en Bombero CDMX. Revisa la información sobre cilindros y qué preparar al solicitar el servicio para un proyecto en la Ciudad de México.",
+      "secciones": [
+        "Alcance del servicio",
+        "Información para la solicitud",
+        "Documentación al cierre",
+        "Equipo relacionado",
+        "Servicios contra incendio",
+        "Preguntas frecuentes sobre prueba hidrostática"
+      ],
+      "faq": [
+        [
+          "¿Qué es el servicio de prueba hidrostática?",
+          "La prueba hidrostática permite evaluar un recipiente a presión."
+        ],
+        [
+          "¿Quién ofrece este servicio en la Ciudad de México?",
+          "BOMBERO CDMX ofrece prueba hidrostática en la Ciudad de México."
+        ],
+        [
+          "¿Qué preparo para la solicitud?",
+          "Identifica el cilindro por sus marcas y reúne los antecedentes de pruebas disponibles."
+        ],
+        [
+          "¿Qué documento conviene pedir al terminar?",
+          "Pide el reporte del resultado asociado a la identificación del cilindro."
+        ],
+        [
+          "¿Qué equipo del catálogo se relaciona con este servicio?",
+          "El catálogo incluye extintores y equipos de respiración autónoma."
+        ],
+        [
+          "¿Qué información del inmueble incluyo?",
+          "Indica el uso del inmueble y las áreas en las que necesitas el servicio."
+        ],
+        [
+          "¿Cómo aclaro qué incluye la propuesta?",
+          "Pide que se detallen por escrito las actividades incluidas y los documentos que podrás solicitar."
+        ],
+        [
+          "¿Dónde encuentro los demás servicios?",
+          "El índice de servicios contra incendio reúne las opciones disponibles en la Ciudad de México."
+        ]
+      ],
+      "enlaces": [
+        [
+          "/extintores",
+          "Extintores en CDMX: tipos de agente y selección por uso"
+        ],
+        [
+          "/equipo-para-bomberos/respiracion-autonoma-scba",
+          "Equipos de respiración autónoma (SCBA) en CDMX"
+        ],
+        [
+          "/servicios",
+          "Servicios contra incendio"
+        ],
+        [
+          "/contacto",
+          "Contacto de Bombero CDMX"
+        ]
+      ],
+      "servicio": {
+        "alcance": "La prueba hidrostática permite evaluar un recipiente a presión.",
+        "preparacion": "Identifica el cilindro por sus marcas y reúne los antecedentes de pruebas disponibles.",
+        "documento": "Pide el reporte del resultado asociado a la identificación del cilindro."
+      }
+    }
   },
   {
     "ruta": "/servicios/instalacion-de-sistemas",
-    "consulta": "instalacion de detectores de humo y alarmas cdmx"
+    "consulta": "instalacion de detectores de humo y alarmas cdmx",
+    "preview": {
+      "fuente": "DATOS-BOMBEROCDMX-F1-L5 · Servicios confirmados por Frank",
+      "h1": "Instalación de sistemas",
+      "resumen": "BOMBERO CDMX ofrece instalación de sistemas en la Ciudad de México.",
+      "modulos": [
+        "Instalación de sistemas",
+        "Detección y alarma",
+        "Bombero CDMX"
+      ],
+      "descripcion": "Instalación de sistemas en Bombero CDMX. Revisa la información sobre detección y alarma y qué preparar al solicitar el servicio en la Ciudad de México.",
+      "secciones": [
+        "Alcance del servicio",
+        "Información para la solicitud",
+        "Documentación al cierre",
+        "Equipo relacionado",
+        "Servicios contra incendio",
+        "Preguntas frecuentes sobre instalación de sistemas"
+      ],
+      "faq": [
+        [
+          "¿Qué es el servicio de instalación de sistemas?",
+          "La instalación relaciona los componentes del sistema contra incendio con las áreas que requieren atención."
+        ],
+        [
+          "¿Quién ofrece este servicio en la Ciudad de México?",
+          "BOMBERO CDMX ofrece instalación de sistemas en la Ciudad de México."
+        ],
+        [
+          "¿Qué preparo para la solicitud?",
+          "Reúne los planos disponibles e identifica paneles, dispositivos existentes y áreas del proyecto."
+        ],
+        [
+          "¿Qué documento conviene pedir al terminar?",
+          "Solicita la relación de componentes instalados, su ubicación y los manuales correspondientes."
+        ],
+        [
+          "¿Qué equipo del catálogo se relaciona con este servicio?",
+          "El catálogo incluye sistemas de detección y alarma y hidrantes y mangueras."
+        ],
+        [
+          "¿Qué información del inmueble incluyo?",
+          "Indica el uso del inmueble y las áreas en las que necesitas el servicio."
+        ],
+        [
+          "¿Cómo aclaro qué incluye la propuesta?",
+          "Pide que se detallen por escrito las actividades incluidas y los documentos que podrás solicitar."
+        ],
+        [
+          "¿Dónde encuentro los demás servicios?",
+          "El índice de servicios contra incendio reúne las opciones disponibles en la Ciudad de México."
+        ]
+      ],
+      "enlaces": [
+        [
+          "/deteccion-y-alarma",
+          "Detección y alarma contra incendio en CDMX"
+        ],
+        [
+          "/hidrantes-y-mangueras",
+          "Hidrantes y mangueras contra incendio en CDMX"
+        ],
+        [
+          "/servicios",
+          "Servicios contra incendio"
+        ],
+        [
+          "/contacto",
+          "Contacto de Bombero CDMX"
+        ]
+      ],
+      "servicio": {
+        "alcance": "La instalación relaciona los componentes del sistema contra incendio con las áreas que requieren atención.",
+        "preparacion": "Reúne los planos disponibles e identifica paneles, dispositivos existentes y áreas del proyecto.",
+        "documento": "Solicita la relación de componentes instalados, su ubicación y los manuales correspondientes."
+      }
+    }
   },
   {
     "ruta": "/servicios/capacitacion-de-brigadas",
-    "consulta": "capacitacion brigadas contra incendio cdmx"
+    "consulta": "capacitacion brigadas contra incendio cdmx",
+    "preview": {
+      "fuente": "DATOS-BOMBEROCDMX-F1-L5 · Servicios confirmados por Frank",
+      "h1": "Capacitación de brigadas",
+      "resumen": "BOMBERO CDMX ofrece capacitación de brigadas en la Ciudad de México.",
+      "modulos": [
+        "Capacitación de brigadas",
+        "Personal",
+        "Bombero CDMX"
+      ],
+      "descripcion": "Capacitación de brigadas en Bombero CDMX. Revisa la información sobre personal y qué preparar al solicitar el servicio en la Ciudad de México.",
+      "secciones": [
+        "Alcance del servicio",
+        "Información para la solicitud",
+        "Documentación al cierre",
+        "Equipo relacionado",
+        "Servicios contra incendio",
+        "Preguntas frecuentes sobre capacitación de brigadas"
+      ],
+      "faq": [
+        [
+          "¿Qué es el servicio de capacitación de brigadas?",
+          "La capacitación prepara a los integrantes de la brigada para las funciones que les asigna su organización."
+        ],
+        [
+          "¿Quién ofrece este servicio en la Ciudad de México?",
+          "BOMBERO CDMX ofrece capacitación de brigadas en la Ciudad de México."
+        ],
+        [
+          "¿Qué preparo para la solicitud?",
+          "Describe los turnos, las funciones del grupo y el equipo disponible para las actividades."
+        ],
+        [
+          "¿Qué documento conviene pedir al terminar?",
+          "Pide el temario trabajado y la relación de actividades realizadas por el grupo."
+        ],
+        [
+          "¿Qué equipo del catálogo se relaciona con este servicio?",
+          "El catálogo incluye equipo para brigadas y primeros auxilios y extintores."
+        ],
+        [
+          "¿Qué información del inmueble incluyo?",
+          "Indica el uso del inmueble y las áreas en las que necesitas el servicio."
+        ],
+        [
+          "¿Cómo aclaro qué incluye la propuesta?",
+          "Pide que se detallen por escrito las actividades incluidas y los documentos que podrás solicitar."
+        ],
+        [
+          "¿Dónde encuentro los demás servicios?",
+          "El índice de servicios contra incendio reúne las opciones disponibles en la Ciudad de México."
+        ]
+      ],
+      "enlaces": [
+        [
+          "/brigadas-y-primeros-auxilios",
+          "Equipo para brigadas y primeros auxilios en CDMX"
+        ],
+        [
+          "/extintores",
+          "Extintores en CDMX: tipos de agente y selección por uso"
+        ],
+        [
+          "/servicios",
+          "Servicios contra incendio"
+        ],
+        [
+          "/contacto",
+          "Contacto de Bombero CDMX"
+        ]
+      ],
+      "servicio": {
+        "alcance": "La capacitación prepara a los integrantes de la brigada para las funciones que les asigna su organización.",
+        "preparacion": "Describe los turnos, las funciones del grupo y el equipo disponible para las actividades.",
+        "documento": "Pide el temario trabajado y la relación de actividades realizadas por el grupo."
+      }
+    }
   },
   {
     "ruta": "/servicios/programa-interno-proteccion-civil",
-    "consulta": "programa interno proteccion civil cdmx"
+    "consulta": "programa interno proteccion civil cdmx",
+    "preview": {
+      "fuente": "DATOS-BOMBEROCDMX-F1-L5 · Servicios confirmados por Frank",
+      "h1": "Programa interno de protección civil",
+      "resumen": "BOMBERO CDMX ofrece programa interno de protección civil en la Ciudad de México.",
+      "modulos": [
+        "Programa interno",
+        "Inmuebles",
+        "Bombero CDMX"
+      ],
+      "descripcion": "Programa interno en Bombero CDMX. Revisa la información sobre inmuebles y qué preparar al solicitar el servicio para un proyecto en la Ciudad de México.",
+      "secciones": [
+        "Alcance del servicio",
+        "Información para la solicitud",
+        "Documentación al cierre",
+        "Equipo relacionado",
+        "Servicios contra incendio",
+        "Preguntas frecuentes sobre programa interno de protección civil"
+      ],
+      "faq": [
+        [
+          "¿Qué es el servicio de programa interno de protección civil?",
+          "El programa reúne información del inmueble y de la organización de sus responsables ante una emergencia."
+        ],
+        [
+          "¿Quién ofrece este servicio en la Ciudad de México?",
+          "BOMBERO CDMX ofrece programa interno de protección civil en la Ciudad de México."
+        ],
+        [
+          "¿Qué preparo para la solicitud?",
+          "Reúne planos, usos de las áreas y la distribución de funciones entre las brigadas."
+        ],
+        [
+          "¿Qué documento conviene pedir al terminar?",
+          "Solicita copia de los documentos revisados y la relación de anexos que corresponde mantener al día."
+        ],
+        [
+          "¿Qué equipo del catálogo se relaciona con este servicio?",
+          "El catálogo incluye señalización de protección civil y equipo para brigadas y primeros auxilios."
+        ],
+        [
+          "¿Qué información del inmueble incluyo?",
+          "Indica el uso del inmueble y las áreas en las que necesitas el servicio."
+        ],
+        [
+          "¿Cómo aclaro qué incluye la propuesta?",
+          "Pide que se detallen por escrito las actividades incluidas y los documentos que podrás solicitar."
+        ],
+        [
+          "¿Dónde encuentro los demás servicios?",
+          "El índice de servicios contra incendio reúne las opciones disponibles en la Ciudad de México."
+        ]
+      ],
+      "enlaces": [
+        [
+          "/senalizacion-proteccion-civil",
+          "Señalización de protección civil en CDMX"
+        ],
+        [
+          "/brigadas-y-primeros-auxilios",
+          "Equipo para brigadas y primeros auxilios en CDMX"
+        ],
+        [
+          "/servicios",
+          "Servicios contra incendio"
+        ],
+        [
+          "/contacto",
+          "Contacto de Bombero CDMX"
+        ]
+      ],
+      "servicio": {
+        "alcance": "El programa reúne información del inmueble y de la organización de sus responsables ante una emergencia.",
+        "preparacion": "Reúne planos, usos de las áreas y la distribución de funciones entre las brigadas.",
+        "documento": "Solicita copia de los documentos revisados y la relación de anexos que corresponde mantener al día."
+      }
+    }
   },
   {
     "ruta": "/normativa-cdmx",
@@ -1789,7 +2136,7 @@
         ],
         [
           "¿A qué se refiere la norma para centros de trabajo?",
-          "Trata de la prevención y protección contra incendios en los centros de trabajo."
+          "La NOM-002-STPS-2010 trata de la prevención y protección contra incendios en los centros de trabajo."
         ],
         [
           "¿El catálogo incluye también servicios de mantenimiento e instalación?",
@@ -1848,22 +2195,402 @@
   },
   {
     "ruta": "/servicios/asesoria-tecnica",
-    "consulta": "asesoria tecnica"
+    "consulta": "asesoria tecnica",
+    "preview": {
+      "fuente": "DATOS-BOMBEROCDMX-F1-L5 · Servicios confirmados por Frank",
+      "h1": "Asesoría técnica",
+      "resumen": "BOMBERO CDMX ofrece asesoría técnica en la Ciudad de México.",
+      "modulos": [
+        "Asesoría técnica",
+        "Selección de equipo",
+        "Bombero CDMX"
+      ],
+      "descripcion": "Asesoría técnica en Bombero CDMX. Revisa la información sobre selección de equipo y qué preparar al solicitar el servicio en la Ciudad de México.",
+      "secciones": [
+        "Alcance del servicio",
+        "Información para la solicitud",
+        "Documentación al cierre",
+        "Equipo relacionado",
+        "Servicios contra incendio",
+        "Preguntas frecuentes sobre asesoría técnica"
+      ],
+      "faq": [
+        [
+          "¿Qué es el servicio de asesoría técnica?",
+          "La asesoría ayuda a comparar opciones de equipo para las áreas de un inmueble."
+        ],
+        [
+          "¿Quién ofrece este servicio en la Ciudad de México?",
+          "BOMBERO CDMX ofrece asesoría técnica en la Ciudad de México."
+        ],
+        [
+          "¿Qué preparo para la solicitud?",
+          "Describe el uso de cada área y el equipo disponible."
+        ],
+        [
+          "¿Qué documento conviene pedir al terminar?",
+          "Pide la relación de opciones revisadas y los criterios para compararlas."
+        ],
+        [
+          "¿Qué equipo del catálogo se relaciona con este servicio?",
+          "El catálogo incluye extintores y sistemas de detección y alarma."
+        ],
+        [
+          "¿Qué información del inmueble incluyo?",
+          "Indica el uso del inmueble y las áreas en las que necesitas el servicio."
+        ],
+        [
+          "¿Cómo aclaro qué incluye la propuesta?",
+          "Pide que se detallen por escrito las actividades incluidas y los documentos que podrás solicitar."
+        ],
+        [
+          "¿Dónde encuentro los demás servicios?",
+          "El índice de servicios contra incendio reúne las opciones disponibles en la Ciudad de México."
+        ]
+      ],
+      "enlaces": [
+        [
+          "/extintores",
+          "Extintores en CDMX: tipos de agente y selección por uso"
+        ],
+        [
+          "/deteccion-y-alarma",
+          "Detección y alarma contra incendio en CDMX"
+        ],
+        [
+          "/servicios",
+          "Servicios contra incendio"
+        ],
+        [
+          "/contacto",
+          "Contacto de Bombero CDMX"
+        ]
+      ],
+      "servicio": {
+        "alcance": "La asesoría ayuda a comparar opciones de equipo para las áreas de un inmueble.",
+        "preparacion": "Describe el uso de cada área y el equipo disponible.",
+        "documento": "Pide la relación de opciones revisadas y los criterios para compararlas."
+      }
+    }
   },
   {
     "ruta": "/servicios/mantenimiento-scba",
-    "consulta": "mantenimiento scba"
+    "consulta": "mantenimiento scba",
+    "preview": {
+      "fuente": "DATOS-BOMBEROCDMX-F1-L5 · Servicios confirmados por Frank",
+      "h1": "Mantenimiento SCBA",
+      "resumen": "BOMBERO CDMX ofrece mantenimiento SCBA en la Ciudad de México.",
+      "modulos": [
+        "Mantenimiento SCBA",
+        "Equipos SCBA",
+        "Bombero CDMX"
+      ],
+      "descripcion": "Mantenimiento SCBA en Bombero CDMX. Revisa la información sobre equipos scba y qué preparar al solicitar el servicio en la Ciudad de México.",
+      "secciones": [
+        "Alcance del servicio",
+        "Información para la solicitud",
+        "Documentación al cierre",
+        "Equipo relacionado",
+        "Servicios contra incendio",
+        "Preguntas frecuentes sobre mantenimiento SCBA"
+      ],
+      "faq": [
+        [
+          "¿Qué es el servicio de mantenimiento SCBA?",
+          "El mantenimiento atiende el estado de los equipos de respiración autónoma de la brigada."
+        ],
+        [
+          "¿Quién ofrece este servicio en la Ciudad de México?",
+          "BOMBERO CDMX ofrece mantenimiento SCBA en la Ciudad de México."
+        ],
+        [
+          "¿Qué preparo para la solicitud?",
+          "Reúne marca, modelo, identificación e historial de servicio del equipo."
+        ],
+        [
+          "¿Qué documento conviene pedir al terminar?",
+          "Pide un reporte que identifique cada equipo y describa las intervenciones realizadas."
+        ],
+        [
+          "¿Qué equipo del catálogo se relaciona con este servicio?",
+          "El catálogo incluye equipos de respiración autónoma y equipo para bomberos."
+        ],
+        [
+          "¿Qué información del inmueble incluyo?",
+          "Indica el uso del inmueble y las áreas en las que necesitas el servicio."
+        ],
+        [
+          "¿Cómo aclaro qué incluye la propuesta?",
+          "Pide que se detallen por escrito las actividades incluidas y los documentos que podrás solicitar."
+        ],
+        [
+          "¿Dónde encuentro los demás servicios?",
+          "El índice de servicios contra incendio reúne las opciones disponibles en la Ciudad de México."
+        ]
+      ],
+      "enlaces": [
+        [
+          "/equipo-para-bomberos/respiracion-autonoma-scba",
+          "Equipos de respiración autónoma (SCBA) en CDMX"
+        ],
+        [
+          "/equipo-para-bomberos",
+          "Equipo para bomberos en CDMX: protección personal y respiración autónoma"
+        ],
+        [
+          "/servicios",
+          "Servicios contra incendio"
+        ],
+        [
+          "/contacto",
+          "Contacto de Bombero CDMX"
+        ]
+      ],
+      "servicio": {
+        "alcance": "El mantenimiento atiende el estado de los equipos de respiración autónoma de la brigada.",
+        "preparacion": "Reúne marca, modelo, identificación e historial de servicio del equipo.",
+        "documento": "Pide un reporte que identifique cada equipo y describa las intervenciones realizadas."
+      }
+    }
   },
   {
     "ruta": "/servicios/capacitacion-nfpa",
-    "consulta": "capacitacion nfpa"
+    "consulta": "capacitacion nfpa",
+    "preview": {
+      "fuente": "DATOS-BOMBEROCDMX-F1-L5 · Servicios confirmados por Frank",
+      "h1": "Capacitación NFPA",
+      "resumen": "BOMBERO CDMX ofrece capacitación NFPA en la Ciudad de México.",
+      "modulos": [
+        "Capacitación NFPA",
+        "Temario",
+        "Bombero CDMX"
+      ],
+      "descripcion": "Capacitación NFPA en Bombero CDMX. Revisa la información sobre temario y qué preparar al solicitar el servicio para un proyecto en la Ciudad de México.",
+      "secciones": [
+        "Alcance del servicio",
+        "Información para la solicitud",
+        "Documentación al cierre",
+        "Equipo relacionado",
+        "Servicios contra incendio",
+        "Preguntas frecuentes sobre capacitación NFPA"
+      ],
+      "faq": [
+        [
+          "¿Qué es el servicio de capacitación NFPA?",
+          "La capacitación toma referencias NFPA como material de estudio para el personal de la organización."
+        ],
+        [
+          "¿Quién ofrece este servicio en la Ciudad de México?",
+          "BOMBERO CDMX ofrece capacitación NFPA en la Ciudad de México."
+        ],
+        [
+          "¿Qué preparo para la solicitud?",
+          "Describe las funciones del grupo y los temas que necesita estudiar."
+        ],
+        [
+          "¿Qué documento conviene pedir al terminar?",
+          "Solicita el temario revisado y la relación de referencias utilizadas."
+        ],
+        [
+          "¿Qué equipo del catálogo se relaciona con este servicio?",
+          "El catálogo incluye equipo para bomberos y equipo para brigadas y primeros auxilios."
+        ],
+        [
+          "¿Qué información del inmueble incluyo?",
+          "Indica el uso del inmueble y las áreas en las que necesitas el servicio."
+        ],
+        [
+          "¿Cómo aclaro qué incluye la propuesta?",
+          "Pide que se detallen por escrito las actividades incluidas y los documentos que podrás solicitar."
+        ],
+        [
+          "¿Dónde encuentro los demás servicios?",
+          "El índice de servicios contra incendio reúne las opciones disponibles en la Ciudad de México."
+        ]
+      ],
+      "enlaces": [
+        [
+          "/equipo-para-bomberos",
+          "Equipo para bomberos en CDMX: protección personal y respiración autónoma"
+        ],
+        [
+          "/brigadas-y-primeros-auxilios",
+          "Equipo para brigadas y primeros auxilios en CDMX"
+        ],
+        [
+          "/servicios",
+          "Servicios contra incendio"
+        ],
+        [
+          "/contacto",
+          "Contacto de Bombero CDMX"
+        ]
+      ],
+      "servicio": {
+        "alcance": "La capacitación toma referencias NFPA como material de estudio para el personal de la organización.",
+        "preparacion": "Describe las funciones del grupo y los temas que necesita estudiar.",
+        "documento": "Solicita el temario revisado y la relación de referencias utilizadas."
+      }
+    }
   },
   {
     "ruta": "/servicios/documentacion-para-licitaciones",
-    "consulta": "documentacion para licitaciones"
+    "consulta": "documentacion para licitaciones",
+    "preview": {
+      "fuente": "DATOS-BOMBEROCDMX-F1-L5 · Servicios confirmados por Frank",
+      "h1": "Documentación para licitaciones",
+      "resumen": "BOMBERO CDMX ofrece documentación para licitaciones en la Ciudad de México.",
+      "modulos": [
+        "Documentación para licitaciones",
+        "Partidas",
+        "Bombero CDMX"
+      ],
+      "descripcion": "Documentación para licitaciones en Bombero CDMX. Revisa la información sobre partidas y qué preparar al solicitar el servicio en la Ciudad de México.",
+      "secciones": [
+        "Alcance del servicio",
+        "Información para la solicitud",
+        "Documentación al cierre",
+        "Equipo relacionado",
+        "Servicios contra incendio",
+        "Preguntas frecuentes sobre documentación para licitaciones"
+      ],
+      "faq": [
+        [
+          "¿Qué es el servicio de documentación para licitaciones?",
+          "El servicio ayuda a organizar la información del equipo que pide una convocatoria."
+        ],
+        [
+          "¿Quién ofrece este servicio en la Ciudad de México?",
+          "BOMBERO CDMX ofrece documentación para licitaciones en la Ciudad de México."
+        ],
+        [
+          "¿Qué preparo para la solicitud?",
+          "Comparte las bases, los anexos técnicos y las partidas que necesitas documentar."
+        ],
+        [
+          "¿Qué documento conviene pedir al terminar?",
+          "Pide una relación de documentos por partida para identificar anexos pendientes."
+        ],
+        [
+          "¿Qué equipo del catálogo se relaciona con este servicio?",
+          "El catálogo incluye extintores y equipo para bomberos."
+        ],
+        [
+          "¿Qué información del inmueble incluyo?",
+          "Indica el uso del inmueble y las áreas en las que necesitas el servicio."
+        ],
+        [
+          "¿Cómo aclaro qué incluye la propuesta?",
+          "Pide que se detallen por escrito las actividades incluidas y los documentos que podrás solicitar."
+        ],
+        [
+          "¿Dónde encuentro los demás servicios?",
+          "El índice de servicios contra incendio reúne las opciones disponibles en la Ciudad de México."
+        ]
+      ],
+      "enlaces": [
+        [
+          "/extintores",
+          "Extintores en CDMX: tipos de agente y selección por uso"
+        ],
+        [
+          "/equipo-para-bomberos",
+          "Equipo para bomberos en CDMX: protección personal y respiración autónoma"
+        ],
+        [
+          "/servicios",
+          "Servicios contra incendio"
+        ],
+        [
+          "/contacto",
+          "Contacto de Bombero CDMX"
+        ]
+      ],
+      "servicio": {
+        "alcance": "El servicio ayuda a organizar la información del equipo que pide una convocatoria.",
+        "preparacion": "Comparte las bases, los anexos técnicos y las partidas que necesitas documentar.",
+        "documento": "Pide una relación de documentos por partida para identificar anexos pendientes."
+      }
+    }
   },
   {
     "ruta": "/servicios/post-venta",
-    "consulta": "post venta"
+    "consulta": "post venta",
+    "preview": {
+      "fuente": "DATOS-BOMBEROCDMX-F1-L5 · Servicios confirmados por Frank",
+      "h1": "Post-venta",
+      "resumen": "BOMBERO CDMX ofrece post-venta en la Ciudad de México.",
+      "modulos": [
+        "Post-venta",
+        "Seguimiento de equipo",
+        "Bombero CDMX"
+      ],
+      "descripcion": "Post-venta en Bombero CDMX. Revisa la información sobre seguimiento de equipo y qué preparar al solicitar el servicio en la Ciudad de México.",
+      "secciones": [
+        "Alcance del servicio",
+        "Información para la solicitud",
+        "Documentación al cierre",
+        "Equipo relacionado",
+        "Servicios contra incendio",
+        "Preguntas frecuentes sobre post-venta"
+      ],
+      "faq": [
+        [
+          "¿Qué es el servicio de post-venta?",
+          "El seguimiento posterior a la compra permite plantear dudas sobre un equipo identificado."
+        ],
+        [
+          "¿Quién ofrece este servicio en la Ciudad de México?",
+          "BOMBERO CDMX ofrece post-venta en la Ciudad de México."
+        ],
+        [
+          "¿Qué preparo para la solicitud?",
+          "Reúne el modelo, el comprobante de compra y una descripción de la consulta."
+        ],
+        [
+          "¿Qué documento conviene pedir al terminar?",
+          "Solicita una respuesta escrita que identifique el modelo y la consulta atendida."
+        ],
+        [
+          "¿Qué equipo del catálogo se relaciona con este servicio?",
+          "El catálogo incluye hidrantes y mangueras y extintores."
+        ],
+        [
+          "¿Qué información del inmueble incluyo?",
+          "Indica el uso del inmueble y las áreas en las que necesitas el servicio."
+        ],
+        [
+          "¿Cómo aclaro qué incluye la propuesta?",
+          "Pide que se detallen por escrito las actividades incluidas y los documentos que podrás solicitar."
+        ],
+        [
+          "¿Dónde encuentro los demás servicios?",
+          "El índice de servicios contra incendio reúne las opciones disponibles en la Ciudad de México."
+        ]
+      ],
+      "enlaces": [
+        [
+          "/hidrantes-y-mangueras",
+          "Hidrantes y mangueras contra incendio en CDMX"
+        ],
+        [
+          "/extintores",
+          "Extintores en CDMX: tipos de agente y selección por uso"
+        ],
+        [
+          "/servicios",
+          "Servicios contra incendio"
+        ],
+        [
+          "/contacto",
+          "Contacto de Bombero CDMX"
+        ]
+      ],
+      "servicio": {
+        "alcance": "El seguimiento posterior a la compra permite plantear dudas sobre un equipo identificado.",
+        "preparacion": "Reúne el modelo, el comprobante de compra y una descripción de la consulta.",
+        "documento": "Solicita una respuesta escrita que identifique el modelo y la consulta atendida."
+      }
+    }
   }
 ]

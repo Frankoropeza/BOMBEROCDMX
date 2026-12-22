@@ -1,7 +1,8 @@
 ---
 import { publicables } from '../lib/rutas'
 import { SITE } from '../config/site'
-import { familias, servicios } from '../config/catalogo'
+import ServiciosSeccion from '../components/ServiciosSeccion.astro'
+import { familias } from '../config/catalogo'
 import { buildMeta } from '../lib/seo'
 import Marca from '../components/Marca.astro'
 import IconosMarca from '../components/IconosMarca.astro'
@@ -28,9 +29,15 @@ const paginas = publicables()
 const fichaCatalogo = entrada.preview?.familia || entrada.ruta === '/extintores'
 const foto = entrada.preview?.foto
 const disponibles = new Set(paginas.map(e => e.ruta))
-const enlaces = [['/catalogo','Catálogo'], ['/extintores','Extintores'], [recarga,'Recarga'], [norma,'NOM-154'], ['/contacto','Contacto']].filter(([ruta]) => disponibles.has(ruta))
+const enlaces = [['/catalogo','Catálogo'], ['/servicios','Servicios'], ['/extintores','Extintores'], [recarga,'Recarga'], [norma,'NOM-154'], ['/contacto','Contacto']].filter(([ruta]) => disponibles.has(ruta))
 const h2 = entrada.preview?.secciones ?? []
 const relacionados = (entrada.preview?.enlaces ?? []).filter(([ruta]) => disponibles.has(ruta))
+const indiceServicios = entrada.ruta === '/servicios'
+const esServicio = entrada.ruta.startsWith('/servicios/')
+const servicio = entrada.preview?.servicio
+const asociados = fichaCatalogo ? paginas.filter(p => p.ruta.startsWith('/servicios/') &&
+  p.preview?.enlaces.some(([r]) => r === entrada.ruta) && !relacionados.some(([r]) => r === p.ruta)) : []
+const instalacion = '/servicios/instalacion-de-sistemas'
 const agentes = [
   ['Polvo químico seco (PQS)', 'La clasificación depende de la formulación. Un equipo marcado ABC contempla sólidos combustibles, líquidos inflamables y equipo eléctrico energizado.'],
   ['Dióxido de carbono (CO₂)', 'Se usa en equipos clasificados para fuegos B y C. Comprueba las clases indicadas en la etiqueta.'],
@@ -63,16 +70,28 @@ const agentes = [
     <p>Qué pedir al prestador y cómo identificar el servicio en la etiqueta.</p>
     {disponibles.has(norma) && <a href={norma}>Guía de la NOM-154-SCFI-2005</a>}
   </div></section>
-  <section class="wrap bloque"><h2>{h2[3]}</h2><ul class="servicios">
-    {servicios.map(s => <li>{s === 'Recarga y mantenimiento de extintores' && disponibles.has(recarga) ? <a href={recarga}>{s}</a> : s}</li>)}
-  </ul></section>
+  <ServiciosSeccion titulo={h2[3]}/>
 </> : <div class="wrap bloque">
   {fichaCatalogo ? <FamiliaCatalogo entrada={entrada} paginas={paginas}>
     {foto && <figure class="foto-interior"><Foto {...foto} sizes="(max-width: 888px) 90vw, 800px"/><figcaption>Ilustración generada con IA.</figcaption></figure>}
   </FamiliaCatalogo> : <>
+    {(esServicio || indiceServicios) && <nav class="migas" aria-label="Ruta de navegación"><ol>
+      <li><a href="/">Bombero CDMX</a></li>
+      {esServicio && disponibles.has('/servicios') && <li><a href="/servicios">Servicios contra incendio</a></li>}
+      <li aria-current="page">{entrada.consulta}</li>
+    </ol></nav>}
     <h1>{entrada.consulta}</h1><p class="intro">{entrada.contenido}</p>
     {foto && <figure class="foto-interior"><Foto {...foto} sizes="(max-width: 888px) 90vw, 800px"/><figcaption>Ilustración generada con IA.</figcaption></figure>}
   </>}
+  {indiceServicios && <ServiciosSeccion titulo="Servicios disponibles en la Ciudad de México"/>}
+  {servicio && <article class="lectura">
+    {!indiceServicios && <section><h2>{h2[0]}</h2><p>{servicio.alcance}</p></section>}
+    <section><h2>{h2[1]}</h2><p>{servicio.preparacion}</p></section>
+    <section><h2>{h2[2]}</h2><p>{servicio.documento}</p></section>
+  </article>}
+  {asociados.length > 0 && <section><h2>Servicios para este equipo</h2><ul>
+    {asociados.map(p => <li><a href={p.ruta}>{p.consulta}</a></li>)}
+  </ul></section>}
   {entrada.ruta === '/extintores' && <article class="lectura">
     <h2>{h2[0]}</h2><p>El tipo de agente y la clasificación de la etiqueta permiten distinguir las opciones del catálogo.</p>
     <section><h2>{h2[1]}</h2><p>{agentes[0][1]}</p></section>
@@ -90,7 +109,8 @@ const agentes = [
   </article>}
 </div>}
 {relacionados.length > 0 && <nav class="wrap relacionados" aria-label="Páginas relacionadas"><ul>{relacionados.map(([ruta, texto]) => <li><a href={ruta}>{texto}</a></li>)}</ul></nav>}
-<Preguntas titulo={h2[5]} nodos={nodos} editorial={entrada.preview?.faq}>
+<Preguntas enlace={entrada.ruta === '/deteccion-y-alarma' && disponibles.has(instalacion)
+  ? { frase: 'instalación de sistemas contra incendio', ruta: instalacion } : undefined} titulo={h2[5]} nodos={nodos} editorial={entrada.preview?.faq}>
   {entrada.ruta === norma && <ul>
     <li>Comprueba el número y la vigencia del dictamen del prestador.</li>
     <li>Coteja el número del dictamen con la etiqueta y revisa el mes y el año del servicio.</li>

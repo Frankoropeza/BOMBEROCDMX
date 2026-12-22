@@ -2,11 +2,12 @@
 import { preguntas } from '../config/catalogo'
 import { serializeJsonLd } from '../lib/seo'
 interface Props {
+  enlace?: { frase: string; ruta: string }
   titulo?: string
   nodos?: Record<string, unknown>[]
   editorial?: [string, string][] | null
 }
-const { nodos, editorial, titulo = "Preguntas frecuentes" } = Astro.props
+const { enlace, nodos, editorial, titulo = "Preguntas frecuentes" } = Astro.props
 const visibles = editorial ?? preguntas
 const faq = {
   '@type': 'FAQPage',
@@ -18,5 +19,6 @@ const schema = nodos
   ? { '@context': 'https://schema.org', '@graph': [...nodos, faq] }
   : { '@context': 'https://schema.org', ...faq }
 ---
-<section data-fwc-modulo class="preguntas"><div class="wrap bloque"><h2 id="preguntas">{titulo}</h2><slot/>{visibles.map(([q,a]) => <details class="faq__item"><summary class="faq__q">{q}</summary><div class="faq__a">{a}</div></details>)}</div></section>
+<section data-fwc-modulo class="preguntas"><div class="wrap bloque"><h2 id="preguntas">{titulo}</h2><slot/>{visibles.map(([q,a]) => <details class="faq__item"><summary class="faq__q">{q}</summary><div class="faq__a">{enlace && a.includes(enlace.frase)
+  ? <>{a.slice(0,a.indexOf(enlace.frase))}<a href={enlace.ruta}>{enlace.frase}</a>{a.slice(a.indexOf(enlace.frase)+enlace.frase.length)}</> : a}</div></details>)}</div></section>
 <script type="application/ld+json" set:html={serializeJsonLd(schema)}/>

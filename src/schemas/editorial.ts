@@ -24,6 +24,7 @@ export const pagina = z
     preview: z.object({
       fuente: texto,
       familia: z.object({ aplicacion: texto, cotizacion: texto, parrafos: z.array(texto).length(5), normas: z.array(z.enum(Object.keys(normasCatalogo) as [keyof typeof normasCatalogo, ...(keyof typeof normasCatalogo)[]])).min(1) }).strict().optional(),
+      servicio: z.object({ alcance: texto, preparacion: texto, documento: texto }).strict().optional(),
       foto: z.object({ direccion: texto, nombre: texto }).strict().optional(),
       resumen: texto,
       h1: texto,
