@@ -79,3 +79,7 @@ footer { background: var(--texto); color: white; padding-block: 2rem }
 
 .migas ol { display: flex; flex-wrap: wrap; gap: .35em .6em; padding: 0; list-style: none }
 .migas li + li::before { content: "›" / ""; margin-inline-end: .6em }
+
+.foto-interior { margin: 1.5rem 0; max-width: 800px }
+.foto-interior img { display: block; width: 100%; height: auto }
+.foto-interior figcaption { color: var(--secundario); font-size: .9rem }

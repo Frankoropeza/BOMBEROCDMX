@@ -68,10 +68,10 @@ const agentes = [
   </ul></section>
 </> : <div class="wrap bloque">
   {fichaCatalogo ? <FamiliaCatalogo entrada={entrada} paginas={paginas}>
-    {foto && <Foto {...foto} sizes="(max-width: 800px) 92vw, 800px"/>}
+    {foto && <figure class="foto-interior"><Foto {...foto} sizes="(max-width: 888px) 90vw, 800px"/><figcaption>Ilustración generada con IA.</figcaption></figure>}
   </FamiliaCatalogo> : <>
     <h1>{entrada.consulta}</h1><p class="intro">{entrada.contenido}</p>
-    {foto && <Foto {...foto} sizes="(max-width: 800px) 92vw, 800px"/>}
+    {foto && <figure class="foto-interior"><Foto {...foto} sizes="(max-width: 888px) 90vw, 800px"/><figcaption>Ilustración generada con IA.</figcaption></figure>}
   </>}
   {entrada.ruta === '/extintores' && <article class="lectura">
     <h2>{h2[0]}</h2><p>El tipo de agente y la clasificación de la etiqueta permiten distinguir las opciones del catálogo.</p>

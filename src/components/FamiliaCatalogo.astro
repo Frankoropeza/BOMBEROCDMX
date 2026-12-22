@@ -1,4 +1,5 @@
 ---
+import normas from '../config/normas-catalogo.json'
 import type { Entrada } from '../lib/rutas'
 interface Props { entrada: Entrada; paginas: Entrada[] }
 const { entrada, paginas } = Astro.props
@@ -20,17 +21,28 @@ const titulos = entrada.preview?.secciones ?? []
 </ol></nav>
 <h1>{entrada.consulta}</h1><p class="intro">{entrada.contenido}</p>
 <slot/>
-{indice ? <section><h2>Familias de equipo</h2><div class="familias">
+{hijos(entrada.ruta).length > 0 && <nav aria-label="Tipos de equipo">
+  <ul>{hijos(entrada.ruta).map(h => <li><a href={h.ruta}>{nombre(h)}</a></li>)}</ul>
+</nav>}
+{ficha && <article class="lectura">
+  {ficha.parrafos.map((parrafo, i) => <section>
+    <h2>{titulos[i]}</h2><p>{parrafo}</p>
+    {i === 0 && <p>{ficha.aplicacion}</p>}
+    {i === 0 && indice && <section aria-label="Familias de equipo"><div class="familias">
   {familias.map(f => <article><h3><a href={f.ruta}>{nombre(f)}</a></h3><p>{f.contenido}</p>
     {hijos(f.ruta).length > 0 && <ul>{hijos(f.ruta).map(h => <li><a href={h.ruta}>{nombre(h)}</a></li>)}</ul>}
   </article>)}
-</div></section> : hijos(entrada.ruta).length > 0 && <section><h2>Tipos de equipo</h2>
-  <ul>{hijos(entrada.ruta).map(h => <li><a href={h.ruta}>{nombre(h)}</a></li>)}</ul>
-</section>}
-{ficha && <article class="lectura">
-  <section><h2>{titulos[0]}</h2><p>{ficha.aplicacion}</p></section>
-  <section><h2>{titulos[1]}</h2><p>{ficha.cotizacion}</p></section>
-  <section><h2>{titulos[2]}</h2><p>Comprueba que la ficha técnica identifique el modelo cotizado. Contrasta la referencia del documento con la de cada pieza de la propuesta.</p></section>
-  <section><h2>{titulos[3]}</h2><p>Solicita las instrucciones de uso y cuidado correspondientes a la referencia que aparece en la propuesta.</p></section>
-  <section><h2>{titulos[4]}</h2><p>Pide al fabricante las condiciones de cobertura por escrito, las piezas incluidas y el procedimiento para solicitar atención.</p></section>
+</div></section>}
+    {i === 4 && <>
+      <p>{ficha.cotizacion}</p>
+      <ul>
+        <li>Comprueba que la ficha técnica identifique el modelo cotizado. Contrasta la referencia del documento con la de cada pieza de la propuesta.</li>
+        <li>Solicita las instrucciones de uso y cuidado correspondientes a la referencia que aparece en la propuesta.</li>
+        <li>Pide al fabricante las condiciones de cobertura por escrito, las piezas incluidas y el procedimiento para solicitar atención.</li>
+      </ul>
+    </>}
+  </section>)}
+  <aside aria-label="Referencias oficiales"><p><strong>Referencias oficiales</strong></p>
+    <ul>{ficha.normas.map(id => <li><a data-fuente href={normas[id].url}>{normas[id].titulo}</a></li>)}</ul>
+  </aside>
 </article>}

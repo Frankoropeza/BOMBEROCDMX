@@ -73,5 +73,85 @@
     "alt": "Instructor y dos brigadistas con chalecos reflejantes rojos y gafas protectoras revisando un botiquín rígido y un extintor sobre mesa de práctica",
     "origen": "ia",
     "licencia": "generada-para-BOMBEROCDMX"
+  },
+  "catalogo/extintores": {
+    "alt": "Dos extintores rojos portátiles de distinto tamaño montados en muro gris claro de oficina moderna con manómetro en verde y manguera negra",
+    "origen": "ia",
+    "licencia": "generada-para-BOMBEROCDMX"
+  },
+  "catalogo/recarga-extintores": {
+    "alt": "Técnico con gafas transparentes revisando la válvula metálica y el manómetro de un extintor rojo sobre mesa ordenada de taller luminoso",
+    "origen": "ia",
+    "licencia": "generada-para-BOMBEROCDMX"
+  },
+  "catalogo/extintores-pqs": {
+    "alt": "Extintor portátil rojo de polvo químico seco instalado en soporte de pared blanca con válvula metálica, manómetro en verde y manguera sujeta",
+    "origen": "ia",
+    "licencia": "generada-para-BOMBEROCDMX"
+  },
+  "catalogo/extintores-co2-clase-k": {
+    "alt": "Extintor rojo de bióxido de carbono sin manómetro con corneta difusora negra junto a un extintor plateado liso clase K con lanza metálica",
+    "origen": "ia",
+    "licencia": "generada-para-BOMBEROCDMX"
+  },
+  "catalogo/extintores-agentes-limpios": {
+    "alt": "Extintor portátil de cilindro metálico gris claro con manómetro y manguera montado en columna blanca junto a racks de servidores limpios",
+    "origen": "ia",
+    "licencia": "generada-para-BOMBEROCDMX"
+  },
+  "catalogo/catalogo": {
+    "alt": "Estantería técnica gris clara en sala luminosa con casco rojo liso, botiquín rígido, tres extintores portátiles y manguera enrollada con acoples",
+    "origen": "ia",
+    "licencia": "generada-para-BOMBEROCDMX"
+  },
+  "catalogo/equipo-para-bomberos": {
+    "alt": "Bombero profesional con chaquetón estructural beige de bandas reflejantes y casco rojo liso con visera revisando sus guantes en estación luminosa",
+    "origen": "ia",
+    "licencia": "generada-para-BOMBEROCDMX"
+  },
+  "catalogo/trajes-y-cascos": {
+    "alt": "Casillero metálico ventilado con chaquetón y pantalón estructural beige de bombero, tirantes, casco rojo liso y botas negras con puntera amarilla",
+    "origen": "ia",
+    "licencia": "generada-para-BOMBEROCDMX"
+  },
+  "catalogo/respiracion-autonoma-scba": {
+    "alt": "Equipo de respiración autónoma con cilindro amarillo, arnés negro, manómetro y máscara panorámica conectada con manguera sobre mesa metálica",
+    "origen": "ia",
+    "licencia": "generada-para-BOMBEROCDMX"
+  },
+  "catalogo/deteccion-y-alarma": {
+    "alt": "Pasillo corporativo luminoso con detector de humo blanco instalado en el plafón y estación manual roja junto a sirena estrobo en el muro",
+    "origen": "ia",
+    "licencia": "generada-para-BOMBEROCDMX"
+  },
+  "catalogo/senalizacion-proteccion-civil": {
+    "alt": "Señalamiento verde fotoluminiscente puramente pictográfico con silueta y flecha direccional montado en muro blanco junto a puerta con barra antipánico",
+    "origen": "ia",
+    "licencia": "generada-para-BOMBEROCDMX"
+  },
+  "catalogo/lamparas-de-emergencia": {
+    "alt": "Lámpara de emergencia LED blanca de doble faro direccional encendida en lo alto de un muro gris claro de escalera moderna limpia",
+    "origen": "ia",
+    "licencia": "generada-para-BOMBEROCDMX"
+  },
+  "catalogo/hidrantes-y-mangueras": {
+    "alt": "Manguera contra incendio blanca enrollada con acoples y boquilla regulable de bronce junto a una válvula angular sobre mesa gris clara",
+    "origen": "ia",
+    "licencia": "generada-para-BOMBEROCDMX"
+  },
+  "catalogo/gabinetes": {
+    "alt": "Gabinete metálico rojo liso con puerta de cristal transparente sobre muro de concreto mostrando manguera blanca enrollada y válvula interior de bronce",
+    "origen": "ia",
+    "licencia": "generada-para-BOMBEROCDMX"
+  },
+  "catalogo/brigadas-y-primeros-auxilios": {
+    "alt": "Dos integrantes de brigada con chalecos reflejantes rojos lisos revisando un botiquín rígido rojo abierto y una lista en pasillo luminoso",
+    "origen": "ia",
+    "licencia": "generada-para-BOMBEROCDMX"
+  },
+  "catalogo/botiquines-y-camillas": {
+    "alt": "Camilla rígida naranja de rescate con correas negras e inmovilizador lateral apoyada junto a un botiquín rígido rojo sobre banca gris clara",
+    "origen": "ia",
+    "licencia": "generada-para-BOMBEROCDMX"
   }
 }

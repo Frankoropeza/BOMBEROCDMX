@@ -1,0 +1,30 @@
+{
+  "NOM-002-STPS-2010": {
+    "titulo": "NOM-002-STPS-2010 · Condiciones de seguridad — Prevención y protección contra incendios en los centros de trabajo",
+    "url": "https://dof.gob.mx/normasOficiales/4228/stps/stps.htm"
+  },
+  "NOM-003-SEGOB-2011": {
+    "titulo": "NOM-003-SEGOB-2011 · Señales y avisos para protección civil — Colores, formas y símbolos a utilizar",
+    "url": "https://dof.gob.mx/nota_detalle.php?codigo=5226545&fecha=23/12/2011"
+  },
+  "NOM-154-SCFI-2005": {
+    "titulo": "NOM-154-SCFI-2005 · Equipos contra incendio — Extintores — Servicio de mantenimiento y recarga",
+    "url": "https://dof.gob.mx/normasOficiales/791/NOM-154-SCFI-2005/NOM-154-SCFI-2005.htm"
+  },
+  "NFPA 10": {
+    "titulo": "NFPA 10 · Standard for Portable Fire Extinguishers",
+    "url": "https://www.nfpa.org/codes-and-standards/nfpa-10-standard-development/10"
+  },
+  "NFPA 72": {
+    "titulo": "NFPA 72 · National Fire Alarm and Signaling Code",
+    "url": "https://www.nfpa.org/codes-and-standards/nfpa-72-standard-development/72"
+  },
+  "NFPA 1971": {
+    "titulo": "NFPA 1971 · Standard on Protective Ensembles for Structural Fire Fighting and Proximity Fire Fighting",
+    "url": "https://www.nfpa.org/codes-and-standards/nfpa-1971-standard-development/1971"
+  },
+  "NFPA 1981": {
+    "titulo": "NFPA 1981 · Standard on Open-Circuit Self-Contained Breathing Apparatus (SCBA) for Emergency Services",
+    "url": "https://www.nfpa.org/codes-and-standards/nfpa-1981-standard-development/1981"
+  }
+}

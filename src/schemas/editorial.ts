@@ -1,3 +1,4 @@
+import normasCatalogo from "../config/normas-catalogo.json" with { type: "json" };
 import { z } from "astro/zod";
 export const fuente = z
   .object({
@@ -22,7 +23,7 @@ export const pagina = z
     consulta: texto,
     preview: z.object({
       fuente: texto,
-      familia: z.object({ aplicacion: texto, cotizacion: texto }).strict().optional(),
+      familia: z.object({ aplicacion: texto, cotizacion: texto, parrafos: z.array(texto).length(5), normas: z.array(z.enum(Object.keys(normasCatalogo) as [keyof typeof normasCatalogo, ...(keyof typeof normasCatalogo)[]])).min(1) }).strict().optional(),
       foto: z.object({ direccion: texto, nombre: texto }).strict().optional(),
       resumen: texto,
       h1: texto,

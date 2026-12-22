@@ -8,10 +8,10 @@
       "resumen": "Equipo para bomberos y brigadas, detección, señalización y servicios para inmuebles en la Ciudad de México.",
       "modulos": [
         "Equipo Contra Incendio",
-        "Catálogo y Servicios",
+        "Bomberos y Servicios",
         "Bombero CDMX"
       ],
-      "descripcion": "Bombero CDMX reúne equipo contra incendio en su catálogo y servicios para inmuebles de CDMX, desde detección y alarma hasta recarga de extintores.",
+      "descripcion": "Bombero CDMX reúne equipo contra incendio, equipo para bomberos y servicios técnicos para inmuebles, comercios y brigadas en la Ciudad de México.",
       "faq": [
         [
           "¿Qué alcance geográfico atiende Bombero CDMX?",
@@ -146,85 +146,104 @@
           "/contacto",
           "solicitud de asesoría técnica en Bombero CDMX"
         ]
-      ]
+      ],
+      "foto": {
+        "direccion": "catalogo",
+        "nombre": "extintores"
+      }
     }
   },
   {
     "ruta": "/extintores/pqs",
     "consulta": "extintores pqs abc cdmx",
     "preview": {
-      "fuente": "DATOS-BOMBEROCDMX-F1-L4 · Páginas y alcance del catálogo",
-      "h1": "Extintores de polvo químico seco",
+      "fuente": "SEO-BOMBEROCDMX-F1-L4 §3 · DATOS-BOMBEROCDMX-F1-L4",
+      "h1": "Extintores de polvo químico seco (PQS) en CDMX",
       "resumen": "El polvo químico seco es el agente de estos extintores. La etiqueta del modelo identifica las clases de fuego previstas.",
       "modulos": [
-        "Extintores PQS",
-        "Polvo químico seco",
+        "Extintores PQS en CDMX",
+        "Polvo Químico Seco",
         "Bombero CDMX"
       ],
-      "descripcion": "Extintores PQS y polvo químico seco en Bombero CDMX. Revisa el uso previsto y qué pedir al fabricante para comparar modelos para tu inmueble al cotizar.",
+      "descripcion": "Conoce los extintores PQS en CDMX de polvo químico seco. Revisa en la etiqueta las clases de fuego de cada modelo para tu inmueble con Bombero CDMX.",
       "faq": [
         [
-          "¿Qué equipo describe esta página?",
-          "El polvo químico seco es el agente de estos extintores. La etiqueta del modelo identifica las clases de fuego previstas."
+          "¿Qué significa PQS en un extintor portátil?",
+          "Significa polvo químico seco, un agente extintor en polvo diseñado para interrumpir la reacción del fuego en distintas clases según la formulación del equipo."
         ],
         [
-          "¿Qué información del inmueble conviene reunir?",
-          "Para oficinas o talleres, describe los materiales presentes en el área donde se ubicará el extintor."
+          "¿Para qué clases de fuego suele emplearse el PQS multipropósito?",
+          "Cuando la etiqueta del fabricante indica clasificación ABC, cubre sólidos combustibles (A), líquidos inflamables (B) y equipo eléctrico energizado (C)."
         ],
         [
-          "¿Qué detalles incluyo en la solicitud?",
-          "Pide que la propuesta identifique el agente y la clasificación indicada en la etiqueta del modelo."
+          "¿En qué áreas se instalan habitualmente los extintores PQS?",
+          "Son habituales en pasillos de oficinas, comercios, estacionamientos, bodegas, talleres y áreas comunes de condominios."
         ],
         [
-          "¿Cómo identifico el modelo propuesto?",
-          "Pide la referencia del fabricante junto al nombre de cada equipo."
+          "¿Cuándo conviene evitar el PQS y evaluar otro agente?",
+          "En salas de cómputo o tableros electrónicos delicados, porque el residuo del polvo puede afectar componentes internos; allí suele evaluarse CO₂ o agentes limpios."
         ],
         [
-          "¿Qué documento permite comparar dos opciones?",
-          "Consulta las fichas técnicas de ambos modelos y compara sus aplicaciones y limitaciones."
+          "¿Qué información conviene reunir para pedir mantenimiento?",
+          "Anota el agente, la referencia del extintor y los datos que aparecen en la etiqueta del servicio anterior."
         ],
         [
-          "¿Qué instrucciones debo pedir?",
-          "Solicita el manual de uso y cuidado correspondiente a la referencia cotizada."
+          "¿Qué información de la etiqueta sirve para comparar equipos PQS?",
+          "Identifica el agente, la clasificación de fuego y la referencia del modelo."
         ],
         [
-          "¿Cómo distingo los accesorios incluidos?",
-          "Pide que la propuesta enumere las piezas del conjunto y señale los accesorios opcionales."
+          "¿Qué documentación pedir al comprar extintores PQS nuevos?",
+          "Solicita la ficha técnica del fabricante, las instrucciones de operación, las condiciones de cobertura del fabricante y, si aplica al modelo, el documento de conformidad del producto correspondiente."
         ],
         [
-          "¿Dónde consulto las condiciones de cobertura?",
-          "Solicita las condiciones escritas del fabricante para el modelo concreto."
+          "¿Dónde consultar el servicio de recarga para equipos PQS en CDMX?",
+          "Puedes revisar los requisitos del servicio y la NOM-154 en nuestra página de recarga y mantenimiento de extintores."
         ]
       ],
       "secciones": [
-        "Aplicación en el inmueble",
-        "Qué indicar al cotizar",
-        "Ficha técnica del modelo",
-        "Instrucciones del fabricante",
-        "Cobertura del fabricante",
-        "Preguntas frecuentes sobre extintores de polvo químico seco"
+        "Qué es un extintor de polvo químico seco (PQS)",
+        "Clases de fuego A, B y C indicadas en la etiqueta",
+        "En qué inmuebles se utiliza el extintor PQS",
+        "Mantenimiento, manómetro y collarín NOM-154",
+        "Qué pedir al cotizar extintores PQS en CDMX",
+        "Preguntas frecuentes sobre extintores PQS"
       ],
       "enlaces": [
         [
-          "/catalogo",
-          "Catálogo de equipo contra incendio"
-        ],
-        [
           "/extintores",
-          "Extintores"
+          "guía general de extintores en CDMX"
         ],
         [
-          "/equipo-para-bomberos",
-          "Equipo para bomberos"
+          "/extintores/co2-y-clase-k",
+          "extintores de CO2 y clase K en CDMX"
         ],
         [
-          "/contacto",
-          "Contacto"
+          "/servicios/recarga-y-mantenimiento-de-extintores",
+          "servicio de recarga y mantenimiento de extintores"
+        ],
+        [
+          "/normativa-cdmx/nom-154-scfi",
+          "guía de la NOM-154-SCFI-2005 para extintores"
         ]
       ],
       "familia": {
         "aplicacion": "Para oficinas o talleres, describe los materiales presentes en el área donde se ubicará el extintor.",
-        "cotizacion": "Pide que la propuesta identifique el agente y la clasificación indicada en la etiqueta del modelo."
+        "cotizacion": "Pide que la propuesta identifique el agente y la clasificación indicada en la etiqueta del modelo.",
+        "parrafos": [
+          "PQS es la abreviatura de polvo químico seco. La formulación determina las aplicaciones del modelo.",
+          "En modelos identificados como ABC, la etiqueta distingue sólidos combustibles, líquidos inflamables y equipo eléctrico energizado.",
+          "Puede encontrarse en oficinas, talleres, comercios y estacionamientos según los riesgos del área.",
+          "Para identificar el servicio anterior, revisa la etiqueta. La guía de mantenimiento explica el alcance del collarín en equipos PQS de presión contenida con manómetro.",
+          "Pide la referencia del modelo, la ficha del agente y las instrucciones del fabricante."
+        ],
+        "normas": [
+          "NOM-154-SCFI-2005",
+          "NFPA 10"
+        ]
+      },
+      "foto": {
+        "direccion": "catalogo",
+        "nombre": "extintores-pqs"
       }
     }
   },
@@ -232,78 +251,93 @@
     "ruta": "/extintores/co2-y-clase-k",
     "consulta": "extintores co2 cdmx",
     "preview": {
-      "fuente": "DATOS-BOMBEROCDMX-F1-L4 · Páginas y alcance del catálogo",
-      "h1": "Extintores de CO₂ y de clase K",
+      "fuente": "SEO-BOMBEROCDMX-F1-L4 §3 · DATOS-BOMBEROCDMX-F1-L4",
+      "h1": "Extintores de CO₂ y clase K en CDMX",
       "resumen": "CO₂ identifica al dióxido de carbono, un agente extintor. Clase K identifica fuegos de aceites y grasas de cocina.",
       "modulos": [
-        "Extintores de CO₂",
-        "Clase K",
+        "Extintores CO2 y Clase K",
+        "Cocinas y Riesgo",
         "Bombero CDMX"
       ],
-      "descripcion": "Extintores de CO₂ y clase k en Bombero CDMX. Revisa el uso previsto y qué pedir al fabricante para comparar modelos para tu inmueble al cotizar.",
+      "descripcion": "Distingue los extintores CO2 y Clase K para cocinas y riesgo eléctrico en inmuebles de la Ciudad de México. Revisa criterios en Bombero CDMX.",
       "faq": [
         [
-          "¿Qué equipo describe esta página?",
-          "CO₂ identifica al dióxido de carbono, un agente extintor. Clase K identifica fuegos de aceites y grasas de cocina."
+          "¿Qué diferencia principal hay entre un extintor de CO₂ y uno clase K?",
+          "El CO₂ usa bióxido de carbono para fuegos de líquidos inflamables y equipo eléctrico sin dejar residuo sólido; el clase K usa agente húmedo formulado para aceites y grasas de cocina."
         ],
         [
-          "¿Qué información del inmueble conviene reunir?",
-          "Al describir un restaurante, distingue el área de cocción de los espacios con equipo eléctrico."
+          "¿Por qué el extintor de CO₂ no lleva manómetro y sí corneta difusora?",
+          "El CO₂ se almacena licuado a alta presión, por lo que su carga se verifica por peso y se descarga mediante una corneta difusora diseñada para controlar el flujo frío del gas."
         ],
         [
-          "¿Qué detalles incluyo en la solicitud?",
-          "Solicita el agente y las clases de fuego indicadas para cada modelo propuesto."
+          "¿Dónde se utilizan los extintores de bióxido de carbono (CO₂)?",
+          "En áreas con tableros eléctricos, cuartos de máquinas, laboratorios y zonas con equipo electrónico donde se busca evitar residuos de polvo."
         ],
         [
-          "¿Cómo identifico el modelo propuesto?",
-          "Pide la referencia del fabricante junto al nombre de cada equipo."
+          "¿En qué espacios se emplean los extintores clase K?",
+          "En cocinas de restaurantes, comedores industriales, hoteles y negocios de alimentos que operan freidoras, planchas o aceites y grasas calientes."
         ],
         [
-          "¿Qué documento permite comparar dos opciones?",
-          "Consulta las fichas técnicas de ambos modelos y compara sus aplicaciones y limitaciones."
+          "¿Se puede sustituir un extintor clase K por uno de polvo químico seco en una cocina?",
+          "No es recomendable para fuegos de aceites y grasas de cocina; cada agente está formulado para un tipo de combustible distinto, conforme a la clasificación indicada en la etiqueta."
         ],
         [
-          "¿Qué instrucciones debo pedir?",
-          "Solicita el manual de uso y cuidado correspondiente a la referencia cotizada."
+          "¿Qué referencia trata del mantenimiento de estos equipos?",
+          "El texto del DOF enlazado en esta página se refiere al servicio de mantenimiento y recarga de extintores portátiles."
         ],
         [
-          "¿Cómo distingo los accesorios incluidos?",
-          "Pide que la propuesta enumere las piezas del conjunto y señale los accesorios opcionales."
+          "¿Qué documentación conviene pedir al cotizar CO₂ o clase K?",
+          "Pide la ficha técnica del fabricante, la clasificación de fuego del modelo, las instrucciones de uso, las condiciones de cobertura del fabricante y el documento de conformidad del producto cuando exista."
         ],
         [
-          "¿Dónde consulto las condiciones de cobertura?",
-          "Solicita las condiciones escritas del fabricante para el modelo concreto."
+          "¿Dónde consultar el cuidado del extintor específico?",
+          "Pide el manual de mantenimiento y cuidado que el fabricante entrega para ese modelo."
         ]
       ],
       "secciones": [
-        "Aplicación en el inmueble",
-        "Qué indicar al cotizar",
-        "Ficha técnica del modelo",
-        "Instrucciones del fabricante",
-        "Cobertura del fabricante",
-        "Preguntas frecuentes sobre extintores de CO₂ y de clase K"
+        "Diferencia entre extintor de CO₂ y extintor clase K",
+        "Bióxido de carbono (CO₂) para líquidos y equipo eléctrico",
+        "Extintores clase K para aceites y grasas de cocina",
+        "Elementos físicos que distinguen cada equipo",
+        "Qué pedir al cotizar CO₂ y clase K en CDMX",
+        "Preguntas frecuentes sobre extintores CO₂ y clase K"
       ],
       "enlaces": [
         [
-          "/catalogo",
-          "Catálogo de equipo contra incendio"
-        ],
-        [
           "/extintores",
-          "Extintores"
+          "tipos de extintores disponibles en CDMX"
         ],
         [
-          "/equipo-para-bomberos",
-          "Equipo para bomberos"
+          "/extintores/pqs",
+          "extintores PQS de polvo químico seco"
         ],
         [
-          "/contacto",
-          "Contacto"
+          "/extintores/agentes-limpios",
+          "extintores de agentes limpios para equipo electrónico"
+        ],
+        [
+          "/servicios/recarga-y-mantenimiento-de-extintores",
+          "servicio de recarga y mantenimiento de extintores en CDMX"
         ]
       ],
       "familia": {
         "aplicacion": "Al describir un restaurante, distingue el área de cocción de los espacios con equipo eléctrico.",
-        "cotizacion": "Solicita el agente y las clases de fuego indicadas para cada modelo propuesto."
+        "cotizacion": "Solicita el agente y las clases de fuego indicadas para cada modelo propuesto.",
+        "parrafos": [
+          "CO₂ identifica el agente. La clase K identifica el tipo de fuego asociado a aceites y grasas de cocina.",
+          "En un modelo de dióxido de carbono revisa las clases indicadas en la etiqueta y las aplicaciones de su ficha técnica.",
+          "En restaurantes y comedores, identifica los equipos de cocción que utilizan grasas o aceites antes de comparar modelos.",
+          "El extintor de CO₂ se reconoce por su corneta difusora. En ambos equipos confirma el agente y la clasificación en la etiqueta.",
+          "Describe por separado los riesgos del área de cocina y del área con equipo eléctrico."
+        ],
+        "normas": [
+          "NFPA 10",
+          "NOM-154-SCFI-2005"
+        ]
+      },
+      "foto": {
+        "direccion": "catalogo",
+        "nombre": "extintores-co2-clase-k"
       }
     }
   },
@@ -311,236 +345,293 @@
     "ruta": "/equipo-para-bomberos",
     "consulta": "equipo para bomberos cdmx",
     "preview": {
-      "fuente": "DATOS-BOMBEROCDMX-F1-L4 · Páginas y alcance del catálogo",
-      "h1": "Equipo para bomberos",
+      "fuente": "SEO-BOMBEROCDMX-F1-L4 §3 · DATOS-BOMBEROCDMX-F1-L4",
+      "h1": "Equipo para bomberos en CDMX: protección personal y respiración autónoma",
       "resumen": "Esta familia reúne los trajes estructurales, cascos y equipos de respiración autónoma para bomberos.",
       "modulos": [
-        "Equipo para bomberos",
-        "Protección personal",
+        "Equipo para Bomberos CDMX",
+        "EPP y Protección",
         "Bombero CDMX"
       ],
-      "descripcion": "Equipo para bomberos y protección personal en Bombero CDMX. Revisa el uso previsto y qué pedir al fabricante para comparar modelos al cotizar.",
+      "descripcion": "Conoce el equipo para bomberos en CDMX: EPP y protección estructural, trajes, cascos y respiración autónoma para brigadas e inmuebles en Bombero CDMX.",
       "faq": [
         [
-          "¿Qué equipo describe esta página?",
-          "Esta familia reúne los trajes estructurales, cascos y equipos de respiración autónoma para bomberos."
+          "¿Qué piezas integran el equipo de protección personal para bomberos?",
+          "Incluye chaquetón y pantalón estructural, casco con visera, monja o capucha térmica, guantes, botas y, cuando la operación lo exige, equipo de respiración autónoma (SCBA)."
         ],
         [
-          "¿Qué información del inmueble conviene reunir?",
-          "Al equipar una estación, distingue las prendas personales de los conjuntos respiratorios."
+          "¿Quién utiliza equipo para bomberos en la Ciudad de México?",
+          "Cuerpos de respuesta, brigadas industriales de alto riesgo, personal de protección civil y equipos internos de emergencia según su nivel de intervención."
         ],
         [
-          "¿Qué detalles incluyo en la solicitud?",
-          "Indica las prendas, tallas y equipos respiratorios que deseas comparar."
+          "¿Qué diferencia existe entre equipo para brigada básica y EPP estructural?",
+          "La brigada básica usa identificación y protección ligera para evacuación o conatos, mientras el EPP estructural está diseñado para exposición térmica y combate directo."
         ],
         [
-          "¿Cómo identifico el modelo propuesto?",
-          "Pide la referencia del fabricante junto al nombre de cada equipo."
+          "¿Qué regulan las normas NFPA 1971 y NFPA 1981?",
+          "NFPA 1971 aborda requisitos para ensembles de combate estructural y NFPA 1981 establece criterios para equipos de respiración autónoma de circuito abierto."
         ],
         [
-          "¿Qué documento permite comparar dos opciones?",
-          "Consulta las fichas técnicas de ambos modelos y compara sus aplicaciones y limitaciones."
+          "¿Cómo verificar la documentación de un equipo para bomberos antes de comprar?",
+          "Pide siempre la ficha técnica del fabricante, el manual de cuidado, las condiciones de cobertura del fabricante y, si el modelo cuenta con él, el documento de conformidad del producto emitido para ese modelo."
         ],
         [
-          "¿Qué instrucciones debo pedir?",
-          "Solicita el manual de uso y cuidado correspondiente a la referencia cotizada."
+          "¿El mantenimiento de equipos SCBA forma parte de los servicios de Bombero CDMX?",
+          "Sí, el mantenimiento SCBA y la asesoría técnica forman parte de los servicios que se pueden consultar en Bombero CDMX."
         ],
         [
-          "¿Cómo distingo los accesorios incluidos?",
-          "Pide que la propuesta enumere las piezas del conjunto y señale los accesorios opcionales."
+          "¿Cómo se organiza el equipo de una brigada industrial en el catálogo?",
+          "Puedes consultar por separado trajes y cascos, equipos de respiración autónoma y material de primeros auxilios."
         ],
         [
-          "¿Dónde consulto las condiciones de cobertura?",
-          "Solicita las condiciones escritas del fabricante para el modelo concreto."
+          "¿Cómo elegir entre distintos tipos de traje o casco?",
+          "La selección depende del tipo de operación (estructural, aproximación o soporte) y del análisis de riesgo del centro de trabajo."
         ]
       ],
       "secciones": [
-        "Aplicación en el inmueble",
-        "Qué indicar al cotizar",
-        "Ficha técnica del modelo",
-        "Instrucciones del fabricante",
-        "Cobertura del fabricante",
-        "Preguntas frecuentes sobre equipo para bomberos"
+        "Componentes del equipo de protección personal (EPP)",
+        "Trajes estructurales, cascos, guantes y botas",
+        "Equipos de respiración autónoma (SCBA)",
+        "Referencias normativas para EPP de bomberos",
+        "Qué documentación solicitar al cotizar EPP",
+        "Preguntas frecuentes sobre equipo para bomberos en CDMX"
       ],
       "enlaces": [
         [
-          "/catalogo",
-          "Catálogo de equipo contra incendio"
+          "/equipo-para-bomberos/trajes-y-cascos",
+          "trajes estructurales y cascos de bombero"
         ],
         [
-          "/extintores",
-          "Extintores"
+          "/equipo-para-bomberos/respiracion-autonoma-scba",
+          "equipos de respiración autónoma SCBA en CDMX"
         ],
         [
-          "/deteccion-y-alarma",
-          "Detección y alarma"
+          "/brigadas-y-primeros-auxilios",
+          "equipo para brigadas contra incendio en CDMX"
         ],
         [
           "/contacto",
-          "Contacto"
+          "contacto de Bombero CDMX para consultas técnicas"
         ]
       ],
       "familia": {
         "aplicacion": "Al equipar una estación, distingue las prendas personales de los conjuntos respiratorios.",
-        "cotizacion": "Indica las prendas, tallas y equipos respiratorios que deseas comparar."
+        "cotizacion": "Indica las prendas, tallas y equipos respiratorios que deseas comparar.",
+        "parrafos": [
+          "El EPP reúne prendas y accesorios que se seleccionan para la tarea del bombero.",
+          "Al comparar un conjunto, identifica el chaquetón, el pantalón, el casco y las piezas que se cotizan por separado.",
+          "El equipo respiratorio reúne cilindro, arnés, regulador y máscara. Revisa qué piezas forman el conjunto propuesto.",
+          "Las referencias distinguen los conjuntos de protección estructural de los equipos de respiración autónoma.",
+          "Pide las fichas de las prendas y de los accesorios junto con la guía de tallas."
+        ],
+        "normas": [
+          "NFPA 1971",
+          "NFPA 1981"
+        ]
+      },
+      "foto": {
+        "direccion": "catalogo",
+        "nombre": "equipo-para-bomberos"
       }
-    }
+    },
+    "variantesDescripcion": [
+      [
+        "equipo para bomberos en CDMX"
+      ],
+      [],
+      []
+    ]
   },
   {
     "ruta": "/equipo-para-bomberos/trajes-y-cascos",
     "consulta": "trajes estructurales y cascos de bombero cdmx",
     "preview": {
-      "fuente": "DATOS-BOMBEROCDMX-F1-L4 · Páginas y alcance del catálogo",
-      "h1": "Trajes y cascos para bomberos",
+      "fuente": "SEO-BOMBEROCDMX-F1-L4 §3 · DATOS-BOMBEROCDMX-F1-L4",
+      "h1": "Trajes y cascos para bomberos en CDMX",
       "resumen": "El traje estructural y el casco son piezas de protección personal para bomberos.",
       "modulos": [
-        "Trajes y cascos",
-        "Equipo estructural",
+        "Trajes y Cascos Bombero",
+        "EPP Estructural",
         "Bombero CDMX"
       ],
-      "descripcion": "Trajes y cascos y equipo estructural en Bombero CDMX. Revisa el uso previsto y qué pedir al fabricante para comparar modelos para tu inmueble al cotizar.",
+      "descripcion": "Revisa trajes y cascos de bombero para EPP estructural: chaquetón, pantalón, visera, guantes y botas de intervención en CDMX con Bombero CDMX.",
       "faq": [
         [
-          "¿Qué equipo describe esta página?",
-          "El traje estructural y el casco son piezas de protección personal para bomberos."
+          "¿Qué prendas forman un traje estructural para bombero?",
+          "Se compone de chaquetón y pantalón con capas diseñadas para protección térmica, barrera contra humedad y bandas reflejantes de visibilidad."
         ],
         [
-          "¿Qué información del inmueble conviene reunir?",
-          "Al equipar al personal de una estación, registra las tallas y las prendas que se usarán en conjunto."
+          "¿Qué elementos protege un casco estructural de bombero?",
+          "Protege la cabeza frente a impactos, calor y salpicaduras, e incorpora suspensión interna, barbiquejo y visera o protector facial según el modelo."
         ],
         [
-          "¿Qué detalles incluyo en la solicitud?",
-          "Solicita la guía de tallas y el detalle de las piezas incluidas en cada conjunto."
+          "¿Qué piezas complementan el traje y el casco para formar un ensemble completo?",
+          "Se complementan con monja o capucha térmica, guantes estructurales y botas específicas para combate de incendios."
         ],
         [
-          "¿Cómo identifico el modelo propuesto?",
-          "Pide la referencia del fabricante junto al nombre de cada equipo."
+          "¿A qué se refiere la norma NFPA 1971?",
+          "Es la norma de referencia internacional que define requisitos de diseño y desempeño para ensembles de protección en combate de incendios estructurales y de aproximación."
         ],
         [
-          "¿Qué documento permite comparar dos opciones?",
-          "Consulta las fichas técnicas de ambos modelos y compara sus aplicaciones y limitaciones."
+          "¿Qué debo solicitar al cotizar trajes y cascos para un cuerpo o brigada?",
+          "Pide la ficha técnica del fabricante, materiales de cada capa, tabla de tallas, manual de limpieza y cuidado, condiciones de cobertura del fabricante y el documento de conformidad del producto del modelo cuando exista."
         ],
         [
-          "¿Qué instrucciones debo pedir?",
-          "Solicita el manual de uso y cuidado correspondiente a la referencia cotizada."
+          "¿Sirve el mismo traje para incendios estructurales y para brigada de oficina?",
+          "No; una brigada de oficina suele requerir chaleco y equipo básico de evacuación o conatos, mientras el traje estructural es para intervención directa."
         ],
         [
-          "¿Cómo distingo los accesorios incluidos?",
-          "Pide que la propuesta enumere las piezas del conjunto y señale los accesorios opcionales."
+          "¿Es compatible el casco estructural con máscaras de respiración autónoma?",
+          "Al seleccionar casco y equipo SCBA conviene verificar la compatibilidad mecánica entre la visera, el arnés de la máscara y el borde del casco en las fichas técnicas."
         ],
         [
-          "¿Dónde consulto las condiciones de cobertura?",
-          "Solicita las condiciones escritas del fabricante para el modelo concreto."
+          "¿Qué información ayuda a comparar tallas y configuraciones?",
+          "Pide la tabla de tallas del fabricante y el desglose de prendas y accesorios incluidos."
         ]
       ],
       "secciones": [
-        "Aplicación en el inmueble",
-        "Qué indicar al cotizar",
-        "Ficha técnica del modelo",
-        "Instrucciones del fabricante",
-        "Cobertura del fabricante",
-        "Preguntas frecuentes sobre trajes y cascos para bomberos"
+        "Composición del traje estructural de bombero",
+        "Cascos de bombero, viseras y protección de cabeza",
+        "Guantes, botas y capucha como complemento del EPP",
+        "Referencia normativa NFPA 1971",
+        "Qué documentación pedir al cotizar trajes y cascos",
+        "Preguntas frecuentes sobre trajes y cascos de bombero"
       ],
       "enlaces": [
         [
-          "/catalogo",
-          "Catálogo de equipo contra incendio"
-        ],
-        [
-          "/extintores",
-          "Extintores"
-        ],
-        [
           "/equipo-para-bomberos",
-          "Equipo para bomberos"
+          "equipo para bomberos en CDMX"
+        ],
+        [
+          "/equipo-para-bomberos/respiracion-autonoma-scba",
+          "equipos de respiración autónoma SCBA"
+        ],
+        [
+          "/brigadas-y-primeros-auxilios",
+          "equipo para brigadas contra incendio"
         ],
         [
           "/contacto",
-          "Contacto"
+          "contacto para consultas técnicas en Bombero CDMX"
         ]
       ],
       "familia": {
         "aplicacion": "Al equipar al personal de una estación, registra las tallas y las prendas que se usarán en conjunto.",
-        "cotizacion": "Solicita la guía de tallas y el detalle de las piezas incluidas en cada conjunto."
+        "cotizacion": "Solicita la guía de tallas y el detalle de las piezas incluidas en cada conjunto.",
+        "parrafos": [
+          "El conjunto estructural incluye chaquetón y pantalón. La ficha del modelo identifica las capas y sus materiales.",
+          "Compara el sistema de ajuste del casco y las opciones de visera o protector facial.",
+          "Revisa las tallas de guantes, botas y capucha y cómo se combinan con las otras prendas.",
+          "La referencia describe conjuntos de protección para combate de incendios estructurales y de aproximación.",
+          "Solicita materiales, tallas e instrucciones de limpieza y cuidado de las prendas."
+        ],
+        "normas": [
+          "NFPA 1971"
+        ]
+      },
+      "foto": {
+        "direccion": "catalogo",
+        "nombre": "trajes-y-cascos"
       }
-    }
+    },
+    "variantesDescripcion": [
+      [
+        "trajes y cascos de bombero"
+      ],
+      [],
+      []
+    ]
   },
   {
     "ruta": "/equipo-para-bomberos/respiracion-autonoma-scba",
     "consulta": "equipos de respiracion autonoma scba cdmx",
     "preview": {
-      "fuente": "DATOS-BOMBEROCDMX-F1-L4 · Páginas y alcance del catálogo",
-      "h1": "Equipo de respiración autónoma SCBA",
+      "fuente": "SEO-BOMBEROCDMX-F1-L4 §3 · DATOS-BOMBEROCDMX-F1-L4",
+      "h1": "Equipos de respiración autónoma (SCBA) en CDMX",
       "resumen": "El equipo de respiración autónoma suministra aire al usuario desde un cilindro que forma parte del conjunto.",
       "modulos": [
-        "Respiración autónoma",
-        "Equipos SCBA",
+        "Equipos SCBA en CDMX",
+        "Respiración Autónoma",
         "Bombero CDMX"
       ],
-      "descripcion": "Respiración autónoma y equipos scba en Bombero CDMX. Revisa el uso previsto y qué pedir al fabricante para comparar modelos para tu inmueble al cotizar.",
+      "descripcion": "Guía sobre equipos SCBA en CDMX de respiración autónoma con cilindro, arnés y máscara facial para brigadas y bomberos locales en Bombero CDMX.",
       "faq": [
         [
-          "¿Qué equipo describe esta página?",
-          "El equipo de respiración autónoma suministra aire al usuario desde un cilindro que forma parte del conjunto."
+          "¿Qué significa SCBA y para qué sirve?",
+          "Significa equipo de respiración autónoma (Self-Contained Breathing Apparatus) y suministra aire respirable independiente del ambiente en atmósferas con humo denso o deficiencia de oxígeno."
         ],
         [
-          "¿Qué información del inmueble conviene reunir?",
-          "Si una brigada industrial ya cuenta con equipos respiratorios, identifica sus modelos y componentes."
+          "¿Cuáles son las partes principales de un equipo SCBA?",
+          "Se integra por un cilindro de aire comprimido con válvula, arnés ergonómico, regulador de presión, manómetro o indicador y máscara facial panorámica."
         ],
         [
-          "¿Qué detalles incluyo en la solicitud?",
-          "Pide el desglose de mascarilla, cilindro y arnés y las combinaciones previstas por el fabricante."
+          "¿Quiénes utilizan equipos SCBA en la Ciudad de México?",
+          "Cuerpos de bomberos, brigadas industriales de respuesta a emergencias y personal entrenado para ingresar a zonas con humo o gases peligrosos."
         ],
         [
-          "¿Cómo identifico el modelo propuesto?",
-          "Pide la referencia del fabricante junto al nombre de cada equipo."
+          "¿Qué regula la norma NFPA 1981?",
+          "Establece criterios técnicos de referencia para equipos de respiración autónoma de circuito abierto destinados a servicios de emergencia."
         ],
         [
-          "¿Qué documento permite comparar dos opciones?",
-          "Consulta las fichas técnicas de ambos modelos y compara sus aplicaciones y limitaciones."
+          "¿Un equipo SCBA requiere capacitación previa para operarlo?",
+          "Sí; su colocación, verificación de sellado facial y operación segura exigen entrenamiento práctico específico antes de usarlo en campo."
         ],
         [
-          "¿Qué instrucciones debo pedir?",
-          "Solicita el manual de uso y cuidado correspondiente a la referencia cotizada."
+          "¿Bombero CDMX contempla el servicio de mantenimiento SCBA?",
+          "Sí, el mantenimiento SCBA y la asesoría técnica forman parte de los servicios contemplados por Bombero CDMX."
         ],
         [
-          "¿Cómo distingo los accesorios incluidos?",
-          "Pide que la propuesta enumere las piezas del conjunto y señale los accesorios opcionales."
+          "¿Qué documentación solicitar al cotizar un equipo SCBA?",
+          "Solicita la ficha técnica del fabricante, configuración de cilindro y máscara, manual de inspección, condiciones de cobertura del fabricante y documento de conformidad del producto del modelo cuando exista."
         ],
         [
-          "¿Dónde consulto las condiciones de cobertura?",
-          "Solicita las condiciones escritas del fabricante para el modelo concreto."
+          "¿Dónde se consultan los cuidados de cilindros y accesorios?",
+          "Pide el manual de inspección y cuidado correspondiente al modelo de cilindro y sus accesorios."
         ]
       ],
       "secciones": [
-        "Aplicación en el inmueble",
-        "Qué indicar al cotizar",
-        "Ficha técnica del modelo",
-        "Instrucciones del fabricante",
-        "Cobertura del fabricante",
-        "Preguntas frecuentes sobre equipo de respiración autónoma SCBA"
+        "Qué es un equipo de respiración autónoma (SCBA)",
+        "Componentes: cilindro, arnés, regulador y máscara",
+        "Cuándo se utiliza un equipo SCBA en emergencias",
+        "Referencia normativa NFPA 1981",
+        "Mantenimiento SCBA y qué pedir al cotizar",
+        "Preguntas frecuentes sobre equipos SCBA en CDMX"
       ],
       "enlaces": [
         [
-          "/catalogo",
-          "Catálogo de equipo contra incendio"
-        ],
-        [
-          "/extintores",
-          "Extintores"
-        ],
-        [
           "/equipo-para-bomberos",
-          "Equipo para bomberos"
+          "equipo de protección personal para bomberos en CDMX"
+        ],
+        [
+          "/equipo-para-bomberos/trajes-y-cascos",
+          "trajes estructurales y cascos de bombero"
+        ],
+        [
+          "/catalogo",
+          "catálogo de equipo contra incendio en CDMX"
         ],
         [
           "/contacto",
-          "Contacto"
+          "contacto de Bombero CDMX"
         ]
       ],
       "familia": {
         "aplicacion": "Si una brigada industrial ya cuenta con equipos respiratorios, identifica sus modelos y componentes.",
-        "cotizacion": "Pide el desglose de mascarilla, cilindro y arnés y las combinaciones previstas por el fabricante."
+        "cotizacion": "Pide el desglose de mascarilla, cilindro y arnés y las combinaciones previstas por el fabricante.",
+        "parrafos": [
+          "Un SCBA suministra aire respirable desde un cilindro que lleva el usuario.",
+          "El arnés sostiene el cilindro y el regulador suministra aire a la máscara.",
+          "El equipo está destinado a personal entrenado que interviene en atmósferas peligrosas.",
+          "La referencia trata de equipos respiratorios autónomos de circuito abierto para servicios de emergencia.",
+          "Solicita el manual de inspección y las referencias del cilindro, la máscara y el regulador."
+        ],
+        "normas": [
+          "NFPA 1981"
+        ]
+      },
+      "foto": {
+        "direccion": "catalogo",
+        "nombre": "respiracion-autonoma-scba"
       }
     }
   },
@@ -548,473 +639,596 @@
     "ruta": "/deteccion-y-alarma",
     "consulta": "detectores de humo cdmx",
     "preview": {
-      "fuente": "DATOS-BOMBEROCDMX-F1-L4 · Páginas y alcance del catálogo",
-      "h1": "Detección y alarma contra incendio",
+      "fuente": "SEO-BOMBEROCDMX-F1-L4 §3 · DATOS-BOMBEROCDMX-F1-L4",
+      "h1": "Detección y alarma contra incendio en CDMX",
       "resumen": "Los detectores identifican indicios de incendio. El panel recibe señales y los dispositivos de alarma avisan a los ocupantes.",
       "modulos": [
-        "Detección y alarma",
-        "Detectores",
+        "Detectores de Humo CDMX",
+        "Alarma e Incendio",
         "Bombero CDMX"
       ],
-      "descripcion": "Detección y alarma y detectores en Bombero CDMX. Revisa el uso previsto y qué pedir al fabricante para comparar modelos para tu inmueble al cotizar.",
+      "descripcion": "Guía de detectores de humo en CDMX y sistemas de alarma e incendio para oficinas, comercios e industria. Revisa criterios técnicos en Bombero CDMX.",
       "faq": [
         [
-          "¿Qué equipo describe esta página?",
-          "Los detectores identifican indicios de incendio. El panel recibe señales y los dispositivos de alarma avisan a los ocupantes."
+          "¿Qué elementos componen un sistema de detección y alarma contra incendio?",
+          "Un sistema típico integra detectores (de humo o térmicos), estaciones manuales de activación, sirenas con luz estroboscópica y un panel de control."
         ],
         [
-          "¿Qué información del inmueble conviene reunir?",
-          "En oficinas o bodegas, identifica las áreas que requieren detección y aquellas donde debe percibirse el aviso."
+          "¿Para qué sirven los detectores de humo fotoeléctricos y los térmicos?",
+          "Los detectores fotoeléctricos detectan partículas visibles de humo, mientras que los térmicos responden al aumento de temperatura en áreas con vapor o polvo como cocinas o estacionamientos."
         ],
         [
-          "¿Qué detalles incluyo en la solicitud?",
-          "Si ya existe un panel, incluye su modelo para que el proveedor documente la compatibilidad de los dispositivos."
+          "¿Qué diferencia hay entre un sistema convencional y uno direccionable?",
+          "El convencional agrupa dispositivos por zonas amplias; el direccionable identifica cada dispositivo de forma individual en el panel para ubicar con precisión el punto de alerta."
         ],
         [
-          "¿Cómo identifico el modelo propuesto?",
-          "Pide la referencia del fabricante junto al nombre de cada equipo."
+          "¿Qué función cumplen las estaciones manuales y los estrobos?",
+          "Las estaciones manuales permiten activar la alerta de forma inmediata al observar humo o fuego, y las sirenas con estrobo avisan de forma sonora y visual a los ocupantes."
         ],
         [
-          "¿Qué documento permite comparar dos opciones?",
-          "Consulta las fichas técnicas de ambos modelos y compara sus aplicaciones y limitaciones."
+          "¿Qué normas sirven de referencia para detección y alarma?",
+          "En México se consulta la NOM-002-STPS-2010 para centros de trabajo y, como referencia técnica internacional de diseño e instalación, la NFPA 72."
         ],
         [
-          "¿Qué instrucciones debo pedir?",
-          "Solicita el manual de uso y cuidado correspondiente a la referencia cotizada."
+          "¿Qué documentación pedir al cotizar un sistema de detección en CDMX?",
+          "Pide ficha técnica de cada dispositivo, compatibilidad entre panel y sensores, instrucciones del fabricante, condiciones de cobertura del fabricante y documento de conformidad del producto del modelo cuando exista."
         ],
         [
-          "¿Cómo distingo los accesorios incluidos?",
-          "Pide que la propuesta enumere las piezas del conjunto y señale los accesorios opcionales."
+          "¿Qué información conviene reunir si ya hay un panel instalado?",
+          "Anota la referencia del panel y pide la compatibilidad documentada de los dispositivos propuestos."
         ],
         [
-          "¿Dónde consulto las condiciones de cobertura?",
-          "Solicita las condiciones escritas del fabricante para el modelo concreto."
+          "¿En qué tipo de inmuebles se instalan sistemas de detección y alarma?",
+          "Se emplean en oficinas, comercios, hoteles, escuelas, condominios, bodegas y naves industriales según el análisis de riesgo del inmueble."
         ]
       ],
       "secciones": [
-        "Aplicación en el inmueble",
-        "Qué indicar al cotizar",
-        "Ficha técnica del modelo",
-        "Instrucciones del fabricante",
-        "Cobertura del fabricante",
-        "Preguntas frecuentes sobre detección y alarma contra incendio"
+        "Componentes de un sistema de detección y alarma",
+        "Detectores de humo y detectores térmicos",
+        "Sistemas convencionales frente a direccionables",
+        "Estaciones manuales, sirenas y paneles de control",
+        "Referencias normativas y qué pedir al cotizar",
+        "Preguntas frecuentes sobre detectores de humo en CDMX"
       ],
       "enlaces": [
         [
           "/catalogo",
-          "Catálogo de equipo contra incendio"
+          "catálogo completo de equipo contra incendio en CDMX"
+        ],
+        [
+          "/senalizacion-proteccion-civil",
+          "señalización de protección civil en CDMX"
         ],
         [
           "/extintores",
-          "Extintores"
-        ],
-        [
-          "/equipo-para-bomberos",
-          "Equipo para bomberos"
+          "extintores portátiles para inmuebles en CDMX"
         ],
         [
           "/contacto",
-          "Contacto"
+          "contacto técnico en Bombero CDMX"
         ]
       ],
       "familia": {
         "aplicacion": "En oficinas o bodegas, identifica las áreas que requieren detección y aquellas donde debe percibirse el aviso.",
-        "cotizacion": "Si ya existe un panel, incluye su modelo para que el proveedor documente la compatibilidad de los dispositivos."
+        "cotizacion": "Si ya existe un panel, incluye su modelo para que el proveedor documente la compatibilidad de los dispositivos.",
+        "parrafos": [
+          "Un sistema reúne dispositivos que detectan, un panel que recibe señales y equipos que avisan a los ocupantes.",
+          "El detector de humo responde a partículas de humo. El térmico responde a cambios de temperatura según su diseño.",
+          "Un panel convencional señala una zona. Un sistema direccionable puede identificar el dispositivo que originó la señal.",
+          "Las estaciones permiten iniciar el aviso manualmente. Las sirenas y los estrobos emiten señales audibles y visibles.",
+          "Pide la ficha de cada componente y el documento que describe su compatibilidad con el panel."
+        ],
+        "normas": [
+          "NOM-002-STPS-2010",
+          "NFPA 72"
+        ]
+      },
+      "foto": {
+        "direccion": "catalogo",
+        "nombre": "deteccion-y-alarma"
       }
-    }
+    },
+    "variantesDescripcion": [
+      [
+        "detectores de humo en CDMX"
+      ],
+      [],
+      []
+    ]
   },
   {
     "ruta": "/senalizacion-proteccion-civil",
     "consulta": "señalizacion proteccion civil cdmx",
     "preview": {
-      "fuente": "DATOS-BOMBEROCDMX-F1-L4 · Páginas y alcance del catálogo",
-      "h1": "Señalización de protección civil",
+      "fuente": "SEO-BOMBEROCDMX-F1-L4 §3 · DATOS-BOMBEROCDMX-F1-L4",
+      "h1": "Señalización de protección civil en CDMX",
       "resumen": "Las señales identifican rutas, salidas y ubicaciones de equipo. Las lámparas de emergencia iluminan el recorrido.",
       "modulos": [
-        "Señalización",
-        "Protección civil",
+        "Señalización Protección Civil",
+        "CDMX NOM-003",
         "Bombero CDMX"
       ],
-      "descripcion": "Señalización y protección civil en Bombero CDMX. Revisa el uso previsto y qué pedir al fabricante para comparar modelos para tu inmueble al cotizar.",
+      "descripcion": "Orientación sobre señalización de protección civil en CDMX y referencia NOM-003 para rutas de evacuación y equipos en inmuebles. Bombero CDMX.",
       "faq": [
         [
-          "¿Qué equipo describe esta página?",
-          "Las señales identifican rutas, salidas y ubicaciones de equipo. Las lámparas de emergencia iluminan el recorrido."
+          "¿Cuál es la función de la señalización de protección civil en un inmueble?",
+          "Orienta a ocupantes y visitantes para ubicar salidas de emergencia, rutas de evacuación, puntos de reunión, equipos contra incendio y zonas de riesgo."
         ],
         [
-          "¿Qué información del inmueble conviene reunir?",
-          "En oficinas y comercios, ubica los cambios de dirección y las salidas que deben poder reconocerse."
+          "¿Qué norma oficial mexicana sirve de referencia para estas señales?",
+          "La NOM-003-SEGOB-2011 establece los colores, formas geométricas y símbolos para señales y avisos de protección civil en México."
         ],
         [
-          "¿Qué detalles incluyo en la solicitud?",
-          "Distingue las señales de las luminarias e indica el lugar previsto para cada pieza."
+          "¿Qué familias de señales suelen colocarse en oficinas y comercios?",
+          "Se utilizan señales informativas de emergencia (rutas, salidas y puntos de reunión), señales de equipo contra incendio, señales de precaución, obligación y prohibición."
         ],
         [
-          "¿Cómo identifico el modelo propuesto?",
-          "Pide la referencia del fabricante junto al nombre de cada equipo."
+          "¿Por qué se emplean materiales fotoluminiscentes en rutas de evacuación?",
+          "El acabado fotoluminiscente permite que el pictograma siga visible en condiciones de baja iluminación o corte eléctrico durante una evacuación."
         ],
         [
-          "¿Qué documento permite comparar dos opciones?",
-          "Consulta las fichas técnicas de ambos modelos y compara sus aplicaciones y limitaciones."
+          "¿La señalización sustituye a las lámparas de emergencia?",
+          "No; ambas se complementan para mantener visibles los recorridos, escaleras y salidas cuando falla la iluminación normal."
         ],
         [
-          "¿Qué instrucciones debo pedir?",
-          "Solicita el manual de uso y cuidado correspondiente a la referencia cotizada."
+          "¿Qué inmuebles en CDMX utilizan señalización de protección civil?",
+          "Oficinas, restaurantes, comercios, condominios, escuelas, clínicas, bodegas y centros de trabajo en general."
         ],
         [
-          "¿Cómo distingo los accesorios incluidos?",
-          "Pide que la propuesta enumere las piezas del conjunto y señale los accesorios opcionales."
+          "¿Qué documentación conviene pedir al cotizar señalética?",
+          "Solicita la ficha del sustrato y el acabado, las instrucciones de instalación y la descripción del pictograma."
         ],
         [
-          "¿Dónde consulto las condiciones de cobertura?",
-          "Solicita las condiciones escritas del fabricante para el modelo concreto."
+          "¿Dónde consultar equipos que complementan la señalización?",
+          "El catálogo reúne lámparas de emergencia, extintores y equipo para brigadas."
         ]
       ],
       "secciones": [
-        "Aplicación en el inmueble",
-        "Qué indicar al cotizar",
-        "Ficha técnica del modelo",
-        "Instrucciones del fabricante",
-        "Cobertura del fabricante",
+        "Para qué sirve la señalización de protección civil",
+        "Tipos de señales: evacuación, equipo y precaución",
+        "Referencia normativa NOM-003-SEGOB-2011",
+        "Señales fotoluminiscentes e iluminación de respaldo",
+        "Qué revisar al cotizar señalética en CDMX",
         "Preguntas frecuentes sobre señalización de protección civil"
       ],
       "enlaces": [
         [
-          "/catalogo",
-          "Catálogo de equipo contra incendio"
+          "/senalizacion-proteccion-civil/lamparas-de-emergencia",
+          "lámparas de emergencia para rutas de evacuación"
         ],
         [
           "/extintores",
-          "Extintores"
+          "extintores en CDMX para inmuebles"
         ],
         [
-          "/equipo-para-bomberos",
-          "Equipo para bomberos"
+          "/brigadas-y-primeros-auxilios",
+          "equipo para brigadas y primeros auxilios en CDMX"
         ],
         [
           "/contacto",
-          "Contacto"
+          "contacto de Bombero CDMX"
         ]
       ],
       "familia": {
         "aplicacion": "En oficinas y comercios, ubica los cambios de dirección y las salidas que deben poder reconocerse.",
-        "cotizacion": "Distingue las señales de las luminarias e indica el lugar previsto para cada pieza."
+        "cotizacion": "Distingue las señales de las luminarias e indica el lugar previsto para cada pieza.",
+        "parrafos": [
+          "Las señales ayudan a ubicar salidas, puntos de reunión y equipos desde las áreas de circulación.",
+          "Una señal de evacuación indica el recorrido o la salida. Otras señalan el equipo contra incendio o advierten de un riesgo.",
+          "El texto del DOF se refiere a los colores, las formas y los símbolos de las señales y avisos para protección civil.",
+          "La señal fotoluminiscente identifica el recorrido y la lámpara aporta luz cuando se interrumpe el alumbrado.",
+          "Especifica el pictograma, el material y el lugar donde se colocará cada señal."
+        ],
+        "normas": [
+          "NOM-003-SEGOB-2011"
+        ]
+      },
+      "foto": {
+        "direccion": "catalogo",
+        "nombre": "senalizacion-proteccion-civil"
       }
-    }
+    },
+    "variantesDescripcion": [
+      [
+        "señalización de protección civil"
+      ],
+      [
+        "CDMX y referencia NOM-003"
+      ],
+      []
+    ]
   },
   {
     "ruta": "/hidrantes-y-mangueras",
     "consulta": "hidrantes y mangueras contra incendio cdmx",
     "preview": {
-      "fuente": "DATOS-BOMBEROCDMX-F1-L4 · Páginas y alcance del catálogo",
-      "h1": "Hidrantes y mangueras contra incendio",
+      "fuente": "SEO-BOMBEROCDMX-F1-L4 §3 · DATOS-BOMBEROCDMX-F1-L4",
+      "h1": "Hidrantes y mangueras contra incendio en CDMX",
       "resumen": "Los hidrantes ofrecen puntos de conexión a la red contra incendio. Las mangueras conducen el agua desde esa conexión.",
       "modulos": [
-        "Hidrantes y mangueras",
-        "Red de agua",
+        "Hidrantes y Mangueras CDMX",
+        "Red Hidráulica",
         "Bombero CDMX"
       ],
-      "descripcion": "Hidrantes y mangueras y red de agua en Bombero CDMX. Revisa el uso previsto y qué pedir al fabricante para comparar modelos para tu inmueble al cotizar.",
+      "descripcion": "Consulta hidrantes y mangueras en CDMX para la red hidráulica contra incendio: válvulas, boquillas, acoples y gabinetes técnicos en Bombero CDMX.",
       "faq": [
         [
-          "¿Qué equipo describe esta página?",
-          "Los hidrantes ofrecen puntos de conexión a la red contra incendio. Las mangueras conducen el agua desde esa conexión."
+          "¿Para qué sirve una estación de hidrante con manguera en un inmueble?",
+          "Permite suministrar agua desde la red contra incendio del edificio para apoyar el control de un incendio por brigadas capacitadas o bomberos."
         ],
         [
-          "¿Qué información del inmueble conviene reunir?",
-          "Para una bodega o un edificio con red de agua contra incendio, identifica el punto de conexión existente."
+          "¿Qué piezas principales integran el equipo de hidrante y manguera?",
+          "Incluye manguera contra incendio con acoples, boquilla o chiflón regulable, válvula angular y, por lo general, un gabinete metálico para proteger el conjunto."
         ],
         [
-          "¿Qué detalles incluyo en la solicitud?",
-          "Describe las conexiones, la manguera y sus accesorios para pedir una propuesta compatible."
+          "¿Qué inmuebles en CDMX suelen contar con red de hidrantes?",
+          "Edificios corporativos, condominios de gran altura, plazas comerciales, hospitales, bodegas y naves industriales conforme a su diseño de protección contra incendios."
         ],
         [
-          "¿Cómo identifico el modelo propuesto?",
-          "Pide la referencia del fabricante junto al nombre de cada equipo."
+          "¿Qué diferencia hay entre la manguera y la boquilla o chiflón?",
+          "La manguera conduce el agua desde la válvula de la red hasta el punto de aplicación; la boquilla o chiflón controla la salida en chorro directo o niebla según el diseño del modelo."
         ],
         [
-          "¿Qué documento permite comparar dos opciones?",
-          "Consulta las fichas técnicas de ambos modelos y compara sus aplicaciones y limitaciones."
+          "¿Por qué es importante verificar la compatibilidad de roscas y acoples?",
+          "Los acoples de la manguera, la válvula y la boquilla deben coincidir en diámetro y tipo de cuerda para evitar fugas o imposibilidad de conexión durante una emergencia."
         ],
         [
-          "¿Qué instrucciones debo pedir?",
-          "Solicita el manual de uso y cuidado correspondiente a la referencia cotizada."
+          "¿Qué documentación pedir al cotizar mangueras y válvulas?",
+          "Solicita la ficha técnica del fabricante, materiales del acople y recubrimiento, instrucciones de cuidado, condiciones de cobertura del fabricante y documento de conformidad del producto del modelo cuando exista."
         ],
         [
-          "¿Cómo distingo los accesorios incluidos?",
-          "Pide que la propuesta enumere las piezas del conjunto y señale los accesorios opcionales."
+          "¿Dónde se resguardan normalmente las mangueras de hidrante?",
+          "En gabinetes metálicos de sobreponer o empotrar que las protegen del polvo, golpes y deterioro sin impedir su acceso rápido."
         ],
         [
-          "¿Dónde consulto las condiciones de cobertura?",
-          "Solicita las condiciones escritas del fabricante para el modelo concreto."
+          "¿Qué tema aborda la norma para centros de trabajo?",
+          "Se refiere a las condiciones de seguridad para la prevención y protección contra incendios en centros de trabajo."
         ]
       ],
       "secciones": [
-        "Aplicación en el inmueble",
-        "Qué indicar al cotizar",
-        "Ficha técnica del modelo",
-        "Instrucciones del fabricante",
-        "Cobertura del fabricante",
-        "Preguntas frecuentes sobre hidrantes y mangueras contra incendio"
+        "Componentes de una estación de hidrante y manguera",
+        "Mangueras contra incendio, acoples y boquillas",
+        "Válvulas angulares y accesorios de red hidráulica",
+        "Gabinetes de resguardo para hidrantes",
+        "Qué revisar al cotizar equipo hidráulico en CDMX",
+        "Preguntas frecuentes sobre hidrantes y mangueras"
       ],
       "enlaces": [
         [
-          "/catalogo",
-          "Catálogo de equipo contra incendio"
+          "/hidrantes-y-mangueras/gabinetes",
+          "gabinetes contra incendio para hidrante en muro"
         ],
         [
-          "/extintores",
-          "Extintores"
+          "/catalogo",
+          "catálogo general de equipo contra incendio en CDMX"
         ],
         [
           "/equipo-para-bomberos",
-          "Equipo para bomberos"
+          "equipo de protección personal para bomberos en CDMX"
         ],
         [
           "/contacto",
-          "Contacto"
+          "contacto de Bombero CDMX"
         ]
       ],
       "familia": {
         "aplicacion": "Para una bodega o un edificio con red de agua contra incendio, identifica el punto de conexión existente.",
-        "cotizacion": "Describe las conexiones, la manguera y sus accesorios para pedir una propuesta compatible."
+        "cotizacion": "Describe las conexiones, la manguera y sus accesorios para pedir una propuesta compatible.",
+        "parrafos": [
+          "La estación reúne el punto de conexión, una válvula y la manguera con sus accesorios.",
+          "La manguera conduce el agua. Los acoples unen las piezas y la boquilla dirige la salida.",
+          "La válvula angular conecta la manguera a la red. Identifica las conexiones existentes antes de comparar accesorios.",
+          "El gabinete reúne la manguera y sus accesorios junto al punto de conexión.",
+          "Pide la ficha de la manguera, las conexiones y la boquilla para comparar el conjunto."
+        ],
+        "normas": [
+          "NOM-002-STPS-2010"
+        ]
+      },
+      "foto": {
+        "direccion": "catalogo",
+        "nombre": "hidrantes-y-mangueras"
       }
-    }
+    },
+    "variantesDescripcion": [
+      [
+        "hidrantes y mangueras en CDMX"
+      ],
+      [],
+      []
+    ]
   },
   {
     "ruta": "/brigadas-y-primeros-auxilios",
     "consulta": "equipo para brigadas contra incendio cdmx",
     "preview": {
-      "fuente": "DATOS-BOMBEROCDMX-F1-L4 · Páginas y alcance del catálogo",
-      "h1": "Equipo para brigadas y primeros auxilios",
+      "fuente": "SEO-BOMBEROCDMX-F1-L4 §3 · DATOS-BOMBEROCDMX-F1-L4",
+      "h1": "Equipo para brigadas y primeros auxilios en CDMX",
       "resumen": "Los botiquines reúnen insumos para la atención inicial. Las camillas sirven para el traslado de personas.",
       "modulos": [
-        "Equipo para brigadas",
-        "Primeros auxilios",
+        "Equipo para Brigadas CDMX",
+        "Primeros Auxilios",
         "Bombero CDMX"
       ],
-      "descripcion": "Equipo para brigadas y primeros auxilios en Bombero CDMX. Revisa el uso previsto y qué pedir al fabricante para comparar modelos al cotizar.",
+      "descripcion": "Reúne equipo para brigadas en CDMX y primeros auxilios: chalecos, botiquines y camillas para centros de trabajo y edificios con Bombero CDMX.",
       "faq": [
         [
-          "¿Qué equipo describe esta página?",
-          "Los botiquines reúnen insumos para la atención inicial. Las camillas sirven para el traslado de personas."
+          "¿Qué incluye el equipamiento habitual de una brigada de emergencia?",
+          "Suele incluir chalecos de identificación con reflejantes, equipo de protección personal acorde a la tarea, botiquín de primeros auxilios, camilla rígida y herramientas básicas de apoyo."
         ],
         [
-          "¿Qué información del inmueble conviene reunir?",
-          "En un centro de trabajo, identifica el puesto de primeros auxilios y el espacio de resguardo del equipo."
+          "¿Por qué se usan chalecos reflejantes en las brigadas internas?",
+          "Permiten identificar con rapidez a los responsables de evacuación, primeros auxilios y combate de conatos durante un simulacro o una emergencia real."
         ],
         [
-          "¿Qué detalles incluyo en la solicitud?",
-          "Pide el desglose del botiquín y los accesorios incluidos con la camilla."
+          "¿Qué referencia se cita para los centros de trabajo?",
+          "La referencia del DOF trata de prevención y protección contra incendios en centros de trabajo."
         ],
         [
-          "¿Cómo identifico el modelo propuesto?",
-          "Pide la referencia del fabricante junto al nombre de cada equipo."
+          "¿En qué inmuebles se utiliza equipo para brigadas internas?",
+          "En oficinas, escuelas, comercios y plantas industriales que cuentan con brigadas internas."
         ],
         [
-          "¿Qué documento permite comparar dos opciones?",
-          "Consulta las fichas técnicas de ambos modelos y compara sus aplicaciones y limitaciones."
+          "¿Qué diferencia hay entre el equipo de brigada y el equipo estructural de bomberos?",
+          "La brigada interna actúa en evacuación, primeros auxilios y conatos iniciales; el equipo estructural de bomberos responde a intervención directa en condiciones de alta exposición térmica."
         ],
         [
-          "¿Qué instrucciones debo pedir?",
-          "Solicita el manual de uso y cuidado correspondiente a la referencia cotizada."
+          "¿Qué conviene revisar al cotizar equipo para brigadas en CDMX?",
+          "Revisa la ficha técnica de cada artículo, tallas disponibles, contenido del botiquín, condiciones de cobertura del fabricante e instrucciones de resguardo."
         ],
         [
-          "¿Cómo distingo los accesorios incluidos?",
-          "Pide que la propuesta enumere las piezas del conjunto y señale los accesorios opcionales."
+          "¿Bombero CDMX ofrece también capacitación de brigadas?",
+          "Sí, la capacitación de brigadas y la asesoría técnica forman parte de los servicios contemplados por Bombero CDMX."
         ],
         [
-          "¿Dónde consulto las condiciones de cobertura?",
-          "Solicita las condiciones escritas del fabricante para el modelo concreto."
+          "¿Cómo complementar el equipo de brigadas en el inmueble?",
+          "Se complementa con extintores adecuados al riesgo, señalización de protección civil, lámparas de emergencia y rutas de evacuación despejadas."
         ]
       ],
       "secciones": [
-        "Aplicación en el inmueble",
-        "Qué indicar al cotizar",
-        "Ficha técnica del modelo",
-        "Instrucciones del fabricante",
-        "Cobertura del fabricante",
-        "Preguntas frecuentes sobre equipo para brigadas y primeros auxilios"
+        "Identificación y equipo básico para brigadas internas",
+        "Brigada contra incendio, evacuación y primeros auxilios",
+        "Botiquines y camillas para atención inicial",
+        "Referencia normativa NOM-002-STPS-2010",
+        "Qué pedir al cotizar equipamiento de brigadas",
+        "Preguntas frecuentes sobre equipo para brigadas en CDMX"
       ],
       "enlaces": [
         [
-          "/catalogo",
-          "Catálogo de equipo contra incendio"
+          "/brigadas-y-primeros-auxilios/botiquines-y-camillas",
+          "botiquines y camillas para brigadas en CDMX"
+        ],
+        [
+          "/senalizacion-proteccion-civil",
+          "señalización de protección civil para evacuación"
         ],
         [
           "/extintores",
-          "Extintores"
-        ],
-        [
-          "/equipo-para-bomberos",
-          "Equipo para bomberos"
+          "extintores portátiles para centros de trabajo en CDMX"
         ],
         [
           "/contacto",
-          "Contacto"
+          "contacto para consultas sobre brigadas en Bombero CDMX"
         ]
       ],
       "familia": {
         "aplicacion": "En un centro de trabajo, identifica el puesto de primeros auxilios y el espacio de resguardo del equipo.",
-        "cotizacion": "Pide el desglose del botiquín y los accesorios incluidos con la camilla."
+        "cotizacion": "Pide el desglose del botiquín y los accesorios incluidos con la camilla.",
+        "parrafos": [
+          "Los chalecos permiten reconocer al personal de la brigada. El resto del equipo depende de la función asignada.",
+          "Identifica por separado los artículos para evacuación, atención inicial y respuesta contra incendio.",
+          "El botiquín reúne material de curación y la camilla forma parte del equipo de traslado.",
+          "La referencia del DOF aborda la prevención y la protección contra incendios en centros de trabajo.",
+          "Describe las funciones de la brigada y pide el contenido de cada conjunto por escrito."
+        ],
+        "normas": [
+          "NOM-002-STPS-2010"
+        ]
+      },
+      "foto": {
+        "direccion": "catalogo",
+        "nombre": "brigadas-y-primeros-auxilios"
       }
-    }
+    },
+    "variantesDescripcion": [
+      [
+        "equipo para brigadas en CDMX"
+      ],
+      [],
+      []
+    ]
   },
   {
     "ruta": "/extintores/agentes-limpios",
     "consulta": "extintores de agentes limpios cdmx",
     "preview": {
-      "fuente": "DATOS-BOMBEROCDMX-F1-L4 · Páginas y alcance del catálogo",
-      "h1": "Extintores de agentes limpios",
+      "fuente": "SEO-BOMBEROCDMX-F1-L4 §3 · DATOS-BOMBEROCDMX-F1-L4",
+      "h1": "Extintores de agentes limpios en CDMX",
       "resumen": "Esta familia agrupa extintores por tipo de agente. Las aplicaciones dependen del agente específico y del modelo.",
       "modulos": [
-        "Agentes limpios",
-        "Extintores portátiles",
+        "Extintores Agentes Limpios",
+        "Salas de Cómputo",
         "Bombero CDMX"
       ],
-      "descripcion": "Agentes limpios y extintores portátiles en Bombero CDMX. Revisa el uso previsto y qué pedir al fabricante para comparar modelos para el inmueble.",
+      "descripcion": "Información sobre extintores de agentes limpios para salas de cómputo y equipo electrónico sensible sin residuos sólidos en CDMX. Bombero CDMX.",
       "faq": [
         [
-          "¿Qué equipo describe esta página?",
-          "Esta familia agrupa extintores por tipo de agente. Las aplicaciones dependen del agente específico y del modelo."
+          "¿Qué caracteriza a un extintor de agente limpio?",
+          "Usa un agente que se evapora sin dejar polvo tras la descarga. Revisa en la ficha del modelo sus aplicaciones y limitaciones."
         ],
         [
-          "¿Qué información del inmueble conviene reunir?",
-          "Si el inmueble alberga equipos sensibles, describe el espacio y los materiales al solicitar opciones."
+          "¿En qué áreas se prefieren los extintores de agentes limpios?",
+          "En centros de datos, cuartos de servidores, telecomunicaciones, laboratorios, equipos médicos, archivos y salas de control electrónico."
         ],
         [
-          "¿Qué detalles incluyo en la solicitud?",
-          "Pide el nombre del agente, sus aplicaciones y las limitaciones indicadas por el fabricante."
+          "¿Por qué no usar polvo químico seco en una sala de servidores?",
+          "Porque el polvo químico seco deja residuos abrasivos y difíciles de limpiar que pueden dañar tarjetas electrónicas y ventiladores."
         ],
         [
-          "¿Cómo identifico el modelo propuesto?",
-          "Pide la referencia del fabricante junto al nombre de cada equipo."
+          "¿Qué diferencia general hay entre un agente limpio y el CO₂?",
+          "Ambos protegen equipo eléctrico sin residuo sólido; la elección depende del espacio, ventilación, sensibilidad del equipo y especificación de la ficha técnica del fabricante."
         ],
         [
-          "¿Qué documento permite comparar dos opciones?",
-          "Consulta las fichas técnicas de ambos modelos y compara sus aplicaciones y limitaciones."
+          "¿Qué revisar en la ficha técnica de un extintor de agente limpio?",
+          "Verifica el tipo exacto de agente, las clases de fuego indicadas en la etiqueta, las instrucciones de operación y las condiciones de cobertura del fabricante."
         ],
         [
-          "¿Qué instrucciones debo pedir?",
-          "Solicita el manual de uso y cuidado correspondiente a la referencia cotizada."
+          "¿A qué servicio se refiere la referencia del DOF?",
+          "Trata del mantenimiento y la recarga de extintores portátiles."
         ],
         [
-          "¿Cómo distingo los accesorios incluidos?",
-          "Pide que la propuesta enumere las piezas del conjunto y señale los accesorios opcionales."
+          "¿Se combinan los agentes limpios con detección temprana?",
+          "Con frecuencia se instalan junto con sistemas de detección de humo para alertar de forma temprana en cuartos críticos."
         ],
         [
-          "¿Dónde consulto las condiciones de cobertura?",
-          "Solicita las condiciones escritas del fabricante para el modelo concreto."
+          "¿Dónde se pueden comparar otras familias de extintores?",
+          "La guía de extintores reúne polvo químico seco, dióxido de carbono, clase K y agentes limpios."
         ]
       ],
       "secciones": [
-        "Aplicación en el inmueble",
-        "Qué indicar al cotizar",
-        "Ficha técnica del modelo",
-        "Instrucciones del fabricante",
-        "Cobertura del fabricante",
+        "Qué es un agente extintor limpio",
+        "Ventajas frente al polvo químico en áreas críticas",
+        "Inmuebles y salas donde se utilizan agentes limpios",
+        "Mantenimiento y revisión bajo la NOM-154-SCFI-2005",
+        "Qué documentación solicitar al cotizar agentes limpios",
         "Preguntas frecuentes sobre extintores de agentes limpios"
       ],
       "enlaces": [
         [
-          "/catalogo",
-          "Catálogo de equipo contra incendio"
-        ],
-        [
           "/extintores",
-          "Extintores"
+          "catálogo de extintores portátiles en CDMX"
         ],
         [
-          "/equipo-para-bomberos",
-          "Equipo para bomberos"
+          "/extintores/co2-y-clase-k",
+          "extintores de CO2 y clase K en CDMX"
         ],
         [
-          "/contacto",
-          "Contacto"
+          "/deteccion-y-alarma",
+          "detectores de humo y alarmas para oficinas y sitios críticos"
+        ],
+        [
+          "/normativa-cdmx/nom-154-scfi",
+          "requisitos de la NOM-154-SCFI-2005"
         ]
       ],
       "familia": {
         "aplicacion": "Si el inmueble alberga equipos sensibles, describe el espacio y los materiales al solicitar opciones.",
-        "cotizacion": "Pide el nombre del agente, sus aplicaciones y las limitaciones indicadas por el fabricante."
+        "cotizacion": "Pide el nombre del agente, sus aplicaciones y las limitaciones indicadas por el fabricante.",
+        "parrafos": [
+          "El agente limpio se evapora sin dejar polvo después de la descarga. Consulta las limitaciones del modelo.",
+          "Para equipos sensibles, compara el residuo del agente y las aplicaciones descritas por el fabricante.",
+          "Los cuartos de servidores y las salas de control son ejemplos de espacios donde se evalúan estos equipos.",
+          "La referencia del DOF trata del servicio de mantenimiento y recarga de extintores portátiles.",
+          "Identifica el agente exacto y solicita las clases de fuego previstas en la ficha del extintor."
+        ],
+        "normas": [
+          "NFPA 10",
+          "NOM-154-SCFI-2005"
+        ]
+      },
+      "foto": {
+        "direccion": "catalogo",
+        "nombre": "extintores-agentes-limpios"
       }
-    }
+    },
+    "variantesDescripcion": [
+      [
+        "extintores de agentes limpios"
+      ],
+      [],
+      []
+    ]
   },
   {
     "ruta": "/hidrantes-y-mangueras/gabinetes",
     "consulta": "gabinetes y accesorios para extintores cdmx",
     "preview": {
-      "fuente": "DATOS-BOMBEROCDMX-F1-L4 · Páginas y alcance del catálogo",
-      "h1": "Gabinetes para mangueras contra incendio",
+      "fuente": "SEO-BOMBEROCDMX-F1-L4 §3 · DATOS-BOMBEROCDMX-F1-L4",
+      "h1": "Gabinetes contra incendio para hidrantes en CDMX",
       "resumen": "El gabinete aloja la manguera y los accesorios del punto de conexión para mantenerlos juntos e identificables.",
       "modulos": [
-        "Gabinetes",
-        "Resguardo de mangueras",
+        "Gabinetes Contra Incendio",
+        "Hidrante en Muro",
         "Bombero CDMX"
       ],
-      "descripcion": "Gabinetes y resguardo de mangueras en Bombero CDMX. Revisa el uso previsto y qué pedir al fabricante para comparar modelos para tu inmueble al cotizar.",
+      "descripcion": "Conoce los gabinetes contra incendio para hidrante en muro: sobreponer o empotrar con espacio para manguera y válvula en CDMX con Bombero CDMX.",
       "faq": [
         [
-          "¿Qué equipo describe esta página?",
-          "El gabinete aloja la manguera y los accesorios del punto de conexión para mantenerlos juntos e identificables."
+          "¿Qué función cumple un gabinete contra incendio en un edificio?",
+          "Resguarda la manguera, válvula y accesorios contra polvo, golpes y manipulación indebida, manteniéndolos visibles y listos para uso en emergencia."
         ],
         [
-          "¿Qué información del inmueble conviene reunir?",
-          "En un inmueble con hidrantes, registra la ubicación y el espacio destinado al gabinete."
+          "¿Qué diferencia hay entre un gabinete de sobreponer y uno de empotrar?",
+          "El de sobreponer se fija directamente sobre el muro terminado; el de empotrar se aloja dentro de un nicho constructivo para sobresalir menos en el pasillo."
         ],
         [
-          "¿Qué detalles incluyo en la solicitud?",
-          "Indica qué piezas debe alojar y pide las dimensiones de montaje en la ficha del fabricante."
+          "¿Qué ventaja ofrece la puerta con cristal o acrílico transparente?",
+          "Permite inspeccionar visualmente desde fuera que la manguera, la válvula y el chiflón estén completos y en buen estado sin abrir el gabinete."
         ],
         [
-          "¿Cómo identifico el modelo propuesto?",
-          "Pide la referencia del fabricante junto al nombre de cada equipo."
+          "¿Un gabinete puede alojar únicamente manguera o también extintor?",
+          "Existen modelos diseñados solo para manguera y válvula, y gabinetes combinados con compartimento adicional para extintor portátil."
         ],
         [
-          "¿Qué documento permite comparar dos opciones?",
-          "Consulta las fichas técnicas de ambos modelos y compara sus aplicaciones y limitaciones."
+          "¿En qué tipo de inmuebles se instalan gabinetes para hidrantes?",
+          "En edificios corporativos, condominios, centros comerciales, escuelas, hoteles, estacionamientos y bodegas con red hidráulica contra incendio."
         ],
         [
-          "¿Qué instrucciones debo pedir?",
-          "Solicita el manual de uso y cuidado correspondiente a la referencia cotizada."
+          "¿Qué datos revisar al cotizar gabinetes contra incendio en CDMX?",
+          "Verifica el tipo de montaje (sobreponer o empotrar), dimensiones del equipo que alojará, tipo de puerta, material y ficha técnica del fabricante."
         ],
         [
-          "¿Cómo distingo los accesorios incluidos?",
-          "Pide que la propuesta enumere las piezas del conjunto y señale los accesorios opcionales."
+          "¿Qué datos del inmueble conviene aportar al cotizar el gabinete?",
+          "Describe el punto de conexión, el espacio disponible, el sentido de apertura y el equipo que se guardará."
         ],
         [
-          "¿Dónde consulto las condiciones de cobertura?",
-          "Solicita las condiciones escritas del fabricante para el modelo concreto."
+          "¿Se puede consultar el gabinete junto con la manguera y la válvula?",
+          "Sí, en el catálogo de hidrantes y mangueras de Bombero CDMX puedes revisar ambos componentes para integrarlos en tu consulta."
         ]
       ],
       "secciones": [
-        "Aplicación en el inmueble",
-        "Qué indicar al cotizar",
-        "Ficha técnica del modelo",
-        "Instrucciones del fabricante",
-        "Cobertura del fabricante",
-        "Preguntas frecuentes sobre gabinetes para mangueras contra incendio"
+        "Para qué sirve un gabinete contra incendio",
+        "Gabinetes de sobreponer frente a empotrar",
+        "Puerta con cristal, puerta ciega y acabados",
+        "Qué equipo aloja un gabinete para hidrante",
+        "Qué revisar al cotizar gabinetes en CDMX",
+        "Preguntas frecuentes sobre gabinetes contra incendio"
       ],
       "enlaces": [
         [
-          "/catalogo",
-          "Catálogo de equipo contra incendio"
+          "/hidrantes-y-mangueras",
+          "hidrantes, mangueras y válvulas contra incendio en CDMX"
         ],
         [
           "/extintores",
-          "Extintores"
+          "extintores portátiles en CDMX"
         ],
         [
-          "/equipo-para-bomberos",
-          "Equipo para bomberos"
+          "/senalizacion-proteccion-civil",
+          "señalización de protección civil para equipos contra incendio"
         ],
         [
           "/contacto",
-          "Contacto"
+          "contacto de Bombero CDMX"
         ]
       ],
       "familia": {
         "aplicacion": "En un inmueble con hidrantes, registra la ubicación y el espacio destinado al gabinete.",
-        "cotizacion": "Indica qué piezas debe alojar y pide las dimensiones de montaje en la ficha del fabricante."
+        "cotizacion": "Indica qué piezas debe alojar y pide las dimensiones de montaje en la ficha del fabricante.",
+        "parrafos": [
+          "El gabinete resguarda los componentes de la estación junto al punto de conexión.",
+          "El de sobreponer se fija sobre el muro. El de empotrar ocupa un nicho previsto en el edificio.",
+          "La puerta transparente permite identificar el equipo desde el pasillo. Revisa material, acabado y sentido de apertura.",
+          "La distribución interior depende de la manguera, la válvula y los accesorios que alojará.",
+          "Indica el tipo de montaje y compara las dimensiones útiles del gabinete con las del conjunto."
+        ],
+        "normas": [
+          "NOM-002-STPS-2010"
+        ]
+      },
+      "foto": {
+        "direccion": "catalogo",
+        "nombre": "gabinetes"
       }
     }
   },
@@ -1022,78 +1236,93 @@
     "ruta": "/senalizacion-proteccion-civil/lamparas-de-emergencia",
     "consulta": "lamparas de emergencia proteccion civil cdmx",
     "preview": {
-      "fuente": "DATOS-BOMBEROCDMX-F1-L4 · Páginas y alcance del catálogo",
-      "h1": "Lámparas de emergencia",
+      "fuente": "SEO-BOMBEROCDMX-F1-L4 §3 · DATOS-BOMBEROCDMX-F1-L4",
+      "h1": "Lámparas de emergencia para evacuación en CDMX",
       "resumen": "Las lámparas de emergencia iluminan espacios de circulación cuando se interrumpe el alumbrado habitual.",
       "modulos": [
-        "Lámparas de emergencia",
-        "Iluminación",
+        "Lámparas de Emergencia",
+        "Evacuación en CDMX",
         "Bombero CDMX"
       ],
-      "descripcion": "Lámparas de emergencia y iluminación en Bombero CDMX. Revisa el uso previsto y qué pedir al fabricante para comparar modelos para tu inmueble al cotizar.",
+      "descripcion": "Orientación sobre lámparas de emergencia para rutas de evacuación en CDMX, escaleras y pasillos de inmuebles laborales y comercios. Bombero CDMX.",
       "faq": [
         [
-          "¿Qué equipo describe esta página?",
-          "Las lámparas de emergencia iluminan espacios de circulación cuando se interrumpe el alumbrado habitual."
+          "¿Cómo funciona una lámpara de emergencia en un corte de luz?",
+          "Permanece conectada al suministro eléctrico cargando su batería interna y se enciende de forma automática al interrumpirse la energía normal."
         ],
         [
-          "¿Qué información del inmueble conviene reunir?",
-          "Identifica los pasillos, escaleras y salidas donde se prevé instalar las luminarias."
+          "¿Dónde conviene ubicar las lámparas de emergencia en un edificio?",
+          "En pasillos de evacuación, cubos de escaleras, cambios de nivel, puertas de salida de emergencia y cuartos de equipos críticos."
         ],
         [
-          "¿Qué detalles incluyo en la solicitud?",
-          "Solicita las condiciones de montaje, alimentación y autonomía documentadas para el modelo."
+          "¿Las lámparas de emergencia reemplazan a los señalamientos fotoluminiscentes?",
+          "No; las lámparas iluminan el recorrido físico y los señalamientos orientan la dirección hacia la salida y la ubicación de equipos."
         ],
         [
-          "¿Cómo identifico el modelo propuesto?",
-          "Pide la referencia del fabricante junto al nombre de cada equipo."
+          "¿Qué inmuebles en CDMX suelen instalar iluminación de emergencia?",
+          "Oficinas, restaurantes, comercios, condominios, escuelas, clínicas, estacionamientos y naves industriales."
         ],
         [
-          "¿Qué documento permite comparar dos opciones?",
-          "Consulta las fichas técnicas de ambos modelos y compara sus aplicaciones y limitaciones."
+          "¿Dónde se consulta la revisión de la batería?",
+          "Pide las instrucciones de revisión de batería y funcionamiento del fabricante para la luminaria cotizada."
         ],
         [
-          "¿Qué instrucciones debo pedir?",
-          "Solicita el manual de uso y cuidado correspondiente a la referencia cotizada."
+          "¿Qué información pedir al cotizar lámparas de emergencia?",
+          "Solicita la ficha técnica del fabricante, tipo de montaje (muro o techo), alimentación eléctrica, manual de instalación y condiciones de cobertura del fabricante."
         ],
         [
-          "¿Cómo distingo los accesorios incluidos?",
-          "Pide que la propuesta enumere las piezas del conjunto y señale los accesorios opcionales."
+          "¿Existen modelos de doble faro orientable y luminarias lineales?",
+          "Sí; la elección depende de la altura del muro o plafón, la geometría del pasillo y el área que se busca iluminar."
         ],
         [
-          "¿Dónde consulto las condiciones de cobertura?",
-          "Solicita las condiciones escritas del fabricante para el modelo concreto."
+          "¿Dónde consultar otros elementos para rutas de evacuación en CDMX?",
+          "En la sección de señalización de protección civil y en el catálogo general de Bombero CDMX."
         ]
       ],
       "secciones": [
-        "Aplicación en el inmueble",
-        "Qué indicar al cotizar",
-        "Ficha técnica del modelo",
-        "Instrucciones del fabricante",
-        "Cobertura del fabricante",
+        "Para qué sirven las lámparas de emergencia en un inmueble",
+        "Zonas prioritarias: escaleras, pasillos y salidas",
+        "Complemento con la señalización fotoluminiscente",
+        "Revisión periódica de funcionamiento y batería",
+        "Qué pedir al cotizar lámparas de emergencia en CDMX",
         "Preguntas frecuentes sobre lámparas de emergencia"
       ],
       "enlaces": [
         [
-          "/catalogo",
-          "Catálogo de equipo contra incendio"
+          "/senalizacion-proteccion-civil",
+          "señalización de protección civil en CDMX"
         ],
         [
-          "/extintores",
-          "Extintores"
+          "/deteccion-y-alarma",
+          "sistemas de detección y alarma contra incendio"
         ],
         [
-          "/equipo-para-bomberos",
-          "Equipo para bomberos"
+          "/brigadas-y-primeros-auxilios",
+          "equipo para brigadas de evacuación en CDMX"
         ],
         [
           "/contacto",
-          "Contacto"
+          "contacto de Bombero CDMX"
         ]
       ],
       "familia": {
         "aplicacion": "Identifica los pasillos, escaleras y salidas donde se prevé instalar las luminarias.",
-        "cotizacion": "Solicita las condiciones de montaje, alimentación y autonomía documentadas para el modelo."
+        "cotizacion": "Solicita las condiciones de montaje, alimentación y autonomía documentadas para el modelo.",
+        "parrafos": [
+          "La iluminación de emergencia da luz al recorrido cuando falla el alumbrado habitual.",
+          "Identifica los cambios de nivel y los tramos que comunican con las salidas del inmueble.",
+          "El señalamiento identifica la dirección o el destino. La luminaria ayuda a distinguir el camino.",
+          "Consulta las instrucciones del fabricante para la revisión de la batería y las pruebas de funcionamiento del modelo.",
+          "Solicita la ficha de montaje y las características de alimentación y autonomía del modelo."
+        ],
+        "normas": [
+          "NOM-002-STPS-2010",
+          "NOM-003-SEGOB-2011"
+        ]
+      },
+      "foto": {
+        "direccion": "catalogo",
+        "nombre": "lamparas-de-emergencia"
       }
     }
   },
@@ -1101,78 +1330,92 @@
     "ruta": "/brigadas-y-primeros-auxilios/botiquines-y-camillas",
     "consulta": "botiquin primeros auxilios empresa cdmx",
     "preview": {
-      "fuente": "DATOS-BOMBEROCDMX-F1-L4 · Páginas y alcance del catálogo",
-      "h1": "Botiquines y camillas para brigadas",
+      "fuente": "SEO-BOMBEROCDMX-F1-L4 §3 · DATOS-BOMBEROCDMX-F1-L4",
+      "h1": "Botiquines y camillas de rescate en CDMX",
       "resumen": "El botiquín reúne insumos de primeros auxilios. La camilla apoya el traslado de personas.",
       "modulos": [
-        "Botiquines y camillas",
-        "Equipo de traslado",
+        "Botiquines y Camillas",
+        "Rescate de Brigadas",
         "Bombero CDMX"
       ],
-      "descripcion": "Botiquines y camillas y equipo de traslado en Bombero CDMX. Revisa el uso previsto y qué pedir al fabricante para comparar modelos al cotizar.",
+      "descripcion": "Consulta botiquines y camillas para rescate de brigadas en centros de trabajo, escuelas y edificios de la Ciudad de México con Bombero CDMX.",
       "faq": [
         [
-          "¿Qué equipo describe esta página?",
-          "El botiquín reúne insumos de primeros auxilios. La camilla apoya el traslado de personas."
+          "¿Para qué sirve contar con botiquín y camilla rígida en un inmueble?",
+          "Permiten a la brigada de primeros auxilios brindar atención inicial a lesiones y trasladar a una persona de forma controlada mientras llegan los servicios médicos."
         ],
         [
-          "¿Qué información del inmueble conviene reunir?",
-          "En escuelas y centros de trabajo, identifica dónde se guardará el botiquín y por dónde pasaría la camilla."
+          "¿Qué diferencia hay entre un botiquín de gabinete y uno portátil?",
+          "El gabinete se fija en muro en un punto visible y fijo; la maleta o mochila portátil facilita llevar los insumos hasta el lugar donde ocurrió el incidente."
         ],
         [
-          "¿Qué detalles incluyo en la solicitud?",
-          "Pide la lista de insumos y las dimensiones de la camilla para el espacio disponible."
+          "¿Qué elementos acompañan normalmente a una camilla rígida de rescate?",
+          "Suele equiparse con correas de sujeción tipo araña o cinturones y bloques inmovilizadores laterales para estabilizar al lesionado durante el traslado."
         ],
         [
-          "¿Cómo identifico el modelo propuesto?",
-          "Pide la referencia del fabricante junto al nombre de cada equipo."
+          "¿Qué debe revisarse periódicamente en un botiquín de primeros auxilios?",
+          "Conviene comprobar que el inventario esté completo, limpio, protegido de humedad y que ningún material de curación esté caducado."
         ],
         [
-          "¿Qué documento permite comparar dos opciones?",
-          "Consulta las fichas técnicas de ambos modelos y compara sus aplicaciones y limitaciones."
+          "¿Cómo comparar el contenido de dos botiquines?",
+          "Solicita el inventario de cada presentación y distingue los insumos incluidos de los que se adquieren por separado."
         ],
         [
-          "¿Qué instrucciones debo pedir?",
-          "Solicita el manual de uso y cuidado correspondiente a la referencia cotizada."
+          "¿En qué inmuebles de CDMX se utilizan botiquines y camillas?",
+          "En oficinas, escuelas, centros comerciales, restaurantes, condominios, gimnasios, bodegas y plantas industriales."
         ],
         [
-          "¿Cómo distingo los accesorios incluidos?",
-          "Pide que la propuesta enumere las piezas del conjunto y señale los accesorios opcionales."
+          "¿Qué documentación pedir al cotizar botiquines y camillas en CDMX?",
+          "Solicita la ficha técnica de la camilla y el contenedor, la lista detallada de insumos del botiquín, instrucciones de uso y condiciones de cobertura del fabricante."
         ],
         [
-          "¿Dónde consulto las condiciones de cobertura?",
-          "Solicita las condiciones escritas del fabricante para el modelo concreto."
+          "¿Los brigadistas requieren capacitación para usar la camilla rígida?",
+          "Sí; la movilización segura y los primeros auxilios requieren capacitación práctica de la brigada interna."
         ]
       ],
       "secciones": [
-        "Aplicación en el inmueble",
-        "Qué indicar al cotizar",
-        "Ficha técnica del modelo",
-        "Instrucciones del fabricante",
-        "Cobertura del fabricante",
-        "Preguntas frecuentes sobre botiquines y camillas para brigadas"
+        "Botiquines de primeros auxilios para centros de trabajo",
+        "Tipos de gabinete y maleta de trauma",
+        "Camillas rígidas de rescate y accesorios de sujeción",
+        "Ubicación, acceso y control de caducidades",
+        "Qué pedir al cotizar botiquines y camillas en CDMX",
+        "Preguntas frecuentes sobre botiquines y camillas"
       ],
       "enlaces": [
         [
+          "/brigadas-y-primeros-auxilios",
+          "equipo para brigadas y primeros auxilios en CDMX"
+        ],
+        [
+          "/senalizacion-proteccion-civil",
+          "señalización de protección civil para puntos de auxilio"
+        ],
+        [
           "/catalogo",
-          "Catálogo de equipo contra incendio"
-        ],
-        [
-          "/extintores",
-          "Extintores"
-        ],
-        [
-          "/equipo-para-bomberos",
-          "Equipo para bomberos"
+          "catálogo de equipo contra incendio y seguridad en CDMX"
         ],
         [
           "/contacto",
-          "Contacto"
+          "contacto de Bombero CDMX"
         ]
       ],
       "familia": {
         "aplicacion": "En escuelas y centros de trabajo, identifica dónde se guardará el botiquín y por dónde pasaría la camilla.",
-        "cotizacion": "Pide la lista de insumos y las dimensiones de la camilla para el espacio disponible."
+        "cotizacion": "Pide la lista de insumos y las dimensiones de la camilla para el espacio disponible.",
+        "parrafos": [
+          "El botiquín mantiene juntos los insumos de atención inicial de la brigada.",
+          "El gabinete se instala en un punto fijo. La maleta permite llevar el material hasta el área de atención.",
+          "La ficha de la camilla indica qué correas y accesorios de sujeción corresponden al modelo.",
+          "Identifica el punto de resguardo y conserva el inventario con las fechas marcadas en los insumos.",
+          "Pide el listado del botiquín y la referencia de los accesorios incluidos con la camilla."
+        ],
+        "normas": [
+          "NOM-002-STPS-2010"
+        ]
+      },
+      "foto": {
+        "direccion": "catalogo",
+        "nombre": "botiquines-y-camillas"
       }
     }
   },
@@ -1252,7 +1495,11 @@
           "/contacto",
           "contacto para solicitar información del servicio en Bombero CDMX"
         ]
-      ]
+      ],
+      "foto": {
+        "direccion": "catalogo",
+        "nombre": "recarga-extintores"
+      }
     },
     "variantesDescripcion": [
       [
@@ -1510,78 +1757,92 @@
     "ruta": "/catalogo",
     "consulta": "mapa del sitio / catálogo general",
     "preview": {
-      "fuente": "DATOS-BOMBEROCDMX-F1-L4 · Páginas y alcance del catálogo",
-      "h1": "Catálogo de equipo contra incendio",
+      "fuente": "SEO-BOMBEROCDMX-F1-L4 §3 · DATOS-BOMBEROCDMX-F1-L4",
+      "h1": "Catálogo de equipo contra incendio en CDMX",
       "resumen": "El catálogo organiza el equipo por función, desde la detección de humo hasta el traslado de personas.",
       "modulos": [
-        "Catálogo de equipo",
-        "Familias",
+        "Catálogo Contra Incendio",
+        "Familias de Equipo",
         "Bombero CDMX"
       ],
-      "descripcion": "Catálogo de equipo y familias en Bombero CDMX. Revisa el uso previsto y qué pedir al fabricante para comparar modelos para tu inmueble al cotizar.",
+      "descripcion": "Explora el catálogo contra incendio con familias de equipo para inmuebles, bomberos y brigadas en la Ciudad de México. Consulta Bombero CDMX.",
       "faq": [
         [
-          "¿Qué equipo describe esta página?",
-          "El catálogo organiza el equipo por función, desde la detección de humo hasta el traslado de personas."
+          "¿Qué familias reúne el catálogo de Bombero CDMX?",
+          "Reúne extintores portátiles, equipo para bomberos, detección y alarma, señalización de protección civil, hidrantes y mangueras, y equipo para brigadas y primeros auxilios."
         ],
         [
-          "¿Qué información del inmueble conviene reunir?",
-          "Distingue el equipo destinado al inmueble del que llevará una brigada o un bombero."
+          "¿Para qué tipo de inmuebles está pensado este catálogo?",
+          "Está orientado a oficinas, comercios, restaurantes, condominios, escuelas, bodegas y centros de trabajo en la Ciudad de México."
         ],
         [
-          "¿Qué detalles incluyo en la solicitud?",
-          "Separa los equipos por área y función para identificar cada modelo en la propuesta."
+          "¿Cómo se distingue el equipo de prevención del equipo de intervención?",
+          "El equipo de prevención y primera respuesta atiende conatos y evacuación en inmuebles, mientras que el equipo de intervención protege a bomberos y brigadas en tareas de combate y rescate."
         ],
         [
-          "¿Cómo identifico el modelo propuesto?",
-          "Pide la referencia del fabricante junto al nombre de cada equipo."
+          "¿Qué documentos conviene pedir al cotizar cualquier equipo del catálogo?",
+          "Solicita la ficha técnica del fabricante, las instrucciones de operación y mantenimiento, las condiciones de cobertura del fabricante y, cuando exista para ese modelo, la constancia de conformidad del producto."
         ],
         [
-          "¿Qué documento permite comparar dos opciones?",
-          "Consulta las fichas técnicas de ambos modelos y compara sus aplicaciones y limitaciones."
+          "¿Qué datos ayudan a comparar modelos?",
+          "Identifica el uso previsto, el área donde se instalará el equipo y la referencia que figura en cada ficha técnica."
         ],
         [
-          "¿Qué instrucciones debo pedir?",
-          "Solicita el manual de uso y cuidado correspondiente a la referencia cotizada."
+          "¿A qué se refiere la norma para centros de trabajo?",
+          "Trata de la prevención y protección contra incendios en los centros de trabajo."
         ],
         [
-          "¿Cómo distingo los accesorios incluidos?",
-          "Pide que la propuesta enumere las piezas del conjunto y señale los accesorios opcionales."
+          "¿El catálogo incluye también servicios de mantenimiento e instalación?",
+          "Sí, en Bombero CDMX puedes consultar servicios de recarga y mantenimiento de extintores, prueba hidrostática, instalación de sistemas, mantenimiento SCBA y capacitación."
         ],
         [
-          "¿Dónde consulto las condiciones de cobertura?",
-          "Solicita las condiciones escritas del fabricante para el modelo concreto."
+          "¿Cómo organizar una solicitud para varias áreas?",
+          "Agrupa el equipo por inmueble, área de uso y familia para identificar cada partida."
         ]
       ],
       "secciones": [
-        "Aplicación en el inmueble",
-        "Qué indicar al cotizar",
-        "Ficha técnica del modelo",
-        "Instrucciones del fabricante",
-        "Cobertura del fabricante",
-        "Preguntas frecuentes sobre catálogo de equipo contra incendio"
+        "Familias de equipo para inmuebles en CDMX",
+        "Extintores portátiles y agentes de extinción",
+        "Equipo para bomberos y protección estructural",
+        "Detección, señalización e hidrantes",
+        "Equipo para brigadas y primeros auxilios",
+        "Preguntas frecuentes sobre el catálogo contra incendio"
       ],
       "enlaces": [
         [
-          "/deteccion-y-alarma",
-          "Detección y alarma"
-        ],
-        [
           "/extintores",
-          "Extintores"
+          "catálogo de extintores en CDMX"
         ],
         [
           "/equipo-para-bomberos",
-          "Equipo para bomberos"
+          "equipo de protección personal para bomberos en CDMX"
         ],
         [
-          "/contacto",
-          "Contacto"
+          "/deteccion-y-alarma",
+          "detectores de humo y alarma contra incendio"
+        ],
+        [
+          "/hidrantes-y-mangueras",
+          "hidrantes, mangueras y gabinetes contra incendio"
         ]
       ],
       "familia": {
         "aplicacion": "Distingue el equipo destinado al inmueble del que llevará una brigada o un bombero.",
-        "cotizacion": "Separa los equipos por área y función para identificar cada modelo en la propuesta."
+        "cotizacion": "Separa los equipos por área y función para identificar cada modelo en la propuesta.",
+        "parrafos": [
+          "Elige la familia según la función del equipo y el espacio del inmueble.",
+          "La etiqueta del extintor indica el agente y las clases de fuego del modelo.",
+          "Los trajes y cascos protegen al personal. Los equipos de respiración autónoma forman una subfamilia propia.",
+          "La detección identifica indicios de incendio, las señales orientan la evacuación y los hidrantes conectan las mangueras a la red de agua.",
+          "Los chalecos identifican a los brigadistas. Los botiquines reúnen insumos y las camillas sirven para el traslado."
+        ],
+        "normas": [
+          "NOM-002-STPS-2010"
+        ]
+      },
+      "foto": {
+        "direccion": "catalogo",
+        "nombre": "catalogo"
       }
     }
   },
