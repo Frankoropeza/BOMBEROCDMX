@@ -1,16 +1,20 @@
 ---
+import { numero } from '../lib/contacto'
 import { CONTACT } from '../config/site'
-interface Props { contacto?: { telefono: string; whatsapp: string } }
-const { contacto = CONTACT } = Astro.props
-function numero(valor: string) {
-  const limpio = valor.replace(/[ ()-]/g, '')
-  if (/^\d{10}$/.test(limpio)) return '52' + limpio
-  return /^\+?[1-9]\d{10,14}$/.test(limpio) ? limpio.replace(/^\+/, '') : ''
-}
+interface Props { contacto?: { telefono: string; whatsapp: string }; ubicacion?: "movil" | "cotizacion" }
+const { contacto = CONTACT, ubicacion = "movil" } = Astro.props
 const tel = numero(contacto.telefono)
 const wa = numero(contacto.whatsapp)
+const canales = [
+  { href: tel && 'tel:+' + tel, texto: 'Llamar por teléfono' },
+  { href: wa && 'https://wa.me/' + wa, texto: 'Cotizar por WhatsApp' },
+].filter(canal => canal.href)
+const movil = ubicacion === "movil"
 ---
-{(tel || wa) && <nav class="contacto-movil" aria-label="Contacto directo">
-  {tel && <a href={'tel:+' + tel}>Llamar por teléfono</a>}
-  {wa && <a href={'https://wa.me/' + wa}>Cotizar por WhatsApp</a>}
+{canales.length > 0 && <nav class={movil ? "contacto-movil" : "canales-cotizacion"}
+  aria-label={movil ? "Contacto directo" : "Canales de cotización"}>
+  {canales.map(canal => <a href={canal.href}>{canal.texto}</a>)}
 </nav>}
+<style>
+  .canales-cotizacion { display: flex; flex-wrap: wrap; gap: 1rem; }
+</style>

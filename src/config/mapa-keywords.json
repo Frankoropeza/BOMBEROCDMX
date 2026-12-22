@@ -69,7 +69,7 @@
         ],
         [
           "/contacto",
-          "canales de contacto de Bombero CDMX"
+          "contacto y preparación de consultas de Bombero CDMX"
         ]
       ]
     }
@@ -1470,8 +1470,8 @@
           "Puedes consultar asesoría técnica, instalación, capacitación y seguimiento post-venta e indicar cuáles necesitas."
         ],
         [
-          "¿Dónde se publicarán los canales directos para solicitar estos servicios?",
-          "Los datos de atención estarán disponibles en la página de contacto de Bombero CDMX en cuanto queden confirmados."
+          "¿Cómo preparo una solicitud de servicio?",
+          "Identifica la tarea, las áreas del inmueble y la cantidad de equipos involucrados."
         ]
       ],
       "enlaces": [
@@ -1489,7 +1489,7 @@
         ],
         [
           "/contacto",
-          "canales de contacto de Bombero CDMX"
+          "contacto y preparación de consultas de Bombero CDMX"
         ]
       ],
       "servicio": {
@@ -3365,7 +3365,107 @@
   },
   {
     "ruta": "/nosotros",
-    "consulta": "bomberocdmx"
+    "consulta": "bomberocdmx",
+    "preview": {
+      "fuente": "DATOS-BOMBEROCDMX-F1-L7 · alcance editorial para CDMX",
+      "h1": "Sobre BOMBERO CDMX",
+      "resumen": "BOMBERO CDMX reúne información sobre equipo contra incendio, servicios técnicos y normativa para inmuebles de la Ciudad de México.",
+      "modulos": [
+        "Sobre Bombero CDMX",
+        "Catálogo",
+        "Guías"
+      ],
+      "descripcion": "Sobre Bombero CDMX encontrarás una introducción al catálogo, los servicios y las guías que reúnen fuentes oficiales para consultar por inmueble.",
+      "secciones": [
+        "Familias de equipo",
+        "Servicios por tarea",
+        "Lectura por inmueble",
+        "Fuentes de las guías",
+        "Preparación de una consulta",
+        "Preguntas sobre el sitio"
+      ],
+      "bloques": [
+        {
+          "texto": "El catálogo agrupa los equipos por su función. Desde cada familia puedes pasar a los tipos de equipo y revisar qué datos buscar en una ficha técnica.",
+          "rutas": [
+            "/catalogo"
+          ]
+        },
+        {
+          "texto": "El índice reúne diez servicios. Elige la tarea que necesitas para revisar su alcance y los documentos que conviene preparar.",
+          "rutas": [
+            "/servicios"
+          ]
+        },
+        {
+          "texto": "La sección de soluciones organiza la consulta por uso del espacio, desde oficinas hasta cocinas y bodegas.",
+          "rutas": [
+            "/soluciones"
+          ]
+        },
+        {
+          "texto": "Las guías identifican el documento consultado. Las tablas de pasajes indican la página de la fuente para que puedas leer el fragmento en su contexto.",
+          "rutas": [
+            "/normativa-cdmx"
+          ]
+        },
+        {
+          "texto": "Con el equipo identificado, reúne las cantidades y describe qué trabajo necesitas en el inmueble."
+        }
+      ],
+      "faq": [
+        [
+          "¿Qué encuentro en el catálogo?",
+          "Encontrarás familias de equipo como extintores, detección y alarma, hidrantes y señalización."
+        ],
+        [
+          "¿Cómo encuentro un servicio específico?",
+          "El índice de servicios enlaza a una página por tarea, como recarga, prueba hidrostática o instalación."
+        ],
+        [
+          "¿Dónde empiezo si tengo un restaurante?",
+          "La sección de soluciones tiene una guía para restaurantes y cocinas."
+        ],
+        [
+          "¿A qué ciudad corresponde el contenido?",
+          "El contenido se concentra en la Ciudad de México."
+        ],
+        [
+          "¿Cómo localizo el origen de un pasaje citado?",
+          "La tabla de la guía indica el documento y la página donde aparece el pasaje."
+        ],
+        [
+          "¿Dónde encuentro material para brigadas?",
+          "La familia de brigadas y primeros auxilios reúne equipo como botiquines y camillas."
+        ],
+        [
+          "¿Qué puedo revisar antes de pedir mantenimiento?",
+          "La página de recarga explica qué identificar en la etiqueta del extintor."
+        ],
+        [
+          "¿Cómo comparo modelos de una familia?",
+          "Pide la ficha técnica de cada modelo y compara las características que necesitas."
+        ]
+      ],
+      "enlaces": [
+        [
+          "/catalogo",
+          "Catálogo de equipo contra incendio en CDMX"
+        ],
+        [
+          "/servicios",
+          "Servicios contra incendio en CDMX"
+        ],
+        [
+          "/normativa-cdmx",
+          "Normativa contra incendios en Ciudad de México: leyes locales y NOMs"
+        ],
+        [
+          "/soluciones",
+          "Soluciones contra incendio por tipo de inmueble en CDMX"
+        ]
+      ]
+    }
   },
   {
     "ruta": "/contacto",
@@ -3373,17 +3473,17 @@
     "preview": {
       "fuente": "DATOS-BOMBEROCDMX-F1-L3 · decisión de Frank sobre contacto",
       "h1": "Contacto de Bombero CDMX",
-      "resumen": "El formulario y los canales de atención para la Ciudad de México están pendientes de confirmación.",
+      "resumen": "Identifica el equipo, el servicio y las características de tu inmueble en la Ciudad de México antes de solicitar una cotización.",
       "modulos": [
         "Contacto",
         "Equipo Contra Incendio CDMX",
         "Bombero CDMX"
       ],
-      "descripcion": "Canales de contacto y atención para consultas de equipo contra incendio en CDMX y servicios técnicos de Bombero CDMX. Datos en actualización.",
+      "descripcion": "Contacto de Bombero CDMX para preparar consultas de equipo contra incendio en CDMX. Identifica los datos del inmueble y el alcance del servicio.",
       "faq": [
         [
-          "¿Por qué todavía no aparecen teléfono ni WhatsApp en esta página?",
-          "Los datos oficiales de atención y domicilio en la Ciudad de México están en proceso de confirmación y se publicarán únicamente cuando estén verificados."
+          "¿Dónde encuentro una lista para preparar mi solicitud?",
+          "La página de cotización reúne los datos del inmueble, las cantidades y los documentos por partida."
         ],
         [
           "¿En qué zona geográfica atiende Bombero CDMX?",
@@ -3398,8 +3498,8 @@
           "Asesoría técnica, recarga y mantenimiento de extintores, prueba hidrostática, instalación de sistemas, mantenimiento SCBA, capacitación NFPA, capacitación de brigadas, apoyo con programa interno de protección civil, documentación para licitaciones y post-venta."
         ],
         [
-          "¿Dónde se publicarán los datos de atención de Bombero CDMX?",
-          "Los datos de atención se publicarán en la página de contacto de Bombero CDMX cuando estén confirmados."
+          "¿Cómo organizo los equipos de varios pisos?",
+          "Agrúpalos por piso y por tipo de equipo para identificar la cantidad en cada zona."
         ],
         [
           "¿Qué documentación puedo pedir al cotizar un equipo?",
@@ -3410,12 +3510,12 @@
           "En la guía de la NOM-154-SCFI-2005 de este sitio se explican la etiqueta, el collarín y el dictamen del prestador."
         ],
         [
-          "¿Puedo enviar una solicitud desde esta página?",
-          "Por ahora no se pueden enviar solicitudes desde esta página. El formulario está pendiente de habilitación."
+          "¿Cómo indico qué servicio necesito?",
+          "Describe si buscas mantenimiento, instalación, capacitación o asesoría y señala los equipos involucrados."
         ]
       ],
       "secciones": [
-        "Estado actual de los canales de atención",
+        "Guía para preparar tu solicitud",
         "Qué información preparar para solicitar una cotización",
         "Cobertura exclusiva en la Ciudad de México",
         "Equipos disponibles para consulta técnica",
@@ -3451,15 +3551,311 @@
   },
   {
     "ruta": "/cotizar",
-    "consulta": "cotizar extintores y equipo contra incendio cdmx"
+    "consulta": "cotizar extintores y equipo contra incendio cdmx",
+    "preview": {
+      "fuente": "DATOS-BOMBEROCDMX-F1-L7 · alcance editorial para CDMX",
+      "h1": "Información para cotizar",
+      "resumen": "Prepara una lista por área del inmueble. Así podrás distinguir qué equipo necesitas, cuántas piezas son y qué servicio quieres solicitar.",
+      "modulos": [
+        "Cotización",
+        "Equipo",
+        "Servicios"
+      ],
+      "descripcion": "Prepara una cotización de equipo o servicios contra incendio con el tipo de inmueble, el área, las cantidades y los documentos que necesitas en CDMX.",
+      "secciones": [
+        "Tipo de inmueble",
+        "Área del proyecto",
+        "Equipo o servicio",
+        "Cantidades por partida",
+        "Documentos que necesitas",
+        "Preguntas al preparar una cotización"
+      ],
+      "bloques": [
+        {
+          "texto": "Anota el uso del edificio y la alcaldía donde se encuentra."
+        },
+        {
+          "texto": "Identifica el piso, local o zona y apunta la superficie aproximada si la conoces."
+        },
+        {
+          "texto": "Distingue las piezas que buscas del trabajo solicitado. Por ejemplo, indica si necesitas extintores o mantenimiento de los que ya tienes."
+        },
+        {
+          "texto": "Agrupa las piezas por tipo y modelo. Para equipo existente, copia los datos legibles de la etiqueta."
+        },
+        {
+          "texto": "Enumera los documentos que quieres solicitar, como fichas técnicas o instrucciones del fabricante. Si hay bases de licitación, identifica los anexos de cada partida."
+        }
+      ],
+      "faq": [
+        [
+          "¿Qué dato ubica el proyecto?",
+          "La alcaldía y el tipo de inmueble ubican el proyecto dentro de la Ciudad de México."
+        ],
+        [
+          "¿Cómo describo espacios distintos?",
+          "Separa las áreas por uso y anota la superficie que corresponde a cada una."
+        ],
+        [
+          "¿Qué anoto si ya tengo extintores?",
+          "Registra la cantidad por tipo y copia de la etiqueta el agente y la capacidad."
+        ],
+        [
+          "¿Cómo distingo compra de mantenimiento?",
+          "Indica cuáles equipos quieres adquirir y cuáles ya están en el inmueble para servicio."
+        ],
+        [
+          "¿Qué hago si desconozco el modelo?",
+          "Describe lo que puedes identificar en la placa o etiqueta del equipo."
+        ],
+        [
+          "¿Qué documento permite comparar dos modelos?",
+          "La ficha técnica de cada modelo reúne las características para compararlos."
+        ],
+        [
+          "¿Cómo ordeno una solicitud de licitación?",
+          "Relaciona cada partida con su cantidad, descripción y anexos solicitados en las bases."
+        ],
+        [
+          "¿Dónde reviso el alcance de una tarea?",
+          "El índice de servicios reúne las páginas de mantenimiento, instalación, capacitación y asesoría."
+        ]
+      ],
+      "enlaces": [
+        [
+          "/catalogo",
+          "Catálogo de equipo contra incendio en CDMX"
+        ],
+        [
+          "/servicios",
+          "Servicios contra incendio en CDMX"
+        ],
+        [
+          "/servicios/documentacion-para-licitaciones",
+          "Documentación para licitaciones de equipo contra incendio en CDMX"
+        ],
+        [
+          "/soluciones",
+          "Soluciones contra incendio por tipo de inmueble en CDMX"
+        ]
+      ]
+    }
   },
   {
     "ruta": "/preguntas-frecuentes",
-    "consulta": "preguntas frecuentes extintores y proteccion civil cdmx"
+    "consulta": "preguntas frecuentes extintores y proteccion civil cdmx",
+    "preview": {
+      "fuente": "DATOS-BOMBEROCDMX-F1-L7 · alcance editorial para CDMX",
+      "h1": "Preguntas frecuentes de BOMBERO CDMX",
+      "resumen": "Estas respuestas reúnen consultas del catálogo y de las guías. Cada tema enlaza a la página que desarrolla la respuesta.",
+      "modulos": [
+        "Preguntas frecuentes",
+        "Equipo",
+        "Mantenimiento"
+      ],
+      "descripcion": "Las preguntas frecuentes sobre equipo y mantenimiento reúnen orientaciones del catálogo y de las guías para preparar una consulta en la Ciudad de México.",
+      "secciones": [
+        "Extintores por agente",
+        "Señalización y alumbrado",
+        "Detección y red de agua",
+        "Documentación del servicio",
+        "Consulta por uso del inmueble",
+        "Respuestas sobre equipos y servicios"
+      ],
+      "bloques": [
+        {
+          "texto": "La guía general distingue los agentes y explica dónde identificar las clases de fuego del modelo.",
+          "rutas": [
+            "/extintores"
+          ]
+        },
+        {
+          "texto": "Estas dos páginas cubren la orientación de los ocupantes y la iluminación cuando se interrumpe el suministro eléctrico.",
+          "rutas": [
+            "/senalizacion-proteccion-civil",
+            "/senalizacion-proteccion-civil/lamparas-de-emergencia"
+          ]
+        },
+        {
+          "texto": "Los componentes de alarma y los gabinetes de la red contra incendio tienen fichas separadas.",
+          "rutas": [
+            "/deteccion-y-alarma",
+            "/hidrantes-y-mangueras/gabinetes"
+          ]
+        },
+        {
+          "texto": "La guía normativa y la página de recarga explican qué revisar en la etiqueta y qué pedir al prestador.",
+          "rutas": [
+            "/normativa-cdmx/nom-154-scfi",
+            "/servicios/recarga-y-mantenimiento-de-extintores"
+          ]
+        },
+        {
+          "texto": "El índice por inmueble permite elegir la lectura que corresponde al uso del espacio.",
+          "rutas": [
+            "/soluciones"
+          ]
+        }
+      ],
+      "faq": [
+        [
+          "¿Dónde se indican las clases de fuego de mi extintor?",
+          "La etiqueta del modelo indica sus clases de fuego."
+        ],
+        [
+          "¿Qué ayuda a localizar la señalización del edificio?",
+          "Ayuda a ubicar salidas, rutas de evacuación, puntos de reunión y equipos contra incendio."
+        ],
+        [
+          "¿Cuándo se enciende una lámpara de emergencia?",
+          "Se enciende al interrumpirse el suministro normal de electricidad."
+        ],
+        [
+          "¿Qué partes se consultan en detección y alarma?",
+          "Detectores, estaciones manuales, sirenas y panel de control forman parte de la consulta."
+        ],
+        [
+          "¿Qué guarda un gabinete contra incendio?",
+          "En su interior se alojan la manguera, la válvula y sus accesorios."
+        ],
+        [
+          "¿Qué documento puedo pedir al prestador de recarga?",
+          "Puedes pedir el dictamen del prestador y revisar su número y vigencia."
+        ],
+        [
+          "¿Qué debo buscar en la etiqueta después del mantenimiento?",
+          "Busca el mes y el año del servicio y el número de dictamen para cotejarlo."
+        ],
+        [
+          "¿Hay lecturas para inmuebles con usos distintos?",
+          "Sí. El índice de soluciones incluye oficinas, restaurantes, condominios, industria y escuelas."
+        ]
+      ],
+      "enlaces": [
+        [
+          "/catalogo",
+          "Catálogo de equipo contra incendio en CDMX"
+        ],
+        [
+          "/servicios",
+          "Servicios contra incendio en CDMX"
+        ],
+        [
+          "/normativa-cdmx",
+          "Normativa contra incendios en Ciudad de México: leyes locales y NOMs"
+        ],
+        [
+          "/soluciones",
+          "Soluciones contra incendio por tipo de inmueble en CDMX"
+        ]
+      ]
+    }
   },
   {
     "ruta": "/cobertura-cdmx",
-    "consulta": "cobertura equipo contra incendio alcaldias cdmx"
+    "consulta": "cobertura equipo contra incendio alcaldias cdmx",
+    "preview": {
+      "fuente": "DATOS-BOMBEROCDMX-F1-L7 · alcance editorial para CDMX",
+      "h1": "Cobertura en la Ciudad de México",
+      "resumen": "Las páginas de BOMBERO CDMX se enfocan en proyectos e inmuebles de la Ciudad de México. Puedes empezar por el uso del espacio o por el equipo que buscas.",
+      "modulos": [
+        "Cobertura",
+        "Ciudad de México",
+        "Inmuebles"
+      ],
+      "descripcion": "La cobertura editorial se concentra en la Ciudad de México. Ubica los inmuebles por alcaldía y encuentra guías por uso del espacio, equipo y servicio.",
+      "secciones": [
+        "Ubicación del proyecto",
+        "Inmuebles de uso compartido",
+        "Cocinas y almacenamiento",
+        "Escuelas y guarderías",
+        "Referencias locales",
+        "Preguntas sobre inmuebles en CDMX"
+      ],
+      "bloques": [
+        {
+          "texto": "Identifica la alcaldía donde se encuentra el inmueble para describir su ubicación al preparar una consulta."
+        },
+        {
+          "texto": "Para oficinas y condominios, distingue las áreas comunes de los espacios de uso individual.",
+          "rutas": [
+            "/soluciones/oficinas-y-corporativos",
+            "/soluciones/condominios-y-edificios"
+          ]
+        },
+        {
+          "texto": "Las guías para restaurantes e industria organizan las preguntas según las áreas de trabajo del inmueble.",
+          "rutas": [
+            "/soluciones/restaurantes-y-cocinas",
+            "/soluciones/industria-y-bodegas"
+          ]
+        },
+        {
+          "texto": "La guía para espacios educativos reúne consultas de señalización y preparación por área.",
+          "rutas": [
+            "/soluciones/escuelas-y-guarderias"
+          ]
+        },
+        {
+          "texto": "La biblioteca normativa enlaza a los documentos que cita para la Ciudad de México.",
+          "rutas": [
+            "/normativa-cdmx"
+          ]
+        }
+      ],
+      "faq": [
+        [
+          "¿Qué territorio abarca este sitio?",
+          "La información del sitio se centra en la Ciudad de México."
+        ],
+        [
+          "¿Cómo identifico la ubicación de un inmueble?",
+          "Anota la alcaldía y distingue el edificio o local al que corresponde la consulta."
+        ],
+        [
+          "¿Dónde consulto información para una bodega?",
+          "La guía de industria y bodegas organiza la consulta para espacios de almacenamiento."
+        ],
+        [
+          "¿Qué sección corresponde a un condominio?",
+          "La guía de condominios y edificios trata los espacios compartidos."
+        ],
+        [
+          "¿Dónde empiezo para un plantel educativo?",
+          "La página de escuelas y guarderías reúne las consultas por tipo de espacio."
+        ],
+        [
+          "¿Qué datos diferencian dos áreas del mismo edificio?",
+          "El uso de cada área, su superficie aproximada y el equipo que contiene permiten distinguirlas."
+        ],
+        [
+          "¿Dónde puedo revisar los textos locales citados?",
+          "La biblioteca normativa enlaza a las fuentes oficiales de las leyes que se citan."
+        ],
+        [
+          "¿Cómo organizo las piezas de varios locales?",
+          "Separa el equipo por local y registra las cantidades de cada partida."
+        ]
+      ],
+      "enlaces": [
+        [
+          "/soluciones",
+          "Soluciones contra incendio por tipo de inmueble en CDMX"
+        ],
+        [
+          "/normativa-cdmx",
+          "Normativa contra incendios en Ciudad de México: leyes locales y NOMs"
+        ],
+        [
+          "/cotizar",
+          "Información para cotizar"
+        ],
+        [
+          "/catalogo",
+          "Catálogo de equipo contra incendio en CDMX"
+        ]
+      ]
+    }
   },
   {
     "ruta": "/aviso-de-privacidad",
@@ -3968,7 +4364,7 @@
       "servicio": {
         "alcance": "El servicio ayuda a organizar la información del equipo que pide una convocatoria.",
         "preparacion": "Comparte las bases, los anexos técnicos y las partidas que necesitas documentar.",
-        "documento": "Pide una relación de documentos por partida para identificar anexos pendientes.",
+        "documento": "Pide una relación de documentos por partida para identificar qué anexos faltan.",
         "familias": [
           [
             "/extintores",
@@ -3984,7 +4380,7 @@
           "Las áreas de compras pueden utilizar las partidas de la convocatoria para ordenar los documentos que necesitan de cada modelo.",
           "Relaciona cada partida con una ficha del fabricante. Comprueba que el modelo del manual coincida con el de la propuesta.",
           "Comparte las bases, los anexos técnicos y las partidas que necesitas documentar.",
-          "Pide una relación de documentos por partida para identificar anexos pendientes."
+          "Pide una relación de documentos por partida para identificar qué anexos faltan."
         ],
         "referencias": []
       },
@@ -4052,8 +4448,8 @@
           "Consulta el manual de cuidado del fabricante correspondiente al modelo adquirido."
         ],
         [
-          "¿Dónde se publicarán los medios de contacto para post-venta?",
-          "En la página de contacto de Bombero CDMX una vez que los canales oficiales estén habilitados."
+          "¿Qué datos identifican una consulta de post-venta?",
+          "El modelo, la partida y el documento de compra permiten identificar el equipo de la consulta."
         ]
       ],
       "enlaces": [

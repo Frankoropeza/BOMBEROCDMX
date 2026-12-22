@@ -59,7 +59,10 @@ test("la tripleta exige los tres módulos aprobados en título y descripción", 
 test("el corte editorial solo se emite en preview", async () => {
   const { manifiesto } = await import("../../src/lib/rutas.ts");
   const preview = publicables(manifiesto, true);
-  assert.equal(preview.length, 40);
+  assert.equal(preview.length, 44);
+  for (const ruta of ["/nosotros", "/cotizar", "/preguntas-frecuentes", "/cobertura-cdmx"])
+    assert.ok(preview.some(e => e.ruta === ruta), ruta);
+  assert.ok(!preview.some(e => e.ruta === "/aviso-de-privacidad"));
   assert.equal(preview.filter(e => e.preview?.guia).length, 4);
   assert.equal(preview.filter(e => e.ruta.startsWith("/soluciones/") && e.preview?.bloques).length, 5);
   assert.equal(preview.filter(e => e.ruta.startsWith("/servicios/")).length, 10);
@@ -96,6 +99,13 @@ test("la barra se renderiza con NAP de prueba y se omite en las páginas sin NAP
     logLevel: "silent",
   });
   const html = parse(await readFile(join(temporal, "index.html"), "utf8"));
+  assert.equal(html.querySelector("form")?.getAttribute("action"), "https://wa.me/12025550101");
+  assert.ok(html.querySelector('form textarea[name="text"]'));
+  assert.ok(html.querySelector('a[href="mailto:fixture@example.org"]'));
+  assert.equal(html.querySelector("#parcial").innerHTML.trim(), "");
+  const cotizar = cargarPaginas().find(p => p.ruta === "/cotizar");
+  assert.ok(cotizar);
+  assert.equal(cotizar.raiz.querySelector('form, a[href^="tel:"], a[href^="mailto:"], a[href*="wa.me/"]'), null);
   const links = html.querySelectorAll(".contacto-movil a").map(a => a.getAttribute("href"));
   assert.deepEqual(links, ["tel:+12025550100", "https://wa.me/12025550101"]);
   for (const pagina of cargarPaginas()) assert.equal(pagina.raiz.querySelector(".contacto-movil"), null);
@@ -113,4 +123,17 @@ test("las guías de normativa en HTML conservan la estructura CON-07", () => {
     assert.ok(articulo.querySelector("li a[data-fuente]"));
     assert.ok(html.querySelectorAll(".faq__item").length >= 8);
   }
+});
+
+test("la FAQ institucional remite a sus fuentes y evita duplicados literales", () => {
+  const paginas = cargarPaginas().filter(p => !p.ruta.startsWith("/referencia/"));
+  const general = paginas.find(p => p.ruta === "/preguntas-frecuentes");
+  assert.ok(general);
+  const preguntasPrevias = new Set(paginas.filter(p => p !== general)
+    .flatMap(p => p.raiz.querySelectorAll(".faq__q").map(q => q.text.trim())));
+  const temas = general.raiz.querySelectorAll("article.lectura a");
+  assert.equal(temas.length, 8);
+  const preguntas = general.raiz.querySelectorAll(".faq__q").map(q => q.text.trim());
+  assert.equal(new Set(preguntas).size, 8);
+  for (const q of preguntas) assert.ok(!preguntasPrevias.has(q), q);
 });

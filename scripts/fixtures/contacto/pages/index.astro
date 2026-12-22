@@ -1,8 +1,10 @@
 ---
+import FormularioCotizacion from '../../../../src/components/FormularioCotizacion.astro'
 import BarraContacto from '../../../../src/components/BarraContacto.astro'
 import '../../../../src/styles/sitio.css'
 ---
 <html lang="es-MX"><head><meta name="viewport" content="width=device-width"/></head><body>
-<form><label>Campo de prueba <input/></label></form>
+<FormularioCotizacion contacto={{ telefono: '+12025550100', whatsapp: '+12025550101', razonSocial: 'Prueba', direccion: 'Prueba', email: 'fixture@example.org' }}/>
+<div id="parcial"><FormularioCotizacion contacto={{ telefono: '+12025550100', whatsapp: '+12025550101', razonSocial: 'PENDIENTE', direccion: '', email: 'fixture@example.org' }}/></div>
 <BarraContacto contacto={{ telefono: '+1 (202) 555-0100', whatsapp: '+12025550101' }}/>
 </body></html>
