@@ -1,0 +1,182 @@
+[
+  {
+    "ruta": "/",
+    "consulta": "Equipo contra incendio en CDMX"
+  },
+  {
+    "ruta": "/extintores",
+    "consulta": "extintores cdmx"
+  },
+  {
+    "ruta": "/extintores/pqs",
+    "consulta": "extintores pqs abc cdmx"
+  },
+  {
+    "ruta": "/extintores/co2-y-clase-k",
+    "consulta": "extintores co2 cdmx"
+  },
+  {
+    "ruta": "/equipo-para-bomberos",
+    "consulta": "equipo para bomberos cdmx"
+  },
+  {
+    "ruta": "/equipo-para-bomberos/trajes-y-cascos",
+    "consulta": "trajes estructurales y cascos de bombero cdmx"
+  },
+  {
+    "ruta": "/equipo-para-bomberos/respiracion-autonoma-scba",
+    "consulta": "equipos de respiracion autonoma scba cdmx"
+  },
+  {
+    "ruta": "/deteccion-y-alarma",
+    "consulta": "detectores de humo cdmx"
+  },
+  {
+    "ruta": "/senalizacion-proteccion-civil",
+    "consulta": "señalizacion proteccion civil cdmx"
+  },
+  {
+    "ruta": "/hidrantes-y-mangueras",
+    "consulta": "hidrantes y mangueras contra incendio cdmx"
+  },
+  {
+    "ruta": "/brigadas-y-primeros-auxilios",
+    "consulta": "equipo para brigadas contra incendio cdmx"
+  },
+  {
+    "ruta": "/extintores/agentes-limpios",
+    "consulta": "extintores de agentes limpios cdmx"
+  },
+  {
+    "ruta": "/hidrantes-y-mangueras/gabinetes",
+    "consulta": "gabinetes y accesorios para extintores cdmx"
+  },
+  {
+    "ruta": "/senalizacion-proteccion-civil/lamparas-de-emergencia",
+    "consulta": "lamparas de emergencia proteccion civil cdmx"
+  },
+  {
+    "ruta": "/brigadas-y-primeros-auxilios/botiquines-y-camillas",
+    "consulta": "botiquin primeros auxilios empresa cdmx"
+  },
+  {
+    "ruta": "/servicios",
+    "consulta": "servicios contra incendio cdmx"
+  },
+  {
+    "ruta": "/servicios/recarga-y-mantenimiento-de-extintores",
+    "consulta": "recarga de extintores cdmx"
+  },
+  {
+    "ruta": "/servicios/prueba-hidrostatica",
+    "consulta": "prueba hidrostatica de extintores cdmx"
+  },
+  {
+    "ruta": "/servicios/instalacion-de-sistemas",
+    "consulta": "instalacion de detectores de humo y alarmas cdmx"
+  },
+  {
+    "ruta": "/servicios/capacitacion-de-brigadas",
+    "consulta": "capacitacion brigadas contra incendio cdmx"
+  },
+  {
+    "ruta": "/servicios/programa-interno-proteccion-civil",
+    "consulta": "programa interno proteccion civil cdmx"
+  },
+  {
+    "ruta": "/normativa-cdmx",
+    "consulta": "normativa contra incendios cdmx"
+  },
+  {
+    "ruta": "/normativa-cdmx/ley-proteccion-civil-cdmx",
+    "consulta": "ley de gestion integral de riesgos y proteccion civil cdmx"
+  },
+  {
+    "ruta": "/normativa-cdmx/establecimientos-mercantiles-cdmx",
+    "consulta": "ley de establecimientos mercantiles cdmx proteccion civil"
+  },
+  {
+    "ruta": "/normativa-cdmx/nom-002-stps",
+    "consulta": "nom 002 stps 2010 resumen y cumplimiento"
+  },
+  {
+    "ruta": "/normativa-cdmx/nom-154-scfi",
+    "consulta": "nom 154 scfi 2005 extintores"
+  },
+  {
+    "ruta": "/normativa-cdmx/nom-003-segob",
+    "consulta": "nom 003 segob sspc señalizacion"
+  },
+  {
+    "ruta": "/soluciones",
+    "consulta": "equipo contra incendio para empresas cdmx"
+  },
+  {
+    "ruta": "/soluciones/restaurantes-y-cocinas",
+    "consulta": "extintores y proteccion civil para restaurantes cdmx"
+  },
+  {
+    "ruta": "/soluciones/oficinas-y-corporativos",
+    "consulta": "extintores para oficinas cdmx"
+  },
+  {
+    "ruta": "/soluciones/condominios-y-edificios",
+    "consulta": "extintores y proteccion civil para condominios cdmx"
+  },
+  {
+    "ruta": "/soluciones/industria-y-bodegas",
+    "consulta": "equipo contra incendio para industria y bodegas cdmx"
+  },
+  {
+    "ruta": "/soluciones/escuelas-y-guarderias",
+    "consulta": "proteccion civil y extintores para escuelas cdmx"
+  },
+  {
+    "ruta": "/nosotros",
+    "consulta": "bomberocdmx"
+  },
+  {
+    "ruta": "/contacto",
+    "consulta": "contacto bomberocdmx"
+  },
+  {
+    "ruta": "/cotizar",
+    "consulta": "cotizar extintores y equipo contra incendio cdmx"
+  },
+  {
+    "ruta": "/preguntas-frecuentes",
+    "consulta": "preguntas frecuentes extintores y proteccion civil cdmx"
+  },
+  {
+    "ruta": "/cobertura-cdmx",
+    "consulta": "cobertura equipo contra incendio alcaldias cdmx"
+  },
+  {
+    "ruta": "/aviso-de-privacidad",
+    "consulta": "aviso de privacidad bomberocdmx"
+  },
+  {
+    "ruta": "/catalogo",
+    "consulta": "mapa del sitio / catálogo general"
+  },
+  {
+    "ruta": "/servicios/asesoria-tecnica",
+    "consulta": "asesoria tecnica"
+  },
+  {
+    "ruta": "/servicios/mantenimiento-scba",
+    "consulta": "mantenimiento scba"
+  },
+  {
+    "ruta": "/servicios/capacitacion-nfpa",
+    "consulta": "capacitacion nfpa"
+  },
+  {
+    "ruta": "/servicios/documentacion-para-licitaciones",
+    "consulta": "documentacion para licitaciones"
+  },
+  {
+    "ruta": "/servicios/post-venta",
+    "consulta": "post venta"
+  }
+]

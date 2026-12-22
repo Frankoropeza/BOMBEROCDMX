@@ -1,0 +1,29 @@
+import { defineCollection } from "astro:content";
+import { file } from "astro/loaders";
+import { pagina } from "./schemas/editorial";
+import { producto, marca } from "./schemas/productos";
+export const collections = {
+  editorial: defineCollection({
+    loader: file("src/config/mapa-keywords.json", {
+      parser: (texto) =>
+        Object.fromEntries(
+          pagina
+            .array()
+            .parse(JSON.parse(texto))
+            .map((entrada) => [
+              entrada.ruta === "/" ? "portada" : entrada.ruta.slice(1),
+              entrada,
+            ]),
+        ),
+    }),
+    schema: pagina,
+  }),
+  productos: defineCollection({
+    loader: file("src/config/productos.json"),
+    schema: producto,
+  }),
+  marcas: defineCollection({
+    loader: file("src/config/marcas.json"),
+    schema: marca,
+  }),
+};

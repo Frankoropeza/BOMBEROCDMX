@@ -1,0 +1,392 @@
+/* tokens.css — FUENTE ÚNICA de design tokens del sistema Ejemplos.mx.
+   Canónico: familia --c-* / --sp-* (origen PROYECTORED). Importar UNA sola vez en BaseLayout.
+   Resuelve el anti-patrón C2 (doble fuente de tokens). NO redefinir estos valores en otro archivo.
+   El puente de alias conserva solo nombres heredados con consumidores. */
+
+/* Fallback tipográfico. En capa: cualquier regla sin capa (la de la Fonts API) gana
+   sin importar el orden de carga. */
+@layer fallback {
+  :root {
+    --font-display: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+    --font-body: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+    --font-mono: ui-monospace, 'SF Mono', Menlo, Consolas, monospace;
+  }
+}
+
+:root {
+  /* ---------- ESQUEMA DE COLOR DEL DOCUMENTO ---------- */
+  /* Con esta línea el sistema pinta la barra de scroll, los controles nativos
+     (<select>, <input type=date>, autocompletado) y el fondo por defecto en
+     CLARO. Sin ella, un visitante con el SO en modo oscuro ve controles negros
+     sobre nuestro papel claro: el defecto se ve hoy en Windows y en macOS.
+     Si algún día hay tema oscuro, este token pasa a `light dark`. */
+  color-scheme: light;
+
+  /* ---------- COLOR (marca) ---------- */
+  --c-primary: #0e5a63;          /* Ejemplos.mx — verde petróleo de la plantilla (sale el índigo #5b3df5, el morado de IA por defecto). Sustituir por el color del cliente. */
+  --c-primary-light: #1b7a85;
+  --c-primary-dark: #083d44;
+  --c-accent: var(--c-primary);
+  /* Para halos y fondos suaves de marca NO hay canal RGB que sincronizar a mano:
+     color-mix(in oklab, var(--c-primary) 10%, transparent). Un token --c-*-rgb
+     obliga a mantener dos verdades del mismo color y la segunda se olvida. */
+
+  /* ---------- COLOR (tinta / neutros) ---------- */
+  --c-ink: #16130f;              /* texto principal (casi negro cálido) */
+  --c-ink-2: #45413b;            /* texto secundario */
+  --c-muted: #625e57;            /* texto tenue / captions. ≥4.5:1 sobre --c-bg, --c-surface y --c-card (lo mide check:contrast) */
+  /* Hairlines: la tinta al 12 % / 24 % sobre lo que haya debajo. Así el borde
+     funciona igual sobre el fondo, la sección alterna y las tarjetas. */
+  --c-line: color-mix(in oklab, var(--c-ink) 12%, transparent);
+  --c-line-strong: color-mix(in oklab, var(--c-ink) 24%, transparent);
+  --c-border: var(--c-line);
+  --c-surface: #efeee9;          /* sección alterna */
+  --c-card: #ffffff;             /* tarjetas y paneles sobre el fondo */
+  --c-white: #ffffff;
+  /* Superficie oscura (Hero, CTA dark, Footer). El matiz de marca se mezcla
+     con color-mix(): cambia --c-primary y el oscuro se tiñe solo. */
+  --c-dark: #16130f;
+  --c-dark-tint: color-mix(in oklab, var(--c-primary) 9%, var(--c-dark));
+  /* Color de marca legible SOBRE fondos oscuros (eyebrows, acentos). El primario
+     puro sobre oscuro suele quedar <3:1; mezclado con blanco pasa AA (≈7:1). */
+  --c-primary-on-dark: color-mix(in oklab, var(--c-primary) 55%, #fff);
+  /* WhatsApp — color de marca de terceros, igual en todos los sitios.
+     Texto SIEMPRE oscuro sobre el verde: blanco sobre #25d366 = 1.98:1 (falla
+     WCAG AA); --c-on-wa sobre --c-wa = 7.5:1. */
+  --c-wa: #25d366;
+  /* Verde WhatsApp para TEXTO sobre fondo claro (el #25d366 da 1.98:1 sobre blanco). */
+  --c-wa-text: #087236;
+  --c-wa-hover: #1ebe5b;
+  --c-on-wa: #0b2e1a;
+  /* Texto sobre el primario y sobre superficies oscuras. El valor de aquí es el
+     FALLBACK y el que mide check-contrast; donde el navegador sabe calcularlo,
+     el bloque @supports de más abajo lo sustituye por contrast-color(). */
+  --c-on-primary: #ffffff;
+  --c-on-dark: #ffffff;
+
+  /* ---------- COLOR (estado) ---------- */
+  /* Errores de formulario, avisos y confirmaciones. AA (≥4.5:1) sobre blanco.
+     Halos y fondos suaves: color-mix(in oklab, var(--c-danger) 10%, transparent). */
+  --c-danger: #b91c1c;
+  --c-warning: #a16207;
+  --c-success: #15803d;
+
+  --c-bg: #f6f5f1;                /* fondo de página: off-white cálido, nunca blanco puro */
+
+  /* ---------- TIPOGRAFÍA ---------- */
+  /* FONTS API de Astro: BaseLayout inyecta <Font cssVariable="--font-body/display/mono">
+     que sobreescribe estos valores con la pareja de src/config/tipografia.mjs (DIS-31) +
+     @font-face + size-adjust. Los fallbacks del sistema viven en `@layer fallback`
+     (antes del :root): si se declararan aquí, esta hoja —que carga DESPUÉS del
+     <style> de la Fonts API— los pisaría y la fuente real nunca se aplicaría.
+       --font-display → sans de titulares de la pareja elegida: h1 y h2 (regla global más abajo).
+       --font-heading → títulos de UI (h3+, etiquetas, cabeceras de columna): la
+                        misma sans del cuerpo. Token heredado. */
+  --font-heading: var(--font-body);
+
+  --text-xs: .75rem;   --text-sm: .875rem;  --text-base: 1rem;
+  --text-lg: 1.125rem; --text-xl: 1.25rem;  --text-2xl: 1.5rem;
+  --text-3xl: 1.875rem; --text-4xl: 2.25rem;
+  /* --text-fluid-3xl/4xl, --text-display y --text-h3 se retiraron el 2026-12-05:
+     estaban declarados y no los consumía NADIE (medido en todo src/). La escala
+     fluida de tipo vive ahora en el bloque generado de más abajo. */
+  --text-h2: var(--text-fluid-30-48);   /* alias: lo usan SectionHeading y Footer */
+  --tracking-display: -0.03em; --tracking-h2: -0.02em; --tracking-h3: -0.01em;
+  --leading-display: 1.02; --leading-h2: 1.08;
+
+  --weight-regular: 400; --weight-medium: 500; --weight-semibold: 600;
+  --weight-bold: 700; --weight-black: 800;
+  --leading-tight: 1.2; --leading-snug: 1.35; --leading-normal: 1.5; --leading-relaxed: 1.7;
+
+  /* ---------- ESPACIADO (escala canónica --sp-*) ---------- */
+  --sp-1: .25rem; --sp-2: .5rem;  --sp-3: .75rem; --sp-4: 1rem;
+  --sp-5: 1.5rem; --sp-6: 2rem;   --sp-8: 3rem;   --sp-10: 4rem; --sp-12: 6rem;
+
+  /* ---------- ESPACIO FLUIDO (generado: scripts/escala-fluida.mjs) ----------
+     Cada token va de su mínimo (a 768 px de ancho) a su máximo (a 1440 px) en
+     línea recta. El nombre es el rango en px. NO editar a mano: cambia RANGOS
+     en el script y vuelve a emitir (node scripts/escala-fluida.mjs --emit). */
+  --space-fluid-16-32: clamp(1rem, -0.1429rem + 2.381vi, 2rem);
+  --space-fluid-20-32: clamp(1.25rem, 0.3929rem + 1.7857vi, 2rem);
+  --space-fluid-24-36: clamp(1.5rem, 0.6429rem + 1.7857vi, 2.25rem);
+  --space-fluid-24-72: clamp(1.5rem, -1.9286rem + 7.1429vi, 4.5rem);
+  --space-fluid-32-56: clamp(2rem, 0.2857rem + 3.5714vi, 3.5rem);
+  --space-fluid-32-64: clamp(2rem, -0.2857rem + 4.7619vi, 4rem);
+  --space-fluid-32-80: clamp(2rem, -1.4286rem + 7.1429vi, 5rem);
+  --space-fluid-40-52: clamp(2.5rem, 1.6429rem + 1.7857vi, 3.25rem);
+  --space-fluid-40-64: clamp(2.5rem, 0.7857rem + 3.5714vi, 4rem);
+  --space-fluid-40-80: clamp(2.5rem, -0.3571rem + 5.9524vi, 5rem);
+  --space-fluid-48-80: clamp(3rem, 0.7143rem + 4.7619vi, 5rem);
+  --space-fluid-56-96: clamp(3.5rem, 0.6429rem + 5.9524vi, 6rem);
+
+  /* ---------- TIPO FLUIDO (generado: scripts/escala-fluida.mjs) -------------
+     Seis tamaños y nada más: del h1 del hero al h3 de un artículo. Misma curva
+     que el espacio, mismo criterio de nombre. Un titular que no entre en uno de
+     estos seis no necesita un tamaño nuevo: necesita otra jerarquía. */
+  --text-fluid-40-68: clamp(2.5rem, 0.5rem + 4.1667vi, 4.25rem);
+  --text-fluid-32-52: clamp(2rem, 0.5714rem + 2.9762vi, 3.25rem);
+  --text-fluid-30-48: clamp(1.875rem, 0.5893rem + 2.6786vi, 3rem);
+  --text-fluid-26-34: clamp(1.625rem, 1.0536rem + 1.1905vi, 2.125rem);
+  --text-fluid-22-30: clamp(1.375rem, 0.8036rem + 1.1905vi, 1.875rem);
+  --text-fluid-20-26: clamp(1.25rem, 0.8214rem + 0.8929vi, 1.625rem);
+
+  /* ---------- RADIOS / BORDES ---------- */
+  /* sm = controles · md = tarjetas · lg = paneles · full = botones y chips.
+     --radius-xl es alias heredado de lg: no usarlo en código nuevo. */
+  --radius-sm: 6px; --radius-md: 12px; --radius-lg: 24px; --radius-xl: var(--radius-lg); --radius-full: 999px;
+  /* Botones y CTAs: esquina casi recta, no píldora (la píldora es el botón de IA por defecto).
+     --radius-full queda solo para insignias, chips, puntos y el botón flotante de WhatsApp. */
+  --radius-btn: 4px;
+  --border: 1px solid var(--c-border);
+
+  /* ---------- LAYOUT ---------- */
+  --container-max: 100%;         /* Ancho del sitio = 100 % de la pantalla (decisión de Frank, 2026-11-27): el contenido va de borde a borde y el único margen es --container-px. */
+  --container-prose: 720px;      /* Ancho de lectura (prose en artículos). Se mantiene en px por legibilidad (line-length); NO es el ancho del sitio. */
+  --container-px: clamp(1rem, 3vi, 2.5rem);  /* Margen lateral del contenido: el único aire entre el contenido y el borde de la pantalla. */
+  --topbar-height: 36px;
+  --header-height: 64px;
+  /* Alto del «stack» del chrome sticky (topbar + header). Se recalcula solo en
+     cada breakpoint porque depende de los dos tokens de arriba. Lo consumen el
+     drawer móvil (top), el scroll-padding de anclas y los offsets de sticky. */
+  --stack-height: calc(var(--topbar-height) + var(--header-height));
+  /* Padding vertical estándar de sección (RelatedLinks/FAQAccordion). */
+  --section-py: var(--space-fluid-56-96);
+
+  /* ---------- Z-INDEX ---------- */
+  /* Escala de capas (z-index). Usar SIEMPRE el token, nunca un número suelto:
+     así el botón flotante, el header y el menú no compiten entre sí. */
+  --z-sticky: 50;                /* barras sticky internas (TOC de servicio, etc.) */
+  --z-overlay: 480;              /* velo detrás del mega-menú */
+  --z-dropdown: 490;             /* paneles del menú y drawer móvil */
+  --z-header: 500;               /* header sticky */
+  --z-topbar: 501;               /* topbar sticky (encima del header) */
+  --z-float: 900;                /* botón flotante de WhatsApp */
+  --z-skip: 1000;                /* skip-link: siempre encima de todo */
+
+  /* ---------- SOMBRAS / TRANSICIONES ---------- */
+  /* Las tarjetas se separan con hairline, no con sombra. La sombra queda para
+     lo que flota de verdad (menú, header al hacer scroll). */
+  --shadow-sm: 0 1px 2px rgba(22,19,15,.05);
+  --shadow-md: 0 12px 32px -12px rgba(22,19,15,.14), 0 1px 2px rgba(22,19,15,.05);
+  --ease-out: cubic-bezier(.22, 1, .36, 1);
+  --transition: .2s ease;
+  --transition-base: .2s ease;   /* alias usado por pagina-directorio (hover cards) */
+
+  /* ============ PUENTE DE ALIAS (heredados → canónico) ============ */
+  /* Permite que componentes extraídos de MESECI/otros funcionen sin reescritura. */
+  --text-muted: var(--c-muted);
+
+
+
+
+  --ft-accent: var(--font-heading); --ft-text: var(--font-body); --ft-border: var(--c-border);
+}
+
+/* ============================================================================
+   TEXTO SOBRE EL COLOR DE MARCA, CALCULADO POR EL NAVEGADOR (Baseline 2026-04).
+   contrast-color() devuelve blanco o negro, el que contraste con el color dado.
+   Importa en una PLANTILLA: el primario lo pone cada cliente, y una marca clara
+   (lima, amarillo, cian) recibía texto blanco sobre fondo claro —el fallo solo
+   aparecía al correr check-contrast en el build, y había que arreglarlo a mano—.
+   Progresivo: el valor literal de :root sigue siendo el fallback y sigue siendo
+   lo que mide el gate; esto solo lo mejora donde hay soporte.
+   ============================================================================ */
+@supports (color: contrast-color(#000)) {
+  :root { --c-on-primary: contrast-color(var(--c-primary)); }
+}
+
+/* ============================================================================
+   RESET BASE (global) — homologación. Único reset del sistema; vive aquí porque
+   tokens.css es la ÚNICA hoja global (se importa una vez en BaseLayout).
+   - box-sizing:border-box → el 90% del sitio incluye el padding (gutters exactos).
+   - body margin:0 → sin el margen de 8px del navegador.
+   - font/color base → aplica la pila --font-body a todo (antes el texto sin
+     componente caía a serif del navegador).
+   ============================================================================ */
+*, *::before, *::after { box-sizing: border-box; }
+
+html {
+  -webkit-text-size-adjust: 100%;
+  /* Reserva SIEMPRE el canal de la barra de scroll: una página corta (404,
+     gracias) y una larga tienen el mismo ancho de contenido, y abrir el drawer
+     o un overlay no desplaza la página (el salto de ~15 px en Windows). */
+  scrollbar-gutter: stable;
+  /* El chrome (topbar + header) es sticky: al saltar a un ancla, deja su altura
+     de aire arriba para que el título no quede tapado. */
+  scroll-padding-top: calc(var(--stack-height) + 0.75rem);
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-body);
+  color: var(--c-ink);
+  background: var(--c-bg);
+  line-height: var(--leading-normal);
+  -webkit-font-smoothing: antialiased;
+}
+
+img, picture, video, canvas { max-width: 100%; }
+
+/* Sin retardo de toque (COD-13). `manipulation` apaga el doble-toque-para-zoom
+   SOBRE los controles y con él los ~300 ms que el navegador móvil espera por si
+   llega un segundo toque. NO toca el pinch-zoom: el visitante sigue pudiendo
+   ampliar la página (WCAG 1.4.4). Nunca usar `touch-action: none` aquí. */
+a, button, label, summary, [role="button"],
+input, select, textarea { touch-action: manipulation; }
+
+/* ============================================================================
+   TITULARES — h1 y h2 van SIEMPRE en la sans de display de la pareja (DIS-31), peso
+   700 y tracking apretado. Regla de sistema (por eso !important): los
+   componentes heredados declaran su propia familia/peso y no deben divergir.
+   El tamaño lo decide cada componente; el acento del título va en color de
+   marca (span/em), nunca en itálica.
+   ============================================================================ */
+h1, h2 {
+  font-family: var(--font-display) !important;
+  font-weight: var(--weight-bold, 700) !important;
+  letter-spacing: var(--tracking-h2);
+  line-height: var(--leading-h2);
+  text-wrap: balance;
+}
+h1 { letter-spacing: var(--tracking-display); line-height: var(--leading-display); }
+h3, h4, h5, h6 { letter-spacing: var(--tracking-h3); }
+code, kbd, samp, pre { font-family: var(--font-mono); }
+::selection { background: color-mix(in oklab, var(--c-primary) 22%, transparent); }
+
+/* ============================================================================
+   TOKENS RESPONSIVE — overrides de tokens GLOBALES por breakpoint. Viven aquí
+   porque tokens.css es la FUENTE ÚNICA de tokens (C2). Unifican la cascada en la
+   escala canónica 1024 / 768 / 640 / 480 / 380. Los overrides de LAYOUT puntuales
+   viven en src/styles/mobile.css (se importa DESPUÉS en BaseLayout). Todo en
+   % / vw / clamp.
+   ============================================================================ */
+@media (max-width: 1024px) {
+  :root {
+    --header-height: 60px;
+    --section-py: var(--space-fluid-40-64);
+  }
+}
+@media (max-width: 768px) {
+  :root {
+    /* Ancho del container a 100%: en móvil el único margen lo da --container-px.
+       Antes (90% + padding) había gutter DOBLE que comía ~19% del ancho. */
+    --container-max: 100%;
+  }
+}
+@media (max-width: 640px) {
+  :root {
+    --topbar-height: 34px;
+    --header-height: 58px;
+    --section-py: var(--space-fluid-40-52);
+  }
+}
+@media (max-width: 480px) {
+  :root {
+    --section-py: 2.5rem;
+  }
+}
+@media (max-width: 380px) {
+  :root {
+    --topbar-height: 32px;
+    --header-height: 56px;
+    --container-px: clamp(.85rem, 4vi, 1rem);
+  }
+}
+
+/* ═════════════════════════════════════════════════════════════════════════════
+ * SKIP-LINK (accesibilidad — WCAG 2.4.1 Bypass Blocks).
+ * Lo emite BaseLayout justo después de <body>. Oculto fuera de pantalla hasta
+ * recibir foco (Tab desde el inicio); cuando se enfoca, baja al borde superior.
+ * Patrón canónico «oculto-hasta-foco» recomendado por WCAG/MDN: NO usar
+ * display:none (lo saca del orden de tab); el position negativo lo mantiene
+ * accesible al teclado y a lectores de pantalla.
+ * ═════════════════════════════════════════════════════════════════════════════ */
+.skip-link {
+  position: absolute;
+  top: -100px;
+  left: var(--container-px, 1rem);
+  background: var(--c-ink);
+  color: var(--c-bg);
+  padding: var(--sp-2, .5rem) var(--sp-4, 1rem);
+  border-radius: var(--radius-md, 6px);
+  font-family: var(--font-body, system-ui);
+  font-size: var(--text-sm, .9rem);
+  font-weight: var(--weight-semibold, 600);
+  text-decoration: none;
+  z-index: var(--z-skip);
+  transition: top .15s ease-out;
+}
+.skip-link:focus,
+.skip-link:focus-visible {
+  top: var(--sp-2, .5rem);
+  outline: 2px solid var(--c-primary);
+  outline-offset: 2px;
+}
+@media (prefers-reduced-motion: reduce) {
+  .skip-link { transition: none; }
+}
+
+/* ═════════════════════════════════════════════════════════════════════════════
+ * VIEW TRANSITIONS NATIVAS (MPA) — fundido entre páginas sin JS.
+ * Sustituye a <ClientRouter /> (ver BaseLayout): el navegador hace la transición
+ * entre documentos completos y los scripts de cada página se ejecutan siempre.
+ * Navegadores sin soporte simplemente navegan sin animación.
+ * ═════════════════════════════════════════════════════════════════════════════ */
+@media (prefers-reduced-motion: no-preference) {
+  @view-transition { navigation: auto; }
+}
+
+/* ═════════════════════════════════════════════════════════════════════════════
+ * .sr-only — texto solo para lectores de pantalla y buscadores (patrón estándar).
+ * Uso típico: completar un CTA genérico («Ver más») con su destino sin cambiar
+ * el diseño: <a>Ver más<span class="sr-only">: Equipos</span></a>.
+ * ═════════════════════════════════════════════════════════════════════════════ */
+.sr-only {
+  position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px;
+  overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0;
+}
+
+/* ═════════════════════════════════════════════════════════════════════════════
+ * UTILIDADES DE SISTEMA — piezas visuales que se repiten en todo el sitio.
+ * Son globales a propósito: un botón o un chip se ve igual en cualquier página.
+ * ═════════════════════════════════════════════════════════════════════════════ */
+
+/* (Los botones .btn viven en src/styles/layout.css — fuente única de primitivas.) */
+
+/* ── Chip: la etiqueta pequeña sobre un título (eyebrow) o una ruta de archivo. */
+.chip {
+  display: inline-flex; align-items: center; gap: .4rem;
+  padding: .3rem .7rem; border: 1px solid var(--c-line); border-radius: var(--radius-full);
+  background: var(--c-card); color: var(--c-ink-2);
+  font-family: var(--font-mono); font-size: .75rem; line-height: 1.3; letter-spacing: 0;
+}
+.chip--on-dark { background: color-mix(in oklab, var(--c-on-dark) 6%, transparent); border-color: color-mix(in oklab, var(--c-on-dark) 14%, transparent); color: color-mix(in oklab, var(--c-on-dark) 78%, transparent); }
+
+/* ── Celdas: grid «de tabla» con bordes compartidos de 1 px. ─────────────────
+   Uso: <ul class="cells" style="--cells-cols: 3">. El contenedor pinta el borde
+   exterior; cada celda, el derecho y el inferior (el overflow recorta el sobrante). */
+.cells {
+  display: grid; grid-template-columns: repeat(var(--cells-cols, 3), minmax(0, 1fr));
+  margin: 0; padding: 0; list-style: none; overflow: hidden;
+  border: 1px solid var(--c-line); border-radius: var(--radius-md); background: var(--c-card);
+}
+.cells > * { margin: 0 -1px -1px 0; border-right: 1px solid var(--c-line); border-bottom: 1px solid var(--c-line); }
+@media (max-width: 1024px) { .cells { grid-template-columns: repeat(min(var(--cells-cols, 3), 2), minmax(0, 1fr)); } }
+@media (max-width: 640px) { .cells { grid-template-columns: minmax(0, 1fr); } }
+
+/* ── Revelado al entrar en pantalla: solo CSS, una vez, sin JS. ──────────────
+   El contenido es visible por defecto; la animación solo existe donde el
+   navegador soporta scroll-driven animations y el usuario no pidió menos movimiento. */
+@media (prefers-reduced-motion: no-preference) {
+  @supports (animation-timeline: view()) {
+    .reveal {
+      animation: reveal-in linear both;
+      animation-timeline: view();
+      animation-range: entry 0% entry 55%;
+    }
+    @keyframes reveal-in {
+      from { opacity: 0; transform: translateY(14px); }
+      to { opacity: 1; transform: none; }
+    }
+  }
+}

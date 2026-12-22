@@ -1,0 +1,112 @@
+# .gitignore — canónico Master System. Origen: patrón E6 (sin artefactos de build versionados, sin secretos).
+
+# ── Dependencias ─────────────────────────────────────────────────────────────
+node_modules/
+
+# ── Salida de build (NUNCA versionar dist/ — anti-patrón E6: MESASPICNIC ~179, RESOIL _html_backup) ──
+dist/
+.astro/
+.output/
+.vercel/
+.netlify/
+
+# ── Caché ────────────────────────────────────────────────────────────────────
+node_modules/.vite/
+.cache/
+*.tsbuildinfo
+
+# ── ⚠️ ANTI-SECRETOS — NUNCA commitear credenciales ──────────────────────────
+# Variables de entorno y tokens van SIEMPRE en .env (ignorado), nunca en el
+# código ni en astro.config/wrangler.toml. Anti-patrón E6: token expuesto
+# (RENTADEILUMINACION). Recomendado: hook pre-commit que bloquee patrones de
+# secreto (gho_/ghp_/sk-/AKIA/BEGIN PRIVATE KEY/api_key/bearer). En CI, los
+# secretos se referencian como ${{ secrets.NOMBRE }}, jamás en texto plano.
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+secrets.json
+
+# ── Logs ─────────────────────────────────────────────────────────────────────
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# ── Sistema operativo / editor ───────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+.idea/
+*.swp
+
+# FUSE mount artifacts (Cowork / mount FUSE)
+.fuse_hidden*
+
+# QA scratch (screenshots locales, no deploy)
+.qa/
+*.log
+.wrangler
+# --- OrigenLab: documentacion fuera del repo (vault OBSIDIAN) ---
+# Regla: el repo del sitio solo lleva archivos del sitio. Auditorias, estudios,
+# planes y notas viven en Projects/OBSIDIAN/. Nada de esto llega al dist/ igual,
+# solo engorda el repo. Ver CLAUDE.md.
+/docs/
+/research/
+/investigacion/
+/graphify-out/
+/obsidian-vault/
+/_docs/
+/AUDITORIA*
+/AUDITORÍA*
+/ANALISIS*
+/ANÁLISIS*
+/ESTUDIO*
+/INFORME*
+/REPORTE*
+/RESUMEN*
+/DIAGNOSTICO*
+/PROPUESTA*
+/BLUEPRINT*
+/CHECKLIST*
+/CHANGELOG-SEO*
+/CHANGELOG-AEO*
+/PLAN-*
+/PLAN_*
+/FASE-*
+/FASE_*
+/PROMPT-*
+/PROMPT_*
+/HANDOFF*
+/RUNBOOK*
+/BITACORA*
+/SESION*
+/STATUS_*
+/*.docx
+/*.xlsx
+/*.pptx
+# worktrees: copias de trabajo, nunca se versionan
+.worktrees/
+.claude/worktrees/
+
+# Regla Frank 2026-07-30: nada de vaults ni documentacion en el remoto
+.obsidian/
+*-[Vv]ault/
+vault/
+docs/vault/
+obsidian-vault/
+graphify-out/
+*-graphify-out/
+
+# capturas y logs de Playwright MCP (locales)
+.playwright-mcp/
+
+# ── Documentación: SOLO en local (Obsidian, ~/Desktop/OBSIDIAN/EJEMPLOS) ──────
+# Regla de Frank: al remoto solo suben páginas web. Auditorías, estudios,
+# propuestas y guías viven en el vault local, nunca en el repo.
+/docs/
+/PROPUESTA-INTEGRAL-MEJORA.md
+/articulos-buenas-practicas-astro/
+
+# Tablero local de coordinación (manual §7, no se versiona)
+COORDINACION.md

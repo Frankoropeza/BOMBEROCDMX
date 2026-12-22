@@ -1,0 +1,12 @@
+---
+import { publicables } from '../lib/rutas'
+import { navegacion } from '../lib/enlaces'
+import { SITE } from '../config/site'
+import { buildMeta, serializeJsonLd } from '../lib/seo'
+export function getStaticPaths() {
+  return publicables().map(entrada => ({params:{ruta:entrada.ruta.slice(1) || undefined}, props:{entrada}}))
+}
+const { entrada } = Astro.props
+const meta = buildMeta(entrada.ruta, entrada.modulos!, entrada.descripcion!)
+---
+<html lang="es-MX"><head><meta charset="utf-8"/><meta name="viewport" content="width=device-width"/><title>{meta.title}</title><meta name="description" content={meta.description}/><link rel="canonical" href={meta.canonical}/><script type="application/ld+json" set:html={serializeJsonLd({'@context':'https://schema.org','@graph':[{'@type':'Organization',name:SITE.name,url:SITE.url},{'@type':'WebPage',name:entrada.consulta,url:meta.canonical}]})}/></head><body><header><nav aria-label="Navegación principal">{navegacion().map(e=><a href={e.ruta}>{e.consulta}</a>)}</nav></header><main><h1>{entrada.consulta}</h1><p>{entrada.contenido}</p></main></body></html>

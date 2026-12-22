@@ -1,0 +1,9 @@
+---
+import { Picture } from 'astro:assets'
+import { imagen } from '../lib/imagenes'
+interface Props {direccion:string; nombre:string; sizes:string}
+const {direccion,nombre,sizes} = Astro.props
+const foto = imagen(direccion,nombre)
+const hero = nombre === 'hero'
+---
+<Picture src={foto.src} alt={foto.alt} formats={['avif']} fallbackFormat="webp" widths={[360,480,640,800,1120,1600]} width={hero ? 1600 : 800} sizes={sizes} quality={50} loading={hero ? 'eager' : 'lazy'} fetchpriority={hero ? 'high' : 'auto'} data-origen={foto.origen} data-licencia={foto.licencia}/>

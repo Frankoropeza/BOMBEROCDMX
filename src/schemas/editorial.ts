@@ -1,0 +1,33 @@
+import { z } from "astro/zod";
+export const fuente = z
+  .object({
+    cuaderno: z.string().trim().min(1),
+    documento: z.string().trim().min(1),
+    pagina: z.number().int().positive(),
+    url: z.httpUrl(),
+  })
+  .strict();
+export const imagenDocumentada = z
+  .object({
+    alt: z.string().trim().min(8),
+    origen: z.enum(["propia", "fabricante", "banco", "ia"]),
+    licencia: z.string().trim().min(1),
+  })
+  .strict();
+const texto = z.string().trim().min(1);
+export const ruta = z.string().regex(/^\/(?:[a-z0-9-]+(?:\/[a-z0-9-]+)*)?$/);
+export const pagina = z
+  .object({
+    ruta,
+    consulta: texto,
+    estado: z.enum(["cerrada", "aprobada"]).default("cerrada"),
+    draft: z.boolean().default(false),
+    contenido: texto.optional(),
+    fuentes: z.array(fuente).optional(),
+    modulos: z.tuple([texto, texto, texto]).optional(),
+    variantesDescripcion: z
+      .tuple([z.array(texto), z.array(texto), z.array(texto)])
+      .optional(),
+    descripcion: texto.optional(),
+  })
+  .strict();

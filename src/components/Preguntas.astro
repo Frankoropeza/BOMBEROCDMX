@@ -1,0 +1,7 @@
+---
+import { preguntas } from '../config/catalogo'
+import { serializeJsonLd } from '../lib/seo'
+const schema = {'@context':'https://schema.org','@type':'FAQPage', mainEntity:preguntas.map(([name,text]) => ({'@type':'Question',name,acceptedAnswer:{'@type':'Answer',text}}))}
+---
+<section data-fwc-modulo class="preguntas"><div class="wrap bloque"><h2 id="preguntas">Preguntas frecuentes</h2>{preguntas.map(([q,a]) => <details class="faq__item"><summary class="faq__q">{q}</summary><div class="faq__a">{a}</div></details>)}</div></section>
+<script type="application/ld+json" set:html={serializeJsonLd(schema)}/>

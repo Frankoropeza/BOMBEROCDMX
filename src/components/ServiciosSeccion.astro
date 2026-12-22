@@ -1,0 +1,4 @@
+---
+import { servicios } from '../config/catalogo'
+---
+<section class="wrap bloque"><p class="kicker">Ciudad de México</p><h2 id="servicios">Servicios contra incendio</h2><ul class="servicios">{servicios.map(nombre => <li><h3>{nombre}</h3></li>)}</ul></section>

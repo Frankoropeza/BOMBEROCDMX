@@ -1,0 +1,6 @@
+---
+import { familias } from '../config/catalogo'
+import Foto from './Foto.astro'
+const {direccion} = Astro.props
+---
+<section class="wrap bloque"><p class="kicker">Catálogo</p><h2 id="catalogo">Familias de equipo</h2><div class="fichas">{familias.map((f,i) => <article><Foto direccion={direccion} nombre={'fam-'+(i+1)} sizes="(max-width: 620px) 92vw, (max-width: 900px) 46vw, 25vw"/><h3><a href={'#'+f.id}>{f.nombre}</a></h3></article>)}</div></section>
