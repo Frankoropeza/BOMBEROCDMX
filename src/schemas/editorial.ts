@@ -35,7 +35,7 @@ export const pagina = z
         pasajes: z.array(z.enum(Object.keys(citas.pasajes) as [keyof typeof citas.pasajes, ...(keyof typeof citas.pasajes)[]])).min(1),
         corto: texto,
       }).strict().optional(),
-      bloques: z.array(z.object({ texto, rutas: z.array(ruta).optional() }).strict()).length(5).optional(),
+      bloques: z.array(z.object({ texto, rutas: z.array(ruta).optional(), cita: z.object({ titulo: texto, url: z.httpUrl() }).strict().optional() }).strict()).length(5).optional(),
       foto: z.object({ direccion: texto, nombre: texto }).strict().optional(),
       resumen: texto,
       h1: texto,

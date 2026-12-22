@@ -91,12 +91,13 @@ const agentes = [
     <h1>{entrada.consulta}</h1><p class="intro">{entrada.contenido}</p>
     {foto && <figure class="foto-interior"><Foto {...foto} sizes="(max-width: 888px) 90vw, 800px"/><figcaption>Ilustración generada con IA.</figcaption></figure>}
   </>}
-  {cotizar && <section class="lectura"><h2>Lista para preparar la cotización</h2><ol>
-    {entrada.preview?.bloques?.map((b,i) => <li><strong>{h2[i]}.</strong> {b.texto}</li>)}
+  {cotizar && <section class="lectura" aria-label="Lista para preparar la cotización"><ol>
+    {entrada.preview?.bloques?.map((b,i) => <li><h2>{h2[i]}</h2><p>{b.texto}</p></li>)}
   </ol><FormularioCotizacion/></section>}
   {!cotizar && entrada.preview?.bloques && <article class="lectura">
     {entrada.preview.bloques.map((bloque, i) => <section>
       <h2>{h2[i]}</h2><p>{bloque.texto}</p>
+      {bloque.cita && <p><a data-fuente href={bloque.cita.url}>{bloque.cita.titulo}</a></p>}
       {bloque.rutas && <ul>{bloque.rutas.map(r => paginas.find(p => p.ruta === r)).map(p =>
         p && <li><a href={p.ruta}>{p.consulta}</a></li>
       )}</ul>}

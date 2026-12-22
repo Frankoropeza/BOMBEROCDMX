@@ -258,5 +258,25 @@
     "alt": "Pasillo escolar vacío y luminoso junto a puerta de aula con extintor rojo en muro, señal verde pictográfica y lámpara de emergencia",
     "origen": "ia",
     "licencia": "generada-para-BOMBEROCDMX"
+  },
+  "catalogo/nosotros": {
+    "alt": "Mesa blanca en sala técnica luminosa con extintor rojo con manómetro en verde, casco amarillo de bombero sin escudo y detector de humo",
+    "origen": "ia",
+    "licencia": "generada-para-BOMBEROCDMX"
+  },
+  "catalogo/cotizar": {
+    "alt": "Escritorio de madera clara con plano arquitectónico sin texto, libreta gris lisa, portapapeles en blanco y extintor rojo montado al fondo",
+    "origen": "ia",
+    "licencia": "generada-para-BOMBEROCDMX"
+  },
+  "catalogo/preguntas-frecuentes": {
+    "alt": "Estación de seguridad en muro blanco con extintor rojo en soporte metálico, señal verde pictográfica de salida, botiquín blanco y carpeta lisa",
+    "origen": "ia",
+    "licencia": "generada-para-BOMBEROCDMX"
+  },
+  "catalogo/cobertura-cdmx": {
+    "alt": "Estantería metálica gris en espacio interior luminoso con cuatro extintores rojos idénticos y dos gabinetes metálicos rojos cerrados sin etiquetas",
+    "origen": "ia",
+    "licencia": "generada-para-BOMBEROCDMX"
   }
 }
