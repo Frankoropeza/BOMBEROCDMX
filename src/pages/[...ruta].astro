@@ -1,12 +1,68 @@
 ---
 import { publicables } from '../lib/rutas'
-import { navegacion } from '../lib/enlaces'
 import { SITE } from '../config/site'
-import { buildMeta, serializeJsonLd } from '../lib/seo'
+import { familias, servicios } from '../config/catalogo'
+import { buildMeta } from '../lib/seo'
+import Foto from '../components/Foto.astro'
+import Preguntas from '../components/Preguntas.astro'
+import BarraContacto from '../components/BarraContacto.astro'
+import RequisitosNom from '../components/RequisitosNom.astro'
+import '../styles/sitio.css'
+
 export function getStaticPaths() {
   return publicables().map(entrada => ({params:{ruta:entrada.ruta.slice(1) || undefined}, props:{entrada}}))
 }
 const { entrada } = Astro.props
 const meta = buildMeta(entrada.ruta, entrada.modulos!, entrada.descripcion!)
+const nodos = [
+  {'@type':'Organization', name:SITE.name, url:SITE.url},
+  {'@type':'WebPage', name:entrada.consulta, url:meta.canonical},
+]
+const portada = entrada.ruta === '/'
+const recarga = '/servicios/recarga-y-mantenimiento-de-extintores'
+const norma = '/normativa-cdmx/nom-154-scfi'
+const disponibles = new Set(publicables().map(e => e.ruta))
+const enlaces = [['/extintores','Extintores'], [recarga,'Recarga'], [norma,'NOM-154'], ['/contacto','Contacto']].filter(([ruta]) => disponibles.has(ruta))
+const agentes = [
+  ['Polvo químico seco (PQS)', 'La clasificación depende de la formulación. Un equipo marcado ABC contempla sólidos combustibles, líquidos inflamables y equipo eléctrico energizado.'],
+  ['Dióxido de carbono (CO₂)', 'Se usa en equipos clasificados para fuegos B y C. Comprueba las clases indicadas en la etiqueta.'],
+  ['Clase K', 'Corresponde a incendios de aceites y grasas de cocina. Busca la identificación K en el extintor.'],
+  ['Agentes limpios', 'La aplicación depende del agente y del modelo. Revisa las clases de fuego indicadas en la etiqueta.'],
+]
 ---
-<html lang="es-MX"><head><meta charset="utf-8"/><meta name="viewport" content="width=device-width"/><title>{meta.title}</title><meta name="description" content={meta.description}/><link rel="canonical" href={meta.canonical}/><script type="application/ld+json" set:html={serializeJsonLd({'@context':'https://schema.org','@graph':[{'@type':'Organization',name:SITE.name,url:SITE.url},{'@type':'WebPage',name:entrada.consulta,url:meta.canonical}]})}/></head><body><header><nav aria-label="Navegación principal">{navegacion().map(e=><a href={e.ruta}>{e.consulta}</a>)}</nav></header><main><h1>{entrada.consulta}</h1><p>{entrada.contenido}</p></main></body></html>
+<!doctype html>
+<html lang="es-MX"><head>
+  <meta charset="utf-8"/><meta name="viewport" content="width=device-width,initial-scale=1"/>
+  <title>{meta.title}</title><meta name="description" content={meta.description}/>
+  <link rel="canonical" href={meta.canonical}/>
+</head><body class:list={[{portada}]}>
+<header><div class="wrap cabecera"><a class="marca" href="/">BOMBERO CDMX</a>
+  <nav aria-label="Navegación principal">{enlaces.map(([ruta,texto]) => <a href={ruta} aria-current={entrada.ruta === ruta ? 'page' : undefined}>{texto}</a>)}</nav>
+</div></header>
+<main>
+{portada ? <>
+  <section class="hero"><div class="foto-hero"><Foto direccion="d2" nombre="hero" sizes="100vw"/></div>
+    <div class="wrap"><h1>{entrada.consulta}</h1><p>{entrada.contenido}</p></div>
+  </section>
+  <section class="wrap bloque"><h2>Equipo por familia</h2><div class="familias">
+    {familias.map((f,i) => <article><Foto direccion="d1" nombre={'fam-' + (i+1)} sizes="(max-width:600px) 92vw, (max-width:900px) 45vw, 22vw"/>
+      <h3>{disponibles.has('/'+f.id) ? <a href={'/'+f.id}>{f.nombre}</a> : f.nombre}</h3><p>{f.detalle}</p></article>)}
+  </div></section>
+  <section class="panel"><div class="wrap bloque"><h2>Normativa para extintores</h2>
+    <p>Qué pedir al prestador y cómo identificar el servicio en la etiqueta.</p>
+    {disponibles.has(norma) && <a href={norma}>Guía de la NOM-154-SCFI-2005</a>}
+  </div></section>
+  <section class="wrap bloque"><h2>Servicios en la Ciudad de México</h2><ul class="servicios">
+    {servicios.map(s => <li>{s === 'Recarga y mantenimiento de extintores' && disponibles.has(recarga) ? <a href={recarga}>{s}</a> : s}</li>)}
+  </ul></section>
+</> : <div class="wrap bloque"><h1>{entrada.consulta}</h1><p class="intro">{entrada.contenido}</p>
+  {entrada.ruta === '/extintores' && <section class="lectura"><h2>Agentes y clases de fuego</h2>
+    {agentes.map(([tipo,uso]) => <section><h3>{tipo}</h3><p>{uso}</p></section>)}
+    {disponibles.has(recarga) && <a href={recarga}>Recarga y mantenimiento de extintores</a>}
+  </section>}
+  {(entrada.ruta === norma || entrada.ruta === recarga) && <RequisitosNom guia={entrada.ruta === norma}/>}
+</div>}
+<Preguntas nodos={nodos} editorial={entrada.preview?.faq}/>
+</main><footer><div class="wrap">BOMBERO CDMX · Ciudad de México</div></footer>
+<BarraContacto/>
+</body></html>

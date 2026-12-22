@@ -1,0 +1,16 @@
+---
+import { CONTACT } from '../config/site'
+interface Props { contacto?: { telefono: string; whatsapp: string } }
+const { contacto = CONTACT } = Astro.props
+function numero(valor: string) {
+  const limpio = valor.replace(/[ ()-]/g, '')
+  if (/^\d{10}$/.test(limpio)) return '52' + limpio
+  return /^\+?[1-9]\d{10,14}$/.test(limpio) ? limpio.replace(/^\+/, '') : ''
+}
+const tel = numero(contacto.telefono)
+const wa = numero(contacto.whatsapp)
+---
+{(tel || wa) && <nav class="contacto-movil" aria-label="Contacto directo">
+  {tel && <a href={'tel:+' + tel}>Llamar por teléfono</a>}
+  {wa && <a href={'https://wa.me/' + wa}>Cotizar por WhatsApp</a>}
+</nav>}

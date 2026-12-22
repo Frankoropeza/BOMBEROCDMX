@@ -1,0 +1,73 @@
+@import '@fontsource/space-grotesk/latin-700.css';
+@import '@fontsource/instrument-sans/latin-400.css';
+@import '@fontsource/instrument-sans/latin-600.css';
+@import '@fontsource/jetbrains-mono/latin-500.css';
+@import '@fontsource/barlow-condensed/latin-700.css';
+:root {
+  --fondo: #fff;
+  --panel: #f8fafc;
+  --texto: #0f172a;
+  --secundario: #475569;
+  --linea: #cbd5e1;
+  --marca: #b91c1c;
+  --marca-oscuro: #dc2626;
+  --noche: #0d1117;
+  --cabecera-oscura: #161b22;
+  --alto-contacto: 56px;
+  color-scheme: light;
+}
+* { box-sizing: border-box }
+body { margin: 0; background: var(--fondo); color: var(--texto); font: 400 1.1rem/1.55 'Instrument Sans', sans-serif }
+.wrap { width: min(90%,76rem); margin-inline: auto }
+.bloque { padding-block: clamp(2.5rem,6vw,5.5rem) }
+.cabecera, header nav { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: .6rem 1.5rem }
+header { border-bottom: 1px solid var(--linea) }
+.cabecera { padding-block: 1rem }
+.marca { font: 700 1.35rem 'Space Grotesk',sans-serif }
+a { color: var(--marca); text-underline-offset: .22em }
+header a { text-decoration: none; color: inherit }
+header a:hover, header [aria-current] { text-decoration: underline }
+a:focus-visible, summary:focus-visible { outline: 3px solid currentColor; outline-offset: 3px }
+.portada header { background: var(--cabecera-oscura); color: white; border: 0 }
+.hero { position: relative; isolation: isolate; display: grid; align-items: end; min-height: clamp(24rem,44vw,38rem); padding-block: clamp(2rem,6vw,5rem); background: var(--noche); color: white }
+.foto-hero, .foto-hero::after { position: absolute; inset: 0; z-index: -1 }
+.foto-hero img { display: block; width: 100%; height: 100%; object-fit: cover; object-position: center 45% }
+.foto-hero::after { content: ''; z-index: 0; background: linear-gradient(90deg,rgba(13,17,23,.96),rgba(13,17,23,.86) 48%,rgba(13,17,23,.18)) }
+h1,h2,h3 { font-family: 'Space Grotesk',sans-serif; line-height: 1.08; text-wrap: balance; margin: 0 0 .55em }
+h1 { max-width: 19ch; font-size: clamp(2.5rem,6vw,5rem) }
+h2 { font-size: clamp(1.65rem,3vw,2.7rem) }
+h3 { font-size: 1.35rem }
+.hero h1 { max-width: 15ch; font: 700 clamp(3.4rem,7vw,6.5rem)/.98 'Barlow Condensed',sans-serif }
+.hero h1::before { content: ''; display: block; width: 3rem; height: 4px; margin-bottom: 1rem; background: var(--marca-oscuro) }
+.hero p,.intro { max-width: 48ch; font-size: 1.22rem }
+p { margin: .5rem 0 1rem }
+.familias { display: grid; grid-template-columns: repeat(4,minmax(0,1fr)); gap: 1.4rem }
+.familias img { width: 100%; height: auto; aspect-ratio: 4/3; object-fit: cover; margin-bottom: .7rem }
+.panel,.preguntas,.lectura aside { background: var(--panel) }
+.servicios { list-style: none; padding: 0; display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 0 2rem }
+.servicios li,details,.lectura section { border-top: 1px solid var(--linea); padding-block: 1rem }
+.lectura { max-width: 72ch; margin-top: 2rem }
+.lectura aside { padding: 1.25rem; border-left: 4px solid var(--marca) }
+.lectura [data-fuente] { font: 500 .85rem 'JetBrains Mono',monospace }
+summary { cursor: pointer; font-weight: 600 }
+.faq__a { padding-top: .6rem; color: var(--secundario); max-width: 72ch }
+footer { background: var(--texto); color: white; padding-block: 2rem }
+.contacto-movil { display: none }
+@media (max-width: 900px) { .familias { grid-template-columns: repeat(2,minmax(0,1fr)) } }
+@media (max-width: 768px) {
+  .contacto-movil { position: fixed; z-index: 10; inset: auto 0 0; height: calc(var(--alto-contacto) + env(safe-area-inset-bottom)); padding-bottom: env(safe-area-inset-bottom); background: var(--marca); display: flex }
+  .contacto-movil a { flex: 1; display: grid; place-items: center; color: white; font-weight: 600 }
+  body:has(.contacto-movil) { padding-bottom: calc(var(--alto-contacto) + env(safe-area-inset-bottom)) }
+  body:has(form:focus-within) .contacto-movil { display: none }
+  .hero { padding: 0 0 2rem; min-height: auto }
+  .foto-hero { position: relative; z-index: 0; aspect-ratio: 16/9; margin-bottom: 1.5rem }
+  .foto-hero img { object-fit: contain; background: var(--noche) }
+  .foto-hero::after { display: none }
+}
+@media (max-width: 600px) {
+  .familias,.servicios { grid-template-columns: 1fr }
+  header nav { gap: .85rem }
+}
+.lectura table { width: 100%; margin-block: 2rem; border-collapse: collapse }
+.lectura caption { text-align: left; font-weight: 600; margin-bottom: .6rem }
+.lectura th,.lectura td { text-align: left; padding: .65rem; border-bottom: 1px solid var(--linea) }

@@ -42,3 +42,7 @@ details{border-top:1px solid var(--line);padding:.9rem 0}summary{cursor:pointer;
 @media(max-width:700px){.barra{align-items:flex-start;flex-direction:column;gap:.55rem}.hero,.d3 .hero{grid-template-columns:1fr}.hero-copia{padding:2.2rem 4vw}.d1 .hero-imagen{width:100%;height:min(80vw,28rem)}.d2 .hero{min-height:30rem}.d2 .hero-imagen:after{background:rgba(13,17,23,.80)}.franja .wrap,.d3 .franja .wrap{display:grid;grid-template-columns:1fr 1fr;gap:.4rem}.detalle article{grid-template-columns:1fr;gap:.8rem}.servicios{grid-template-columns:1fr}}
 @media(max-width:620px){.fichas{grid-template-columns:1fr}header nav{font-size:.95rem}}
 :root{color-scheme:light;scrollbar-gutter:stable}a,summary{touch-action:manipulation}.migas{font-size:.8125rem;padding-block:.4rem;color:var(--sub)}
+
+.d1 .hero {grid-template-columns:minmax(0,3fr) minmax(0,2fr)}
+.d1 .hero-imagen {min-width:0;max-width:100%}
+@media(max-width:700px){.d1 .hero{grid-template-columns:minmax(0,1fr)}}

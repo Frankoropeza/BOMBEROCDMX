@@ -5,6 +5,7 @@
 // llegar a producción. Origen: docs/guias/05-fabrica «compuertas predeploy».
 import fs from 'node:fs';
 import path from 'node:path';
+import { pathToFileURL } from 'node:url';
 
 const TARGETS = ['src/config/site.ts', 'src/content'];
 const SENTINELS = [
@@ -39,6 +40,11 @@ function files(t, acc = []) {
 }
 
 const hits = [];
+const archivoContacto = 'src/config/site.ts';
+const { CONTACT } = await import(pathToFileURL(path.resolve(archivoContacto)).href);
+for (const campo of ['telefono', 'whatsapp', 'email', 'direccion', 'horario', 'razonSocial', 'logo']) {
+  if (!CONTACT?.[campo]?.trim()) hits.push({ f: archivoContacto, n: 1, label: 'dato del negocio ausente', text: campo });
+}
 for (const t of TARGETS)
   for (const f of files(t)) {
     fs.readFileSync(f, 'utf8').split('\n').forEach((ln, i) => {

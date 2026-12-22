@@ -1,3 +1,9 @@
+import { spawnSync } from "node:child_process";
+import { mkdir, mkdtemp, readFile, rm, symlink, writeFile } from "node:fs/promises";
+import { tmpdir } from "node:os";
+import { join, resolve } from "node:path";
+import { parse } from "node-html-parser";
+import { cargarPaginas } from "./lib.mjs";
 import assert from "node:assert/strict";
 import test from "node:test";
 import { publicables } from "../../src/lib/rutas.ts";
@@ -48,4 +54,44 @@ test("la tripleta exige los tres módulos aprobados en título y descripción", 
     tripletaValida(titulo, corta, { ...entrada, descripcion: corta }),
     false,
   );
+});
+
+test("el corte editorial solo se emite en preview", async () => {
+  const { manifiesto } = await import("../../src/lib/rutas.ts");
+  assert.equal(publicables(manifiesto, true).length, 5);
+  assert.equal(publicables(manifiesto, false).length, 0);
+});
+
+test("el prebuild bloquea producción con NAP ausente aun sin marcadores", async t => {
+  const temporal = await mkdtemp(join(tmpdir(), "bomberocdmx-sin-nap-"));
+  t.after(() => rm(temporal, { recursive: true, force: true }));
+  await symlink(resolve("scripts"), join(temporal, "scripts"), "dir");
+  await mkdir(join(temporal, "src/config"), { recursive: true });
+  await writeFile(join(temporal, "src/config/site.ts"), "export const CONTACT = {};");
+
+  const resultado = spawnSync(process.execPath, ["scripts/prebuild.mjs"], {
+    cwd: temporal,
+    env: { ...process.env, CF_PAGES: "1", CF_PAGES_BRANCH: "main" },
+    encoding: "utf8",
+  });
+  assert.equal(resultado.status, 1);
+  assert.match(resultado.stderr, /dato del negocio ausente.*telefono/);
+});
+
+test("la barra se renderiza con NAP de prueba y se omite en las páginas sin NAP", async t => {
+  const temporal = await mkdtemp(join(tmpdir(), "bomberocdmx-contacto-"));
+  t.after(() => rm(temporal, { recursive: true, force: true }));
+  const { build } = await import("astro");
+  await build({
+    configFile: false,
+    srcDir: "./scripts/fixtures/contacto",
+    publicDir: "./scripts/fixtures/contacto/public",
+    outDir: temporal,
+    cacheDir: join(temporal, ".cache"),
+    logLevel: "silent",
+  });
+  const html = parse(await readFile(join(temporal, "index.html"), "utf8"));
+  const links = html.querySelectorAll(".contacto-movil a").map(a => a.getAttribute("href"));
+  assert.deepEqual(links, ["tel:+12025550100", "https://wa.me/12025550101"]);
+  for (const pagina of cargarPaginas()) assert.equal(pagina.raiz.querySelector(".contacto-movil"), null);
 });

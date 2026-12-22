@@ -20,6 +20,14 @@ export const pagina = z
   .object({
     ruta,
     consulta: texto,
+    preview: z.object({
+      fuente: texto,
+      resumen: texto,
+      h1: texto,
+      modulos: z.tuple([texto, texto, texto]),
+      descripcion: texto.min(110).max(155),
+      faq: z.array(z.tuple([texto, texto])).min(8).nullable(),
+    }).strict().optional(),
     estado: z.enum(["cerrada", "aprobada"]).default("cerrada"),
     draft: z.boolean().default(false),
     contenido: texto.optional(),
