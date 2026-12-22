@@ -26,6 +26,8 @@ export const pagina = z
       h1: texto,
       modulos: z.tuple([texto, texto, texto]),
       descripcion: texto.min(110).max(155),
+      secciones: z.array(texto).length(6),
+      enlaces: z.array(z.tuple([ruta, texto])).length(4),
       faq: z.array(z.tuple([texto, texto])).min(8).nullable(),
     }).strict().optional(),
     estado: z.enum(["cerrada", "aprobada"]).default("cerrada"),

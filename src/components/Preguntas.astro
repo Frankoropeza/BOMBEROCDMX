@@ -2,10 +2,11 @@
 import { preguntas } from '../config/catalogo'
 import { serializeJsonLd } from '../lib/seo'
 interface Props {
+  titulo?: string
   nodos?: Record<string, unknown>[]
   editorial?: [string, string][] | null
 }
-const { nodos, editorial } = Astro.props
+const { nodos, editorial, titulo = "Preguntas frecuentes" } = Astro.props
 const visibles = editorial ?? preguntas
 const faq = {
   '@type': 'FAQPage',
@@ -17,5 +18,5 @@ const schema = nodos
   ? { '@context': 'https://schema.org', '@graph': [...nodos, faq] }
   : { '@context': 'https://schema.org', ...faq }
 ---
-<section data-fwc-modulo class="preguntas"><div class="wrap bloque"><h2 id="preguntas">Preguntas frecuentes</h2>{visibles.map(([q,a]) => <details class="faq__item"><summary class="faq__q">{q}</summary><div class="faq__a">{a}</div></details>)}</div></section>
+<section data-fwc-modulo class="preguntas"><div class="wrap bloque"><h2 id="preguntas">{titulo}</h2><slot/>{visibles.map(([q,a]) => <details class="faq__item"><summary class="faq__q">{q}</summary><div class="faq__a">{a}</div></details>)}</div></section>
 <script type="application/ld+json" set:html={serializeJsonLd(schema)}/>

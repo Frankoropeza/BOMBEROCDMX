@@ -71,3 +71,8 @@ footer { background: var(--texto); color: white; padding-block: 2rem }
 .lectura table { width: 100%; margin-block: 2rem; border-collapse: collapse }
 .lectura caption { text-align: left; font-weight: 600; margin-bottom: .6rem }
 .lectura th,.lectura td { text-align: left; padding: .65rem; border-bottom: 1px solid var(--linea) }
+.marca svg { display: block; width: 180px; height: auto }
+.aplicaciones { display: grid; grid-template-columns: repeat(auto-fit,minmax(min(100%,20rem),1fr)); gap: 2rem; margin-top: 3rem }
+.aplicaciones h2 { font-size: 1.6rem }
+.relacionados { padding-block: 1rem 2rem }
+.relacionados ul { display: flex; flex-wrap: wrap; gap: .5rem 2rem; padding-inline-start: 1.2rem }

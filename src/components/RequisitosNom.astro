@@ -1,5 +1,6 @@
 ---
-const { guia = false } = Astro.props
+interface Props { guia: boolean; titulos: string[] }
+const { guia, titulos } = Astro.props
 const modificacion = 'https://dof.gob.mx/normasOficiales/4099/seeco/seeco.htm'
 const original = 'https://dof.gob.mx/normasOficiales/791/NOM-154-SCFI-2005/NOM-154-SCFI-2005.htm'
 const requisitos = [
@@ -12,28 +13,31 @@ const requisitos = [
 ]
 ---
 {!guia ? <article class="lectura">
-  <section><h2>Antes de contratar</h2>
+  <section><h2>{titulos[0]}</h2><p>En la Ciudad de México se puede consultar el servicio de mantenimiento y recarga de extintores portátiles.</p></section>
+  <section><h2>{titulos[1]}</h2>
     <p>Identifica al responsable del mantenimiento y la recarga. Pide su dictamen favorable y verifica a qué prestador corresponde.</p>
     <a data-fuente href={original}>NOM-154, numerales 1, 4.9 y 10.2</a>
   </section>
-  <section><h2>Al recibir los extintores</h2>
-    <p>Coteja el número de dictamen y la fecha en la etiqueta nueva. En equipos de polvo químico seco de presión contenida con manómetro, revisa también el collarín.</p>
+  <section><h2>{titulos[2]}</h2>
+    <p>Coteja el número de dictamen y la fecha en la etiqueta nueva.</p>
     <a data-fuente href={original}>NOM-154, numerales 7.1 y 7.2</a>
   </section>
-  <section><h2>Vigencia del dictamen</h2>
+  <section><h2>{titulos[3]}</h2><p>En extintores de polvo químico seco de presión contenida con manómetro, revisa el collarín con los datos del prestador y la fecha del servicio.</p>
+    <a data-fuente href={original}>NOM-154, numeral 7.2</a></section>
+  <section><h2>{titulos[4]}</h2>
     <p>Solicita la vigencia al prestador. La evaluación de la conformidad del servicio es anual.</p>
     <a data-fuente href={modificacion}>Modificación de la NOM-154, numeral 10.1</a>
   </section>
 </article> : <article class="lectura">
-<aside><strong>En corto</strong><p>Antes de contratar, identifica al prestador. Al recibir el extintor, coteja el <strong>número de dictamen</strong> con la etiqueta del servicio.</p></aside>
+<aside><h2>{titulos[0]}</h2><strong>En corto</strong><p>Antes de contratar, identifica al prestador. Al recibir el extintor, coteja el <strong>número de dictamen</strong> con la etiqueta del servicio.</p></aside>
 <table><caption>Documentos y marcas del servicio</caption>
   <thead><tr><th>Elemento</th><th>Qué identificar</th></tr></thead><tbody>
     <tr><th scope="row">Etiqueta</th><td>Prestador, fecha y número de dictamen</td></tr>
     <tr><th scope="row">Collarín</th><td>Prestador y fecha, cuando aplica el numeral 7.2</td></tr>
     <tr><th scope="row">Dictamen</th><td>Prestador y unidad de verificación</td></tr>
   </tbody></table>
-{requisitos.map(([n,titulo,clave,detalle]) => <section>
-  <h2>{titulo}</h2><p><strong>{clave}</strong> {detalle}</p>
+{requisitos.map(([n,titulo,clave,detalle], i) => <section>
+  {i > 0 && i < 5 ? <h2>{titulos[i]}</h2> : <h3>{titulo}</h3>}<p><strong>{clave}</strong> {detalle}</p>
   <a data-fuente href={['7.1','7.2','10.2'].includes(n) ? original : modificacion}>DOF · NOM-154-SCFI-2005, numeral {n}</a>
 </section>)}
 <section><h2>Fuentes</h2><ul>

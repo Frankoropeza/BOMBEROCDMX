@@ -4,15 +4,74 @@
     "consulta": "Equipo contra incendio en CDMX",
     "preview": {
       "fuente": "DATOS-BOMBEROCDMX-F1-L2 · servicios confirmados por Frank",
-      "h1": "Equipo contra incendio en CDMX",
+      "h1": "Equipo contra incendio y para bomberos en CDMX",
       "resumen": "Equipo para bomberos y brigadas, detección, señalización y servicios para inmuebles en la Ciudad de México.",
       "modulos": [
-        "Equipo contra incendio",
-        "Servicios",
+        "Equipo Contra Incendio",
+        "Extintores en CDMX",
         "Bombero CDMX"
       ],
-      "descripcion": "Equipo contra incendio y servicios en la Ciudad de México. Bombero CDMX reúne opciones de detección, señalización y equipo para brigadas.",
-      "faq": null
+      "descripcion": "Bombero CDMX reúne equipo contra incendio, extintores en CDMX, sistemas de detección y alarma, señalización y equipo para brigadas y bomberos.",
+      "faq": [
+        [
+          "¿Qué alcance geográfico atiende Bombero CDMX?",
+          "Atendemos exclusivamente proyectos, inmuebles y solicitudes dentro de la Ciudad de México."
+        ],
+        [
+          "¿Qué familias de equipo contra incendio cubre el catálogo?",
+          "El catálogo reúne extintores portátiles, equipo de protección personal para bomberos, detección y alarma, señalización de protección civil y equipo para brigadas."
+        ],
+        [
+          "¿Qué servicios contra incendio ofrece Bombero CDMX?",
+          "Ofrecemos asesoría técnica, recarga y mantenimiento de extintores, prueba hidrostática, instalación de sistemas, mantenimiento de equipos SCBA, capacitación NFPA, capacitación de brigadas, apoyo con programa interno de protección civil, documentación para licitaciones y servicio post-venta."
+        ],
+        [
+          "¿Qué equipo se puede consultar para un inmueble en CDMX?",
+          "El catálogo incluye extintores, detección y alarma, señalización de protección civil y equipo para brigadas."
+        ],
+        [
+          "¿Qué diferencia hay entre equipo contra incendio para inmueble y equipo para bomberos?",
+          "El equipo para inmuebles cubre prevención y primera respuesta (extintores, detectores, señalización), mientras que el equipo para bomberos incluye trajes estructurales, cascos y equipos de respiración autónoma (SCBA) para intervención especializada."
+        ],
+        [
+          "¿Qué documentos debo pedir al cotizar equipo contra incendio?",
+          "Pide la ficha técnica y las instrucciones de uso del modelo. Para la recarga de extintores, consulta los requisitos de documentación del servicio."
+        ],
+        [
+          "¿Qué servicios se relacionan con los equipos de respiración autónoma?",
+          "El mantenimiento de equipos de respiración autónoma (SCBA) forma parte de los servicios para bomberos en la Ciudad de México."
+        ],
+        [
+          "¿Cómo puedo solicitar asesoría o cotización en CDMX?",
+          "Los canales directos de atención se publicarán en la sección de contacto de Bombero CDMX en cuanto concluya la habilitación operativa del sitio."
+        ]
+      ],
+      "secciones": [
+        "Familias de equipo contra incendio disponibles en CDMX",
+        "Extintores, detección y señalización para inmuebles",
+        "Equipo de protección personal para bomberos y brigadas",
+        "Servicios contra incendio en la Ciudad de México",
+        "Documentación y normas aplicables antes de comprar",
+        "Preguntas frecuentes sobre equipo contra incendio en CDMX"
+      ],
+      "enlaces": [
+        [
+          "/extintores",
+          "catálogo de extintores en CDMX"
+        ],
+        [
+          "/servicios/recarga-y-mantenimiento-de-extintores",
+          "servicio de recarga y mantenimiento de extintores en CDMX"
+        ],
+        [
+          "/normativa-cdmx/nom-154-scfi",
+          "guía de la norma NOM-154-SCFI-2005 para extintores"
+        ],
+        [
+          "/contacto",
+          "canales de contacto de Bombero CDMX"
+        ]
+      ]
     }
   },
   {
@@ -20,15 +79,74 @@
     "consulta": "extintores cdmx",
     "preview": {
       "fuente": "NW d59f0b6991cd13d8 · DATOS-BOMBEROCDMX-F1-L3",
-      "h1": "Extintores en la Ciudad de México",
+      "h1": "Extintores en CDMX: tipos de agente y selección por uso",
       "resumen": "El agente y las clases de fuego indicadas en la etiqueta orientan la elección del equipo.",
       "modulos": [
-        "Extintores",
-        "Agentes",
+        "Extintores en CDMX",
+        "PQS, CO2 y Clase K",
         "Bombero CDMX"
       ],
-      "descripcion": "Extintores y agentes para distintos riesgos en la Ciudad de México. Bombero CDMX reúne los tipos de equipo y su relación con las clases de fuego.",
-      "faq": null
+      "descripcion": "Guía y catálogo de extintores en CDMX en agentes PQS, CO2 y Clase K, además de agentes limpios para inmuebles. Consulta opciones en Bombero CDMX.",
+      "faq": [
+        [
+          "¿Cuáles son los principales tipos de extintores por agente?",
+          "El catálogo distingue polvo químico seco (PQS), dióxido de carbono (CO₂), agentes para fuegos clase K y agentes limpios. La etiqueta indica las clases de fuego del modelo."
+        ],
+        [
+          "¿Para qué clase de fuego sirve un extintor de polvo químico seco (PQS)?",
+          "El PQS multipropósito se emplea generalmente para fuegos clase A (sólidos comunes como papel o madera), clase B (líquidos inflamables) y clase C (equipo eléctrico energizado)."
+        ],
+        [
+          "¿Cuándo conviene usar un extintor de CO₂ o de agente limpio?",
+          "Para equipo eléctrico energizado, revisa que la etiqueta indique clase C. La aplicación de un agente limpio depende del agente y del modelo."
+        ],
+        [
+          "¿Para qué fuegos de cocina se identifica un extintor clase K?",
+          "La clase K corresponde a aceites y grasas de cocina. Busca la marca K en la etiqueta del equipo."
+        ],
+        [
+          "¿Dónde se identifican las clases de fuego de un extintor?",
+          "En la etiqueta del modelo. La indicación ABC, por ejemplo, corresponde a sólidos combustibles, líquidos inflamables y equipo eléctrico energizado."
+        ],
+        [
+          "¿Qué regula la NOM-154-SCFI-2005?",
+          "Su numeral 1 establece requisitos del servicio de mantenimiento y recarga de extintores portátiles. Para seleccionar un equipo nuevo, consulta la ficha técnica del modelo."
+        ],
+        [
+          "¿Qué significa PQS en un extintor?",
+          "PQS significa polvo químico seco. La formulación y la clasificación indicada en el equipo determinan a qué clases de fuego corresponde."
+        ],
+        [
+          "¿Qué servicio se puede consultar para extintores en CDMX?",
+          "Bombero CDMX incluye la recarga y el mantenimiento de extintores entre sus servicios en la Ciudad de México."
+        ]
+      ],
+      "secciones": [
+        "Tipos de extintores según el agente extintor",
+        "Polvo químico seco (PQS) para fuegos A, B y C",
+        "Bióxido de carbono (CO₂) y agentes limpios para equipo eléctrico",
+        "Extintores clase K para cocinas y aceites",
+        "Qué revisar al comprar extintores nuevos en CDMX",
+        "Preguntas frecuentes sobre extintores en CDMX"
+      ],
+      "enlaces": [
+        [
+          "/",
+          "catálogo general de equipo contra incendio en CDMX"
+        ],
+        [
+          "/servicios/recarga-y-mantenimiento-de-extintores",
+          "servicio de recarga y mantenimiento de extintores en CDMX"
+        ],
+        [
+          "/normativa-cdmx/nom-154-scfi",
+          "requisitos de la NOM-154-SCFI-2005 para el servicio de extintores"
+        ],
+        [
+          "/contacto",
+          "solicitud de asesoría técnica en Bombero CDMX"
+        ]
+      ]
     }
   },
   {
@@ -92,16 +210,82 @@
     "consulta": "recarga de extintores cdmx",
     "preview": {
       "fuente": "NORMATIVA 2126c230 · NOM-154 y modificación 2010 · 1, 4.9, 7.1, 7.2, 10.1 y 10.2",
-      "h1": "Recarga y mantenimiento de extintores",
+      "h1": "Recarga y mantenimiento de extintores en CDMX",
       "resumen": "Al contratar el servicio, pide al prestador los documentos que identifican su dictamen y revisa la etiqueta al recibir el equipo.",
       "modulos": [
-        "Recarga de extintores",
-        "Mantenimiento",
+        "Recarga de Extintores CDMX",
+        "NOM-154-SCFI",
         "Bombero CDMX"
       ],
-      "descripcion": "Recarga de extintores y mantenimiento en la Ciudad de México. Bombero CDMX explica qué pedir al prestador y qué revisar al recibir el equipo.",
-      "faq": null
-    }
+      "descripcion": "Recarga de extintores en CDMX y mantenimiento. Bombero CDMX explica qué pedir al prestador según la NOM-154-SCFI y qué revisar en etiqueta y collarín.",
+      "faq": [
+        [
+          "¿Qué norma regula el servicio de mantenimiento y recarga de extintores en México?",
+          "La NOM-154-SCFI-2005 establece los requerimientos y procedimientos con que se debe cumplir en el servicio de mantenimiento y recarga de extintores portátiles (numeral 1)."
+        ],
+        [
+          "¿Qué debe verificar un cliente al contratar un prestador de servicio?",
+          "Conforme a los numerales 4.9 y 10.2 de la NOM-154-SCFI-2005, los prestadores de servicio deben contar con dictamen favorable emitido por una unidad de verificación con acreditación y aprobación. Pide siempre el número de dictamen y su vigencia."
+        ],
+        [
+          "¿Cada cuánto se evalúa la conformidad del prestador bajo la NOM-154?",
+          "De acuerdo con la modificación de 2010 a la NOM-154-SCFI-2005 (numeral 10.1), la evaluación de la conformidad del prestador debe realizarse de forma anual por una unidad de verificación con acreditación y aprobación."
+        ],
+        [
+          "¿Qué datos obligatorios lleva la etiqueta de servicio del numeral 7.1?",
+          "El numeral 7.1 pide retirar etiquetas anteriores e instalar una nueva con nombre, razón social o marca del prestador (con RFC, teléfono y domicilio), instrucciones de operación, clases de fuego, contenido neto y agente, fecha de servicio perforada (mes y año), contraseña oficial y número del dictamen de cumplimiento con la norma."
+        ],
+        [
+          "¿La etiqueta de la NOM-154 pide datos profesionales individuales de quien recarga?",
+          "No. El numeral 7.1 identifica al prestador mediante sus datos de contacto y fiscales. La etiqueta también incluye datos del equipo, fecha del servicio y número de dictamen."
+        ],
+        [
+          "¿A qué extintores aplica el collarín del numeral 7.2 y qué indica?",
+          "El numeral 7.2 establece que el collarín aplica únicamente a los extintores de presión contenida con manómetro de polvo químico seco, con al menos razón social del prestador, contraseña oficial y mes y año del servicio. Identifica el servicio realizado, pero no sustituye al dictamen del prestador."
+        ],
+        [
+          "¿Cómo se identifica la fecha del servicio en la etiqueta?",
+          "El numeral 7.1 indica que se perforan el mes y el año del servicio en la etiqueta."
+        ],
+        [
+          "¿Qué número se puede cotejar al recibir el extintor?",
+          "Compara el número de dictamen de la etiqueta (7.1) con el del documento favorable del prestador (10.2)."
+        ]
+      ],
+      "secciones": [
+        "Alcance del servicio de recarga y mantenimiento en CDMX",
+        "Qué regula la NOM-154-SCFI-2005 en el servicio de extintores",
+        "Qué debe incluir la etiqueta de servicio (numeral 7.1)",
+        "Cuándo aplica el collarín de servicio (numeral 7.2)",
+        "Dictamen favorable y evaluación anual del prestador (numerales 10.1 y 10.2)",
+        "Preguntas frecuentes sobre recarga de extintores en CDMX"
+      ],
+      "enlaces": [
+        [
+          "/normativa-cdmx/nom-154-scfi",
+          "guía completa de la NOM-154-SCFI-2005 y sus numerales"
+        ],
+        [
+          "/extintores",
+          "tipos de extintores PQS, CO2, clase K y agentes limpios"
+        ],
+        [
+          "/",
+          "servicios y equipo contra incendio en CDMX"
+        ],
+        [
+          "/contacto",
+          "contacto para solicitar información del servicio en Bombero CDMX"
+        ]
+      ]
+    },
+    "variantesDescripcion": [
+      [
+        "recarga de extintores en CDMX"
+      ],
+      [],
+      []
+    ]
   },
   {
     "ruta": "/servicios/prueba-hidrostatica",
@@ -140,16 +324,82 @@
     "consulta": "nom 154 scfi 2005 extintores",
     "preview": {
       "fuente": "NORMATIVA 2126c230 · NOM-154 y modificación 2010 · 1, 4.9, 7.1, 7.2, 10.1 y 10.2",
-      "h1": "NOM-154-SCFI-2005 para el servicio de extintores",
+      "h1": "NOM-154-SCFI-2005: guía de mantenimiento y recarga de extintores",
       "resumen": "La norma establece los requisitos del servicio de mantenimiento y recarga de extintores portátiles.",
       "modulos": [
-        "NOM-154-SCFI",
-        "Servicio de extintores",
+        "NOM-154-SCFI-2005",
+        "Mantenimiento Extintores",
         "Bombero CDMX"
       ],
-      "descripcion": "NOM-154-SCFI y servicio de extintores en México. Bombero CDMX reúne los numerales sobre el prestador, la etiqueta y el dictamen de cumplimiento.",
-      "faq": null
-    }
+      "descripcion": "Guía de Bombero CDMX sobre la NOM-154-SCFI-2005 para mantenimiento de extintores: etiqueta, collarín, evaluación anual y dictamen favorable del prestador.",
+      "faq": [
+        [
+          "¿Cuál es el objetivo oficial de la NOM-154-SCFI-2005?",
+          "Según su numeral 1, establece los requerimientos y procedimientos con que se debe cumplir en el servicio de mantenimiento y recarga de extintores portátiles."
+        ],
+        [
+          "¿Qué documento conviene revisar para distinguir el equipo nuevo del servicio de recarga?",
+          "Para el equipo nuevo, pide la ficha técnica del modelo. Para el mantenimiento y la recarga, el numeral 1 de la NOM-154 define el alcance del servicio."
+        ],
+        [
+          "¿Cómo define la norma al prestador de servicio?",
+          "El numeral 4.9 lo define como la persona física o moral que realiza el servicio de mantenimiento y recarga de extintores, verificada en la norma por una persona con acreditación y aprobación."
+        ],
+        [
+          "¿Qué debe contener la etiqueta de mantenimiento según el numeral 7.1?",
+          "Tras retirar etiquetas anteriores, debe incluir razón social o marca del prestador con RFC, teléfono y domicilio, instrucciones de operación, clases de fuego, contenido neto y agente, mes y año perforados, contraseña oficial (NOM-106-SCFI) y número del dictamen de cumplimiento."
+        ],
+        [
+          "¿Todos los extintores deben llevar collarín conforme al numeral 7.2?",
+          "No. El numeral 7.2 precisa que el collarín aplica únicamente a los extintores de presión contenida con manómetro de polvo químico seco."
+        ],
+        [
+          "¿Qué identifica el collarín de servicio?",
+          "El collarín identifica el servicio realizado (razón social del prestador, contraseña oficial y mes y año), pero el cumplimiento del prestador se respalda con su dictamen favorable (numeral 10.2)."
+        ],
+        [
+          "¿Cada cuánto tiempo se evalúa la conformidad del prestador de servicio?",
+          "La evaluación de la conformidad es anual por parte de una unidad de verificación con acreditación y aprobación, conforme al numeral 10.1 de la modificación de 2010."
+        ],
+        [
+          "¿Dónde se puede consultar el texto oficial de la NOM-154-SCFI-2005?",
+          "El texto oficial está disponible en el Diario Oficial de la Federación (DOF) y debe consultarse junto con su modificación publicada en 2010."
+        ]
+      ],
+      "secciones": [
+        "En corto: qué regula la NOM-154-SCFI-2005 y qué no regula",
+        "Definición de prestador de servicio (numeral 4.9)",
+        "Requisitos de la etiqueta de servicio (numeral 7.1)",
+        "Cuándo aplica el collarín de identificación (numeral 7.2)",
+        "Evaluación anual y dictamen favorable del prestador (numerales 10.1 y 10.2)",
+        "Lista de verificación para tu expediente y preguntas frecuentes"
+      ],
+      "enlaces": [
+        [
+          "/servicios/recarga-y-mantenimiento-de-extintores",
+          "servicio de recarga y mantenimiento de extintores en CDMX"
+        ],
+        [
+          "/extintores",
+          "catálogo de extintores portátiles en CDMX"
+        ],
+        [
+          "/",
+          "equipo y servicios contra incendio de Bombero CDMX"
+        ],
+        [
+          "/contacto",
+          "contacto para asesoría técnica sobre extintores en CDMX"
+        ]
+      ]
+    },
+    "variantesDescripcion": [
+      [],
+      [
+        "mantenimiento de extintores"
+      ],
+      []
+    ]
   },
   {
     "ruta": "/normativa-cdmx/nom-003-segob",
@@ -192,12 +442,78 @@
       "resumen": "El formulario y los canales de atención para la Ciudad de México están pendientes de confirmación.",
       "modulos": [
         "Contacto",
-        "Ciudad de México",
+        "Equipo Contra Incendio CDMX",
         "Bombero CDMX"
       ],
-      "descripcion": "Contacto de Bombero CDMX para solicitudes de equipo y servicios contra incendio en la Ciudad de México. Los canales de atención están en revisión.",
-      "faq": null
-    }
+      "descripcion": "Canales de contacto y atención para consultas de equipo contra incendio en CDMX y servicios técnicos de Bombero CDMX. Datos en actualización.",
+      "faq": [
+        [
+          "¿Por qué todavía no aparecen teléfono ni WhatsApp en esta página?",
+          "Los datos oficiales de atención y domicilio en la Ciudad de México están en proceso de confirmación y se publicarán únicamente cuando estén verificados."
+        ],
+        [
+          "¿En qué zona geográfica atiende Bombero CDMX?",
+          "La operación de Bombero CDMX está enfocada exclusivamente en la Ciudad de México."
+        ],
+        [
+          "¿Qué datos conviene reunir antes de pedir una cotización de extintores o equipo?",
+          "Resulta útil indicar el tipo de inmueble, cantidad aproximada de equipos, agente o familia requerida y si necesitas también servicio de mantenimiento o instalación."
+        ],
+        [
+          "¿Qué servicios técnicos se pueden consultar con Bombero CDMX?",
+          "Asesoría técnica, recarga y mantenimiento de extintores, prueba hidrostática, instalación de sistemas, mantenimiento SCBA, capacitación NFPA, capacitación de brigadas, apoyo con programa interno de protección civil, documentación para licitaciones y post-venta."
+        ],
+        [
+          "¿Dónde se publicarán los datos de atención de Bombero CDMX?",
+          "Los canales de atención de Bombero CDMX están pendientes de confirmación. La cobertura de este sitio es la Ciudad de México."
+        ],
+        [
+          "¿Las cotizaciones incluyen ficha técnica de los equipos?",
+          "Al preparar tu solicitud puedes pedir la ficha técnica del modelo y la documentación aplicable al producto o servicio antes de confirmar cualquier compra."
+        ],
+        [
+          "¿Se pueden consultar dudas sobre la NOM-154-SCFI-2005 antes de contratar recarga?",
+          "La guía de la NOM-154-SCFI-2005 explica qué exige la norma sobre la etiqueta, el collarín y el dictamen del prestador."
+        ],
+        [
+          "¿Puedo enviar una solicitud desde esta página?",
+          "El formulario está pendiente de habilitación. Por ahora esta página informa el estado de los canales de atención."
+        ]
+      ],
+      "secciones": [
+        "Estado actual de los canales de atención",
+        "Qué información preparar para solicitar una cotización",
+        "Cobertura exclusiva en la Ciudad de México",
+        "Equipos disponibles para consulta técnica",
+        "Servicios contra incendio sobre los que puedes consultar",
+        "Preguntas frecuentes sobre contacto y cotizaciones"
+      ],
+      "enlaces": [
+        [
+          "/",
+          "portada de equipo contra incendio en CDMX"
+        ],
+        [
+          "/extintores",
+          "guía de extintores PQS, CO2 y clase K en CDMX"
+        ],
+        [
+          "/servicios/recarga-y-mantenimiento-de-extintores",
+          "alcance del servicio de recarga y mantenimiento de extintores"
+        ],
+        [
+          "/normativa-cdmx/nom-154-scfi",
+          "guía de cumplimiento de la NOM-154-SCFI-2005"
+        ]
+      ]
+    },
+    "variantesDescripcion": [
+      [],
+      [
+        "equipo contra incendio en CDMX"
+      ],
+      []
+    ]
   },
   {
     "ruta": "/cotizar",

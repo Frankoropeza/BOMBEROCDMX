@@ -3,6 +3,8 @@ import { publicables } from '../lib/rutas'
 import { SITE } from '../config/site'
 import { familias, servicios } from '../config/catalogo'
 import { buildMeta } from '../lib/seo'
+import Marca from '../components/Marca.astro'
+import IconosMarca from '../components/IconosMarca.astro'
 import Foto from '../components/Foto.astro'
 import Preguntas from '../components/Preguntas.astro'
 import BarraContacto from '../components/BarraContacto.astro'
@@ -23,6 +25,8 @@ const recarga = '/servicios/recarga-y-mantenimiento-de-extintores'
 const norma = '/normativa-cdmx/nom-154-scfi'
 const disponibles = new Set(publicables().map(e => e.ruta))
 const enlaces = [['/extintores','Extintores'], [recarga,'Recarga'], [norma,'NOM-154'], ['/contacto','Contacto']].filter(([ruta]) => disponibles.has(ruta))
+const h2 = entrada.preview?.secciones ?? []
+const relacionados = (entrada.preview?.enlaces ?? []).filter(([ruta]) => disponibles.has(ruta))
 const agentes = [
   ['Polvo químico seco (PQS)', 'La clasificación depende de la formulación. Un equipo marcado ABC contempla sólidos combustibles, líquidos inflamables y equipo eléctrico energizado.'],
   ['Dióxido de carbono (CO₂)', 'Se usa en equipos clasificados para fuegos B y C. Comprueba las clases indicadas en la etiqueta.'],
@@ -33,10 +37,10 @@ const agentes = [
 <!doctype html>
 <html lang="es-MX"><head>
   <meta charset="utf-8"/><meta name="viewport" content="width=device-width,initial-scale=1"/>
-  <title>{meta.title}</title><meta name="description" content={meta.description}/>
+  <IconosMarca/><title>{meta.title}</title><meta name="description" content={meta.description}/>
   <link rel="canonical" href={meta.canonical}/>
 </head><body class:list={[{portada}]}>
-<header><div class="wrap cabecera"><a class="marca" href="/">BOMBERO CDMX</a>
+<header><div class="wrap cabecera"><Marca oscuro={portada}/>
   <nav aria-label="Navegación principal">{enlaces.map(([ruta,texto]) => <a href={ruta} aria-current={entrada.ruta === ruta ? 'page' : undefined}>{texto}</a>)}</nav>
 </div></header>
 <main>
@@ -44,25 +48,45 @@ const agentes = [
   <section class="hero"><div class="foto-hero"><Foto direccion="d2" nombre="hero" sizes="100vw"/></div>
     <div class="wrap"><h1>{entrada.consulta}</h1><p>{entrada.contenido}</p></div>
   </section>
-  <section class="wrap bloque"><h2>Equipo por familia</h2><div class="familias">
+  <section class="wrap bloque"><h2>{h2[0]}</h2><div class="familias">
     {familias.map((f,i) => <article><Foto direccion="d1" nombre={'fam-' + (i+1)} sizes="(max-width:600px) 92vw, (max-width:900px) 45vw, 22vw"/>
       <h3>{disponibles.has('/'+f.id) ? <a href={'/'+f.id}>{f.nombre}</a> : f.nombre}</h3><p>{f.detalle}</p></article>)}
-  </div></section>
-  <section class="panel"><div class="wrap bloque"><h2>Normativa para extintores</h2>
+  </div>
+    <div class="aplicaciones"><section><h2>{h2[1]}</h2><p>Para un inmueble, distingue la detección de humo y la alarma, la señalización de protección civil y los extintores para las clases de fuego previstas.</p></section>
+    <section><h2>{h2[2]}</h2><p>El equipo para bomberos incluye trajes estructurales, cascos y equipos de respiración autónoma. Las brigadas de primeros auxilios cuentan con otra familia de equipo, como botiquines y camillas.</p></section></div>
+  </section>
+  <section class="panel"><div class="wrap bloque"><h2>{h2[4]}</h2>
     <p>Qué pedir al prestador y cómo identificar el servicio en la etiqueta.</p>
     {disponibles.has(norma) && <a href={norma}>Guía de la NOM-154-SCFI-2005</a>}
   </div></section>
-  <section class="wrap bloque"><h2>Servicios en la Ciudad de México</h2><ul class="servicios">
+  <section class="wrap bloque"><h2>{h2[3]}</h2><ul class="servicios">
     {servicios.map(s => <li>{s === 'Recarga y mantenimiento de extintores' && disponibles.has(recarga) ? <a href={recarga}>{s}</a> : s}</li>)}
   </ul></section>
 </> : <div class="wrap bloque"><h1>{entrada.consulta}</h1><p class="intro">{entrada.contenido}</p>
-  {entrada.ruta === '/extintores' && <section class="lectura"><h2>Agentes y clases de fuego</h2>
-    {agentes.map(([tipo,uso]) => <section><h3>{tipo}</h3><p>{uso}</p></section>)}
-    {disponibles.has(recarga) && <a href={recarga}>Recarga y mantenimiento de extintores</a>}
-  </section>}
-  {(entrada.ruta === norma || entrada.ruta === recarga) && <RequisitosNom guia={entrada.ruta === norma}/>}
+  {entrada.ruta === '/extintores' && <article class="lectura">
+    <h2>{h2[0]}</h2><p>El tipo de agente y la clasificación de la etiqueta permiten distinguir las opciones del catálogo.</p>
+    <section><h2>{h2[1]}</h2><p>{agentes[0][1]}</p></section>
+    <section><h2>{h2[2]}</h2><h3>{agentes[1][0]}</h3><p>{agentes[1][1]}</p><h3>{agentes[3][0]}</h3><p>{agentes[3][1]}</p></section>
+    <section><h2>{h2[3]}</h2><p>{agentes[2][1]}</p></section>
+    <section><h2>{h2[4]}</h2><p>Consulta la ficha técnica del modelo y comprueba las clases de fuego indicadas en la etiqueta.</p></section>
+  </article>}
+  {(entrada.ruta === norma || entrada.ruta === recarga) && <RequisitosNom guia={entrada.ruta === norma} titulos={h2}/>}
+  {entrada.ruta === '/contacto' && <article class="lectura">
+    <section><h2>{h2[0]}</h2><p>El formulario, el teléfono y WhatsApp están pendientes de habilitación.</p></section>
+    <section><h2>{h2[1]}</h2><p>Identifica el tipo de inmueble, la cantidad aproximada de equipos y el servicio que necesitas.</p></section>
+    <section><h2>{h2[2]}</h2><p>La atención de Bombero CDMX se concentra en inmuebles y proyectos de la Ciudad de México.</p></section>
+    <section><h2>{h2[3]}</h2><p>El catálogo reúne extintores, detección y alarma, señalización y equipo para bomberos y brigadas.</p></section>
+    <section><h2>{h2[4]}</h2><p>Entre los servicios se encuentran la asesoría técnica, el mantenimiento de equipos SCBA y la capacitación de brigadas.</p></section>
+  </article>}
 </div>}
-<Preguntas nodos={nodos} editorial={entrada.preview?.faq}/>
+{relacionados.length > 0 && <nav class="wrap relacionados" aria-label="Páginas relacionadas"><ul>{relacionados.map(([ruta, texto]) => <li><a href={ruta}>{texto}</a></li>)}</ul></nav>}
+<Preguntas titulo={h2[5]} nodos={nodos} editorial={entrada.preview?.faq}>
+  {entrada.ruta === norma && <ul>
+    <li>Comprueba el número y la vigencia del dictamen del prestador.</li>
+    <li>Coteja el número del dictamen con la etiqueta y revisa el mes y el año del servicio.</li>
+    <li>Revisa el collarín cuando el extintor sea de polvo químico seco de presión contenida con manómetro.</li>
+  </ul>}
+</Preguntas>
 </main><footer><div class="wrap">BOMBERO CDMX · Ciudad de México</div></footer>
 <BarraContacto/>
 </body></html>

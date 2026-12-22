@@ -1,0 +1,10 @@
+---
+import { SITE } from '../config/site'
+const { oscuro = false } = Astro.props
+const logos = import.meta.glob<string>('../assets/marca/*/horizontal-*.svg', {
+  eager: true, query: '?raw', import: 'default'
+})
+const ruta = '../assets/marca/' + SITE.conceptoLogo + '/horizontal-' + (oscuro ? 'oscuro' : 'claro') + '.svg'
+if (!logos[ruta]) throw new Error('Falta el logotipo ' + ruta)
+---
+<a class="marca" href="/" aria-label="Bombero CDMX"><Fragment set:html={logos[ruta]}/></a>
