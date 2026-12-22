@@ -19,7 +19,7 @@
         ],
         [
           "¿Qué familias de equipo contra incendio cubre el catálogo?",
-          "El catálogo reúne extintores portátiles, equipo de protección personal para bomberos, detección y alarma, señalización de protección civil y equipo para brigadas."
+          "El catálogo reúne extintores portátiles, equipo para bomberos, detección y alarma, señalización de protección civil, hidrantes y mangueras, y equipo para brigadas y primeros auxilios."
         ],
         [
           "¿Qué servicios contra incendio ofrece Bombero CDMX?",
@@ -42,8 +42,8 @@
           "El mantenimiento de equipos de respiración autónoma (SCBA) forma parte de los servicios para bomberos en la Ciudad de México."
         ],
         [
-          "¿Cómo puedo solicitar asesoría o cotización en CDMX?",
-          "Los canales directos de atención se publicarán en la sección de contacto de Bombero CDMX en cuanto concluya la habilitación operativa del sitio."
+          "¿Qué datos conviene preparar para solicitar asesoría sobre un inmueble?",
+          "Describe el tipo de inmueble en la Ciudad de México, el área que necesitas atender y el equipo o servicio sobre el que tienes dudas."
         ]
       ],
       "secciones": [
@@ -97,8 +97,8 @@
           "El PQS multipropósito se emplea generalmente para fuegos clase A (sólidos comunes como papel o madera), clase B (líquidos inflamables) y clase C (equipo eléctrico energizado)."
         ],
         [
-          "¿Cuándo conviene usar un extintor de CO₂ o de agente limpio?",
-          "Para equipo eléctrico energizado, revisa que la etiqueta indique clase C. La aplicación de un agente limpio depende del agente y del modelo."
+          "¿Qué debo revisar antes de elegir CO₂ o un agente limpio para equipo eléctrico energizado?",
+          "Comprueba que la etiqueta del extintor indique clase C y que la ficha del modelo incluya la aplicación prevista."
         ],
         [
           "¿Para qué fuegos de cocina se identifica un extintor clase K?",
@@ -283,15 +283,15 @@
         ],
         [
           "¿Qué referencia trata del mantenimiento de estos equipos?",
-          "El texto del DOF enlazado en esta página se refiere al servicio de mantenimiento y recarga de extintores portátiles."
+          "La referencia es la NOM-154-SCFI-2005, publicada en el Diario Oficial de la Federación. Trata del servicio de mantenimiento y recarga de extintores portátiles."
         ],
         [
           "¿Qué documentación conviene pedir al cotizar CO₂ o clase K?",
           "Pide la ficha técnica del fabricante, la clasificación de fuego del modelo, las instrucciones de uso, las condiciones de cobertura del fabricante y el documento de conformidad del producto cuando exista."
         ],
         [
-          "¿Dónde consultar el cuidado del extintor específico?",
-          "Pide el manual de mantenimiento y cuidado que el fabricante entrega para ese modelo."
+          "¿Dónde consulto los cuidados que requiere mi modelo de extintor?",
+          "En el manual de mantenimiento y cuidado del fabricante para ese modelo."
         ]
       ],
       "secciones": [
@@ -373,7 +373,7 @@
         ],
         [
           "¿Cómo verificar la documentación de un equipo para bomberos antes de comprar?",
-          "Pide siempre la ficha técnica del fabricante, el manual de cuidado, las condiciones de cobertura del fabricante y, si el modelo cuenta con él, el documento de conformidad del producto emitido para ese modelo."
+          "Coteja la referencia del equipo con la que aparece en su ficha técnica, el manual de cuidado y las condiciones de cobertura del fabricante. Si el modelo tiene un documento de conformidad, revisa también la referencia que aparece en él."
         ],
         [
           "¿El mantenimiento de equipos SCBA forma parte de los servicios de Bombero CDMX?",
@@ -481,8 +481,8 @@
           "No; una brigada de oficina suele requerir chaleco y equipo básico de evacuación o conatos, mientras el traje estructural es para intervención directa."
         ],
         [
-          "¿Es compatible el casco estructural con máscaras de respiración autónoma?",
-          "Al seleccionar casco y equipo SCBA conviene verificar la compatibilidad mecánica entre la visera, el arnés de la máscara y el borde del casco en las fichas técnicas."
+          "¿Cómo compruebo si un casco y una máscara de respiración autónoma son compatibles?",
+          "Consulta las fichas de ambos modelos y verifica que el fabricante indique compatibilidad entre la visera, el arnés de la máscara y el borde del casco."
         ],
         [
           "¿Qué información ayuda a comparar tallas y configuraciones?",
@@ -586,7 +586,7 @@
         ],
         [
           "¿Dónde se consultan los cuidados de cilindros y accesorios?",
-          "Pide el manual de inspección y cuidado correspondiente al modelo de cilindro y sus accesorios."
+          "En el manual de inspección y cuidado del fabricante correspondiente al modelo de cilindro y sus accesorios."
         ]
       ],
       "secciones": [
@@ -674,8 +674,8 @@
           "Pide ficha técnica de cada dispositivo, compatibilidad entre panel y sensores, instrucciones del fabricante, condiciones de cobertura del fabricante y documento de conformidad del producto del modelo cuando exista."
         ],
         [
-          "¿Qué información conviene reunir si ya hay un panel instalado?",
-          "Anota la referencia del panel y pide la compatibilidad documentada de los dispositivos propuestos."
+          "¿Bombero CDMX ofrece instalación de sistemas contra incendio?",
+          "Sí. Bombero CDMX ofrece instalación de sistemas contra incendio."
         ],
         [
           "¿En qué tipo de inmuebles se instalan sistemas de detección y alarma?",
@@ -780,7 +780,7 @@
         ],
         [
           "¿Dónde consultar equipos que complementan la señalización?",
-          "El catálogo reúne lámparas de emergencia, extintores y equipo para brigadas."
+          "En el catálogo de equipo contra incendio de Bombero CDMX puedes consultar lámparas de emergencia, extintores y equipo para brigadas."
         ]
       ],
       "secciones": [
@@ -962,7 +962,7 @@
         ],
         [
           "¿Qué referencia se cita para los centros de trabajo?",
-          "La referencia del DOF trata de prevención y protección contra incendios en centros de trabajo."
+          "La referencia es la NOM-002-STPS-2010, publicada en el Diario Oficial de la Federación. Trata de la prevención y protección contra incendios en centros de trabajo."
         ],
         [
           "¿En qué inmuebles se utiliza equipo para brigadas internas?",
@@ -970,7 +970,7 @@
         ],
         [
           "¿Qué diferencia hay entre el equipo de brigada y el equipo estructural de bomberos?",
-          "La brigada interna actúa en evacuación, primeros auxilios y conatos iniciales; el equipo estructural de bomberos responde a intervención directa en condiciones de alta exposición térmica."
+          "El equipo de una brigada interna se elige para sus tareas de evacuación, primeros auxilios o atención de conatos, mientras que el equipo estructural protege al bombero durante la intervención en incendios estructurales."
         ],
         [
           "¿Qué conviene revisar al cotizar equipo para brigadas en CDMX?",
@@ -1065,8 +1065,8 @@
           "Porque el polvo químico seco deja residuos abrasivos y difíciles de limpiar que pueden dañar tarjetas electrónicas y ventiladores."
         ],
         [
-          "¿Qué diferencia general hay entre un agente limpio y el CO₂?",
-          "Ambos protegen equipo eléctrico sin residuo sólido; la elección depende del espacio, ventilación, sensibilidad del equipo y especificación de la ficha técnica del fabricante."
+          "¿Qué datos conviene comparar al elegir entre CO₂ y un agente limpio?",
+          "Compara las aplicaciones y limitaciones que indica el fabricante para cada modelo, tomando en cuenta el espacio, la ventilación y el equipo que se busca proteger."
         ],
         [
           "¿Qué revisar en la ficha técnica de un extintor de agente limpio?",
@@ -1082,7 +1082,7 @@
         ],
         [
           "¿Dónde se pueden comparar otras familias de extintores?",
-          "La guía de extintores reúne polvo químico seco, dióxido de carbono, clase K y agentes limpios."
+          "En la guía de extintores puedes comparar equipos de polvo químico seco, de dióxido de carbono, de clase K y de agentes limpios."
         ]
       ],
       "secciones": [
@@ -1263,8 +1263,8 @@
           "Oficinas, restaurantes, comercios, condominios, escuelas, clínicas, estacionamientos y naves industriales."
         ],
         [
-          "¿Dónde se consulta la revisión de la batería?",
-          "Pide las instrucciones de revisión de batería y funcionamiento del fabricante para la luminaria cotizada."
+          "¿Dónde consulto cómo revisar la batería de una lámpara de emergencia?",
+          "En las instrucciones de revisión y funcionamiento del fabricante para ese modelo de luminaria."
         ],
         [
           "¿Qué información pedir al cotizar lámparas de emergencia?",
@@ -1443,7 +1443,7 @@
         ],
         [
           "¿Qué debe verificar un cliente al contratar un prestador de servicio?",
-          "Conforme a los numerales 4.9 y 10.2 de la NOM-154-SCFI-2005, los prestadores de servicio deben contar con dictamen favorable emitido por una unidad de verificación con acreditación y aprobación. Pide siempre el número de dictamen y su vigencia."
+          "Verifica el número y la vigencia del dictamen favorable del prestador. Los numerales 4.9 y 10.2 de la NOM-154-SCFI-2005 identifican al prestador y el dictamen que emite una unidad de verificación con acreditación y aprobación."
         ],
         [
           "¿Cada cuánto se evalúa la conformidad del prestador bajo la NOM-154?",
@@ -1560,8 +1560,8 @@
           "Según su numeral 1, establece los requerimientos y procedimientos con que se debe cumplir en el servicio de mantenimiento y recarga de extintores portátiles."
         ],
         [
-          "¿Qué documento conviene revisar para distinguir el equipo nuevo del servicio de recarga?",
-          "Para el equipo nuevo, pide la ficha técnica del modelo. Para el mantenimiento y la recarga, el numeral 1 de la NOM-154 define el alcance del servicio."
+          "¿Qué documentos conviene consultar para un extintor nuevo y para su recarga?",
+          "Para el equipo nuevo, consulta la ficha técnica del modelo y, para la recarga, la NOM-154-SCFI-2005. Su numeral 1 define el alcance del servicio de mantenimiento y recarga."
         ],
         [
           "¿Cómo define la norma al prestador de servicio?",
@@ -1687,19 +1687,19 @@
         ],
         [
           "¿Dónde se publicarán los datos de atención de Bombero CDMX?",
-          "Los canales de atención de Bombero CDMX están pendientes de confirmación. La cobertura de este sitio es la Ciudad de México."
+          "Los datos de atención se publicarán en la página de contacto de Bombero CDMX cuando estén confirmados."
         ],
         [
-          "¿Las cotizaciones incluyen ficha técnica de los equipos?",
-          "Al preparar tu solicitud puedes pedir la ficha técnica del modelo y la documentación aplicable al producto o servicio antes de confirmar cualquier compra."
+          "¿Qué documentación puedo pedir al cotizar un equipo?",
+          "Puedes pedir la ficha técnica del modelo y las instrucciones del fabricante."
         ],
         [
-          "¿Se pueden consultar dudas sobre la NOM-154-SCFI-2005 antes de contratar recarga?",
-          "La guía de la NOM-154-SCFI-2005 explica qué exige la norma sobre la etiqueta, el collarín y el dictamen del prestador."
+          "¿Dónde puedo leer los requisitos de mantenimiento antes de contratar la recarga?",
+          "En la guía de la NOM-154-SCFI-2005 de este sitio se explican la etiqueta, el collarín y el dictamen del prestador."
         ],
         [
           "¿Puedo enviar una solicitud desde esta página?",
-          "El formulario está pendiente de habilitación. Por ahora esta página informa el estado de los canales de atención."
+          "Por ahora no se pueden enviar solicitudes desde esta página. El formulario está pendiente de habilitación."
         ]
       ],
       "secciones": [
@@ -1785,7 +1785,7 @@
         ],
         [
           "¿Qué datos ayudan a comparar modelos?",
-          "Identifica el uso previsto, el área donde se instalará el equipo y la referencia que figura en cada ficha técnica."
+          "El uso previsto, el área de instalación y la referencia de cada modelo te ayudan a comparar sus fichas técnicas."
         ],
         [
           "¿A qué se refiere la norma para centros de trabajo?",
@@ -1796,8 +1796,8 @@
           "Sí, en Bombero CDMX puedes consultar servicios de recarga y mantenimiento de extintores, prueba hidrostática, instalación de sistemas, mantenimiento SCBA y capacitación."
         ],
         [
-          "¿Cómo organizar una solicitud para varias áreas?",
-          "Agrupa el equipo por inmueble, área de uso y familia para identificar cada partida."
+          "¿Cómo organizo la lista de equipos si mi inmueble tiene varias áreas?",
+          "Agrupa los equipos por área y anota junto a cada uno su familia y el uso previsto."
         ]
       ],
       "secciones": [
