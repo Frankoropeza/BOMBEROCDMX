@@ -1,14 +1,16 @@
 #!/usr/bin/env node
 // check-demo.mjs — Gate de datos placeholder/demo (compuerta predeploy).
-// Escanea SOLO los archivos que cargan datos del negocio (SSoT + contenido),
-// no el código del motor. Falla (exit 1) si hay placeholders que no deben
+// Revisa la configuración, el contenido y las plantillas que generan las páginas. Falla (exit 1) si hay placeholders que no deben
 // llegar a producción. Origen: docs/guias/05-fabrica «compuertas predeploy».
 import fs from 'node:fs';
 import path from 'node:path';
 import { pathToFileURL } from 'node:url';
 
-const TARGETS = ['src/config/site.ts', 'src/content'];
+const TARGETS = ['src/config', 'src/content', 'src/pages', 'src/components'];
 const SENTINELS = [
+  [/\[\s*pendiente\b/i, 'marcador pendiente'],
+  [/\b[\w.+-]+@[\w.-]+\.[a-z]{2,}\b/i, 'contacto no autorizado'],
+  [/(?:tel:|wa\.me\/)\+?\d|(?<![\w/.-])(?:\+?52[ -]?)?\(?\d{2,3}\)?[ -]?\d{3,4}[ -]?\d{4}\b/i, 'contacto no autorizado'],
   [/\bPENDIENTE\b/, 'dato del negocio pendiente'],
   [/TODO/,                  'marcador TODO'],
   [/0000\s?0000/,           'teléfono placeholder'],
@@ -34,7 +36,7 @@ function files(t, acc = []) {
   for (const e of fs.readdirSync(t, { withFileTypes: true })) {
     const p = path.join(t, e.name);
     if (e.isDirectory()) files(p, acc);
-    else if (/\.(ts|md|mdx)$/.test(e.name)) acc.push(p);
+    else if (/\.(ts|md|mdx|json|astro)$/.test(e.name)) acc.push(p);
   }
   return acc;
 }
@@ -42,8 +44,8 @@ function files(t, acc = []) {
 const hits = [];
 const archivoContacto = 'src/config/site.ts';
 const { CONTACT } = await import(pathToFileURL(path.resolve(archivoContacto)).href);
-for (const campo of ['telefono', 'whatsapp', 'email', 'direccion', 'horario', 'razonSocial', 'logo']) {
-  if (!CONTACT?.[campo]?.trim()) hits.push({ f: archivoContacto, n: 1, label: 'dato del negocio ausente', text: campo });
+for (const campo of ['telefono', 'whatsapp', 'email', 'direccion', 'horario', 'razonSocial']) {
+  if (CONTACT[campo]?.trim()) hits.push({ f: archivoContacto, n: 1, label: 'contacto no autorizado', text: campo });
 }
 for (const t of TARGETS)
   for (const f of files(t)) {
@@ -64,5 +66,5 @@ for (const f of EXTRA_TARGETS) {
 if (!hits.length) { console.log('✓ check:demo — sin datos placeholder. Listo para publicar.'); process.exit(0); }
 console.error(`✗ check:demo — ${hits.length} marcador(es) pendiente(s) en datos del negocio:\n`);
 for (const h of hits) console.error(`  ${h.f}:${h.n}  [${h.label}]  ${h.text}`);
-console.error('\nReemplaza los TODO/placeholder (NAP real, dominio, contenido) y re-corre `npm run check:demo`.');
+console.error('\nRetira el marcador o contacto no autorizado y re-corre `npm run check:demo`.');
 process.exit(1);

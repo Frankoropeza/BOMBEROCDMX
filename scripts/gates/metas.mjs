@@ -28,7 +28,7 @@ export default function ejecutar({ dir } = {}) {
           `${encabezado.tagName.toLowerCase()} está dentro de nav o footer`,
         );
     }
-    if (esNoindex(pagina)) continue;
+    if (ruta === "/404" || esNoindex(pagina)) continue;
     const title = raiz.querySelectorAll('head > title');
     const description = raiz.querySelectorAll('meta[name="description" i]');
     const canonical = raiz.querySelectorAll('link[rel~="canonical" i]');

@@ -1,7 +1,7 @@
 import { readFileSync, statSync } from "node:fs";
 import { join } from "node:path";
 import { parse } from "node-html-parser";
-import { SITE, CONTACT } from "../../src/config/site.ts";
+import { SITE } from "../../src/config/site.ts";
 import { manifiesto, publicables, direcciones } from "../../src/lib/rutas.ts";
 import imagenes from "../../src/config/imagenes.json" with { type: "json" };
 import claims from "./claims.mjs";
@@ -12,7 +12,7 @@ import { produccion } from "../entorno.mjs";
 const paginas = cargarPaginas();
 const aprobadas = publicables();
 const esperadas = new Set(aprobadas.map((e) => e.ruta));
-const referencias = direcciones.map((d) => "/referencia/" + d);
+const referencias = produccion ? [] : direcciones.map((d) => "/referencia/" + d);
 const sitemap = parse(readFileSync("dist/sitemap.xml", "utf8"))
   .querySelectorAll("loc")
   .map((x) => x.text);
@@ -22,12 +22,6 @@ function verificar(condicion, mensaje) {
 }
 for (const control of [claims, placeholders, metas]) {
   const r = control();
-  if (
-    control === placeholders &&
-    produccion &&
-    Object.values(CONTACT).includes("PENDIENTE")
-  )
-    r.errores.push("NAP pendiente en configuración");
   console.log(r.nombre + ": " + r.errores.length + " fallos");
   errores.push(...r.errores);
 }
@@ -64,7 +58,7 @@ for (const p of paginas) {
     "Ruta no aprobada " + p.ruta,
   );
   verificar(
-    esNoindex(p) === !esperadas.has(p.ruta),
+    esNoindex(p) === (!produccion && !esperadas.has(p.ruta)),
     "Robots incorrecto " + p.ruta,
   );
   for (const a of p.raiz.querySelectorAll("a[href]")) {

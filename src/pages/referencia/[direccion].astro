@@ -1,5 +1,5 @@
 ---
-import { direcciones } from '../../lib/rutas'
+import { direcciones, esPreview } from '../../lib/rutas'
 import { SITE } from '../../config/site'
 import { familias } from '../../config/catalogo'
 import Foto from '../../components/Foto.astro'
@@ -8,7 +8,10 @@ import CatalogoDetalle from '../../components/CatalogoDetalle.astro'
 import ServiciosSeccion from '../../components/ServiciosSeccion.astro'
 import Preguntas from '../../components/Preguntas.astro'
 import '../../styles/referencia.css'
-export function getStaticPaths() {return direcciones.map(direccion => ({params:{direccion}}))}
+export function getStaticPaths() {
+  if (!esPreview) return []
+  return direcciones.map(direccion => ({params: {direccion}}))
+}
 const {direccion} = Astro.params
 const titulos = {d1:'Equipo contra incendio',d2:'Equipo para bomberos',d3:'Catálogo contra incendio'}
 const nombre = titulos[direccion]

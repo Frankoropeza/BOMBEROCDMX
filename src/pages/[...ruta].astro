@@ -1,5 +1,5 @@
 ---
-import { publicables } from '../lib/rutas'
+import { esPreview, publicables } from '../lib/rutas'
 import fuentes from '../config/normas-catalogo.json'
 import FormularioCotizacion from '../components/FormularioCotizacion.astro'
 import { SITE } from '../config/site'
@@ -55,6 +55,7 @@ const agentes = [
 <!doctype html>
 <html lang="es-MX"><head>
   <meta charset="utf-8"/><meta name="viewport" content="width=device-width,initial-scale=1"/>
+  {!esPreview && <meta name="theme-color" content={SITE.themeColor}/>}
   <IconosMarca/><title>{meta.title}</title><meta name="description" content={meta.description}/>
   <link rel="canonical" href={meta.canonical}/>
 </head><body class:list={[{portada}]}>

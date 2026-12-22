@@ -56,7 +56,7 @@ test("la tripleta exige los tres módulos aprobados en título y descripción", 
   );
 });
 
-test("el corte editorial solo se emite en preview", async () => {
+test("producción publica las mismas 44 páginas editoriales que preview", async () => {
   const { manifiesto } = await import("../../src/lib/rutas.ts");
   const preview = publicables(manifiesto, true);
   assert.equal(preview.length, 44);
@@ -67,23 +67,38 @@ test("el corte editorial solo se emite en preview", async () => {
   assert.equal(preview.filter(e => e.ruta.startsWith("/soluciones/") && e.preview?.bloques).length, 5);
   assert.equal(preview.filter(e => e.ruta.startsWith("/servicios/")).length, 10);
   assert.ok(preview.some(e => e.ruta === "/servicios"));
-  assert.equal(publicables(manifiesto, false).length, 0);
+  assert.deepEqual(publicables(manifiesto, false), preview);
+  const futura = { ...preview[0], ruta: "/proxima", estado: "cerrada" };
+  assert.ok(publicables([...manifiesto, futura], true).some(e => e.ruta === futura.ruta));
+  assert.ok(!publicables([...manifiesto, futura], false).some(e => e.ruta === futura.ruta));
 });
 
-test("el prebuild bloquea producción con NAP ausente aun sin marcadores", async t => {
+test("main acepta contacto vacío y rechaza marcadores y NAP no autorizado", async t => {
   const temporal = await mkdtemp(join(tmpdir(), "bomberocdmx-sin-nap-"));
   t.after(() => rm(temporal, { recursive: true, force: true }));
   await symlink(resolve("scripts"), join(temporal, "scripts"), "dir");
-  await mkdir(join(temporal, "src/config"), { recursive: true });
-  await writeFile(join(temporal, "src/config/site.ts"), "export const CONTACT = {};");
-
-  const resultado = spawnSync(process.execPath, ["scripts/prebuild.mjs"], {
-    cwd: temporal,
-    env: { ...process.env, CF_PAGES: "1", CF_PAGES_BRANCH: "main" },
-    encoding: "utf8",
-  });
-  assert.equal(resultado.status, 1);
-  assert.match(resultado.stderr, /dato del negocio ausente.*telefono/);
+  const config = join(temporal, "src/config");
+  await mkdir(config, { recursive: true });
+  async function probar(contacto, resumen) {
+    await writeFile(join(config, "site.ts"), "export const CONTACT = " + JSON.stringify(contacto));
+    await writeFile(join(config, "mapa-keywords.json"), JSON.stringify([{ preview: { resumen } }]));
+    return spawnSync(process.execPath, ["scripts/prebuild.mjs"], {
+      cwd: temporal, encoding: "utf8",
+      env: { ...process.env, CF_PAGES: "1", CF_PAGES_BRANCH: "main" },
+    });
+  }
+  const limpio = await probar({}, "Texto editorial");
+  assert.equal(limpio.status, 0, limpio.stderr);
+  for (const [contacto, resumen, motivo] of [
+    [{}, "[Pendiente de confirmar]", /marcador pendiente/i],
+    [{ telefono: "+1 202 555 0100" }, "Texto editorial", /contacto no autorizado.*telefono/i],
+    [{}, "Escribe a fixture@otro-sitio.invalid", /contacto no autorizado/i],
+  ]) {
+    const resultado = await probar(contacto, resumen);
+    assert.equal(resultado.status, 1, resultado.stdout);
+    assert.match(resultado.stderr, motivo);
+    t.diagnostic("Caso negativo: salida " + resultado.status + " · " + resultado.stderr.split("\n").find(linea => motivo.test(linea))?.trim());
+  }
 });
 
 test("la barra se renderiza con NAP de prueba y se omite en las páginas sin NAP", async t => {
@@ -108,7 +123,14 @@ test("la barra se renderiza con NAP de prueba y se omite en las páginas sin NAP
   assert.equal(cotizar.raiz.querySelector('form, a[href^="tel:"], a[href^="mailto:"], a[href*="wa.me/"]'), null);
   const links = html.querySelectorAll(".contacto-movil a").map(a => a.getAttribute("href"));
   assert.deepEqual(links, ["tel:+12025550100", "https://wa.me/12025550101"]);
-  for (const pagina of cargarPaginas()) assert.equal(pagina.raiz.querySelector(".contacto-movil"), null);
+  for (const { raiz, ruta } of cargarPaginas()) {
+    assert.equal(raiz.querySelector('.contacto-movil, .canales-cotizacion, form, a[href^="tel:"], a[href^="mailto:"], a[href*="wa.me/"]'), null, ruta);
+    for (const script of raiz.querySelectorAll("script")) {
+      assert.equal(script.getAttribute("type"), "application/ld+json", ruta);
+      const datos = JSON.parse(script.innerHTML);
+      assert.doesNotMatch(JSON.stringify(datos), /"LocalBusiness"|"address":|"telephone":/, ruta);
+    }
+  }
 });
 
 test("las guías de normativa en HTML conservan la estructura CON-07", () => {

@@ -1,6 +1,6 @@
 import { cargarPaginas, crearResultado, reportar } from './lib.mjs';
 const PATRONES = [
-  /\[Pendiente de validar/i,
+  /\[\s*pendiente\b/i,
   /\[Texto SEO pendiente\]/i,
   /\bPENDIENTE\b/,
   /1234 5678/i,

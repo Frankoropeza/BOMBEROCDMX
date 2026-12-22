@@ -2,6 +2,7 @@
   {
     "ruta": "/",
     "consulta": "Equipo contra incendio en CDMX",
+    "estado": "aprobada",
     "preview": {
       "fuente": "DATOS-BOMBEROCDMX-F1-L2 · servicios confirmados por Frank",
       "h1": "Equipo contra incendio y para bomberos en CDMX",
@@ -77,6 +78,7 @@
   {
     "ruta": "/extintores",
     "consulta": "extintores cdmx",
+    "estado": "aprobada",
     "preview": {
       "fuente": "NW d59f0b6991cd13d8 · DATOS-BOMBEROCDMX-F1-L3",
       "h1": "Extintores en CDMX: tipos de agente y selección por uso",
@@ -156,6 +158,7 @@
   {
     "ruta": "/extintores/pqs",
     "consulta": "extintores pqs abc cdmx",
+    "estado": "aprobada",
     "preview": {
       "fuente": "SEO-BOMBEROCDMX-F1-L4 §3 · DATOS-BOMBEROCDMX-F1-L4",
       "h1": "Extintores de polvo químico seco (PQS) en CDMX",
@@ -250,6 +253,7 @@
   {
     "ruta": "/extintores/co2-y-clase-k",
     "consulta": "extintores co2 cdmx",
+    "estado": "aprobada",
     "preview": {
       "fuente": "SEO-BOMBEROCDMX-F1-L4 §3 · DATOS-BOMBEROCDMX-F1-L4",
       "h1": "Extintores de CO₂ y clase K en CDMX",
@@ -344,6 +348,7 @@
   {
     "ruta": "/equipo-para-bomberos",
     "consulta": "equipo para bomberos cdmx",
+    "estado": "aprobada",
     "preview": {
       "fuente": "SEO-BOMBEROCDMX-F1-L4 §3 · DATOS-BOMBEROCDMX-F1-L4",
       "h1": "Equipo para bomberos en CDMX: protección personal y respiración autónoma",
@@ -445,6 +450,7 @@
   {
     "ruta": "/equipo-para-bomberos/trajes-y-cascos",
     "consulta": "trajes estructurales y cascos de bombero cdmx",
+    "estado": "aprobada",
     "preview": {
       "fuente": "SEO-BOMBEROCDMX-F1-L4 §3 · DATOS-BOMBEROCDMX-F1-L4",
       "h1": "Trajes y cascos para bomberos en CDMX",
@@ -545,6 +551,7 @@
   {
     "ruta": "/equipo-para-bomberos/respiracion-autonoma-scba",
     "consulta": "equipos de respiracion autonoma scba cdmx",
+    "estado": "aprobada",
     "preview": {
       "fuente": "SEO-BOMBEROCDMX-F1-L4 §3 · DATOS-BOMBEROCDMX-F1-L4",
       "h1": "Equipos de respiración autónoma (SCBA) en CDMX",
@@ -638,6 +645,7 @@
   {
     "ruta": "/deteccion-y-alarma",
     "consulta": "detectores de humo cdmx",
+    "estado": "aprobada",
     "preview": {
       "fuente": "SEO-BOMBEROCDMX-F1-L4 §3 · DATOS-BOMBEROCDMX-F1-L4",
       "h1": "Detección y alarma contra incendio en CDMX",
@@ -739,6 +747,7 @@
   {
     "ruta": "/senalizacion-proteccion-civil",
     "consulta": "señalizacion proteccion civil cdmx",
+    "estado": "aprobada",
     "preview": {
       "fuente": "SEO-BOMBEROCDMX-F1-L4 §3 · DATOS-BOMBEROCDMX-F1-L4",
       "h1": "Señalización de protección civil en CDMX",
@@ -841,6 +850,7 @@
   {
     "ruta": "/hidrantes-y-mangueras",
     "consulta": "hidrantes y mangueras contra incendio cdmx",
+    "estado": "aprobada",
     "preview": {
       "fuente": "SEO-BOMBEROCDMX-F1-L4 §3 · DATOS-BOMBEROCDMX-F1-L4",
       "h1": "Hidrantes y mangueras contra incendio en CDMX",
@@ -941,6 +951,7 @@
   {
     "ruta": "/brigadas-y-primeros-auxilios",
     "consulta": "equipo para brigadas contra incendio cdmx",
+    "estado": "aprobada",
     "preview": {
       "fuente": "SEO-BOMBEROCDMX-F1-L4 §3 · DATOS-BOMBEROCDMX-F1-L4",
       "h1": "Equipo para brigadas y primeros auxilios en CDMX",
@@ -1041,6 +1052,7 @@
   {
     "ruta": "/extintores/agentes-limpios",
     "consulta": "extintores de agentes limpios cdmx",
+    "estado": "aprobada",
     "preview": {
       "fuente": "SEO-BOMBEROCDMX-F1-L4 §3 · DATOS-BOMBEROCDMX-F1-L4",
       "h1": "Extintores de agentes limpios en CDMX",
@@ -1142,6 +1154,7 @@
   {
     "ruta": "/hidrantes-y-mangueras/gabinetes",
     "consulta": "gabinetes y accesorios para extintores cdmx",
+    "estado": "aprobada",
     "preview": {
       "fuente": "SEO-BOMBEROCDMX-F1-L4 §3 · DATOS-BOMBEROCDMX-F1-L4",
       "h1": "Gabinetes contra incendio para hidrantes en CDMX",
@@ -1235,6 +1248,7 @@
   {
     "ruta": "/senalizacion-proteccion-civil/lamparas-de-emergencia",
     "consulta": "lamparas de emergencia proteccion civil cdmx",
+    "estado": "aprobada",
     "preview": {
       "fuente": "SEO-BOMBEROCDMX-F1-L4 §3 · DATOS-BOMBEROCDMX-F1-L4",
       "h1": "Lámparas de emergencia para evacuación en CDMX",
@@ -1329,6 +1343,7 @@
   {
     "ruta": "/brigadas-y-primeros-auxilios/botiquines-y-camillas",
     "consulta": "botiquin primeros auxilios empresa cdmx",
+    "estado": "aprobada",
     "preview": {
       "fuente": "SEO-BOMBEROCDMX-F1-L4 §3 · DATOS-BOMBEROCDMX-F1-L4",
       "h1": "Botiquines y camillas de rescate en CDMX",
@@ -1422,6 +1437,7 @@
   {
     "ruta": "/servicios",
     "consulta": "servicios contra incendio cdmx",
+    "estado": "aprobada",
     "preview": {
       "fuente": "SEO-BOMBEROCDMX-F1-L5 · DATOS-BOMBEROCDMX-F1-L5",
       "h1": "Servicios contra incendio en CDMX",
@@ -1529,6 +1545,7 @@
   {
     "ruta": "/servicios/recarga-y-mantenimiento-de-extintores",
     "consulta": "recarga de extintores cdmx",
+    "estado": "aprobada",
     "preview": {
       "fuente": "NORMATIVA 2126c230 · NOM-154 y modificación 2010 · 1, 4.9, 7.1, 7.2, 10.1 y 10.2",
       "h1": "Recarga y mantenimiento de extintores en CDMX",
@@ -1615,6 +1632,7 @@
   {
     "ruta": "/servicios/prueba-hidrostatica",
     "consulta": "prueba hidrostatica de extintores cdmx",
+    "estado": "aprobada",
     "preview": {
       "fuente": "SEO-BOMBEROCDMX-F1-L5 · DATOS-BOMBEROCDMX-F1-L5",
       "h1": "Prueba hidrostática de extintores en CDMX",
@@ -1728,6 +1746,7 @@
   {
     "ruta": "/servicios/instalacion-de-sistemas",
     "consulta": "instalacion de detectores de humo y alarmas cdmx",
+    "estado": "aprobada",
     "preview": {
       "fuente": "SEO-BOMBEROCDMX-F1-L5 · DATOS-BOMBEROCDMX-F1-L5",
       "h1": "Instalación de sistemas contra incendio en CDMX",
@@ -1838,6 +1857,7 @@
   {
     "ruta": "/servicios/capacitacion-de-brigadas",
     "consulta": "capacitacion brigadas contra incendio cdmx",
+    "estado": "aprobada",
     "preview": {
       "fuente": "SEO-BOMBEROCDMX-F1-L5 · DATOS-BOMBEROCDMX-F1-L5",
       "h1": "Capacitación de brigadas contra incendio en CDMX",
@@ -1949,6 +1969,7 @@
   {
     "ruta": "/servicios/programa-interno-proteccion-civil",
     "consulta": "programa interno proteccion civil cdmx",
+    "estado": "aprobada",
     "preview": {
       "fuente": "SEO-BOMBEROCDMX-F1-L5 · DATOS-BOMBEROCDMX-F1-L5",
       "h1": "Apoyo para programa interno de protección civil en CDMX",
@@ -2067,6 +2088,7 @@
   {
     "ruta": "/normativa-cdmx",
     "consulta": "normativa contra incendios cdmx",
+    "estado": "aprobada",
     "preview": {
       "fuente": "DATOS-BOMBEROCDMX-F1-L6",
       "h1": "Normativa contra incendios en Ciudad de México: leyes locales y NOMs",
@@ -2185,6 +2207,7 @@
   {
     "ruta": "/normativa-cdmx/ley-proteccion-civil-cdmx",
     "consulta": "ley de gestion integral de riesgos y proteccion civil cdmx",
+    "estado": "aprobada",
     "preview": {
       "fuente": "DATOS-BOMBEROCDMX-F1-L6",
       "h1": "Ley de Gestión Integral de Riesgos y Protección Civil de la CDMX",
@@ -2299,6 +2322,7 @@
   {
     "ruta": "/normativa-cdmx/establecimientos-mercantiles-cdmx",
     "consulta": "ley de establecimientos mercantiles cdmx proteccion civil",
+    "estado": "aprobada",
     "preview": {
       "fuente": "DATOS-BOMBEROCDMX-F1-L6",
       "h1": "Ley de Establecimientos Mercantiles para la CDMX: prevención y emergencias",
@@ -2415,6 +2439,7 @@
   {
     "ruta": "/normativa-cdmx/nom-002-stps",
     "consulta": "nom 002 stps 2010 resumen y cumplimiento",
+    "estado": "aprobada",
     "preview": {
       "fuente": "DATOS-BOMBEROCDMX-F1-L6",
       "h1": "NOM-002-STPS-2010: prevención y protección contra incendios en centros de trabajo",
@@ -2528,6 +2553,7 @@
   {
     "ruta": "/normativa-cdmx/nom-154-scfi",
     "consulta": "nom 154 scfi 2005 extintores",
+    "estado": "aprobada",
     "preview": {
       "fuente": "NORMATIVA 2126c230 · NOM-154 y modificación 2010 · 1, 4.9, 7.1, 7.2, 10.1 y 10.2",
       "h1": "NOM-154-SCFI-2005: guía de mantenimiento y recarga de extintores",
@@ -2610,6 +2636,7 @@
   {
     "ruta": "/normativa-cdmx/nom-003-segob",
     "consulta": "nom 003 segob sspc señalizacion",
+    "estado": "aprobada",
     "preview": {
       "fuente": "DATOS-BOMBEROCDMX-F1-L6",
       "h1": "NOM-003-SEGOB-2011: señales y avisos para protección civil",
@@ -2721,6 +2748,7 @@
   {
     "ruta": "/soluciones",
     "consulta": "equipo contra incendio para empresas cdmx",
+    "estado": "aprobada",
     "preview": {
       "fuente": "DATOS-BOMBEROCDMX-F1-L6",
       "h1": "Soluciones contra incendio por tipo de inmueble en CDMX",
@@ -2838,6 +2866,7 @@
   {
     "ruta": "/soluciones/restaurantes-y-cocinas",
     "consulta": "extintores y proteccion civil para restaurantes cdmx",
+    "estado": "aprobada",
     "preview": {
       "fuente": "DATOS-BOMBEROCDMX-F1-L6",
       "h1": "Equipo contra incendio para restaurantes y cocinas comerciales en CDMX",
@@ -2944,6 +2973,7 @@
   {
     "ruta": "/soluciones/oficinas-y-corporativos",
     "consulta": "extintores para oficinas cdmx",
+    "estado": "aprobada",
     "preview": {
       "fuente": "DATOS-BOMBEROCDMX-F1-L6",
       "h1": "Equipo contra incendio para oficinas y corporativos en CDMX",
@@ -3048,6 +3078,7 @@
   {
     "ruta": "/soluciones/condominios-y-edificios",
     "consulta": "extintores y proteccion civil para condominios cdmx",
+    "estado": "aprobada",
     "preview": {
       "fuente": "DATOS-BOMBEROCDMX-F1-L6",
       "h1": "Equipo contra incendio para condominios y edificios habitacionales en CDMX",
@@ -3154,6 +3185,7 @@
   {
     "ruta": "/soluciones/industria-y-bodegas",
     "consulta": "equipo contra incendio para industria y bodegas cdmx",
+    "estado": "aprobada",
     "preview": {
       "fuente": "DATOS-BOMBEROCDMX-F1-L6",
       "h1": "Protección contra incendio para industria, naves y bodegas en CDMX",
@@ -3260,6 +3292,7 @@
   {
     "ruta": "/soluciones/escuelas-y-guarderias",
     "consulta": "proteccion civil y extintores para escuelas cdmx",
+    "estado": "aprobada",
     "preview": {
       "fuente": "DATOS-BOMBEROCDMX-F1-L6",
       "h1": "Seguridad contra incendio para escuelas y guarderías en CDMX",
@@ -3366,6 +3399,7 @@
   {
     "ruta": "/nosotros",
     "consulta": "bomberocdmx",
+    "estado": "aprobada",
     "preview": {
       "fuente": "DATOS-BOMBEROCDMX-F1-L7 · alcance editorial para CDMX",
       "h1": "Sobre Bombero CDMX: catálogo, servicios y guías para la Ciudad de México",
@@ -3475,6 +3509,7 @@
   {
     "ruta": "/contacto",
     "consulta": "contacto bomberocdmx",
+    "estado": "aprobada",
     "preview": {
       "fuente": "DATOS-BOMBEROCDMX-F1-L3 · decisión de Frank sobre contacto",
       "h1": "Contacto de Bombero CDMX",
@@ -3557,6 +3592,7 @@
   {
     "ruta": "/cotizar",
     "consulta": "cotizar extintores y equipo contra incendio cdmx",
+    "estado": "aprobada",
     "preview": {
       "fuente": "DATOS-BOMBEROCDMX-F1-L7 · alcance editorial para CDMX",
       "h1": "Cómo preparar tu solicitud para cotizar equipo y servicios en CDMX",
@@ -3653,6 +3689,7 @@
   {
     "ruta": "/preguntas-frecuentes",
     "consulta": "preguntas frecuentes extintores y proteccion civil cdmx",
+    "estado": "aprobada",
     "preview": {
       "fuente": "DATOS-BOMBEROCDMX-F1-L7 · alcance editorial para CDMX",
       "h1": "Preguntas frecuentes sobre equipo contra incendio y normativa en CDMX",
@@ -3765,6 +3802,7 @@
   {
     "ruta": "/cobertura-cdmx",
     "consulta": "cobertura equipo contra incendio alcaldias cdmx",
+    "estado": "aprobada",
     "preview": {
       "fuente": "DATOS-BOMBEROCDMX-F1-L7 · alcance editorial para CDMX",
       "h1": "Cobertura enfocada en la Ciudad de México y sus 16 alcaldías",
@@ -3877,6 +3915,7 @@
   {
     "ruta": "/catalogo",
     "consulta": "mapa del sitio / catálogo general",
+    "estado": "aprobada",
     "preview": {
       "fuente": "SEO-BOMBEROCDMX-F1-L4 §3 · DATOS-BOMBEROCDMX-F1-L4",
       "h1": "Catálogo de equipo contra incendio en CDMX",
@@ -3970,6 +4009,7 @@
   {
     "ruta": "/servicios/asesoria-tecnica",
     "consulta": "asesoria tecnica",
+    "estado": "aprobada",
     "preview": {
       "fuente": "SEO-BOMBEROCDMX-F1-L5 · DATOS-BOMBEROCDMX-F1-L5",
       "h1": "Asesoría técnica contra incendio en CDMX",
@@ -4083,6 +4123,7 @@
   {
     "ruta": "/servicios/mantenimiento-scba",
     "consulta": "mantenimiento scba",
+    "estado": "aprobada",
     "preview": {
       "fuente": "SEO-BOMBEROCDMX-F1-L5 · DATOS-BOMBEROCDMX-F1-L5",
       "h1": "Mantenimiento de equipos SCBA en CDMX",
@@ -4194,6 +4235,7 @@
   {
     "ruta": "/servicios/capacitacion-nfpa",
     "consulta": "capacitacion nfpa",
+    "estado": "aprobada",
     "preview": {
       "fuente": "SEO-BOMBEROCDMX-F1-L5 · DATOS-BOMBEROCDMX-F1-L5",
       "h1": "Capacitación con referencia NFPA en CDMX",
@@ -4304,6 +4346,7 @@
   {
     "ruta": "/servicios/documentacion-para-licitaciones",
     "consulta": "documentacion para licitaciones",
+    "estado": "aprobada",
     "preview": {
       "fuente": "SEO-BOMBEROCDMX-F1-L5 · DATOS-BOMBEROCDMX-F1-L5",
       "h1": "Documentación para licitaciones de equipo contra incendio en CDMX",
@@ -4413,6 +4456,7 @@
   {
     "ruta": "/servicios/post-venta",
     "consulta": "post venta",
+    "estado": "aprobada",
     "preview": {
       "fuente": "SEO-BOMBEROCDMX-F1-L5 · DATOS-BOMBEROCDMX-F1-L5",
       "h1": "Servicio post-venta para equipo contra incendio en CDMX",

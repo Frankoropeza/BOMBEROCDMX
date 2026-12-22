@@ -1,6 +1,7 @@
 ---
 import '../styles/sitio.css'
+import { esPreview } from '../lib/rutas'
 import IconosMarca from '../components/IconosMarca.astro'
 import BarraContacto from '../components/BarraContacto.astro'
 ---
-<!doctype html><html lang="es-MX"><head><meta charset="utf-8"/><meta name="viewport" content="width=device-width"/><meta name="robots" content="noindex"/><IconosMarca/><title>Página no encontrada | BOMBERO CDMX</title></head><body><main class="wrap bloque"><h1>Página no encontrada</h1><p>La dirección solicitada no está disponible.</p></main><BarraContacto/></body></html>
+<!doctype html><html lang="es-MX"><head><meta charset="utf-8"/><meta name="viewport" content="width=device-width"/>{esPreview && <meta name="robots" content="noindex"/>}<IconosMarca/><title>{esPreview ? 'Página no encontrada | BOMBERO CDMX' : 'Error 404 | Página no encontrada | BOMBERO CDMX'}</title>{!esPreview && <meta name="description" content="Error 404. Página no encontrada en BOMBERO CDMX."/>}</head><body><main class="wrap bloque"><h1>Página no encontrada</h1><p>La dirección solicitada no está disponible.</p></main><BarraContacto/></body></html>
