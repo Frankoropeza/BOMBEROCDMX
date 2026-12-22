@@ -26,5 +26,13 @@
   "NFPA 1981": {
     "titulo": "NFPA 1981 · Standard on Open-Circuit Self-Contained Breathing Apparatus (SCBA) for Emergency Services",
     "url": "https://www.nfpa.org/codes-and-standards/nfpa-1981-standard-development/1981"
+  },
+  "SGIRPC": {
+    "titulo": "Marco normativo de la Secretaría de Gestión Integral de Riesgos y Protección Civil",
+    "url": "https://www.proteccioncivil.cdmx.gob.mx/secretaria/marco-normativo"
+  },
+  "Registro PIPC": {
+    "titulo": "Registro de Programa Interno de Protección Civil",
+    "url": "https://www.cdmx.gob.mx/public/InformacionTramite.xhtml?idTramite=1727"
   }
 }

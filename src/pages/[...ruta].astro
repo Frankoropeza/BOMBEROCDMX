@@ -1,5 +1,6 @@
 ---
 import { publicables } from '../lib/rutas'
+import fuentes from '../config/normas-catalogo.json'
 import { SITE } from '../config/site'
 import ServiciosSeccion from '../components/ServiciosSeccion.astro'
 import { familias } from '../config/catalogo'
@@ -36,7 +37,7 @@ const indiceServicios = entrada.ruta === '/servicios'
 const esServicio = entrada.ruta.startsWith('/servicios/')
 const servicio = entrada.preview?.servicio
 const asociados = fichaCatalogo ? paginas.filter(p => p.ruta.startsWith('/servicios/') &&
-  p.preview?.enlaces.some(([r]) => r === entrada.ruta) && !relacionados.some(([r]) => r === p.ruta)) : []
+  [...(p.preview?.enlaces ?? []), ...(p.preview?.servicio?.familias ?? [])].some(([r]) => r === entrada.ruta) && !relacionados.some(([r]) => r === p.ruta)) : []
 const instalacion = '/servicios/instalacion-de-sistemas'
 const agentes = [
   ['Polvo químico seco (PQS)', 'La clasificación depende de la formulación. Un equipo marcado ABC contempla sólidos combustibles, líquidos inflamables y equipo eléctrico energizado.'],
@@ -83,11 +84,15 @@ const agentes = [
     <h1>{entrada.consulta}</h1><p class="intro">{entrada.contenido}</p>
     {foto && <figure class="foto-interior"><Foto {...foto} sizes="(max-width: 888px) 90vw, 800px"/><figcaption>Ilustración generada con IA.</figcaption></figure>}
   </>}
-  {indiceServicios && <ServiciosSeccion titulo="Servicios disponibles en la Ciudad de México"/>}
+  {indiceServicios && <ServiciosSeccion titulo={h2[0]}/>}
   {servicio && <article class="lectura">
-    {!indiceServicios && <section><h2>{h2[0]}</h2><p>{servicio.alcance}</p></section>}
-    <section><h2>{h2[1]}</h2><p>{servicio.preparacion}</p></section>
-    <section><h2>{h2[2]}</h2><p>{servicio.documento}</p></section>
+    {servicio.parrafos.map((parrafo,i) => (!indiceServicios || i > 0) && <section>
+      <h2>{h2[i]}</h2><p>{parrafo}</p>
+    </section>)}
+    {servicio.referencias.length > 0 && <aside aria-label="Referencias oficiales"><ul>
+      {servicio.referencias.map(id => <li><a data-fuente href={fuentes[id].url}>{fuentes[id].titulo}</a></li>)}
+    </ul></aside>}
+    {servicio.familias.filter(([r]) => disponibles.has(r) && !relacionados.some(([destino]) => destino === r)).map(([r,nombre]) => <p><a href={r}>{nombre}</a></p>)}
   </article>}
   {asociados.length > 0 && <section><h2>Servicios para este equipo</h2><ul>
     {asociados.map(p => <li><a href={p.ruta}>{p.consulta}</a></li>)}

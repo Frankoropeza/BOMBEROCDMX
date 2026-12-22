@@ -153,5 +153,55 @@
     "alt": "Camilla rígida naranja de rescate con correas negras e inmovilizador lateral apoyada junto a un botiquín rígido rojo sobre banca gris clara",
     "origen": "ia",
     "licencia": "generada-para-BOMBEROCDMX"
+  },
+  "catalogo/servicios": {
+    "alt": "Dos especialistas técnicos con gafas de seguridad revisando un extintor rojo portátil y un plano sobre mesa metálica en sala luminosa",
+    "origen": "ia",
+    "licencia": "generada-para-BOMBEROCDMX"
+  },
+  "catalogo/asesoria-tecnica": {
+    "alt": "Especialista en seguridad industrial con gafas revisando un plano arquitectónico sobre mesa luminosa junto a un casco blanco y extintor rojo",
+    "origen": "ia",
+    "licencia": "generada-para-BOMBEROCDMX"
+  },
+  "catalogo/mantenimiento-scba": {
+    "alt": "Técnico con guantes de nitrilo y gafas revisando la válvula de un equipo de respiración autónoma con cilindro amarillo y máscara panorámica",
+    "origen": "ia",
+    "licencia": "generada-para-BOMBEROCDMX"
+  },
+  "catalogo/capacitacion-nfpa": {
+    "alt": "Instructor técnico en aula luminosa mostrando un casco estructural rojo con visera y un chaquetón con bandas reflejantes a tres participantes",
+    "origen": "ia",
+    "licencia": "generada-para-BOMBEROCDMX"
+  },
+  "catalogo/documentacion-para-licitaciones": {
+    "alt": "Escritorio corporativo ordenado con carpetas técnicas grises y rojas lisas, una carpeta abierta con diagrama técnico y un casco blanco",
+    "origen": "ia",
+    "licencia": "generada-para-BOMBEROCDMX"
+  },
+  "catalogo/post-venta": {
+    "alt": "Técnico de soporte con uniforme azul marino y gafas revisando un detector de humo blanco junto a un extintor rojo sobre banco ordenado",
+    "origen": "ia",
+    "licencia": "generada-para-BOMBEROCDMX"
+  },
+  "catalogo/prueba-hidrostatica": {
+    "alt": "Cilindro rojo de extintor dentro de una jaula metálica de prueba hidrostática conectado a un manómetro analógico observado por un técnico",
+    "origen": "ia",
+    "licencia": "generada-para-BOMBEROCDMX"
+  },
+  "catalogo/instalacion-de-sistemas": {
+    "alt": "Técnico con casco blanco liso y gafas protectoras montando un detector de humo blanco en el plafón de un pasillo corporativo luminoso",
+    "origen": "ia",
+    "licencia": "generada-para-BOMBEROCDMX"
+  },
+  "catalogo/capacitacion-de-brigadas": {
+    "alt": "Instructor y tres brigadistas con chalecos reflejantes rojos lisos practicando la sujeción de un extintor portátil en un patio exterior",
+    "origen": "ia",
+    "licencia": "generada-para-BOMBEROCDMX"
+  },
+  "catalogo/programa-interno-proteccion-civil": {
+    "alt": "Dos especialistas con chalecos neutros y portapapeles en recorrido preventivo junto a puerta antipánico, extintor rojo y señal verde pictográfica",
+    "origen": "ia",
+    "licencia": "generada-para-BOMBEROCDMX"
   }
 }
