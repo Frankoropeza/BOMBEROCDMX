@@ -10,7 +10,7 @@ heroImage: "guia-brigadas-capacitacion"
 alt: "Tres brigadistas vistos de espaldas con cascos y chalecos de alta visibilidad lisos practicando postura con un extintor rojo en un patio de concreto limpio"
 faqTitulo: "Preguntas frecuentes sobre brigadas contra incendio"
 fuentes:
-  - titulo: "NOM-002-STPS-2010 · 9.1 y 10.1, pág. 11, y 11.1, pág. 12"
+  - titulo: "NOM-002-STPS-2010 · 5.7, pág. 6; 9.1 y 10.1, pág. 11; 11.1, pág. 12"
     url: "https://dof.gob.mx/normasOficiales/4228/stps/stps.htm"
 relacionados:
   - ["/brigadas-y-primeros-auxilios/botiquines-y-camillas/botiquin-de-brigada", "botiquín de brigada de primeros auxilios"]
@@ -87,4 +87,4 @@ Ubica extintores, señales y botiquín en el plano. Si se contempla una camilla 
 
 ## Fuentes
 
-- [NOM-002-STPS-2010 · 9.1 y 10.1, pág. 11, y 11.1, pág. 12](https://dof.gob.mx/normasOficiales/4228/stps/stps.htm)
+- [NOM-002-STPS-2010 · 5.7, pág. 6; 9.1 y 10.1, pág. 11; 11.1, pág. 12](https://dof.gob.mx/normasOficiales/4228/stps/stps.htm)

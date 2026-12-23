@@ -11,6 +11,10 @@ interface Props {
   guia: boolean
 }
 const { entrada, migas, secundario, guia, badges } = Astro.props
+const textoSecundario = secundario[0] === '/servicios/recarga-y-mantenimiento-de-extintores' ? 'Recarga de extintores' : secundario[1]
+const etiquetaSecundaria = entrada.ruta.startsWith('/guias/')
+  ? textoSecundario.charAt(0).toLocaleUpperCase('es-MX') + textoSecundario.slice(1)
+  : textoSecundario
 const foto = entrada.preview?.foto
 const etiqueta = badges ? 'Ficha técnica' : guia ? 'Guía normativa' : entrada.ruta.startsWith('/servicios/') ? 'Servicio'
   : entrada.ruta.startsWith('/guias') ? 'Guías de decisión'
@@ -28,7 +32,7 @@ const cotizar = entrada.ruta === '/cotizar'
         {guia ? <a class="btn primario" href="#pasajes">Tabla de pasajes normativos</a>
           : cotizar ? <a class="btn primario" href="#preparacion">Datos para la cotización</a>
           : <a class="btn primario" href="/cotizar">Preparar cotización</a>}
-        <a class="btn secundario" href={secundario[0]}>{secundario[0] === '/servicios/recarga-y-mantenimiento-de-extintores' ? 'Recarga de extintores' : secundario[1]}</a>
+        <a class="btn secundario" href={secundario[0]}>{etiquetaSecundaria}</a>
       </div>
     </div>
     {foto ? <figure class="foto-interior"><Foto {...foto} prioritaria sizes={tamanosInterior}/><figcaption>Ilustración generada con IA.</figcaption></figure>

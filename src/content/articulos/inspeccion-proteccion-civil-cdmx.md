@@ -16,6 +16,8 @@ fuentes:
     url: "https://data.consejeria.cdmx.gob.mx/images/leyes/leyes/LEY_DE_GESTION_INTEGRAL_DE_RIESGOS_Y_PROTECCION_CIVIL_DE_LA_CDMX_4.pdf"
   - titulo: "NOM-003-SEGOB-2011 · Tabla 1, pág. 18"
     url: "https://dof.gob.mx/nota_detalle.php?codigo=5226545&fecha=23/12/2011"
+  - titulo: "Registro de Programa Interno de Protección Civil · Ficha de trámite 1727"
+    url: "https://www.cdmx.gob.mx/public/InformacionTramite.xhtml?idTramite=1727"
 relacionados:
   - ["/extintores/pqs/4-5-kg", "extintor PQS de 4.5 kg"]
   - ["/senalizacion-proteccion-civil/lamparas-de-emergencia/lampara-led-dos-faros", "lámpara de emergencia LED de dos faros"]
@@ -93,3 +95,4 @@ Anota las fechas tal como figuran en cada documento. La ley mercantil habla de r
 - [Ley de Establecimientos Mercantiles para la Ciudad de México · Artículos 8 VI y 10 XI–XII, págs. 8 y 10–11](https://data.consejeria.cdmx.gob.mx/images/leyes/leyes/LEY_DE_ESTABLECIMIENTOS_MERCANTILES_PARA_LA_CDMX_5.7.pdf)
 - [Ley de Gestión Integral de Riesgos y Protección Civil de la Ciudad de México · Artículos 58 y 62, págs. 31 y 34](https://data.consejeria.cdmx.gob.mx/images/leyes/leyes/LEY_DE_GESTION_INTEGRAL_DE_RIESGOS_Y_PROTECCION_CIVIL_DE_LA_CDMX_4.pdf)
 - [NOM-003-SEGOB-2011 · Tabla 1, pág. 18](https://dof.gob.mx/nota_detalle.php?codigo=5226545&fecha=23/12/2011)
+- [Registro de Programa Interno de Protección Civil · Ficha de trámite 1727](https://www.cdmx.gob.mx/public/InformacionTramite.xhtml?idTramite=1727)

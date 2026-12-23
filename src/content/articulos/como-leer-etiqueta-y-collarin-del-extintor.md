@@ -61,7 +61,7 @@ Si el dato de capacidad está completo pero el mes del servicio es ilegible, reg
 
 Revisa el **cuello del cilindro** únicamente después de identificar el tipo de equipo. El numeral 7.2 de la NOM-154 limita el collarín a PQS de presión contenida con manómetro.
 
-El numeral 7.2 de la NOM-154 especifica material no elástico y colocación en el cuello de manera que retirarlo requiera abrir el extintor o deteriorar el collarín. Para comprobar los datos, busca la razón social del prestador, la contraseña oficial, el año y mes del servicio y el holograma de la unidad de verificación. Imagina una entrega que incluye polvo de presión contenida con manómetro y bióxido de carbono.
+El numeral 7.2 de la NOM-154 especifica material no elástico y colocación en el cuello de manera que retirarlo requiera abrir el extintor o deteriorar el collarín. Para comprobar los datos, busca la razón social del prestador, la contraseña oficial, el año y mes del servicio y el holograma de la unidad de verificación. Una misma entrega puede incluir un extintor de polvo de presión contenida con manómetro y otro de bióxido de carbono.
 
 Examina el cuello del primero y coteja la identificación con la etiqueta. En el de CO₂, la ausencia de collarín concuerda con el alcance del numeral. El control de la etiqueta de servicio sigue siendo pertinente para ambos.
 

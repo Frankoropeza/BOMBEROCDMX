@@ -10,7 +10,7 @@ heroImage: "guia-pipc-quien-esta-obligado"
 alt: "Escritorio luminoso con plano esquemático de evacuación con flechas verdes y puntos rojos sin textos, carpeta cerrada, casco blanco liso y bolígrafo"
 faqTitulo: "Preguntas frecuentes sobre obligatoriedad del PIPC en CDMX"
 fuentes:
-  - titulo: "Ley de Gestión Integral de Riesgos y Protección Civil de la Ciudad de México · Artículos 58 y 62, págs. 31 y 34"
+  - titulo: "Ley de Gestión Integral de Riesgos y Protección Civil de la Ciudad de México · Artículos 58 y 62, págs. 31–32 y 34"
     url: "https://data.consejeria.cdmx.gob.mx/images/leyes/leyes/LEY_DE_GESTION_INTEGRAL_DE_RIESGOS_Y_PROTECCION_CIVIL_DE_LA_CDMX_4.pdf"
   - titulo: "Ley de Establecimientos Mercantiles para la Ciudad de México · Artículos 8 VI y 10 XI, págs. 8 y 10"
     url: "https://data.consejeria.cdmx.gob.mx/images/leyes/leyes/LEY_DE_ESTABLECIMIENTOS_MERCANTILES_PARA_LA_CDMX_5.7.pdf"
@@ -101,6 +101,6 @@ Esa comprobación interna ayuda a explicar el programa durante una visita, pero 
 
 ## Fuentes
 
-- [Ley de Gestión Integral de Riesgos y Protección Civil de la Ciudad de México · Artículos 58 y 62, págs. 31 y 34](https://data.consejeria.cdmx.gob.mx/images/leyes/leyes/LEY_DE_GESTION_INTEGRAL_DE_RIESGOS_Y_PROTECCION_CIVIL_DE_LA_CDMX_4.pdf)
+- [Ley de Gestión Integral de Riesgos y Protección Civil de la Ciudad de México · Artículos 58 y 62, págs. 31–32 y 34](https://data.consejeria.cdmx.gob.mx/images/leyes/leyes/LEY_DE_GESTION_INTEGRAL_DE_RIESGOS_Y_PROTECCION_CIVIL_DE_LA_CDMX_4.pdf)
 - [Ley de Establecimientos Mercantiles para la Ciudad de México · Artículos 8 VI y 10 XI, págs. 8 y 10](https://data.consejeria.cdmx.gob.mx/images/leyes/leyes/LEY_DE_ESTABLECIMIENTOS_MERCANTILES_PARA_LA_CDMX_5.7.pdf)
 - [Registro de Programa Interno de Protección Civil · Ficha de trámite 1727](https://www.cdmx.gob.mx/public/InformacionTramite.xhtml?idTramite=1727)

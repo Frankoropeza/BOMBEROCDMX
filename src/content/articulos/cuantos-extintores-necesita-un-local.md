@@ -10,7 +10,7 @@ heroImage: "guia-cuantos-extintores-local"
 alt: "Pasillo comercial moderno y despejado con un extintor rojo liso montado en soporte de muro a altura accesible sin obstrucciones ni textos visibles"
 faqTitulo: "Preguntas frecuentes sobre cantidad y ubicación de extintores"
 fuentes:
-  - titulo: "NOM-002-STPS-2010 · 7.17 y 7.18, pág. 10"
+  - titulo: "NOM-002-STPS-2010 · 7.2 b), pág. 7; 7.17 y 7.18, pág. 10"
     url: "https://dof.gob.mx/normasOficiales/4228/stps/stps.htm"
 relacionados:
   - ["/extintores/pqs/6-kg", "extintor PQS portátil de 6 kg"]
@@ -52,7 +52,7 @@ Sigue el **recorrido real** alrededor de muebles y divisiones. Mide desde los pu
 
 La Tabla 1 de la NOM-002 (pág. 10) fija 23 m para las clases A, C y D en ambos grados de riesgo. Para B son 15 m en riesgo ordinario y 10 m en alto, con una excepción de hasta 15 m para equipo móvil en riesgo alto. Para K son 10 m en ambos casos.
 
-Imagina una cocina cuyo extintor parece cercano desde la entrada, pero la barra obliga a caminar 12 m desde la freidora. Ese punto rebasa los 10 m de la clase K. Prueba otra ubicación, mide las vueltas de nuevo y marca en el plano el trayecto que sí queda dentro del límite.
+En una cocina donde la barra obliga a caminar 12 m desde la freidora hasta el extintor, el recorrido rebasa los 10 m de la clase K. Prueba otra ubicación, mide las vueltas de nuevo y marca en el plano el trayecto que sí queda dentro del límite.
 
 ## Tabla resumen de dotación, distancias y colocación NOM-002
 
@@ -89,4 +89,4 @@ En el plano del local identifica qué unidad saldrá y cuál ocupará el soporte
 
 ## Fuentes
 
-- [NOM-002-STPS-2010 · 7.17 y 7.18, pág. 10](https://dof.gob.mx/normasOficiales/4228/stps/stps.htm)
+- [NOM-002-STPS-2010 · 7.2 b), pág. 7; 7.17 y 7.18, pág. 10](https://dof.gob.mx/normasOficiales/4228/stps/stps.htm)

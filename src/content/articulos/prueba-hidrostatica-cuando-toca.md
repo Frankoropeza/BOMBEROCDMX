@@ -50,9 +50,7 @@ Un comprobante de recarga reciente no resuelve por sí solo la ausencia de ese m
 
 ## Cada cuántos años toca según tipo de cilindro (Tabla VII.5 orientativa)
 
-El numeral 5.6 de la NOM-154 contempla el **marcado de la prueba**. Si falta una marca clara de la fecha, el prestador debe efectuar la prueba y marcarla en placa permanente.
-
-En la Tabla VII.5 de la Guía de Referencia VII (pág. 51), el renglón de polvo químico seco con presión contenida y costuras de soldadura indica cinco años. El de cartucho de presurizado exterior señala doce; los de bióxido de carbono y agentes limpios indican cinco. Se trata de una referencia orientativa.
+En la Tabla VII.5 de la Guía de Referencia VII (pág. 51), el renglón de polvo químico seco con presión contenida y costuras de soldadura indica **cinco años**. El de cartucho de presurizado exterior señala doce; los de bióxido de carbono y agentes limpios indican cinco. Se trata de una referencia orientativa.
 
 La NOM-154, numeral 5.6, dispone prueba al menos cada cinco años para los cilindros de presión contenida a base de agua, bióxido de carbono y polvo químico seco que enumera. Un pedido que solo diga «extintor de polvo» deja sin resolver el tipo de recipiente. Identifícalo antes de elegir el intervalo.
 
