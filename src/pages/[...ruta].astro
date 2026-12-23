@@ -1,5 +1,6 @@
 ---
-import { nombreFicha, publicables } from '../lib/rutas'
+import FichaEquipo from '../components/FichaEquipo.astro'
+import { fichas, nombreFicha, publicables } from '../lib/rutas'
 import fuentes from '../config/normas-catalogo.json'
 import FormularioCotizacion from '../components/FormularioCotizacion.astro'
 import { SITE } from '../config/site'
@@ -36,6 +37,7 @@ const claveAmpliacion = entrada.ruta.slice(1).replaceAll('/', '--')
 const documento = ampliaciones[`../components/ampliaciones/${claveAmpliacion}.md`]
 const Ampliacion = documento?.Content
 const meta = buildMeta(entrada.ruta, entrada.modulos!, entrada.descripcion!)
+const ficha = fichas.find(f => f.ruta === entrada.ruta)
 const portada = entrada.ruta === '/'
 const recarga = '/servicios/recarga-y-mantenimiento-de-extintores'
 const norma = '/normativa-cdmx/nom-154-scfi'
@@ -54,16 +56,20 @@ const asociados = fichaCatalogo ? paginas.filter(p => p.ruta.startsWith('/servic
   [...(p.preview?.enlaces ?? []), ...(p.preview?.servicio?.familias ?? [])].some(([r]) => r === entrada.ruta) && !relacionados.some(([r]) => r === p.ruta)) : []
 const guia = entrada.ruta.startsWith('/normativa-cdmx/')
 const destino = (prefijo: string) => relacionados.find(([ruta]) => ruta.startsWith(prefijo))
-const secundario = guia ? destino('/servicios/') ?? ['/catalogo','Catálogo de equipo']
+const secundario = ficha ? [ficha.servicio, paginas.find(p => p.ruta === ficha.servicio)!.consulta] : guia ? destino('/servicios/') ?? ['/catalogo','Catálogo de equipo']
   : esServicio ? destino('/normativa-cdmx/') ?? ['/normativa-cdmx','Normativa CDMX']
   : destino('/servicios/') ?? (asociados[0] ? [asociados[0].ruta, asociados[0].consulta]
   : entrada.ruta === '/catalogo' ? ['/servicios','Servicios contra incendio'] : ['/catalogo','Catálogo de equipo'])
 const pasos = ['paso-1-inmueble','paso-2-area','paso-3-equipo','paso-4-cantidades','paso-5-documentos']
 const migas: { ruta: string; nombre: string }[] = []
 if (!portada) migas.push({ ruta: '/', nombre: SITE.nombreSocial })
-if (fichaCatalogo && entrada.ruta !== '/catalogo' && disponibles.has('/catalogo'))
+if ((fichaCatalogo || ficha) && entrada.ruta !== '/catalogo' && disponibles.has('/catalogo'))
   migas.push({ ruta: '/catalogo', nombre: 'Catálogo de equipo' })
 const superior = paginas.find(p => p.ruta !== '/' && p.ruta === entrada.ruta.slice(0, entrada.ruta.lastIndexOf('/')))
+if (ficha && superior && superior.ruta.split('/').length > 2) {
+  const familia = paginas.find(p => p.ruta === '/' + superior.ruta.split('/')[1])
+  if (familia) migas.push({ ruta: familia.ruta, nombre: nombreFicha(familia) })
+}
 if (superior) {
   const nombre = fichaCatalogo ? nombreFicha(superior) : superior.ruta === '/servicios' ? 'Servicios contra incendio' : superior.consulta
   migas.push({ ruta: superior.ruta, nombre })
@@ -77,6 +83,19 @@ const lista = portada
   : coleccion ? elementos.map(p => ({ ruta: p.ruta, nombre: fichaCatalogo ? nombreFicha(p) : p.consulta })) : []
 const nodos = nodosPagina(entrada.ruta, meta, { migas, lista, coleccion, encabezado: entrada.consulta })
 const social = fotoSocial(entrada)
+if (ficha) {
+  const productId = meta.canonical + '#product'
+  const web = nodos.find(n => n['@id'] === meta.canonical + '#webpage')!
+  web.mainEntity = { '@id': productId }
+  nodos.push({
+    '@type': 'Product', '@id': productId, name: ficha.tipo, description: ficha.usoPrevisto,
+    category: superior?.consulta, image: new URL(rutaSocial(social), SITE.url).href,
+    additionalProperty: ficha.specs.flatMap(s => typeof s.fuente === 'object' ? [{
+      '@type': 'PropertyValue', name: s.nombre, value: s.valor, description: s.fuente.documento + ', pág. ' + s.fuente.pagina
+    }] : []),
+  })
+}
+const hijas = fichas.filter(f => f.familiaPadre === entrada.ruta && disponibles.has(f.ruta))
 const fotoPrioritaria = social && await getImage({
   ...variantesFoto(imagen(social.direccion, social.nombre).src, true), format: 'avif',
 })
@@ -116,10 +135,12 @@ const agentes = [
   <ServiciosSeccion titulo={h2[3]}/>
   <CierreEditorial {entrada} {relacionados} {disponibles} canonical={meta.canonical} {nodos}/>
 </> : <div class="wrap interior">
-  <CabeceraInterior {entrada} {migas} {guia} {secundario}/>
+  <CabeceraInterior {entrada} {migas} {guia} {secundario} badges={ficha?.badges}/>
   <div class:list={[{'con-lateral': guia || esServicio}]}>
   {(guia || esServicio) && <AsideConsulta {guia} titulos={h2} encabezados={guia ? documento?.getHeadings().filter(h => h.depth === 2) : undefined} normaEspecial={entrada.ruta === norma} relacionado={secundario}/>}
   <div class="principal">
+  {ficha && <FichaEquipo {ficha} servicio={secundario}/>}
+  {hijas.length > 0 && <section><h2>Fichas técnicas por equipo</h2><ul>{hijas.map(f => <li><a href={f.ruta}>{f.tipo}</a></li>)}</ul></section>}
   {fichaCatalogo && <FamiliaCatalogo {entrada} {paginas}/>}
   {cotizar && <section class="lectura" id="preparacion" aria-label="Lista para preparar la cotización"><ol class="rejilla">
     {entrada.preview?.bloques?.map((b,i) => <li class="tarjeta"><Icono nombre={pasos[i]}/><h2>{h2[i]}</h2><p>{b.texto}</p></li>)}

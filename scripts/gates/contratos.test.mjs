@@ -34,6 +34,14 @@ test("una entrada nueva, sin fuente o en borrador permanece cerrada", () => {
   ])
     assert.equal(publicables([{ ...entrada, ...campos }]).length, 0);
 });
+test("una cifra sin respaldo documental impide compilar la ficha", async () => {
+  const { especificacion } = await import("../../src/schemas/fichas.ts");
+  const fila = { nombre: "Descarga", valor: "8 a 25 s" };
+  for (const fuente of [undefined, "ficha del fabricante", {}])
+    assert.equal(especificacion.safeParse({ ...fila, fuente }).success, false);
+  assert.ok(especificacion.safeParse({ ...fila, fuente: entrada.fuentes[0] }).success);
+});
+
 test("un hijo solo se emite con el padre publicable", () => {
   const hijo = { ...entrada, ruta: "/servicios" };
   assert.equal(publicables([hijo]).length, 0);
@@ -56,10 +64,10 @@ test("la tripleta exige los tres módulos aprobados en título y descripción", 
   );
 });
 
-test("producción publica las mismas 44 páginas editoriales que preview", async () => {
+test("producción publica las mismas 54 páginas editoriales que preview", async () => {
   const { manifiesto } = await import("../../src/lib/rutas.ts");
   const preview = publicables(manifiesto, true);
-  assert.equal(preview.length, 44);
+  assert.equal(preview.length, 54);
   for (const ruta of ["/nosotros", "/cotizar", "/preguntas-frecuentes", "/cobertura-cdmx"])
     assert.ok(preview.some(e => e.ruta === ruta), ruta);
   assert.ok(!preview.some(e => e.ruta === "/aviso-de-privacidad"));

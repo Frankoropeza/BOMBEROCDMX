@@ -1,9 +1,10 @@
 ---
 import Icono from './Icono.astro'
-interface Props { guia: boolean; titulos: string[]; encabezados?: { slug: string; text: string }[]; normaEspecial: boolean; relacionado: string[] }
-const { guia, titulos, encabezados = [], normaEspecial, relacionado } = Astro.props
+interface Props { resumen?: string[]; guia: boolean; titulos: string[]; encabezados?: { slug: string; text: string }[]; normaEspecial: boolean; relacionado: string[] }
+const { guia, resumen, titulos, encabezados = [], normaEspecial, relacionado } = Astro.props
 ---
 <aside class="lateral">
+  {resumen && <nav class="tarjeta" aria-label="En esta página"><strong>En esta página</strong><ul>{titulos.map((t,i) => <li><a href={i === 5 ? "#preguntas" : "#seccion-" + (i+1)}>{t}</a></li>)}</ul></nav>}
   {guia ? <>
     <nav class="tarjeta" aria-label="En esta página"><strong>En esta página</strong><ul>
       {titulos.slice(0,5).map((titulo,i) => <li><a href={'#seccion-' + (i+1)}>{titulo}</a></li>)}
@@ -12,8 +13,8 @@ const { guia, titulos, encabezados = [], normaEspecial, relacionado } = Astro.pr
       <li><a href="#preguntas">{titulos[5]}</a></li>
     </ul></nav>
     <div class="tarjeta tarjeta-fuentes"><strong>Fuentes verificadas</strong><a href="#fuentes">Fuentes del documento</a></div>
-  </> : <section class="tarjeta"><strong>Resumen de consulta</strong><ul class="resumen">
-    {['Tipo de inmueble','Equipo o servicio requerido','Cantidad aproximada'].map(texto => <li><Icono nombre="util-verificacion"/>{texto}</li>)}
+  </> : <section class="tarjeta"><strong>{resumen ? 'Resumen técnico' : 'Resumen de consulta'}</strong><ul class="resumen">
+    {(resumen ?? ['Tipo de inmueble','Equipo o servicio requerido','Cantidad aproximada']).map(texto => <li><Icono nombre="util-verificacion"/>{texto}</li>)}
   </ul><a class="btn primario" href="/cotizar">Preparar cotización</a></section>}
   <a href={relacionado[0]}>{relacionado[1]}</a>
 </aside>

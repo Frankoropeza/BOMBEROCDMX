@@ -129,6 +129,25 @@ for (const [stem, arr] of twinPairs.slice(0, 15)) {
 }
 
 console.log(`check-duplicacion: ${files.length} documentos revisados · ${repeatedFaqs.length} FAQ(s) repetidas (3+) · ${twinPairs.length} par(es) gemelo(s).`);
-if (strict && (repeatedFaqs.length > 0 || twinPairs.length > 0)) {
+const archivoFichas = path.join(targetRepo, 'src/config/fichas.json');
+let duplicadosFicha = 0;
+if (existsSync(archivoFichas)) {
+  const fichas = Object.values(JSON.parse(readFileSync(archivoFichas, 'utf8')));
+  const vistos = new Map();
+  for (const f of fichas) {
+    const textos = [f.usoPrevisto, ...f.aplicaciones, ...f.cotizacion, f.mantenimiento, ...f.faq.flat()];
+    for (const texto of textos) {
+      const clave = normalize(texto);
+      const anterior = vistos.get(clave);
+      if (anterior && anterior !== f.ruta) {
+        console.error('Texto repetido en fichas:', anterior, f.ruta, texto);
+        duplicadosFicha++;
+      }
+      vistos.set(clave, f.ruta);
+    }
+  }
+  console.log('check-duplicacion: %d fichas · %d textos repetidos.', fichas.length, duplicadosFicha);
+}
+if (strict && (repeatedFaqs.length > 0 || twinPairs.length > 0 || duplicadosFicha > 0)) {
   process.exit(1);
 }

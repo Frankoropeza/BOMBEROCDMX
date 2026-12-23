@@ -1,0 +1,1577 @@
+{
+  "extintores/pqs/4-5-kg": {
+    "ruta": "/extintores/pqs/4-5-kg",
+    "familiaPadre": "/extintores/pqs",
+    "tipo": "Extintor PQS de 4.5 kg",
+    "claseDeFuego": "ABC o BC, según formulación",
+    "usoPrevisto": "La administración de una oficina puede cotizar un extintor portátil de polvo químico seco tomando como referencia el punto de montaje previsto.",
+    "specs": [
+      {
+        "nombre": "Referencia NOM-002 Guía VII (orientativa)",
+        "valor": "Tipo I/II · 4.5 a 27.2 kg · alcance mínimo 3.0 m · descarga 8 a 25 s · manguera mínima 40/50 cm.",
+        "fuente": {
+          "cuaderno": "BOMBEROCDMX · Fuentes normativas",
+          "documento": "NOM-002-STPS-2010 · Tabla VII.2",
+          "pagina": 49,
+          "url": "https://dof.gob.mx/normasOficiales/4228/stps/stps.htm"
+        }
+      },
+      {
+        "nombre": "Clases de fuego por formulación",
+        "valor": "Polvo ABC para A, B y C. Polvo BC para B y C.",
+        "fuente": {
+          "cuaderno": "BOMBEROCDMX · Fuentes normativas",
+          "documento": "NOM-002-STPS-2010 · Tabla VII.1",
+          "pagina": 49,
+          "url": "https://dof.gob.mx/normasOficiales/4228/stps/stps.htm"
+        }
+      },
+      {
+        "nombre": "Altura máxima de colocación en centros de trabajo",
+        "valor": "1.50 m desde el piso hasta la parte más alta del extintor.",
+        "fuente": {
+          "cuaderno": "BOMBEROCDMX · Fuentes normativas",
+          "documento": "NOM-002-STPS-2010 · 7.17 f)",
+          "pagina": 10,
+          "url": "https://dof.gob.mx/normasOficiales/4228/stps/stps.htm"
+        }
+      },
+      {
+        "nombre": "Mantenimiento en centros de trabajo",
+        "valor": "Por lo menos una vez al año y como resultado de las revisiones mensuales. Sustitución temporal en la misma ubicación por un equipo de al menos el mismo tipo y capacidad.",
+        "fuente": {
+          "cuaderno": "BOMBEROCDMX · Fuentes normativas",
+          "documento": "NOM-002-STPS-2010 · 7.18",
+          "pagina": 10,
+          "url": "https://dof.gob.mx/normasOficiales/4228/stps/stps.htm"
+        }
+      },
+      {
+        "nombre": "Capacidad nominal y prestaciones del modelo",
+        "valor": "Según ficha del fabricante",
+        "fuente": "ficha del fabricante"
+      }
+    ],
+    "aplicaciones": [
+      "En un pasillo de oficinas, registra el espacio libre junto al soporte y el sentido de apertura de la puerta más cercana."
+    ],
+    "cotizacion": [
+      "Pide un dibujo del soporte, las dimensiones del cilindro y la masa total con la carga completa."
+    ],
+    "mantenimiento": "Conserva juntos el registro del punto de montaje y la etiqueta del servicio para identificar el equipo cuando regrese del taller.",
+    "normas": [
+      {
+        "id": "NOM-002-STPS-2010",
+        "texto": "Guía de referencia VII · selección y características de los extintores. Documento informativo de aplicación orientativa.",
+        "url": "https://dof.gob.mx/normasOficiales/4228/stps/stps.htm"
+      },
+      {
+        "id": "NOM-154-SCFI-2005",
+        "texto": "Servicio de mantenimiento y recarga de extintores.",
+        "url": "https://dof.gob.mx/normasOficiales/791/NOM-154-SCFI-2005/NOM-154-SCFI-2005.htm"
+      },
+      {
+        "id": "NOM-002 · Guía VIII.2, pág. 53",
+        "texto": "Identificación del ingrediente activo, fórmula y porcentaje en los documentos que amparan el producto. Guía orientativa.",
+        "url": "https://dof.gob.mx/normasOficiales/4228/stps/stps.htm"
+      }
+    ],
+    "faq": [
+      [
+        "¿Qué alcance y descarga señala la NOM-002 para un PQS de 4.5 kg?",
+        "La Guía de Referencia VII (Tabla VII.2, pág. 49, orientativa) indica para el rango de 4.5 a 27.2 kg un alcance mínimo de 3.0 m, descarga de 8 a 25 segundos y manguera de 40 o 50 cm."
+      ],
+      [
+        "¿Qué clases de fuego cubre un extintor PQS de 4.5 kg?",
+        "Según la Tabla VII.1 (orientativa, pág. 49), el PQS ABC cubre clases A, B y C y el PQS BC cubre clases B y C; siempre confirma la clasificación impresa en la etiqueta del modelo."
+      ],
+      [
+        "¿A qué altura máxima debe instalarse un extintor de 4.5 kg?",
+        "Conforme a la NOM-002-STPS-2010 numeral 7.17 f) (pág. 10), la altura no debe superar 1.50 m medidos desde el piso hasta la parte más alta del extintor."
+      ],
+      [
+        "¿Qué información química debe entregar el fabricante con el equipo?",
+        "De acuerdo con la Guía de Referencia VIII (VIII.2, pág. 53), los documentos que amparan el producto deben incluir el nombre del ingrediente activo, su fórmula química y el porcentaje de agente extintor."
+      ],
+      [
+        "¿Cada cuánto requiere mantenimiento un PQS de 4.5 kg en centros de trabajo?",
+        "El numeral 7.18 de la NOM-002 (pág. 10) establece mantenimiento al menos una vez por año, con reemplazo temporal del mismo tipo y capacidad durante el servicio."
+      ],
+      [
+        "¿Cuándo aplica el collarín de verificación en un PQS de 4.5 kg?",
+        "La NOM-154-SCFI-2005 numeral 7.2 lo prevé para extintores de polvo químico seco de presión contenida con manómetro al recibir servicio de mantenimiento o recarga."
+      ],
+      [
+        "¿Cuál es el intervalo orientativo de prueba hidrostática para este cilindro?",
+        "La Tabla VII.5 de la Guía VII de la NOM-002 (pág. 51, orientativa) señala 5 años para PQS con presión contenida y costuras de soldadura, y 12 años para cartucho exterior."
+      ],
+      [
+        "¿Qué datos conviene preparar para cotizar extintores PQS de 4.5 kg en CDMX?",
+        "Indica cantidad de unidades, áreas donde se instalarán, si requieres soporte o gabinete y las características del inmueble."
+      ]
+    ],
+    "imagen": {
+      "src": "catalogo/extintor-pqs-4-5-kg",
+      "alt": "Extintor portátil de polvo químico seco 4.5 kg rojo con manómetro en zona verde, manguera negra y boquilla sobre fondo neutro de estudio",
+      "origen": "ia",
+      "licencia": "render-propio"
+    },
+    "solucion": "/soluciones/oficinas-y-corporativos",
+    "servicio": "/servicios/recarga-y-mantenimiento-de-extintores",
+    "modulos": [
+      "Extintor PQS 4.5 kg",
+      "Ficha Técnica CDMX",
+      "Bombero CDMX"
+    ],
+    "descripcion": "Consulta el extintor PQS 4.5 kg en esta ficha técnica CDMX: alcance, descarga y mantenimiento con referencias NOM-002 y NOM-154 en Bombero CDMX.",
+    "publicable": true,
+    "h1": "Extintor PQS 4.5 kg: ficha técnica y criterios de selección en CDMX",
+    "badges": [
+      "Tipo: Portátil PQS",
+      "Clases (Guía VII.1 orientativa): A, B, C (ABC) o B, C (BC)",
+      "Uso: Oficinas, comercios y áreas generales"
+    ],
+    "secciones": [
+      "Especificaciones técnicas y fuentes",
+      "Aplicaciones por inmueble en CDMX",
+      "Qué pedir al cotizar y al fabricante",
+      "Mantenimiento, colocación y prueba hidrostática",
+      "Equipos y servicios relacionados",
+      "Preguntas frecuentes sobre el extintor PQS 4.5 kg"
+    ],
+    "enlaces": [
+      [
+        "/extintores/pqs",
+        "extintores de polvo químico seco PQS"
+      ],
+      [
+        "/soluciones/oficinas-y-corporativos",
+        "equipo contra incendio para oficinas en CDMX"
+      ],
+      [
+        "/servicios/recarga-y-mantenimiento-de-extintores",
+        "recarga y mantenimiento de extintores NOM-154"
+      ],
+      [
+        "/normativa-cdmx/nom-002-stps",
+        "guía de distancias y dotación NOM-002-STPS"
+      ]
+    ]
+  },
+  "extintores/pqs/6-kg": {
+    "ruta": "/extintores/pqs/6-kg",
+    "familiaPadre": "/extintores/pqs",
+    "tipo": "Extintor PQS de 6 kg",
+    "claseDeFuego": "ABC o BC, según formulación",
+    "usoPrevisto": "Para cotizar equipos portátiles de polvo químico seco en un plantel, el responsable de compras puede organizar la solicitud por edificio y por nivel.",
+    "specs": [
+      {
+        "nombre": "Referencia NOM-002 Guía VII (orientativa)",
+        "valor": "Tipo I/II · 4.5 a 27.2 kg · alcance mínimo 3.0 m · descarga 8 a 25 s · manguera mínima 40/50 cm.",
+        "fuente": {
+          "cuaderno": "BOMBEROCDMX · Fuentes normativas",
+          "documento": "NOM-002-STPS-2010 · Tabla VII.2",
+          "pagina": 49,
+          "url": "https://dof.gob.mx/normasOficiales/4228/stps/stps.htm"
+        }
+      },
+      {
+        "nombre": "Clases de fuego por formulación",
+        "valor": "Polvo ABC para A, B y C. Polvo BC para B y C.",
+        "fuente": {
+          "cuaderno": "BOMBEROCDMX · Fuentes normativas",
+          "documento": "NOM-002-STPS-2010 · Tabla VII.1",
+          "pagina": 49,
+          "url": "https://dof.gob.mx/normasOficiales/4228/stps/stps.htm"
+        }
+      },
+      {
+        "nombre": "Altura máxima de colocación en centros de trabajo",
+        "valor": "1.50 m desde el piso hasta la parte más alta del extintor.",
+        "fuente": {
+          "cuaderno": "BOMBEROCDMX · Fuentes normativas",
+          "documento": "NOM-002-STPS-2010 · 7.17 f)",
+          "pagina": 10,
+          "url": "https://dof.gob.mx/normasOficiales/4228/stps/stps.htm"
+        }
+      },
+      {
+        "nombre": "Mantenimiento en centros de trabajo",
+        "valor": "Por lo menos una vez al año y como resultado de las revisiones mensuales. Sustitución temporal en la misma ubicación por un equipo de al menos el mismo tipo y capacidad.",
+        "fuente": {
+          "cuaderno": "BOMBEROCDMX · Fuentes normativas",
+          "documento": "NOM-002-STPS-2010 · 7.18",
+          "pagina": 10,
+          "url": "https://dof.gob.mx/normasOficiales/4228/stps/stps.htm"
+        }
+      },
+      {
+        "nombre": "Dotación base por grado de riesgo",
+        "valor": "Al menos un extintor por cada 300 m² o fracción en riesgo ordinario y por cada 200 m² o fracción en riesgo alto. Véase la condición especial del inciso e) para sistemas automáticos de supresión.",
+        "fuente": {
+          "cuaderno": "BOMBEROCDMX · Fuentes normativas",
+          "documento": "NOM-002-STPS-2010 · 7.17 b), c) y e)",
+          "pagina": 10,
+          "url": "https://dof.gob.mx/normasOficiales/4228/stps/stps.htm"
+        }
+      },
+      {
+        "nombre": "Capacidad nominal y prestaciones del modelo",
+        "valor": "Según ficha del fabricante",
+        "fuente": "ficha del fabricante"
+      }
+    ],
+    "aplicaciones": [
+      "En aulas y corredores, ubica en el croquis los equipos existentes antes de pedir su reposición. Identifica los soportes que se pretenda conservar."
+    ],
+    "cotizacion": [
+      "Solicita la denominación del polvo y la clasificación de la etiqueta junto con la capacidad nominal ofrecida."
+    ],
+    "mantenimiento": "Relaciona cada equipo con su edificio y nivel en la orden de servicio para facilitar la devolución al punto correcto.",
+    "normas": [
+      {
+        "id": "NOM-002-STPS-2010",
+        "texto": "Guía de referencia VII · selección y características de los extintores. Documento informativo de aplicación orientativa.",
+        "url": "https://dof.gob.mx/normasOficiales/4228/stps/stps.htm"
+      },
+      {
+        "id": "NOM-154-SCFI-2005",
+        "texto": "Servicio de mantenimiento y recarga de extintores.",
+        "url": "https://dof.gob.mx/normasOficiales/791/NOM-154-SCFI-2005/NOM-154-SCFI-2005.htm"
+      },
+      {
+        "id": "NOM-002 · Guía VIII.2, pág. 53",
+        "texto": "Identificación del ingrediente activo, fórmula y porcentaje en los documentos que amparan el producto. Guía orientativa.",
+        "url": "https://dof.gob.mx/normasOficiales/4228/stps/stps.htm"
+      }
+    ],
+    "faq": [
+      [
+        "¿En qué se diferencia la referencia normativa del PQS de 6 kg frente al de 4.5 kg?",
+        "Ambos se ubican en el mismo renglón orientativo de 4.5 a 27.2 kg de la Tabla VII.2 de la NOM-002 (alcance mínimo 3.0 m, descarga 8–25 s), la masa nominal de polvo distingue las dos variantes y el fabricante debe indicar el peso total."
+      ],
+      [
+        "¿Cuántos metros cuadrados cubre un extintor PQS de 6 kg según la NOM-002?",
+        "El numeral 7.17 b) y c) (pág. 10) establece al menos un extintor por cada 300 m² o fracción en riesgo ordinario y por cada 200 m² o fracción en riesgo alto."
+      ],
+      [
+        "¿Qué distancia máxima de recorrido aplica para fuegos clase A y B?",
+        "La Tabla 1 del numeral 7.17 d) (pág. 10) fija 23 m para clases A, C y D, y para clase B fija 15 m en riesgo ordinario y 10 m en riesgo alto."
+      ],
+      [
+        "¿Cómo verifico el peso total y las dimensiones de un modelo de 6 kg?",
+        "Deben solicitarse directamente en la ficha técnica del fabricante, ya que varían según el diseño del cilindro, válvula y soporte."
+      ],
+      [
+        "¿Qué debo comprobar en la etiqueta después de un mantenimiento anual?",
+        "Conforme a la NOM-154-SCFI-2005 numeral 7.1, verifica datos del prestador, agente, contenido neto, clase de fuego, mes y año del servicio y número de dictamen."
+      ],
+      [
+        "¿Un PQS de 6 kg sustituye al extintor clase K en una cocina comercial?",
+        "No, la Tabla VII.1 (orientativa) asigna químico húmedo a fuegos clase K (aceites y grasas de cocina), mientras PQS atiende áreas generales del inmueble."
+      ],
+      [
+        "¿Se puede alojar un PQS de 6 kg dentro de un gabinete metálico?",
+        "Sí, siempre confirmando las dimensiones internas del gabinete contra la ficha del cilindro y respetando la altura máxima de 1.50 m hasta la parte superior del extintor."
+      ],
+      [
+        "¿Qué datos facilitan cotizar un lote de extintores PQS de 6 kg?",
+        "Comparte número de piezas, distribución por nivel o área, si incluye señalización NOM-003 y si son equipos nuevos o reemplazos."
+      ]
+    ],
+    "imagen": {
+      "src": "catalogo/extintor-pqs-6-kg",
+      "alt": "Extintor portátil de polvo químico seco 6 kg con cilindro rojo esbelto, cinturón sujetador, manómetro y manguera con boquilla sobre fondo neutro",
+      "origen": "ia",
+      "licencia": "render-propio"
+    },
+    "solucion": "/soluciones/condominios-y-edificios",
+    "servicio": "/servicios/recarga-y-mantenimiento-de-extintores",
+    "modulos": [
+      "Extintor PQS 6 kg",
+      "Polvo Químico Portátil",
+      "Bombero CDMX"
+    ],
+    "descripcion": "Revisa el extintor PQS 6 kg de polvo químico portátil: criterios de selección, distancias NOM-002 y qué pedir al cotizar en CDMX con Bombero CDMX.",
+    "publicable": true,
+    "h1": "Extintor PQS 6 kg: ficha técnica portátil y criterios de uso en CDMX",
+    "badges": [
+      "Tipo: Portátil PQS",
+      "Clases (Guía VII.1 orientativa): A, B, C o B, C",
+      "Uso: Comercios, pasillos y condominios"
+    ],
+    "secciones": [
+      "Especificaciones de referencia y fuentes",
+      "Aplicaciones por inmueble en CDMX",
+      "Qué solicitar al fabricante antes de comprar",
+      "Distancias NOM-002 y servicio NOM-154",
+      "Otras capacidades y servicios relacionados",
+      "Preguntas frecuentes sobre el extintor PQS 6 kg"
+    ],
+    "enlaces": [
+      [
+        "/extintores/pqs",
+        "catálogo de extintores PQS en CDMX"
+      ],
+      [
+        "/soluciones/condominios-y-edificios",
+        "extintores para condominios y áreas comunes"
+      ],
+      [
+        "/extintores/pqs/4-5-kg",
+        "extintor PQS 4.5 kg"
+      ],
+      [
+        "/normativa-cdmx/nom-154-scfi",
+        "guía de mantenimiento y etiqueta NOM-154-SCFI"
+      ]
+    ]
+  },
+  "extintores/pqs/9-kg": {
+    "ruta": "/extintores/pqs/9-kg",
+    "familiaPadre": "/extintores/pqs",
+    "tipo": "Extintor PQS de 9 kg",
+    "claseDeFuego": "ABC o BC, según formulación",
+    "usoPrevisto": "La ficha permite a compras de una bodega comparar propuestas de extintores portátiles con la misma capacidad nominal de polvo.",
+    "specs": [
+      {
+        "nombre": "Referencia NOM-002 Guía VII (orientativa)",
+        "valor": "Tipo I/II · 4.5 a 27.2 kg · alcance mínimo 3.0 m · descarga 8 a 25 s · manguera mínima 40/50 cm.",
+        "fuente": {
+          "cuaderno": "BOMBEROCDMX · Fuentes normativas",
+          "documento": "NOM-002-STPS-2010 · Tabla VII.2",
+          "pagina": 49,
+          "url": "https://dof.gob.mx/normasOficiales/4228/stps/stps.htm"
+        }
+      },
+      {
+        "nombre": "Clases de fuego por formulación",
+        "valor": "Polvo ABC para A, B y C. Polvo BC para B y C.",
+        "fuente": {
+          "cuaderno": "BOMBEROCDMX · Fuentes normativas",
+          "documento": "NOM-002-STPS-2010 · Tabla VII.1",
+          "pagina": 49,
+          "url": "https://dof.gob.mx/normasOficiales/4228/stps/stps.htm"
+        }
+      },
+      {
+        "nombre": "Altura máxima de colocación en centros de trabajo",
+        "valor": "1.50 m desde el piso hasta la parte más alta del extintor.",
+        "fuente": {
+          "cuaderno": "BOMBEROCDMX · Fuentes normativas",
+          "documento": "NOM-002-STPS-2010 · 7.17 f)",
+          "pagina": 10,
+          "url": "https://dof.gob.mx/normasOficiales/4228/stps/stps.htm"
+        }
+      },
+      {
+        "nombre": "Mantenimiento en centros de trabajo",
+        "valor": "Por lo menos una vez al año y como resultado de las revisiones mensuales. Sustitución temporal en la misma ubicación por un equipo de al menos el mismo tipo y capacidad.",
+        "fuente": {
+          "cuaderno": "BOMBEROCDMX · Fuentes normativas",
+          "documento": "NOM-002-STPS-2010 · 7.18",
+          "pagina": 10,
+          "url": "https://dof.gob.mx/normasOficiales/4228/stps/stps.htm"
+        }
+      },
+      {
+        "nombre": "Capacidad nominal y prestaciones del modelo",
+        "valor": "Según ficha del fabricante",
+        "fuente": "ficha del fabricante"
+      }
+    ],
+    "aplicaciones": [
+      "En almacenes, indica si el punto propuesto se encuentra junto a un andén, un pasillo de racks o un recinto separado."
+    ],
+    "cotizacion": [
+      "Pide la longitud efectiva de la manguera y la referencia de la boquilla incluidas en el conjunto."
+    ],
+    "mantenimiento": "Al recibir el equipo del servicio, coteja su identificación con la orden y registra qué componentes se sustituyeron.",
+    "normas": [
+      {
+        "id": "NOM-002-STPS-2010",
+        "texto": "Guía de referencia VII · selección y características de los extintores. Documento informativo de aplicación orientativa.",
+        "url": "https://dof.gob.mx/normasOficiales/4228/stps/stps.htm"
+      },
+      {
+        "id": "NOM-154-SCFI-2005",
+        "texto": "Servicio de mantenimiento y recarga de extintores.",
+        "url": "https://dof.gob.mx/normasOficiales/791/NOM-154-SCFI-2005/NOM-154-SCFI-2005.htm"
+      },
+      {
+        "id": "NOM-002 · Guía VIII.2, pág. 53",
+        "texto": "Identificación del ingrediente activo, fórmula y porcentaje en los documentos que amparan el producto. Guía orientativa.",
+        "url": "https://dof.gob.mx/normasOficiales/4228/stps/stps.htm"
+      }
+    ],
+    "faq": [
+      [
+        "¿Cuándo conviene evaluar un PQS de 9 kg en lugar de uno de 4.5 o 6 kg?",
+        "Suele evaluarse en bodegas, estacionamientos o talleres donde se busca mayor cantidad de agente portátil en un cilindro portátil. Comprueba el peso cargado del modelo antes de seleccionarlo."
+      ],
+      [
+        "¿Un extintor de 9 kg requiere carro con ruedas según la NOM-002?",
+        "No, la Tabla VII.2 (pág. 49, orientativa) indica que los extintores de más de 20 kg deben ser móviles sobre ruedas; el de 9 kg sigue siendo portátil."
+      ],
+      [
+        "¿Qué longitud de manguera y alcance señala la Guía VII para el formato de 9 kg?",
+        "Al estar en el rango de 4.5 a 27.2 kg de la Tabla VII.2 (orientativa), la referencia es alcance mínimo de 3.0 m, descarga de 8 a 25 s y manguera de 40 o 50 cm."
+      ],
+      [
+        "¿Qué conviene revisar sobre el soporte de muro para un cilindro de 9 kg?",
+        "Verifica en la ficha del fabricante el peso total cargado del equipo para asegurar fijación adecuada en el muro o columna sin rebasar 1.50 m de altura máxima."
+      ],
+      [
+        "¿Qué distancia máxima de recorrido aplica en riesgo alto con un PQS de 9 kg?",
+        "Conforme a la Tabla 1 de la NOM-002 (pág. 10), 23 m para clases A, C y D, y 10 m para clase B en equipos portátiles de riesgo alto."
+      ],
+      [
+        "¿Qué pasa con la protección del almacén cuando los PQS de 9 kg salen a recarga?",
+        "El numeral 7.18 de la NOM-002 prevé su reemplazo en la misma ubicación por otros equipos de al menos el mismo tipo y capacidad durante el servicio."
+      ],
+      [
+        "¿Qué información química del polvo debe respaldar el proveedor?",
+        "La Guía VIII.2 (pág. 53) indica que la documentación del producto debe detallar el nombre del ingrediente activo, fórmula química y porcentaje de agente extintor."
+      ],
+      [
+        "¿Qué datos incluir al cotizar extintores PQS de 9 kg para una bodega?",
+        "Indica superficie de la nave, grado de riesgo si está clasificado, cantidad de unidades y si requieres soportes, gabinetes o señalización roja NOM-003."
+      ]
+    ],
+    "imagen": {
+      "src": "catalogo/extintor-pqs-9-kg",
+      "alt": "Extintor portátil de polvo químico seco 9 kg de mayor diámetro en acero rojo liso con manómetro, válvula y manguera negra sobre fondo neutro",
+      "origen": "ia",
+      "licencia": "render-propio"
+    },
+    "solucion": "/soluciones/industria-y-bodegas",
+    "servicio": "/servicios/recarga-y-mantenimiento-de-extintores",
+    "modulos": [
+      "Extintor PQS 9 kg",
+      "Mayor Capacidad CDMX",
+      "Bombero CDMX"
+    ],
+    "descripcion": "Conoce el extintor PQS 9 kg de mayor capacidad CDMX: especificaciones citadas de la Guía VII NOM-002, colocación y mantenimiento en Bombero CDMX.",
+    "publicable": true,
+    "h1": "Extintor PQS 9 kg: ficha técnica de mayor capacidad portátil en CDMX",
+    "badges": [
+      "Tipo: Portátil PQS alta capacidad",
+      "Clases (Guía VII.1 orientativa): A, B, C o B, C",
+      "Uso: Bodegas, estacionamientos y talleres"
+    ],
+    "secciones": [
+      "Parámetros de referencia y fuentes",
+      "Inmuebles donde suele evaluarse el formato de 9 kg",
+      "Qué confirmar en la ficha del fabricante",
+      "Ergonomía de colocación y mantenimiento anual",
+      "Comparativa con 6 kg y móvil 50 kg",
+      "Preguntas frecuentes sobre el extintor PQS 9 kg"
+    ],
+    "enlaces": [
+      [
+        "/extintores/pqs",
+        "familia de extintores PQS en CDMX"
+      ],
+      [
+        "/soluciones/industria-y-bodegas",
+        "extintores para industria y bodegas en CDMX"
+      ],
+      [
+        "/extintores/pqs/movil-50-kg",
+        "extintor móvil PQS 50 kg"
+      ],
+      [
+        "/servicios/prueba-hidrostatica",
+        "servicio de prueba hidrostática de cilindros"
+      ]
+    ]
+  },
+  "extintores/pqs/movil-50-kg": {
+    "ruta": "/extintores/pqs/movil-50-kg",
+    "familiaPadre": "/extintores/pqs",
+    "tipo": "Extintor móvil PQS de 50 kg",
+    "claseDeFuego": "ABC o BC, según formulación",
+    "usoPrevisto": "Para una nave industrial, la cotización de un extintor móvil de polvo incluye tanto el agente como el carro que soporta el recipiente.",
+    "specs": [
+      {
+        "nombre": "Referencia NOM-002 Guía VII (orientativa)",
+        "valor": "Tipo II · 34 a 250 kg · alcance mínimo 3.0 m · descarga 30 a 60 s · manguera mínima 300/500 cm.",
+        "fuente": {
+          "cuaderno": "BOMBEROCDMX · Fuentes normativas",
+          "documento": "NOM-002-STPS-2010 · Tabla VII.2",
+          "pagina": 49,
+          "url": "https://dof.gob.mx/normasOficiales/4228/stps/stps.htm"
+        }
+      },
+      {
+        "nombre": "Clases de fuego por formulación",
+        "valor": "Polvo ABC para A, B y C. Polvo BC para B y C.",
+        "fuente": {
+          "cuaderno": "BOMBEROCDMX · Fuentes normativas",
+          "documento": "NOM-002-STPS-2010 · Tabla VII.1",
+          "pagina": 49,
+          "url": "https://dof.gob.mx/normasOficiales/4228/stps/stps.htm"
+        }
+      },
+      {
+        "nombre": "Referencia complementaria · fila de 500 kg",
+        "valor": "Tipo II · 500 kg · alcance mínimo 3.0 m · descarga 60 s · longitud mínima de manguera sin valor indicado.",
+        "fuente": {
+          "cuaderno": "BOMBEROCDMX · Fuentes normativas",
+          "documento": "NOM-002-STPS-2010 · Tabla VII.2",
+          "pagina": 49,
+          "url": "https://dof.gob.mx/normasOficiales/4228/stps/stps.htm"
+        }
+      },
+      {
+        "nombre": "Distancia máxima de recorrido en el centro de trabajo",
+        "valor": "Clase B de riesgo alto con equipo móvil: hasta 15 m.",
+        "fuente": {
+          "cuaderno": "BOMBEROCDMX · Fuentes normativas",
+          "documento": "NOM-002-STPS-2010 · 7.17 d), Tabla 1",
+          "pagina": 10,
+          "url": "https://dof.gob.mx/normasOficiales/4228/stps/stps.htm"
+        }
+      },
+      {
+        "nombre": "Mantenimiento en centros de trabajo",
+        "valor": "Por lo menos una vez al año y como resultado de las revisiones mensuales. Sustitución temporal en la misma ubicación por un equipo de al menos el mismo tipo y capacidad.",
+        "fuente": {
+          "cuaderno": "BOMBEROCDMX · Fuentes normativas",
+          "documento": "NOM-002-STPS-2010 · 7.18",
+          "pagina": 10,
+          "url": "https://dof.gob.mx/normasOficiales/4228/stps/stps.htm"
+        }
+      },
+      {
+        "nombre": "Capacidad nominal y prestaciones del modelo",
+        "valor": "Según ficha del fabricante",
+        "fuente": "ficha del fabricante"
+      }
+    ],
+    "aplicaciones": [
+      "En una nave con andenes, documenta el ancho de puertas y los cambios de nivel entre la posición prevista y el área de interés."
+    ],
+    "cotizacion": [
+      "Solicita las medidas exteriores del carro, el peso cargado y la configuración de la manguera recogida."
+    ],
+    "mantenimiento": "Identifica en la solicitud de servicio el carro, la manguera y el recipiente para que el prestador documente el conjunto recibido.",
+    "normas": [
+      {
+        "id": "NOM-002-STPS-2010",
+        "texto": "Guía de referencia VII · selección y características de los extintores. Documento informativo de aplicación orientativa.",
+        "url": "https://dof.gob.mx/normasOficiales/4228/stps/stps.htm"
+      },
+      {
+        "id": "NOM-154-SCFI-2005",
+        "texto": "Servicio de mantenimiento y recarga de extintores.",
+        "url": "https://dof.gob.mx/normasOficiales/791/NOM-154-SCFI-2005/NOM-154-SCFI-2005.htm"
+      },
+      {
+        "id": "NOM-002 · Guía VIII.2, pág. 53",
+        "texto": "Identificación del ingrediente activo, fórmula y porcentaje en los documentos que amparan el producto. Guía orientativa.",
+        "url": "https://dof.gob.mx/normasOficiales/4228/stps/stps.htm"
+      }
+    ],
+    "faq": [
+      [
+        "¿Por qué un extintor PQS de 50 kg debe contar con carro y ruedas?",
+        "La Tabla VII.2 de la Guía de Referencia VII de la NOM-002 (pág. 49, orientativa) establece que los extintores de más de 20 kg deben ser móviles sobre ruedas."
+      ],
+      [
+        "¿Qué tiempo de descarga y longitud de manguera indica la Guía VII para 50 kg?",
+        "Para equipos Tipo II de 34 a 250 kg, la Tabla VII.2 (orientativa, pág. 49) señala alcance mínimo de 3.0 m, descarga de 30 a 60 segundos y manguera de 300 o 500 cm."
+      ],
+      [
+        "¿Qué ventaja tiene un extintor móvil en riesgo alto para fuego clase B?",
+        "La nota de la Tabla 1 del numeral 7.17 d) de la NOM-002 (pág. 10) permite ampliar la distancia máxima de recorrido en riesgo alto clase B de 10 m hasta 15 m cuando el equipo es móvil."
+      ],
+      [
+        "¿Qué debo verificar sobre pasillos y puertas antes de comprar una unidad de 50 kg?",
+        "Comprueba el ancho total del carro en la ficha del fabricante contra pasillos, rampas y puertas por donde debería rodar la unidad."
+      ],
+      [
+        "¿Influye si el PQS de 50 kg es de presión contenida o de cartucho exterior?",
+        "Sí, además del manejo operativo, la Tabla VII.5 (orientativa, pág. 51) distingue 5 años para presión contenida con costuras de soldadura y 12 años para cartucho de presurizado exterior."
+      ],
+      [
+        "¿Requiere capacitación específica operar un extintor móvil de 50 kg?",
+        "Sí, el despliegue de manguera larga y traslado del carro conviene practicarlo dentro de la capacitación de brigadas conforme al numeral 11.1 de la NOM-002."
+      ],
+      [
+        "¿Qué documentos del fabricante conviene solicitar con un extintor móvil?",
+        "Ficha técnica completa, manual de operación, datos de ruedas/carro y la documentación del producto con ingrediente activo, fórmula química y porcentaje (Guía VIII.2)."
+      ],
+      [
+        "¿Qué datos necesito para cotizar extintores móviles de 50 kg en CDMX?",
+        "Tipo de nave o patio, tipo de piso, número de unidades, si se requiere presurización contenida o cartucho exterior y señalización NOM-003."
+      ]
+    ],
+    "imagen": {
+      "src": "catalogo/extintor-pqs-movil-50-kg",
+      "alt": "Extintor móvil de polvo químico seco de 50 kg montado sobre carro metálico con dos ruedas, manómetro y manguera enrollada con pistola de descarga",
+      "origen": "ia",
+      "licencia": "render-propio"
+    },
+    "solucion": "/soluciones/industria-y-bodegas",
+    "servicio": "/servicios/recarga-y-mantenimiento-de-extintores",
+    "modulos": [
+      "Extintor Móvil PQS 50 kg",
+      "Carro con Ruedas",
+      "Bombero CDMX"
+    ],
+    "descripcion": "Ficha del extintor móvil PQS 50 kg en carro con ruedas: alcance, manguera, descarga según Guía VII NOM-002 y aplicaciones en naves. Bombero CDMX.",
+    "publicable": true,
+    "h1": "Extintor móvil PQS 50 kg sobre ruedas: ficha técnica en CDMX",
+    "badges": [
+      "Tipo: Móvil sobre ruedas (Tipo II)",
+      "Clases (Guía VII.1 orientativa): A, B, C o B, C",
+      "Uso: Naves industriales, patios y estacionamientos amplios"
+    ],
+    "secciones": [
+      "Especificaciones de referencia para extintor móvil (Tipo II)",
+      "Aplicaciones en industria, bodegas y áreas amplias",
+      "Qué pedir al fabricante y revisar en el carro",
+      "Distancias en riesgo alto (nota Tabla 1) y mantenimiento",
+      "Equipos y servicios relacionados",
+      "Preguntas frecuentes sobre el extintor móvil PQS 50 kg"
+    ],
+    "enlaces": [
+      [
+        "/extintores/pqs",
+        "extintores de polvo químico seco PQS"
+      ],
+      [
+        "/soluciones/industria-y-bodegas",
+        "protección contra incendio para industria y bodegas"
+      ],
+      [
+        "/servicios/capacitacion-de-brigadas",
+        "capacitación de brigadas contra incendio"
+      ],
+      [
+        "/normativa-cdmx/nom-002-stps",
+        "guía de la NOM-002-STPS-2010 y Tabla 1"
+      ]
+    ]
+  },
+  "extintores/co2-y-clase-k/co2-4-5-kg": {
+    "ruta": "/extintores/co2-y-clase-k/co2-4-5-kg",
+    "familiaPadre": "/extintores/co2-y-clase-k",
+    "tipo": "Extintor de CO₂ · variante 4.5 kg",
+    "claseDeFuego": "B y C",
+    "usoPrevisto": "Quien equipa un cuarto de instalaciones puede solicitar un extintor de bióxido de carbono y cotejar la variante solicitada con la placa del fabricante.",
+    "specs": [
+      {
+        "nombre": "Referencia NOM-002 Guía VII (orientativa)",
+        "valor": "B y C",
+        "fuente": {
+          "cuaderno": "BOMBEROCDMX · Fuentes normativas",
+          "documento": "NOM-002-STPS-2010 · Tabla VII.1",
+          "pagina": 49,
+          "url": "https://dof.gob.mx/normasOficiales/4228/stps/stps.htm"
+        }
+      },
+      {
+        "nombre": "Altura máxima de colocación en centros de trabajo",
+        "valor": "1.50 m desde el piso hasta la parte más alta del extintor.",
+        "fuente": {
+          "cuaderno": "BOMBEROCDMX · Fuentes normativas",
+          "documento": "NOM-002-STPS-2010 · 7.17 f)",
+          "pagina": 10,
+          "url": "https://dof.gob.mx/normasOficiales/4228/stps/stps.htm"
+        }
+      },
+      {
+        "nombre": "Intervalo orientativo de prueba hidrostática",
+        "valor": "5 años",
+        "fuente": {
+          "cuaderno": "BOMBEROCDMX · Fuentes normativas",
+          "documento": "NOM-002-STPS-2010 · Tabla VII.5 (orientativa)",
+          "pagina": 51,
+          "url": "https://dof.gob.mx/normasOficiales/4228/stps/stps.htm"
+        }
+      },
+      {
+        "nombre": "Distancia máxima de recorrido en el centro de trabajo",
+        "valor": "Clase C: 23 m. Clase B con equipo portátil: 15 m en riesgo ordinario y 10 m en riesgo alto.",
+        "fuente": {
+          "cuaderno": "BOMBEROCDMX · Fuentes normativas",
+          "documento": "NOM-002-STPS-2010 · 7.17 d), Tabla 1",
+          "pagina": 10,
+          "url": "https://dof.gob.mx/normasOficiales/4228/stps/stps.htm"
+        }
+      },
+      {
+        "nombre": "Mantenimiento en centros de trabajo",
+        "valor": "Por lo menos una vez al año y como resultado de las revisiones mensuales. Sustitución temporal en la misma ubicación por un equipo de al menos el mismo tipo y capacidad.",
+        "fuente": {
+          "cuaderno": "BOMBEROCDMX · Fuentes normativas",
+          "documento": "NOM-002-STPS-2010 · 7.18",
+          "pagina": 10,
+          "url": "https://dof.gob.mx/normasOficiales/4228/stps/stps.htm"
+        }
+      },
+      {
+        "nombre": "Capacidad nominal y prestaciones del modelo",
+        "valor": "Según ficha del fabricante",
+        "fuente": "ficha del fabricante"
+      }
+    ],
+    "aplicaciones": [
+      "Para un cuarto eléctrico de oficinas, describe los equipos presentes y entrega al responsable técnico el croquis del recinto."
+    ],
+    "cotizacion": [
+      "Pide la identificación de la corneta y la masa de agente declarada para la referencia ofrecida."
+    ],
+    "mantenimiento": "En la orden de mantenimiento anota la referencia del cilindro y conserva el comprobante asociado a ese equipo.",
+    "normas": [
+      {
+        "id": "NOM-002-STPS-2010",
+        "texto": "Guía de referencia VII · selección y características de los extintores. Documento informativo de aplicación orientativa.",
+        "url": "https://dof.gob.mx/normasOficiales/4228/stps/stps.htm"
+      },
+      {
+        "id": "NOM-154-SCFI-2005",
+        "texto": "Servicio de mantenimiento y recarga de extintores.",
+        "url": "https://dof.gob.mx/normasOficiales/791/NOM-154-SCFI-2005/NOM-154-SCFI-2005.htm"
+      },
+      {
+        "id": "NOM-002 · Guía VIII.2, pág. 53",
+        "texto": "Identificación del ingrediente activo, fórmula y porcentaje en los documentos que amparan el producto. Guía orientativa.",
+        "url": "https://dof.gob.mx/normasOficiales/4228/stps/stps.htm"
+      }
+    ],
+    "faq": [
+      [
+        "¿Para qué clases de fuego señala la NOM-002 el bióxido de carbono (CO₂)?",
+        "La Tabla VII.1 de la Guía VII (pág. 49, orientativa) indica clases B (líquidos inflamables) y C (equipo eléctrico energizado); confirma siempre la etiqueta del modelo."
+      ],
+      [
+        "¿Por qué un extintor de CO₂ de 4.5 kg no tiene manómetro?",
+        "Porque el dióxido de carbono se almacena licuado a alta presión y su verificación de carga se realiza por peso, no por manómetro de presión contenida."
+      ],
+      [
+        "¿Por qué lleva bocina o corneta difusora y empuñadura aislada?",
+        "La corneta dirige la descarga del gas y la empuñadura ayuda a sujetar la manguera durante la expansión fría del CO₂; revisa las instrucciones del fabricante."
+      ],
+      [
+        "¿Qué distancia máxima de recorrido aplica para equipo eléctrico clase C?",
+        "La Tabla 1 del numeral 7.17 d) de la NOM-002 (pág. 10) establece 23 m tanto en riesgo ordinario como en riesgo alto."
+      ],
+      [
+        "¿Aplica el collarín de la NOM-154 en un extintor de CO₂ de 4.5 kg?",
+        "No, el numeral 7.2 de la NOM-154-SCFI-2005 acota el collarín a extintores de polvo químico seco de presión contenida con manómetro."
+      ],
+      [
+        "¿Cada cuánto marca la Guía VII la prueba hidrostática para cilindros de CO₂?",
+        "La Tabla VII.5 (pág. 51, orientativa y no obligatoria) indica 5 años para bióxido de carbono."
+      ],
+      [
+        "¿Dónde encuentro el alcance y tiempo de descarga exactos del CO₂ de 4.5 kg?",
+        "En la ficha técnica del fabricante del modelo cotizado, ya que la Tabla VII.2 de la NOM-002 corresponde específicamente a PQS."
+      ],
+      [
+        "¿Qué datos preparar para cotizar extintores CO₂ de 4.5 kg en CDMX?",
+        "Indica cantidad, ubicación (tableros, cuartos de cómputo o laboratorios) y si requieres soporte de pared o gabinete."
+      ]
+    ],
+    "imagen": {
+      "src": "catalogo/extintor-co2-4-5-kg",
+      "alt": "Extintor portátil de bióxido de carbono CO2 de 4.5 kg en cilindro rojo sin manómetro con válvula de latón y bocina cónica negra sobre fondo neutro",
+      "origen": "ia",
+      "licencia": "render-propio"
+    },
+    "solucion": "/soluciones/oficinas-y-corporativos",
+    "servicio": "/servicios/recarga-y-mantenimiento-de-extintores",
+    "modulos": [
+      "Extintor CO2 4.5 kg",
+      "Riesgo Eléctrico B C",
+      "Bombero CDMX"
+    ],
+    "descripcion": "Consulta el extintor CO2 4.5 kg para riesgo eléctrico B C: criterios de selección sin residuo sólido, distancias NOM-002 y mantenimiento. Bombero CDMX.",
+    "publicable": true,
+    "h1": "Extintor CO2 4.5 kg: ficha técnica para riesgo eléctrico en CDMX",
+    "badges": [
+      "Tipo: Portátil bióxido de carbono (CO₂)",
+      "Clases (Guía VII.1 orientativa): B y C",
+      "Uso: Tableros eléctricos, oficinas y laboratorios"
+    ],
+    "secciones": [
+      "Especificaciones de referencia y datos del fabricante",
+      "Aplicaciones por inmueble en CDMX",
+      "Qué pedir al cotizar y revisar físicamente",
+      "Colocación, mantenimiento y prueba hidrostática",
+      "Equipos y servicios relacionados",
+      "Preguntas frecuentes sobre el extintor CO2 4.5 kg"
+    ],
+    "enlaces": [
+      [
+        "/extintores/co2-y-clase-k",
+        "extintores de CO2 y clase K en CDMX"
+      ],
+      [
+        "/soluciones/oficinas-y-corporativos",
+        "equipo contra incendio para oficinas y servidores"
+      ],
+      [
+        "/servicios/prueba-hidrostatica",
+        "prueba hidrostática para cilindros de CO2"
+      ],
+      [
+        "/normativa-cdmx/nom-154-scfi",
+        "guía de mantenimiento y etiqueta NOM-154-SCFI"
+      ]
+    ]
+  },
+  "extintores/co2-y-clase-k/co2-9-kg": {
+    "ruta": "/extintores/co2-y-clase-k/co2-9-kg",
+    "familiaPadre": "/extintores/co2-y-clase-k",
+    "tipo": "Extintor de CO₂ · variante 9 kg",
+    "claseDeFuego": "B y C",
+    "usoPrevisto": "En una planta con equipos eléctricos, compras puede usar esta ficha para solicitar una propuesta de bióxido de carbono con sus datos de manejo y montaje.",
+    "specs": [
+      {
+        "nombre": "Referencia NOM-002 Guía VII (orientativa)",
+        "valor": "B y C",
+        "fuente": {
+          "cuaderno": "BOMBEROCDMX · Fuentes normativas",
+          "documento": "NOM-002-STPS-2010 · Tabla VII.1",
+          "pagina": 49,
+          "url": "https://dof.gob.mx/normasOficiales/4228/stps/stps.htm"
+        }
+      },
+      {
+        "nombre": "Altura máxima de colocación en centros de trabajo",
+        "valor": "1.50 m desde el piso hasta la parte más alta del extintor.",
+        "fuente": {
+          "cuaderno": "BOMBEROCDMX · Fuentes normativas",
+          "documento": "NOM-002-STPS-2010 · 7.17 f)",
+          "pagina": 10,
+          "url": "https://dof.gob.mx/normasOficiales/4228/stps/stps.htm"
+        }
+      },
+      {
+        "nombre": "Intervalo orientativo de prueba hidrostática",
+        "valor": "5 años",
+        "fuente": {
+          "cuaderno": "BOMBEROCDMX · Fuentes normativas",
+          "documento": "NOM-002-STPS-2010 · Tabla VII.5 (orientativa)",
+          "pagina": 51,
+          "url": "https://dof.gob.mx/normasOficiales/4228/stps/stps.htm"
+        }
+      },
+      {
+        "nombre": "Distancia máxima de recorrido en el centro de trabajo",
+        "valor": "Clase C: 23 m. Clase B con equipo portátil: 15 m en riesgo ordinario y 10 m en riesgo alto.",
+        "fuente": {
+          "cuaderno": "BOMBEROCDMX · Fuentes normativas",
+          "documento": "NOM-002-STPS-2010 · 7.17 d), Tabla 1",
+          "pagina": 10,
+          "url": "https://dof.gob.mx/normasOficiales/4228/stps/stps.htm"
+        }
+      },
+      {
+        "nombre": "Mantenimiento en centros de trabajo",
+        "valor": "Por lo menos una vez al año y como resultado de las revisiones mensuales. Sustitución temporal en la misma ubicación por un equipo de al menos el mismo tipo y capacidad.",
+        "fuente": {
+          "cuaderno": "BOMBEROCDMX · Fuentes normativas",
+          "documento": "NOM-002-STPS-2010 · 7.18",
+          "pagina": 10,
+          "url": "https://dof.gob.mx/normasOficiales/4228/stps/stps.htm"
+        }
+      },
+      {
+        "nombre": "Capacidad nominal y prestaciones del modelo",
+        "valor": "Según ficha del fabricante",
+        "fuente": "ficha del fabricante"
+      }
+    ],
+    "aplicaciones": [
+      "Para un tablero dentro de una nave, identifica el acceso al recinto y pide al responsable de seguridad que valore la selección del agente."
+    ],
+    "cotizacion": [
+      "Distingue en la cotización la masa del agente, el peso total cargado y el tipo de soporte previsto."
+    ],
+    "mantenimiento": "Vincula el historial de prueba del recipiente con su identificación y solicita al prestador el resultado por escrito.",
+    "normas": [
+      {
+        "id": "NOM-002-STPS-2010",
+        "texto": "Guía de referencia VII · selección y características de los extintores. Documento informativo de aplicación orientativa.",
+        "url": "https://dof.gob.mx/normasOficiales/4228/stps/stps.htm"
+      },
+      {
+        "id": "NOM-154-SCFI-2005",
+        "texto": "Servicio de mantenimiento y recarga de extintores.",
+        "url": "https://dof.gob.mx/normasOficiales/791/NOM-154-SCFI-2005/NOM-154-SCFI-2005.htm"
+      },
+      {
+        "id": "NOM-002 · Guía VIII.2, pág. 53",
+        "texto": "Identificación del ingrediente activo, fórmula y porcentaje en los documentos que amparan el producto. Guía orientativa.",
+        "url": "https://dof.gob.mx/normasOficiales/4228/stps/stps.htm"
+      }
+    ],
+    "faq": [
+      [
+        "¿Cuándo conviene evaluar un CO₂ de 9 kg frente a uno de 4.5 kg?",
+        "En cuartos de tableros principales, subestaciones o áreas técnicas donde se busca mayor cantidad de agente sin residuo sólido que en el formato de 4.5 kg."
+      ],
+      [
+        "¿Qué conviene revisar sobre el peso total de un cilindro de CO₂ de 9 kg?",
+        "Pide el peso bruto cargado en la ficha del fabricante, y contrástalo con las condiciones del soporte o la base prevista."
+      ],
+      [
+        "¿Cómo se verifica que un CO₂ de 9 kg conserva su carga?",
+        "Mediante pesaje comparado contra el peso tara y peso lleno marcados en el cilindro y su ficha, ya que no utiliza manómetro."
+      ],
+      [
+        "¿Qué distancia máxima de recorrido fija la NOM-002 para clase B y C?",
+        "La Tabla 1 (pág. 10) fija 23 m para clase C y 15 m (riesgo ordinario) o 10 m (riesgo alto) para clase B."
+      ],
+      [
+        "¿Cada cuánto se programa su mantenimiento y prueba hidrostática?",
+        "Mantenimiento al menos anual con reemplazo temporal (NOM-002 numeral 7.18) y referencia orientativa de 5 años para prueba hidrostática en la Tabla VII.5 (pág. 51)."
+      ],
+      [
+        "¿Un extintor de CO₂ de 9 kg sirve para fuegos clase A de sólidos comunes?",
+        "La Tabla VII.1 (orientativa, pág. 49) asigna el CO₂ a clases B y C, no a clase A; revisa siempre la etiqueta del modelo."
+      ],
+      [
+        "¿Qué debe entregar el taller al devolver un CO₂ de 9 kg tras recarga?",
+        "Etiqueta de servicio conforme al numeral 7.1 de la NOM-154 con datos del prestador, fecha, agente, contenido neto y número de dictamen."
+      ],
+      [
+        "¿Qué datos ayudan a cotizar unidades de CO₂ de 9 kg en CDMX?",
+        "Cantidad de cilindros, área técnica donde se ubicarán, tipo de muro o base requerida y si se acompaña de señalización NOM-003."
+      ]
+    ],
+    "imagen": {
+      "src": "catalogo/extintor-co2-9-kg",
+      "alt": "Extintor portátil de bióxido de carbono CO2 de 9 kg en cilindro rojo alto sin manómetro con válvula de latón y bocina negra acanalada",
+      "origen": "ia",
+      "licencia": "render-propio"
+    },
+    "solucion": "/soluciones/industria-y-bodegas",
+    "servicio": "/servicios/recarga-y-mantenimiento-de-extintores",
+    "modulos": [
+      "Extintor CO2 9 kg",
+      "Bióxido de Carbono",
+      "Bombero CDMX"
+    ],
+    "descripcion": "Revisa el extintor CO2 9 kg de bióxido de carbono para cuartos eléctricos y tableros: qué pedir al fabricante y referencias NOM-002 en Bombero CDMX.",
+    "publicable": true,
+    "h1": "Extintor CO2 9 kg: ficha técnica para cuartos eléctricos en CDMX",
+    "badges": [
+      "Tipo: Portátil bióxido de carbono (CO₂) alta capacidad",
+      "Clases (Guía VII.1 orientativa): B y C",
+      "Uso: Subestaciones, tableros principales y cuartos técnicos"
+    ],
+    "secciones": [
+      "Especificaciones de referencia y ficha del fabricante",
+      "Inmuebles donde suele evaluarse CO2 de 9 kg",
+      "Qué revisar antes de instalar por peso y maniobra",
+      "Mantenimiento anual y prueba hidrostática",
+      "Comparativa con CO2 4.5 kg y agente limpio",
+      "Preguntas frecuentes sobre el extintor CO2 9 kg"
+    ],
+    "enlaces": [
+      [
+        "/extintores/co2-y-clase-k/co2-4-5-kg",
+        "extintor CO2 4.5 kg"
+      ],
+      [
+        "/soluciones/industria-y-bodegas",
+        "protección contra incendio para industria y subestaciones"
+      ],
+      [
+        "/soluciones/condominios-y-edificios",
+        "equipo para cuartos de máquinas en condominios"
+      ],
+      [
+        "/servicios/recarga-y-mantenimiento-de-extintores",
+        "servicio de recarga y mantenimiento de extintores"
+      ]
+    ]
+  },
+  "extintores/co2-y-clase-k/clase-k-6-l": {
+    "ruta": "/extintores/co2-y-clase-k/clase-k-6-l",
+    "familiaPadre": "/extintores/co2-y-clase-k",
+    "tipo": "Extintor de químico húmedo · variante 6 L",
+    "claseDeFuego": "A, B y K",
+    "usoPrevisto": "Para una cocina comercial se puede cotizar un extintor de químico húmedo a partir de los equipos de cocción y del agente descrito por el fabricante.",
+    "specs": [
+      {
+        "nombre": "Referencia NOM-002 Guía VII (orientativa)",
+        "valor": "A, B y K",
+        "fuente": {
+          "cuaderno": "BOMBEROCDMX · Fuentes normativas",
+          "documento": "NOM-002-STPS-2010 · Tabla VII.1",
+          "pagina": 49,
+          "url": "https://dof.gob.mx/normasOficiales/4228/stps/stps.htm"
+        }
+      },
+      {
+        "nombre": "Altura máxima de colocación en centros de trabajo",
+        "valor": "1.50 m desde el piso hasta la parte más alta del extintor.",
+        "fuente": {
+          "cuaderno": "BOMBEROCDMX · Fuentes normativas",
+          "documento": "NOM-002-STPS-2010 · 7.17 f)",
+          "pagina": 10,
+          "url": "https://dof.gob.mx/normasOficiales/4228/stps/stps.htm"
+        }
+      },
+      {
+        "nombre": "Distancia máxima de recorrido en el centro de trabajo",
+        "valor": "Clase K: 10 m en riesgo ordinario y alto.",
+        "fuente": {
+          "cuaderno": "BOMBEROCDMX · Fuentes normativas",
+          "documento": "NOM-002-STPS-2010 · 7.17 d), Tabla 1",
+          "pagina": 10,
+          "url": "https://dof.gob.mx/normasOficiales/4228/stps/stps.htm"
+        }
+      },
+      {
+        "nombre": "Mantenimiento en centros de trabajo",
+        "valor": "Por lo menos una vez al año y como resultado de las revisiones mensuales. Sustitución temporal en la misma ubicación por un equipo de al menos el mismo tipo y capacidad.",
+        "fuente": {
+          "cuaderno": "BOMBEROCDMX · Fuentes normativas",
+          "documento": "NOM-002-STPS-2010 · 7.18",
+          "pagina": 10,
+          "url": "https://dof.gob.mx/normasOficiales/4228/stps/stps.htm"
+        }
+      },
+      {
+        "nombre": "Capacidad nominal y prestaciones del modelo",
+        "valor": "Según ficha del fabricante",
+        "fuente": "ficha del fabricante"
+      }
+    ],
+    "aplicaciones": [
+      "En un restaurante, enumera las freidoras y entrega un croquis que distinga la línea caliente de la zona de lavado."
+    ],
+    "cotizacion": [
+      "Pide la etiqueta con la clase K y el volumen nominal de agente que corresponde a la referencia ofertada."
+    ],
+    "mantenimiento": "Conserva el nombre del agente y la identificación del equipo para que el prestador documente la recarga correspondiente.",
+    "normas": [
+      {
+        "id": "NOM-002-STPS-2010",
+        "texto": "Guía de referencia VII · selección y características de los extintores. Documento informativo de aplicación orientativa.",
+        "url": "https://dof.gob.mx/normasOficiales/4228/stps/stps.htm"
+      },
+      {
+        "id": "NOM-154-SCFI-2005",
+        "texto": "Servicio de mantenimiento y recarga de extintores.",
+        "url": "https://dof.gob.mx/normasOficiales/791/NOM-154-SCFI-2005/NOM-154-SCFI-2005.htm"
+      },
+      {
+        "id": "NOM-002 · Guía VIII.2, pág. 53",
+        "texto": "Identificación del ingrediente activo, fórmula y porcentaje en los documentos que amparan el producto. Guía orientativa.",
+        "url": "https://dof.gob.mx/normasOficiales/4228/stps/stps.htm"
+      }
+    ],
+    "faq": [
+      [
+        "¿Qué agente indica la NOM-002 para fuegos clase K en cocinas?",
+        "La Tabla VII.1 de la Guía VII (pág. 49, orientativa) asocia el agente químico húmedo con fuegos clase K (aceites y grasas de cocina), además de A y B según el modelo."
+      ],
+      [
+        "¿Cuál es la distancia máxima de recorrido permitida hasta un extintor clase K?",
+        "La Tabla 1 del numeral 7.17 d) de la NOM-002 (pág. 10) fija un máximo de 10 m tanto en riesgo ordinario como en riesgo alto."
+      ],
+      [
+        "¿Qué parte de la cocina conviene describir?",
+        "Identifica los equipos de cocción y su distribución, en particular el área de freidoras."
+      ],
+      [
+        "¿El extintor clase K de 6 L sustituye al PQS en el área de comensales?",
+        "No, la unidad clase K atiende la zona de cocción, mientras que en almacenes, barra o comedor se evalúan otros agentes según los combustibles presentes."
+      ],
+      [
+        "¿Qué documentos del fabricante conviene solicitar para un clase K de 6 L?",
+        "Ficha técnica del modelo, instrucciones de uso y los documentos que amparan el producto con ingrediente activo, fórmula química y porcentaje (Guía VIII.2, pág. 53)."
+      ],
+      [
+        "¿Cada cuánto requiere mantenimiento en una cocina de centro de trabajo?",
+        "Al menos una vez por año conforme al numeral 7.18 de la NOM-002, manteniendo un equipo sustituto del mismo tipo y capacidad mientras dura el servicio."
+      ],
+      [
+        "¿Dónde verifico el intervalo de prueba hidrostática para un extintor clase K?",
+        "En la ficha técnica del fabricante y el marcado del recipiente, pues la Tabla VII.5 de la NOM-002 no incluye una fila específica para químico húmedo clase K."
+      ],
+      [
+        "¿Qué datos enviar para cotizar un extintor clase K de 6 L en CDMX?",
+        "Indica cantidad de unidades, tipo de equipos de cocción (freidoras, planchas), ubicación del soporte y si requieres señalización NOM-003."
+      ]
+    ],
+    "imagen": {
+      "src": "catalogo/extintor-clase-k-6-l",
+      "alt": "Extintor portátil Clase K de 6 litros en cilindro de acero inoxidable cepillado con manómetro y lanza metálica fina para cocina comercial",
+      "origen": "ia",
+      "licencia": "render-propio"
+    },
+    "solucion": "/soluciones/restaurantes-y-cocinas",
+    "servicio": "/servicios/recarga-y-mantenimiento-de-extintores",
+    "modulos": [
+      "Extintor Clase K 6 L",
+      "Químico Húmedo CDMX",
+      "Bombero CDMX"
+    ],
+    "descripcion": "Conoce el extintor Clase K 6 L de químico húmedo CDMX para cocinas comerciales y freidoras: distancia máxima 10 m NOM-002 y revisión en Bombero CDMX.",
+    "publicable": true,
+    "h1": "Extintor Clase K 6 L: ficha técnica para cocinas comerciales en CDMX",
+    "badges": [
+      "Tipo: Portátil químico húmedo (acero inoxidable)",
+      "Clases (Guía VII.1 orientativa): A, B, K",
+      "Uso: Cocinas comerciales, freidoras y comedores"
+    ],
+    "secciones": [
+      "Especificaciones citadas y datos del fabricante",
+      "Aplicaciones en restaurantes, comedores y escuelas",
+      "Qué pedir al fabricante y revisar en la etiqueta",
+      "Distancia máxima de 10 m, colocación y mantenimiento",
+      "Equipos y normativa relacionados",
+      "Preguntas frecuentes sobre el extintor Clase K 6 L"
+    ],
+    "enlaces": [
+      [
+        "/soluciones/restaurantes-y-cocinas",
+        "extintores para restaurantes y cocinas en CDMX"
+      ],
+      [
+        "/extintores/co2-y-clase-k",
+        "catálogo de extintores CO2 y clase K"
+      ],
+      [
+        "/normativa-cdmx/establecimientos-mercantiles-cdmx",
+        "guía de la Ley de Establecimientos Mercantiles CDMX"
+      ],
+      [
+        "/servicios/recarga-y-mantenimiento-de-extintores",
+        "recarga y mantenimiento de extintores NOM-154"
+      ]
+    ]
+  },
+  "extintores/agentes-limpios/agente-limpio-4-5-kg": {
+    "ruta": "/extintores/agentes-limpios/agente-limpio-4-5-kg",
+    "familiaPadre": "/extintores/agentes-limpios",
+    "tipo": "Extintor de agente limpio · variante 4.5 kg",
+    "claseDeFuego": "A, B y C",
+    "usoPrevisto": "En salas de equipos, el responsable del inmueble puede solicitar un extintor de agente limpio identificando desde la cotización la sustancia ofrecida.",
+    "specs": [
+      {
+        "nombre": "Referencia NOM-002 Guía VII (orientativa)",
+        "valor": "A, B y C",
+        "fuente": {
+          "cuaderno": "BOMBEROCDMX · Fuentes normativas",
+          "documento": "NOM-002-STPS-2010 · Tabla VII.1",
+          "pagina": 49,
+          "url": "https://dof.gob.mx/normasOficiales/4228/stps/stps.htm"
+        }
+      },
+      {
+        "nombre": "Altura máxima de colocación en centros de trabajo",
+        "valor": "1.50 m desde el piso hasta la parte más alta del extintor.",
+        "fuente": {
+          "cuaderno": "BOMBEROCDMX · Fuentes normativas",
+          "documento": "NOM-002-STPS-2010 · 7.17 f)",
+          "pagina": 10,
+          "url": "https://dof.gob.mx/normasOficiales/4228/stps/stps.htm"
+        }
+      },
+      {
+        "nombre": "Intervalo orientativo de prueba hidrostática",
+        "valor": "5 años",
+        "fuente": {
+          "cuaderno": "BOMBEROCDMX · Fuentes normativas",
+          "documento": "NOM-002-STPS-2010 · Tabla VII.5 (orientativa)",
+          "pagina": 51,
+          "url": "https://dof.gob.mx/normasOficiales/4228/stps/stps.htm"
+        }
+      },
+      {
+        "nombre": "Mantenimiento en centros de trabajo",
+        "valor": "Por lo menos una vez al año y como resultado de las revisiones mensuales. Sustitución temporal en la misma ubicación por un equipo de al menos el mismo tipo y capacidad.",
+        "fuente": {
+          "cuaderno": "BOMBEROCDMX · Fuentes normativas",
+          "documento": "NOM-002-STPS-2010 · 7.18",
+          "pagina": 10,
+          "url": "https://dof.gob.mx/normasOficiales/4228/stps/stps.htm"
+        }
+      },
+      {
+        "nombre": "Capacidad nominal y prestaciones del modelo",
+        "valor": "Según ficha del fabricante",
+        "fuente": "ficha del fabricante"
+      }
+    ],
+    "aplicaciones": [
+      "En una sala de servidores, adjunta el inventario de equipos y las condiciones del recinto para la revisión del responsable técnico."
+    ],
+    "cotizacion": [
+      "Solicita por escrito el ingrediente activo, su fórmula y su porcentaje en la carga propuesta."
+    ],
+    "mantenimiento": "Entrega al prestador la identificación del agente antes de acordar la recarga. Guarda el registro con la documentación de la unidad.",
+    "normas": [
+      {
+        "id": "NOM-002-STPS-2010",
+        "texto": "Guía de referencia VII · selección y características de los extintores. Documento informativo de aplicación orientativa.",
+        "url": "https://dof.gob.mx/normasOficiales/4228/stps/stps.htm"
+      },
+      {
+        "id": "NOM-154-SCFI-2005",
+        "texto": "Servicio de mantenimiento y recarga de extintores.",
+        "url": "https://dof.gob.mx/normasOficiales/791/NOM-154-SCFI-2005/NOM-154-SCFI-2005.htm"
+      },
+      {
+        "id": "NOM-002 · Guía VIII.2, pág. 53",
+        "texto": "Identificación del ingrediente activo, fórmula y porcentaje en los documentos que amparan el producto. Guía orientativa.",
+        "url": "https://dof.gob.mx/normasOficiales/4228/stps/stps.htm"
+      }
+    ],
+    "faq": [
+      [
+        "¿Qué clases de fuego señala la NOM-002 para extintores de agentes limpios?",
+        "La Tabla VII.1 (pág. 49, orientativa) indica clases A, B y C, con nota expresa de que el halón está restringido; confirma siempre la etiqueta y formulación del modelo."
+      ],
+      [
+        "¿Por qué se evalúa un agente limpio de 4.5 kg en cuartos de servidores?",
+        "Porque busca atender conatos cerca de equipo electrónico sensible sin depositar polvo sólido abrasivo como el PQS; confirma las aplicaciones en la ficha del fabricante."
+      ],
+      [
+        "¿Qué información química debe entregar el fabricante de un agente limpio?",
+        "Conforme a la Guía VIII.2 de la NOM-002 (pág. 53), la documentación del producto debe indicar el nombre del ingrediente activo, su fórmula química y el porcentaje de agente."
+      ],
+      [
+        "¿Cada cuánto marca la Guía VII la prueba hidrostática para agentes limpios?",
+        "La Tabla VII.5 (pág. 51, orientativa y no obligatoria) indica 5 años para extintores de agentes limpios."
+      ],
+      [
+        "¿Qué diferencia práctica hay entre agente limpio 4.5 kg y CO₂ 4.5 kg?",
+        "Según la Tabla VII.1 (orientativa), los agentes limpios abarcan clases A, B y C mientras el CO₂ abarca B y C; compara además el peso bruto y condiciones del cuarto en cada ficha técnica."
+      ],
+      [
+        "¿Cada cuánto requiere mantenimiento un extintor de agente limpio?",
+        "Al menos una vez por año en centros de trabajo (NOM-002 numeral 7.18), con sustituto temporal de al menos el mismo tipo y capacidad durante el servicio."
+      ],
+      [
+        "¿A qué altura máxima se instala el cilindro de 4.5 kg?",
+        "A una altura no mayor de 1.50 m del piso a la parte más alta del extintor (NOM-002 numeral 7.17 f)."
+      ],
+      [
+        "¿Qué datos conviene preparar para cotizar agentes limpios de 4.5 kg en CDMX?",
+        "Describe el tipo de sala (servidores, laboratorio, archivo), número de equipos, ventilación del espacio y si necesitas gabinete o soporte."
+      ]
+    ],
+    "imagen": {
+      "src": "catalogo/extintor-agente-limpio-4-5-kg",
+      "alt": "Extintor portátil de agente limpio de 4.5 kg en cilindro metálico gris plata con franja roja, manómetro en zona verde y manguera con boquilla negra",
+      "origen": "ia",
+      "licencia": "render-propio"
+    },
+    "solucion": "/soluciones/oficinas-y-corporativos",
+    "servicio": "/servicios/recarga-y-mantenimiento-de-extintores",
+    "modulos": [
+      "Agente Limpio 4.5 kg",
+      "Extintor Sin Residuo",
+      "Bombero CDMX"
+    ],
+    "descripcion": "Ficha del agente limpio 4.5 kg, extintor sin residuo para salas de cómputo y equipo electrónico: qué pedir al fabricante y NOM-002 en Bombero CDMX.",
+    "publicable": true,
+    "h1": "Extintor de agente limpio 4.5 kg: ficha técnica sin residuo en CDMX",
+    "badges": [
+      "Tipo: Portátil agente limpio",
+      "Clases (Guía VII.1 orientativa): A, B, C",
+      "Uso: Salas de cómputo, telecomunicaciones y equipo sensible"
+    ],
+    "secciones": [
+      "Especificaciones de referencia y ficha del fabricante",
+      "Aplicaciones en oficinas, laboratorios y archivos",
+      "Qué pedir al fabricante sobre el agente y documentación",
+      "Colocación, mantenimiento e intervalo hidrostático",
+      "Comparativa con CO2 y PQS",
+      "Preguntas frecuentes sobre el agente limpio 4.5 kg"
+    ],
+    "enlaces": [
+      [
+        "/extintores/agentes-limpios",
+        "catálogo de extintores de agentes limpios"
+      ],
+      [
+        "/soluciones/oficinas-y-corporativos",
+        "protección para oficinas y cuartos de servidores"
+      ],
+      [
+        "/extintores/co2-y-clase-k/co2-4-5-kg",
+        "extintor CO2 4.5 kg"
+      ],
+      [
+        "/normativa-cdmx/nom-002-stps",
+        "guía técnica de la NOM-002-STPS-2010"
+      ]
+    ]
+  },
+  "senalizacion-proteccion-civil/lamparas-de-emergencia/lampara-led-dos-faros": {
+    "ruta": "/senalizacion-proteccion-civil/lamparas-de-emergencia/lampara-led-dos-faros",
+    "familiaPadre": "/senalizacion-proteccion-civil/lamparas-de-emergencia",
+    "tipo": "Lámpara de emergencia LED de dos faros",
+    "claseDeFuego": null,
+    "usoPrevisto": "Para escaleras y pasillos comunes, administración puede cotizar una luminaria de emergencia de dos faros con los datos del recorrido que necesita iluminar.",
+    "specs": [
+      {
+        "nombre": "Uso previsto en la ruta de evacuación",
+        "valor": "Iluminación del piso ante la interrupción de la energía eléctrica.",
+        "fuente": {
+          "cuaderno": "BOMBEROCDMX · Fuentes normativas",
+          "documento": "NOM-002-STPS-2010 · 7.15 c)",
+          "pagina": 9,
+          "url": "https://dof.gob.mx/normasOficiales/4228/stps/stps.htm"
+        }
+      },
+      {
+        "nombre": "Señalización que acompaña la ruta",
+        "valor": "Verde para condición segura. La señal fotoluminiscente puede llevar contraste amarillo verdoso.",
+        "fuente": {
+          "cuaderno": "BOMBEROCDMX · Fuentes normativas",
+          "documento": "NOM-003-SEGOB-2011 · tablas de colores de seguridad y contraste",
+          "pagina": 18,
+          "url": "https://dof.gob.mx/nota_detalle.php?codigo=5226545&fecha=23/12/2011"
+        }
+      },
+      {
+        "nombre": "Autonomía, alimentación y distribución luminosa",
+        "valor": "Según ficha del fabricante",
+        "fuente": "ficha del fabricante"
+      }
+    ],
+    "aplicaciones": [
+      "En un condominio, señala en el plano los descansos y cambios de dirección. Indica dónde se interrumpe la iluminación ordinaria."
+    ],
+    "cotizacion": [
+      "Pide al fabricante la autonomía declarada, la distribución de luz y las condiciones en que obtuvo esos datos."
+    ],
+    "mantenimiento": "Archiva las instrucciones de prueba de encendido y el procedimiento de sustitución de la batería del modelo instalado.",
+    "normas": [
+      {
+        "id": "NOM-002-STPS-2010",
+        "texto": "Numeral 7.15 c) · iluminación de las rutas de evacuación en centros de trabajo.",
+        "url": "https://dof.gob.mx/normasOficiales/4228/stps/stps.htm"
+      },
+      {
+        "id": "NOM-003-SEGOB-2011",
+        "texto": "Señalización de protección civil · colores y señales de condición segura, tabla 1.",
+        "url": "https://dof.gob.mx/nota_detalle.php?codigo=5226545&fecha=23/12/2011"
+      }
+    ],
+    "faq": [
+      [
+        "¿Qué ventaja operativa ofrece una lámpara de emergencia LED con dos faros orientables?",
+        "Permite dirigir cada cabezal hacia direcciones distintas de un pasillo, descanso de escalera o salida desde un solo punto de instalación."
+      ],
+      [
+        "¿Dónde verifico la autonomía en minutos y los lúmenes de una lámpara LED?",
+        "Directamente en la ficha técnica del fabricante del modelo cotizado, ya que esos valores dependen de la batería y del módulo LED específicos."
+      ],
+      [
+        "¿Una lámpara de emergencia sustituye la señalización de la NOM-003-SEGOB-2011?",
+        "No, la lámpara ilumina el recorrido ante un corte eléctrico y complementa a las señales homologadas de rutas y salidas previstas en la NOM-003-SEGOB-2011."
+      ],
+      [
+        "¿Qué zonas del inmueble conviene priorizar al ubicar lámparas de dos faros?",
+        "Pasillos interiores sin luz natural, cubos de escaleras, cambios de dirección, salidas de emergencia y sótanos de estacionamiento."
+      ],
+      [
+        "¿Qué debo pedir al fabricante antes de comprar lámparas de emergencia?",
+        "Ficha técnica con voltaje de alimentación, tipo y autonomía de batería, flujo luminoso, botón de prueba, montaje y grado de protección si va en área húmeda."
+      ],
+      [
+        "¿Cómo se verifica que una lámpara de emergencia sigue operativa?",
+        "Mediante pruebas periódicas de encendido en modo batería siguiendo las instrucciones de prueba y mantenimiento del fabricante."
+      ],
+      [
+        "¿Pueden combinarse con señales fotoluminiscentes en escaleras?",
+        "Sí, la NOM-003-SEGOB-2011 permite contraste amarillo verdoso en señales fotoluminiscentes y la lámpara aporta iluminación física al recorrido."
+      ],
+      [
+        "¿Qué datos necesito para cotizar lámparas LED de dos faros en CDMX?",
+        "Número de niveles, cantidad de tramos de pasillo o escalera, voltaje disponible en el punto de montaje y si requieres señalización junto con las luminarias."
+      ]
+    ],
+    "imagen": {
+      "src": "catalogo/lampara-led-dos-faros",
+      "alt": "Lámpara de emergencia LED blanca de dos faros superiores orientables montada sobre muro neutro claro sin logotipos ni textos visibles",
+      "origen": "ia",
+      "licencia": "render-propio"
+    },
+    "solucion": "/soluciones/escuelas-y-guarderias",
+    "servicio": "/servicios/instalacion-de-sistemas",
+    "modulos": [
+      "Lámpara LED Dos Faros",
+      "Alumbrado Emergencia",
+      "Bombero CDMX"
+    ],
+    "descripcion": "Consulta la lámpara LED dos faros para alumbrado emergencia en pasillos y escaleras: relación con NOM-003-SEGOB y datos al cotizar en Bombero CDMX.",
+    "publicable": true,
+    "h1": "Lámpara de emergencia LED dos faros: ficha técnica para evacuación en CDMX",
+    "badges": [
+      "Tipo: Luminaria autónoma LED doble cabezal",
+      "Función: Iluminación de respaldo en rutas de evacuación",
+      "Uso: Pasillos, escaleras, salidas y sótanos"
+    ],
+    "secciones": [
+      "Especificaciones de referencia y datos del fabricante",
+      "Aplicaciones por inmueble en CDMX",
+      "Qué pedir al fabricante y revisar antes de instalar",
+      "Relación con la señalización NOM-003-SEGOB-2011",
+      "Equipos y servicios relacionados",
+      "Preguntas frecuentes sobre la lámpara LED dos faros"
+    ],
+    "enlaces": [
+      [
+        "/senalizacion-proteccion-civil/lamparas-de-emergencia",
+        "catálogo de lámparas de emergencia en CDMX"
+      ],
+      [
+        "/normativa-cdmx/nom-003-segob",
+        "guía de la NOM-003-SEGOB-2011 sobre señales"
+      ],
+      [
+        "/soluciones/escuelas-y-guarderias",
+        "evacuación e iluminación para escuelas y guarderías"
+      ],
+      [
+        "/servicios/instalacion-de-sistemas",
+        "servicio de instalación de sistemas en CDMX"
+      ]
+    ]
+  },
+  "deteccion-y-alarma/detector-de-humo-fotoelectrico": {
+    "ruta": "/deteccion-y-alarma/detector-de-humo-fotoelectrico",
+    "familiaPadre": "/deteccion-y-alarma",
+    "tipo": "Detector de humo fotoeléctrico",
+    "claseDeFuego": null,
+    "usoPrevisto": "Para ampliar la detección de humo en oficinas, el instalador puede cotizar un detector fotoeléctrico identificando primero el sistema que recibirá la señal.",
+    "specs": [
+      {
+        "nombre": "Clasificación orientativa",
+        "valor": "Detector de humo",
+        "fuente": {
+          "cuaderno": "BOMBEROCDMX · Fuentes normativas",
+          "documento": "NOM-002-STPS-2010 · Guía IV.1 (orientativa)",
+          "pagina": 38,
+          "url": "https://dof.gob.mx/normasOficiales/4228/stps/stps.htm"
+        }
+      },
+      {
+        "nombre": "Elementos para estudiar la ubicación",
+        "valor": "Distribución del espacio y caminos del humo.",
+        "fuente": {
+          "cuaderno": "BOMBEROCDMX · Fuentes normativas",
+          "documento": "NOM-002-STPS-2010 · Guía de referencia IV",
+          "pagina": 41,
+          "url": "https://dof.gob.mx/normasOficiales/4228/stps/stps.htm"
+        }
+      },
+      {
+        "nombre": "Sensibilidad, alimentación y base compatible",
+        "valor": "Según ficha del fabricante",
+        "fuente": "ficha del fabricante"
+      }
+    ],
+    "aplicaciones": [
+      "En una remodelación, documenta la ubicación de las divisiones y el plafón junto con la referencia del panel existente."
+    ],
+    "cotizacion": [
+      "Pide la lista de paneles y bases compatibles, la sensibilidad declarada y las condiciones de uso del detector."
+    ],
+    "mantenimiento": "Anota en la bitácora el punto atendido y el resultado de la prueba funcional que indique el fabricante para ese modelo.",
+    "normas": [
+      {
+        "id": "NOM-002-STPS-2010",
+        "texto": "Guía de referencia IV · detección de incendio.",
+        "url": "https://dof.gob.mx/normasOficiales/4228/stps/stps.htm"
+      }
+    ],
+    "faq": [
+      [
+        "¿Cómo clasifica la NOM-002-STPS-2010 a los detectores de humo?",
+        "La Guía de Referencia IV (apartado IV.1, pág. 38, orientativa y no obligatoria) los incluye dentro de los detectores de incendio junto con los de calor, gases de combustión, flama y otros."
+      ],
+      [
+        "¿Qué diferencia funcional tiene un detector de humo fotoeléctrico frente a uno térmico?",
+        "El fotoeléctrico responde a partículas visibles de humo en la cámara óptica, mientras el térmico responde a cambios de temperatura según el diseño del fabricante."
+      ],
+      [
+        "¿Sirve cualquier detector fotoeléctrico para un panel de alarma ya instalado?",
+        "No, antes de comprar debes confirmar el modelo exacto del panel existente y comprobar en la ficha del fabricante si requiere dispositivo convencional o direccionable compatible."
+      ],
+      [
+        "¿Por qué conviene evitar colocar un detector fotoeléctrico directo sobre vapor o polvo denso?",
+        "Porque vapores de cocina o polvo en suspensión pueden provocar falsas alarmas; describe esas condiciones en el levantamiento para evaluar la tecnología adecuada."
+      ],
+      [
+        "¿Dónde verifico la sensibilidad y el área de cobertura de un detector?",
+        "En la ficha técnica y manual de instalación del fabricante del modelo, contrastados con la altura de plafón y ventilación del inmueble."
+      ],
+      [
+        "¿Qué elementos complementan al detector en un sistema completo?",
+        "El panel de control, bases de montaje, estaciones manuales de disparo y dispositivos de notificación audible y visible (sirenas y estrobos)."
+      ],
+      [
+        "¿Qué debo preguntar sobre el mantenimiento de detectores fotoeléctricos?",
+        "Pregunta cómo se realiza la limpieza de cámara, la prueba funcional con el panel y el registro individual de cada dispositivo revisado."
+      ],
+      [
+        "¿Qué datos reunir para cotizar detectores fotoeléctricos en CDMX?",
+        "Superficie y altura de plafón, plano de áreas cerradas, presencia de polvo o vapor, modelo de panel si ya existe uno y cantidad estimada de puntos."
+      ]
+    ],
+    "imagen": {
+      "src": "catalogo/detector-humo-fotoelectrico",
+      "alt": "Detector de humo fotoeléctrico circular blanco mate visto desde abajo con rejilla perimetral de entrada de humo y pequeño indicador LED",
+      "origen": "ia",
+      "licencia": "render-propio"
+    },
+    "solucion": "/soluciones/oficinas-y-corporativos",
+    "servicio": "/servicios/instalacion-de-sistemas",
+    "modulos": [
+      "Detector Fotoeléctrico",
+      "Detección de Humo",
+      "Bombero CDMX"
+    ],
+    "descripcion": "Revisa el detector fotoeléctrico para detección de humo: clasificación orientativa Guía IV NOM-002, compatibilidad de panel y datos en Bombero CDMX.",
+    "publicable": true,
+    "h1": "Detector de humo fotoeléctrico: ficha técnica y compatibilidad en CDMX",
+    "badges": [
+      "Tipo: Detector óptico de partículas de humo",
+      "Clasificación (Guía IV.1 orientativa): Detector de humo",
+      "Uso: Oficinas, pasillos, bodegas y áreas cerradas"
+    ],
+    "secciones": [
+      "Especificaciones de referencia y datos del fabricante",
+      "Aplicaciones por inmueble en CDMX",
+      "Qué pedir al fabricante y validar con el panel",
+      "Ubicación en plafón y mantenimiento preventivo",
+      "Equipos y servicios relacionados",
+      "Preguntas frecuentes sobre el detector de humo fotoeléctrico"
+    ],
+    "enlaces": [
+      [
+        "/deteccion-y-alarma",
+        "sistemas de detección y alarma contra incendio"
+      ],
+      [
+        "/soluciones/oficinas-y-corporativos",
+        "detección de humo para oficinas y corporativos"
+      ],
+      [
+        "/servicios/instalacion-de-sistemas",
+        "instalación de sistemas de detección en CDMX"
+      ],
+      [
+        "/normativa-cdmx/nom-002-stps",
+        "guía de la NOM-002-STPS-2010 y Guía IV"
+      ]
+    ]
+  }
+}

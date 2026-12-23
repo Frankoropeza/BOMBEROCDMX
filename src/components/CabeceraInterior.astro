@@ -7,11 +7,12 @@ interface Props {
   entrada: Entrada
   migas: { ruta: string; nombre: string }[]
   secundario: string[]
+  badges?: string[]
   guia: boolean
 }
-const { entrada, migas, secundario, guia } = Astro.props
+const { entrada, migas, secundario, guia, badges } = Astro.props
 const foto = entrada.preview?.foto
-const etiqueta = guia ? 'Guía normativa' : entrada.ruta.startsWith('/servicios/') ? 'Servicio'
+const etiqueta = badges ? 'Ficha técnica' : guia ? 'Guía normativa' : entrada.ruta.startsWith('/servicios/') ? 'Servicio'
   : entrada.preview?.familia || entrada.ruta === '/extintores' ? 'Familia de catálogo'
   : entrada.ruta.startsWith('/soluciones/') ? 'Soluciones por giro' : 'Bombero CDMX'
 const cotizar = entrada.ruta === '/cotizar'
@@ -21,7 +22,7 @@ const cotizar = entrada.ruta === '/cotizar'
     {migas.map((m,i) => i === migas.length - 1 ? <li aria-current="page">{m.nombre}</li> : <li><a href={m.ruta}>{m.nombre}</a></li>)}
   </ol></nav>
   <div class="hero-dividido">
-    <div><span class="etiqueta"><Icono ruta={entrada.ruta}/>{etiqueta} · CDMX</span><h1>{entrada.consulta}</h1><p class="intro">{entrada.contenido}</p>
+    <div><span class="etiqueta"><Icono ruta={entrada.ruta}/>{etiqueta} · CDMX</span><h1>{entrada.consulta}</h1>{badges && <ul class="datos-equipo">{badges.map(t => <li>{t}</li>)}</ul>}<p class="intro">{entrada.contenido}</p>
       <div class="acciones">
         {guia ? <a class="btn primario" href="#pasajes">Tabla de pasajes normativos</a>
           : cotizar ? <a class="btn primario" href="#preparacion">Datos para la cotización</a>
@@ -33,3 +34,8 @@ const cotizar = entrada.ruta === '/cotizar'
       : <aside class="tarjeta"><strong>Datos para preparar tu consulta</strong><p>Tipo de inmueble, equipo y cantidades.</p><a href="/cotizar">Guía de cotización</a></aside>}
   </div>
 </section>
+<style>
+.datos-equipo { display:flex; flex-wrap:wrap; gap:8px; list-style:none; padding:0 }
+.datos-equipo li { padding:5px 9px; border:1px solid #cbd5e1; border-radius:4px; font-size:.875rem }
+.cabecera-interior:has(.datos-equipo) .foto-interior :global(img) { aspect-ratio:4/3; object-fit:contain; background:#f8fafc }
+</style>

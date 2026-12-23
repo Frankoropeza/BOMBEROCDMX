@@ -2,7 +2,9 @@ import { defineCollection } from "astro:content";
 import { file } from "astro/loaders";
 import { pagina } from "./schemas/editorial";
 import { producto, marca } from "./schemas/productos";
+import { ficha } from "./schemas/fichas";
 export const collections = {
+  fichas: defineCollection({ loader: file("src/config/fichas.json"), schema: ficha }),
   editorial: defineCollection({
     loader: file("src/config/mapa-keywords.json", {
       parser: (texto) =>

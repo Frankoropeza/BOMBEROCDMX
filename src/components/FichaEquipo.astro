@@ -1,0 +1,34 @@
+---
+import type { fichas } from '../lib/rutas'
+import Icono from './Icono.astro'
+import AsideConsulta from './AsideConsulta.astro'
+interface Props { ficha: typeof fichas[number]; servicio: string[] }
+const { ficha, servicio } = Astro.props
+const solucion = ficha.enlaces.find(([ruta]) => ruta === ficha.solucion)
+const [specs, aplicaciones, cotizacion, mantenimiento] = ficha.secciones
+---
+<div class="con-lateral cuerpo-ficha">
+  <article class="principal lectura">
+    <h2 id="seccion-1">{specs}</h2>
+    <div class="tabla-desplazable" role="region" aria-label={'Especificaciones de ' + ficha.tipo} tabindex="0">
+      <table><thead><tr><th scope="col">Parámetro</th><th scope="col">Valor o criterio</th><th scope="col">Fuente</th></tr></thead>
+        <tbody>{ficha.specs.map(s => <tr><th scope="row">{s.nombre}</th><td>{s.valor}</td>
+          <td>{typeof s.fuente === 'object' ? <a data-fuente href={s.fuente.url}>{s.fuente.documento}, pág. {s.fuente.pagina}</a> : 'Ficha del fabricante'}</td></tr>)}</tbody>
+      </table>
+    </div>
+    <section><h2 id="seccion-2">{aplicaciones}</h2>{ficha.aplicaciones.map(t => <p>{t}</p>)}{solucion && <a href={solucion[0]}>{solucion[1]}</a>}</section>
+    <section><h2 id="seccion-3">{cotizacion}</h2><ul>{ficha.cotizacion.map(t => <li><Icono nombre="util-verificacion"/> {t}</li>)}</ul></section>
+    <section><h2 id="seccion-4">{mantenimiento}</h2><p>{ficha.mantenimiento}</p>
+      <ul>{ficha.normas.map(n => <li><a data-fuente href={n.url}>{n.id}</a> · {n.texto}</li>)}</ul>
+    </section>
+  </article>
+  <AsideConsulta guia={false} titulos={ficha.secciones} normaEspecial={false} relacionado={servicio} resumen={ficha.badges}/>
+</div>
+<h2 id="seccion-5">{ficha.secciones[4]}</h2>
+<style>
+.tabla-desplazable { max-width:100%; overflow-x:auto }
+table { width:100%; border-collapse:collapse; font-size:15px }
+th,td { text-align:left; vertical-align:top; padding:12px; border-bottom:1px solid #cbd5e1; overflow-wrap:anywhere }
+tbody tr:nth-child(odd) { background:#f8fafc }
+@media(max-width:480px){ th,td { font-size:14px; padding:8px 10px } }
+</style>

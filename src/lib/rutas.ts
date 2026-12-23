@@ -6,7 +6,20 @@ export type Entrada = z.output<typeof pagina>;
 export function nombreFicha(entrada: Entrada) {
   return entrada.ruta === "/extintores" ? "Extintores" : entrada.preview?.h1 ?? entrada.consulta;
 }
-export const manifiesto = pagina.array().parse(mapa);
+import registros from "../config/fichas.json" with { type: "json" };
+import { ficha } from "../schemas/fichas.ts";
+
+export const fichas = ficha.array().parse(Object.values(registros));
+const editoriales = fichas.filter(f => f.publicable).map(f => ({
+  ruta: f.ruta, consulta: f.tipo, estado: "aprobada",
+  preview: {
+    fuente: "DATOS-BOMBEROCDMX-F2-L5", h1: f.h1, resumen: f.usoPrevisto,
+    modulos: f.modulos, descripcion: f.descripcion, secciones: f.secciones,
+    enlaces: f.enlaces, faq: f.faq,
+    foto: { direccion: "catalogo", nombre: f.imagen.src.split("/")[1] },
+  },
+}));
+export const manifiesto = pagina.array().parse([...mapa, ...editoriales]);
 const destino = process.env.BOMBEROCDMX_DESTINO;
 const previewLocal = destino === "preview" && !process.env.CF_PAGES && process.env.CI !== "true"
   && process.env.BOMBEROCDMX_PRODUCCION !== "1";
@@ -39,7 +52,8 @@ export function publicables(entradas = manifiesto, preview = esPreview) {
   const publicadas = [...porRuta.values()].filter(e => disponible(e.ruta));
   // El corte de revisión tiene navegación plana desde la portada.
   if (!preview || !revision.some(e => e.ruta === "/")) return publicadas;
-  return [...publicadas, ...revision.filter(e => !publicadas.some(p => p.ruta === e.ruta))];
+  const rutasFicha = new Set(fichas.map(f => f.ruta));
+  return [...publicadas, ...revision.filter(e => !rutasFicha.has(e.ruta) && !publicadas.some(p => p.ruta === e.ruta))];
 }
 export const direcciones = ["d1", "d2", "d3"] as const;
 export type Direccion = (typeof direcciones)[number];
