@@ -4636,5 +4636,297 @@
         ]
       ]
     }
+  },
+  {
+    "ruta": "/hidrantes-y-mangueras/hidrantes",
+    "consulta": "Conexiones de la red hidráulica",
+    "estado": "aprobada",
+    "preview": {
+      "fuente": "DATOS-BOMBEROCDMX-F2-L8 · SEO-BOMBEROCDMX-F2-L8",
+      "h1": "Hidrantes y tomas siamesas para red fija contra incendio en CDMX",
+      "resumen": "Un hidrante de pared y una toma siamesa ocupan puntos distintos de la red. Identifica cuál aparece en el plano antes de solicitar una pieza.",
+      "modulos": [
+        "Hidrantes y Siamesas",
+        "Red Fija CDMX",
+        "Bombero CDMX"
+      ],
+      "descripcion": "Explora hidrantes y siamesas para red fija CDMX: tomas de pared, conexión de bomberos y criterios orientativos Guía V NOM-002 en Bombero CDMX.",
+      "faq": [
+        [
+          "¿Cómo distingo un hidrante interior de una toma siamesa?",
+          "El primero permite conectar la manguera de la estación. La siamesa ofrece una conexión exterior para el servicio de bomberos."
+        ],
+        [
+          "¿Dónde recomienda conectar la siamesa la Guía V?",
+          "La Guía V.1 h) orientativa de la NOM-002 recomienda conectarla a la red hidráulica y mantenerla visible y accesible para bomberos (pág. 45)."
+        ],
+        [
+          "¿Qué indica el rojo en el señalamiento del hidrante?",
+          "Identifica equipo contra incendio según la tabla 1 de la NOM-003 (pág. 18)."
+        ],
+        [
+          "¿Qué información pedir sobre la válvula del hidrante?",
+          "Solicita diámetro nominal, rosca y presión de trabajo según ficha del fabricante."
+        ],
+        [
+          "¿Qué significa la presión indicada por la Guía V?",
+          "El inciso V.1 j), orientativo, se refiere a la red en operación (pág. 45). Para seleccionar la pieza, consulta los datos del modelo."
+        ],
+        [
+          "¿Qué conviene documentar en una estación existente?",
+          "Registra el punto de toma, el tipo de acople y el espacio disponible para acceder a la válvula."
+        ],
+        [
+          "¿Dónde aparece la señalización de hidrantes en la NOM-002?",
+          "La Guía II.4 a), orientativa, menciona los hidrantes entre los equipos cuya señalización se recomienda mantener en buen estado (pág. 35)."
+        ],
+        [
+          "¿Cómo revisar el acceso a una toma instalada?",
+          "Comprueba si hay materiales u objetos que interfieran con el acceso al equipo, conforme a la NOM-002, numeral 7.14 (pág. 9)."
+        ]
+      ],
+      "secciones": [
+        "Punto de conexión en el inmueble",
+        "Identificación del hidrante de pared",
+        "Ubicación de la conexión siamesa",
+        "Compatibilidad de la conexión existente",
+        "Datos para cotizar hidrantes",
+        "Consultas sobre hidrantes de pared"
+      ],
+      "enlaces": [
+        [
+          "/hidrantes-y-mangueras",
+          "Equipo de hidrantes y mangueras"
+        ],
+        [
+          "/catalogo",
+          "Catálogo de equipo contra incendio"
+        ],
+        [
+          "/servicios",
+          "Servicios técnicos contra incendio"
+        ],
+        [
+          "/cotizar",
+          "Cotización de equipo para el inmueble"
+        ]
+      ],
+      "familia": {
+        "aplicacion": "El primero permite conectar la manguera de la estación. La siamesa ofrece una conexión exterior para el servicio de bomberos.",
+        "cotizacion": "Comprueba si hay materiales u objetos que interfieran con el acceso al equipo, conforme a la NOM-002, numeral 7.14 (pág. 9).",
+        "parrafos": [
+          "Ubica la conexión en el plano y señala si está dentro del inmueble o en el exterior.",
+          "Para identificar un hidrante de pared, registra el punto donde se conecta la manguera y cómo se accede al gabinete.",
+          "La Guía de Referencia V de la NOM-002-STPS-2010, orientativa, recomienda una siamesa visible y accesible para bomberos, conectada a la red hidráulica.",
+          "Recupera la identificación de la válvula y del acople. La compatibilidad debe revisarse según ficha del fabricante.",
+          "Envía una fotografía del punto de conexión y distingue la pieza por sustituir de los accesorios que se conservarán."
+        ],
+        "normas": [
+          "NOM-002-STPS-2010"
+        ]
+      },
+      "foto": {
+        "direccion": "catalogo",
+        "nombre": "hidrantes-y-mangueras"
+      }
+    }
+  },
+  {
+    "ruta": "/hidrantes-y-mangueras/mangueras",
+    "consulta": "Mangueras y accesorios de descarga",
+    "estado": "aprobada",
+    "preview": {
+      "fuente": "DATOS-BOMBEROCDMX-F2-L8 · SEO-BOMBEROCDMX-F2-L8",
+      "h1": "Mangueras y pitones contra incendio para redes hidráulicas en CDMX",
+      "resumen": "Esta sección reúne mangueras y pitones para responsables de equipar gabinetes de una red contra incendio.",
+      "modulos": [
+        "Mangueras y Pitones",
+        "Descarga de Agua",
+        "Bombero CDMX"
+      ],
+      "descripcion": "Conoce mangueras y pitones de descarga de agua para redes contra incendio: tramos planos con coples, boquillas y cotización en Bombero CDMX.",
+      "faq": [
+        [
+          "¿Qué incluye una consulta de mangueras y pitones?",
+          "Puedes especificar el tramo, los coples y la boquilla por separado para identificar qué partes se conservarán."
+        ],
+        [
+          "¿Qué medida se compara en los dos extremos de la manguera?",
+          "Compara el diámetro nominal y la rosca con los de la válvula y el pitón según ficha del fabricante."
+        ],
+        [
+          "¿Dónde se confirma la longitud del tramo?",
+          "En la ficha del fabricante de la manguera cotizada. Registra además el espacio que ocupa plegada en el gabinete."
+        ],
+        [
+          "¿Qué dato describe la descarga del pitón?",
+          "El patrón de descarga distingue las modalidades de la boquilla. Pide también los datos de caudal y presión según ficha del fabricante."
+        ],
+        [
+          "¿Qué revisar cuando se conserva el gabinete?",
+          "Mide el espacio interior útil con la válvula y los accesorios colocados para consultar si cabe la nueva manguera."
+        ],
+        [
+          "¿Qué función tiene la señal roja de la estación?",
+          "Identifica la ubicación de equipo contra incendio de acuerdo con la tabla 1 de la NOM-003 (pág. 18)."
+        ],
+        [
+          "¿Qué acceso debe conservarse frente al conjunto?",
+          "El numeral 7.14 de la NOM-002 pide evitar que materiales u objetos interfieran con el acceso al equipo (pág. 9)."
+        ],
+        [
+          "¿Cómo pedir el reemplazo de una sola boquilla?",
+          "Identifica la manguera que permanecerá en servicio y comparte la referencia de su conexión junto con el patrón de descarga requerido."
+        ]
+      ],
+      "secciones": [
+        "Identificación de la manguera",
+        "Acople del extremo de alimentación",
+        "Selección del pitón",
+        "Espacio disponible en gabinete",
+        "Solicitud de manguera y accesorios",
+        "Consultas sobre mangueras contra incendio"
+      ],
+      "enlaces": [
+        [
+          "/hidrantes-y-mangueras",
+          "Equipo de hidrantes y mangueras"
+        ],
+        [
+          "/catalogo",
+          "Catálogo de equipo contra incendio"
+        ],
+        [
+          "/servicios",
+          "Servicios técnicos contra incendio"
+        ],
+        [
+          "/cotizar",
+          "Cotización de equipo para el inmueble"
+        ]
+      ],
+      "familia": {
+        "aplicacion": "Puedes especificar el tramo, los coples y la boquilla por separado para identificar qué partes se conservarán.",
+        "cotizacion": "Identifica la manguera que permanecerá en servicio y comparte la referencia de su conexión junto con el patrón de descarga requerido.",
+        "parrafos": [
+          "La identificación del modelo permite pedir la longitud y el diámetro según ficha del fabricante.",
+          "Anota el tipo de acople de la válvula existente y conserva una fotografía de la unión para la consulta.",
+          "Al solicitar un pitón chorro niebla, documenta la conexión del lado de descarga y pide que se confirme la compatibilidad entre las dos piezas.",
+          "Mide el espacio útil del gabinete para revisar cómo quedará alojada la manguera junto con sus accesorios.",
+          "Desglosa la manguera, los acoples y el pitón en la solicitud para distinguir las piezas nuevas de las que deseas conservar."
+        ],
+        "normas": [
+          "NOM-002-STPS-2010"
+        ]
+      },
+      "foto": {
+        "direccion": "catalogo",
+        "nombre": "hidrantes-y-mangueras"
+      }
+    }
+  },
+  {
+    "ruta": "/senalizacion-proteccion-civil/senales-fotoluminiscentes",
+    "consulta": "Señales para recorridos de salida",
+    "estado": "aprobada",
+    "preview": {
+      "fuente": "DATOS-BOMBEROCDMX-F2-L8 · SEO-BOMBEROCDMX-F2-L8",
+      "h1": "Señales fotoluminiscentes de protección civil en CDMX (NOM-003)",
+      "resumen": "Las señales fotoluminiscentes de ruta ayudan a identificar la dirección de salida. Esta selección está dirigida a responsables de señalización en inmuebles.",
+      "modulos": [
+        "Señales Fotoluminiscentes",
+        "NOM-003 CDMX",
+        "Bombero CDMX"
+      ],
+      "descripcion": "Consulta señales fotoluminiscentes bajo NOM-003 CDMX: contraste amarillo verdoso, tamaños por distancia y rutas de evacuación en Bombero CDMX.",
+      "faq": [
+        [
+          "¿Qué representa el verde en una placa de evacuación?",
+          "Identifica una condición segura conforme a la tabla 1 de la NOM-003 (pág. 18)."
+        ],
+        [
+          "¿Qué contraste puede tener una placa fotoluminiscente?",
+          "La nota de la NOM-003 (pág. 18) permite amarillo verdoso en lugar de blanco como color de contraste."
+        ],
+        [
+          "¿Cómo se selecciona el tamaño de placa para un pasillo?",
+          "Determina la distancia de observación y consulta las dimensiones de la NOM-003, numeral 6.5 y tabla 4 (págs. 20–21)."
+        ],
+        [
+          "¿Qué superficie mínima se indica hasta cinco metros?",
+          "La NOM-003 señala 125 cm² para distancias de observación de cinco metros o menores (pág. 20)."
+        ],
+        [
+          "¿Cómo elegir la orientación de las flechas?",
+          "Recorre el trayecto desde el punto de aproximación y registra el giro que debe reconocer la persona antes de llegar al cruce."
+        ],
+        [
+          "¿Dónde pide la NOM-002 colocar la señalización de rutas?",
+          "El inciso 7.15 a) indica que las rutas estén señalizadas en lugares visibles (pág. 9)."
+        ],
+        [
+          "¿Qué información solicitar sobre el material fotoluminiscente?",
+          "Pide el sustrato, la fijación y las condiciones de iluminación indicadas en la ficha del fabricante."
+        ],
+        [
+          "¿Cómo documentar un cruce con dos accesos?",
+          "Fotografía ambas aproximaciones y marca el sentido de circulación de cada una para solicitar la flecha correspondiente."
+        ]
+      ],
+      "secciones": [
+        "Sentido del recorrido de salida",
+        "Flechas y cambios de dirección",
+        "Distancia al observador",
+        "Ubicación de la señal",
+        "Datos para solicitar señalización",
+        "Consultas sobre señales fotoluminiscentes"
+      ],
+      "enlaces": [
+        [
+          "/senalizacion-proteccion-civil",
+          "Señalización de protección civil"
+        ],
+        [
+          "/catalogo",
+          "Catálogo de equipo contra incendio"
+        ],
+        [
+          "/servicios",
+          "Servicios técnicos contra incendio"
+        ],
+        [
+          "/cotizar",
+          "Cotización de equipo para el inmueble"
+        ]
+      ],
+      "familia": {
+        "aplicacion": "Identifica una condición segura conforme a la tabla 1 de la NOM-003 (pág. 18).",
+        "cotizacion": "Fotografía ambas aproximaciones y marca el sentido de circulación de cada una para solicitar la flecha correspondiente.",
+        "parrafos": [
+          "Recorre el trayecto desde el punto de partida y señala en qué lugar necesita orientación una persona que llega por primera vez.",
+          "Dibuja cada giro en un croquis y anota qué flecha se leería desde el sentido de aproximación.",
+          "Registra la distancia desde la que se consultará el señalamiento para revisar sus dimensiones.",
+          "Observa si una puerta abierta o un mueble oculta la señal desde el pasillo y documenta el punto en una fotografía.",
+          "Agrupa las piezas por orientación, lugar de montaje y distancia de observación para preparar la solicitud."
+        ],
+        "normas": [
+          "NOM-003-SEGOB-2011"
+        ]
+      },
+      "foto": {
+        "direccion": "catalogo",
+        "nombre": "senalizacion-proteccion-civil"
+      }
+    }
+  },
+  {
+    "ruta": "/guias/rutas-de-evacuacion-y-lamparas-de-emergencia",
+    "consulta": "rutas de evacuacion y lamparas de emergencia",
+    "estado": "cerrada"
+  },
+  {
+    "ruta": "/guias/extintor-clase-k-en-cocinas",
+    "consulta": "extintor clase k en cocinas",
+    "estado": "cerrada"
   }
 ]

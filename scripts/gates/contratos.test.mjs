@@ -64,10 +64,10 @@ test("la tripleta exige los tres módulos aprobados en título y descripción", 
   );
 });
 
-test("producción publica las mismas 73 páginas editoriales que preview", async () => {
+test("producción publica las mismas 86 páginas editoriales que preview", async () => {
   const { manifiesto } = await import("../../src/lib/rutas.ts");
   const preview = publicables(manifiesto, true);
-  assert.equal(preview.length, 73);
+  assert.equal(preview.length, 86);
   for (const ruta of ["/nosotros", "/cotizar", "/preguntas-frecuentes", "/cobertura-cdmx"])
     assert.ok(preview.some(e => e.ruta === ruta), ruta);
   assert.ok(!preview.some(e => e.ruta === "/aviso-de-privacidad"));

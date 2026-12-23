@@ -2956,5 +2956,1430 @@
     },
     "publicable": true,
     "fuente": "DATOS-BOMBEROCDMX-F2-L6"
+  },
+  "deteccion-y-alarma/detector-de-humo-ionico": {
+    "ruta": "/deteccion-y-alarma/detector-de-humo-ionico",
+    "familiaPadre": "/deteccion-y-alarma",
+    "tipo": "Detector de humo iónico",
+    "h1": "Detector de humo iónico: ficha técnica y compatibilidad en CDMX",
+    "fuente": "DATOS-BOMBEROCDMX-F2-L8",
+    "badges": [
+      "Tipo: Detector puntual de humo",
+      "Referencia (Guía IV orientativa): Espaciamiento por altura y cambios de aire",
+      "Uso: Áreas cerradas según análisis de detección"
+    ],
+    "secciones": [
+      "Especificaciones de referencia y datos del fabricante",
+      "Aplicaciones por inmueble en CDMX",
+      "Qué pedir al fabricante y validar con el panel",
+      "Acceso libre, espaciamiento y mantenimiento",
+      "Equipos y servicios relacionados",
+      "Preguntas frecuentes sobre el detector de humo iónico"
+    ],
+    "enlaces": [
+      [
+        "/deteccion-y-alarma",
+        "sistemas de detección y alarma contra incendio"
+      ],
+      [
+        "/deteccion-y-alarma/detector-de-humo-fotoelectrico",
+        "detector de humo fotoeléctrico"
+      ],
+      [
+        "/soluciones/oficinas-y-corporativos",
+        "detección de humo para oficinas y corporativos"
+      ],
+      [
+        "/servicios/instalacion-de-sistemas",
+        "instalación de sistemas de detección en CDMX"
+      ]
+    ],
+    "modulos": [
+      "Detector de Humo Iónico",
+      "Sensor Óptico",
+      "Bombero CDMX"
+    ],
+    "descripcion": "Revisa el detector de humo iónico frente al sensor óptico: espaciamiento orientativo Guía IV NOM-002 y compatibilidad de panel en Bombero CDMX.",
+    "solucion": "/soluciones/oficinas-y-corporativos",
+    "servicio": "/servicios/instalacion-de-sistemas",
+    "claseDeFuego": null,
+    "usoPrevisto": "Responsables de oficinas pueden cotizar detectores iónicos para un proyecto de detección de humo con panel y bases identificados.",
+    "specs": [
+      {
+        "nombre": "Espaciamiento orientativo según altura del techo",
+        "valor": "0–3.00 m: 100 %; 3.01–3.66 m: 91 %; a partir de 9.15 m: detección lineal.",
+        "fuente": {
+          "cuaderno": "BOMBEROCDMX · Fuentes normativas",
+          "documento": "NOM-002-STPS-2010 · Guía IV Tabla IV.2 (orientativa)",
+          "pagina": 43,
+          "url": "https://dof.gob.mx/normasOficiales/4228/stps/stps.htm"
+        }
+      },
+      {
+        "nombre": "Cobertura orientativa por cambios de aire/hora",
+        "valor": "La tabla orientativa indica 11.60 m² con 60 cambios/h y 83.17 m² con 7.5 cambios/h.",
+        "fuente": {
+          "cuaderno": "BOMBEROCDMX · Fuentes normativas",
+          "documento": "NOM-002-STPS-2010 · Guía IV Tabla IV.3 (orientativa)",
+          "pagina": 44,
+          "url": "https://dof.gob.mx/normasOficiales/4228/stps/stps.htm"
+        }
+      },
+      {
+        "nombre": "Acceso sin obstrucciones",
+        "valor": "Evitar objetos o materiales que interfieran con los dispositivos de alarma.",
+        "fuente": {
+          "cuaderno": "BOMBEROCDMX · Fuentes normativas",
+          "documento": "NOM-002-STPS-2010 · 7.14",
+          "pagina": 9,
+          "url": "https://dof.gob.mx/normasOficiales/4228/stps/stps.htm"
+        }
+      },
+      {
+        "nombre": "Sensibilidad, alimentación, base compatible y disposición final",
+        "valor": "Según ficha del fabricante",
+        "fuente": "ficha del fabricante"
+      }
+    ],
+    "aplicaciones": [
+      "En una remodelación de oficinas, identifica si se conservarán las bases existentes antes de pedir detectores para el nuevo plafón."
+    ],
+    "cotizacion": [
+      "Superficie, altura de techo, ventilación o aire acondicionado, modelo del panel actual y cantidad estimada de puntos."
+    ],
+    "mantenimiento": "Registra el modelo exacto de la base y consulta el procedimiento del fabricante para pruebas y retiro del detector.",
+    "normas": [
+      {
+        "id": "NOM-002-STPS-2010 · Guía IV Tabla IV.2 (orientativa)",
+        "texto": "Espaciamiento orientativo según altura del techo",
+        "url": "https://dof.gob.mx/normasOficiales/4228/stps/stps.htm"
+      },
+      {
+        "id": "NOM-002-STPS-2010 · Guía IV Tabla IV.3 (orientativa)",
+        "texto": "Cobertura orientativa por cambios de aire/hora",
+        "url": "https://dof.gob.mx/normasOficiales/4228/stps/stps.htm"
+      },
+      {
+        "id": "NOM-002-STPS-2010 · 7.14",
+        "texto": "Acceso sin obstrucciones",
+        "url": "https://dof.gob.mx/normasOficiales/4228/stps/stps.htm"
+      }
+    ],
+    "faq": [
+      [
+        "¿Qué evalúa la Guía IV de la NOM-002 al distribuir detectores de humo?",
+        "Como referencia orientativa (no obligatoria), la Tabla IV.2 (págs. 42–43) ajusta el espaciamiento según la altura del techo y la Tabla IV.3 (pág. 44) según los cambios de aire por hora."
+      ],
+      [
+        "¿Cómo influye la altura del techo en la separación de detectores según la Tabla IV.2?",
+        "Para alturas de 0 a 3.00 m aplica 100 % del espaciamiento recomendado, de 3.01 a 3.66 m baja a 91 % y desde 9.15 m en adelante la guía orientativa remite a detección lineal."
+      ],
+      [
+        "¿Cómo cambia la superficie orientativa cubierta con la ventilación del cuarto?",
+        "La Tabla IV.3 (orientativa, pág. 44) reduce la cobertura de 83.17 m² con 7.5 cambios de aire/h hasta 11.60 m² cuando hay 60 cambios de aire/h."
+      ],
+      [
+        "¿Qué debo confirmar antes de reemplazar un detector en un panel existente?",
+        "Verifica en la ficha del fabricante la compatibilidad eléctrica y de base con el modelo exacto del panel instalado (convencional o direccionable)."
+      ],
+      [
+        "¿En qué se diferencia elegir entre humo iónico y fotoeléctrico?",
+        "Cambia el principio de detección ante distintos tipos de combustión y las condiciones de manejo y disposición que indique el fabricante; compáralos contra el riesgo real del área."
+      ],
+      [
+        "¿Qué señala el numeral 7.14 de la NOM-002 sobre los dispositivos de alarma?",
+        "Prohíbe almacenar materiales o colocar objetos que obstruyan o interfieran con el acceso a los dispositivos de alarma o equipo contra incendio (pág. 9)."
+      ],
+      [
+        "¿Dónde verifico voltaje, sensibilidad y mantenimiento del modelo?",
+        "En la ficha técnica y manual del fabricante del detector cotizado."
+      ],
+      [
+        "¿Qué datos reunir para cotizar detectores de humo en CDMX?",
+        "Superficie, altura de techo, ventilación o aire acondicionado, modelo del panel actual y cantidad estimada de puntos."
+      ]
+    ],
+    "imagen": {
+      "src": "catalogo/detector-humo-ionico",
+      "alt": "Detector de humo redondo blanco mate con base de perfil bajo, rejillas concéntricas perimetrales y pequeño indicador LED rojo sobre fondo neutro",
+      "origen": "ia",
+      "licencia": "render-propio"
+    },
+    "publicable": true
+  },
+  "deteccion-y-alarma/detector-termico": {
+    "ruta": "/deteccion-y-alarma/detector-termico",
+    "familiaPadre": "/deteccion-y-alarma",
+    "tipo": "Detector térmico de calor",
+    "h1": "Detector térmico de calor: ficha técnica para cocinas y bodegas en CDMX",
+    "fuente": "DATOS-BOMBEROCDMX-F2-L8",
+    "badges": [
+      "Tipo: Detector puntual de temperatura",
+      "Referencia: acceso al equipo (NOM-002, 7.14)",
+      "Uso: Cocinas, cuartos de máquinas, estacionamientos y bodegas con polvo"
+    ],
+    "secciones": [
+      "Especificaciones de referencia y datos del fabricante",
+      "Aplicaciones donde se evalúa detección térmica",
+      "Qué pedir al fabricante sobre temperatura de disparo",
+      "Acceso libre, espaciamiento y pruebas",
+      "Equipos y servicios relacionados",
+      "Preguntas frecuentes sobre el detector térmico"
+    ],
+    "enlaces": [
+      [
+        "/deteccion-y-alarma",
+        "catálogo de detección y alarma contra incendio"
+      ],
+      [
+        "/deteccion-y-alarma/panel-de-alarma-convencional",
+        "panel de alarma convencional por zonas"
+      ],
+      [
+        "/soluciones/restaurantes-y-cocinas",
+        "protección contra incendio para restaurantes y cocinas"
+      ],
+      [
+        "/servicios/instalacion-de-sistemas",
+        "instalación de sistemas de detección en CDMX"
+      ]
+    ],
+    "modulos": [
+      "Detector Térmico",
+      "Alarma por Calor",
+      "Bombero CDMX"
+    ],
+    "descripcion": "Consulta el detector térmico de alarma por calor para cocinas y bodegas, con criterios para comparar base, panel y datos del modelo en Bombero CDMX.",
+    "solucion": "/soluciones/restaurantes-y-cocinas",
+    "servicio": "/servicios/instalacion-de-sistemas",
+    "claseDeFuego": null,
+    "usoPrevisto": "El detector térmico se cotiza para cocinas y cuartos de máquinas donde el proyecto contemple detección por temperatura.",
+    "specs": [
+      {
+        "nombre": "Acceso sin obstrucciones",
+        "valor": "Evitar objetos o materiales que obstruyan los dispositivos de alarma.",
+        "fuente": {
+          "cuaderno": "BOMBEROCDMX · Fuentes normativas",
+          "documento": "NOM-002-STPS-2010 · 7.14",
+          "pagina": 9,
+          "url": "https://dof.gob.mx/normasOficiales/4228/stps/stps.htm"
+        }
+      },
+      {
+        "nombre": "Temperatura fija o termovelocimétrica, voltaje y base compatible",
+        "valor": "Según ficha del fabricante",
+        "fuente": "ficha del fabricante"
+      }
+    ],
+    "aplicaciones": [
+      "En una cocina con extracción mecánica, registra las condiciones habituales de temperatura y vapor para que el proyectista evalúe el principio de detección."
+    ],
+    "cotizacion": [
+      "Temperatura ambiente habitual del recinto, altura de plafón, presencia de vapor o polvo, modelo del panel y número de zonas."
+    ],
+    "mantenimiento": "Anota el área y la referencia del sensor para que el técnico consulte el método de prueba indicado para ese modelo.",
+    "normas": [
+      {
+        "id": "NOM-002-STPS-2010 · 7.14",
+        "texto": "Acceso sin obstrucciones",
+        "url": "https://dof.gob.mx/normasOficiales/4228/stps/stps.htm"
+      }
+    ],
+    "faq": [
+      [
+        "¿En qué áreas suele evaluarse un detector térmico en lugar de uno de humo?",
+        "En cocinas, cuartos de calderas, estacionamientos o talleres donde vapor, humo normal de operación o polvo pueden provocar falsas alarmas en detectores de humo."
+      ],
+      [
+        "¿Qué diferencia hay entre un detector de temperatura fija y uno termovelocimétrico?",
+        "El de temperatura fija se activa al alcanzar un umbral definido y el termovelocimétrico responde también a incrementos rápidos de temperatura; confirma el umbral exacto en la ficha del fabricante."
+      ],
+      [
+        "¿La tabla de ventilación fija la cobertura del sensor térmico?",
+        "La Tabla IV.3 de la Guía IV orientativa estudia la dilución del humo. Para el sensor térmico, solicita la cobertura y las condiciones de montaje según ficha del fabricante."
+      ],
+      [
+        "¿Puede conectarse cualquier detector térmico a un panel de alarma ya instalado?",
+        "No, debes confirmar en la ficha del fabricante la compatibilidad de voltaje, protocolo y base con el panel existente."
+      ],
+      [
+        "¿Por qué conviene revisar la altura del techo antes de calcular cuántos detectores pedir?",
+        "La altura y las condiciones del techo forman parte de los datos de proyecto que deben contrastarse con las instrucciones del fabricante del detector térmico."
+      ],
+      [
+        "¿Qué establece el numeral 7.14 de la NOM-002 respecto al entorno del dispositivo?",
+        "Prohíbe almacenar materiales o colocar objetos que obstruyan o interfieran con el acceso a los dispositivos de alarma (pág. 9)."
+      ],
+      [
+        "¿Cómo se prueba un detector térmico durante el mantenimiento preventivo?",
+        "Siguiendo el procedimiento de prueba funcional indicado por el fabricante del modelo para no dañar el elemento sensor."
+      ],
+      [
+        "¿Qué datos compartir para cotizar detectores térmicos en CDMX?",
+        "Temperatura ambiente habitual del recinto, altura de plafón, presencia de vapor o polvo, modelo del panel y número de zonas."
+      ]
+    ],
+    "imagen": {
+      "src": "catalogo/detector-termico",
+      "alt": "Detector térmico de calor blanco mate con jaula protectora abierta en la base mostrando el elemento sensor metálico central sobre fondo neutro",
+      "origen": "ia",
+      "licencia": "render-propio"
+    },
+    "publicable": true
+  },
+  "deteccion-y-alarma/estacion-manual-de-alarma": {
+    "ruta": "/deteccion-y-alarma/estacion-manual-de-alarma",
+    "familiaPadre": "/deteccion-y-alarma",
+    "tipo": "Estación manual de alarma contra incendio",
+    "h1": "Estación manual de alarma contra incendio: ficha técnica en CDMX",
+    "fuente": "DATOS-BOMBEROCDMX-F2-L8",
+    "badges": [
+      "Tipo: Dispositivo manual de activación de alarma",
+      "Normativa: Acceso libre (NOM-002 7.14) y color rojo (NOM-003 Tabla 1)",
+      "Uso: Accesos, pasillos y salidas de evacuación"
+    ],
+    "secciones": [
+      "Especificaciones de referencia y datos del fabricante",
+      "Aplicaciones por inmueble en CDMX",
+      "Qué pedir al fabricante sobre acción simple o doble",
+      "Acceso libre NOM-002 7.14 y señalización roja",
+      "Equipos y servicios relacionados",
+      "Preguntas frecuentes sobre la estación manual de alarma"
+    ],
+    "enlaces": [
+      [
+        "/deteccion-y-alarma",
+        "sistemas de detección y alarma contra incendio"
+      ],
+      [
+        "/deteccion-y-alarma/sirena-con-estrobo",
+        "sirena con estrobo para alerta audiovisual"
+      ],
+      [
+        "/soluciones/oficinas-y-corporativos",
+        "sistemas de alarma para oficinas y corporativos"
+      ],
+      [
+        "/servicios/instalacion-de-sistemas",
+        "servicio de instalación de alarmas contra incendio"
+      ]
+    ],
+    "modulos": [
+      "Estación Manual",
+      "Disparo de Alarma",
+      "Bombero CDMX"
+    ],
+    "descripcion": "Conoce la estación manual de disparo de alarma contra incendio: acceso libre sin obstrucciones NOM-002 7.14 y señal roja NOM-003 en Bombero CDMX.",
+    "solucion": "/soluciones/oficinas-y-corporativos",
+    "servicio": "/servicios/instalacion-de-sistemas",
+    "claseDeFuego": null,
+    "usoPrevisto": "La estación manual permite a los ocupantes de un inmueble avisar de un incendio mediante el sistema de alarma instalado.",
+    "specs": [
+      {
+        "nombre": "Acceso libre y sin obstrucciones",
+        "valor": "Prohibir y evitar almacenar materiales o colocar objetos que obstruyan el acceso a los dispositivos de alarma o activación manual.",
+        "fuente": {
+          "cuaderno": "BOMBEROCDMX · Fuentes normativas",
+          "documento": "NOM-002-STPS-2010 · 7.14",
+          "pagina": 9,
+          "url": "https://dof.gob.mx/normasOficiales/4228/stps/stps.htm"
+        }
+      },
+      {
+        "nombre": "Color de seguridad para equipo contra incendio",
+        "valor": "Rojo identifica equipo y dispositivos contra incendio.",
+        "fuente": {
+          "cuaderno": "BOMBEROCDMX · Fuentes normativas",
+          "documento": "NOM-003-SEGOB-2011 · Tabla 1",
+          "pagina": 18,
+          "url": "https://dof.gob.mx/nota_detalle.php?codigo=5226545&fecha=23/12/2011"
+        }
+      },
+      {
+        "nombre": "Tipo de acción (simple o doble), compatibilidad con panel, montaje y cubierta",
+        "valor": "Según ficha del fabricante",
+        "fuente": "ficha del fabricante"
+      }
+    ],
+    "aplicaciones": [
+      "En el vestíbulo de una oficina, comprueba si la puerta abierta o un mueble nuevo estorban el acceso al pulsador."
+    ],
+    "cotizacion": [
+      "Modelo del panel existente (convencional o direccionable), cantidad de salidas o niveles, montaje sobrepuesto o empotrado y si requiere tapa protectora."
+    ],
+    "mantenimiento": "Durante el recorrido verifica el acceso al pulsador y conserva las instrucciones de restablecimiento del mecanismo.",
+    "normas": [
+      {
+        "id": "NOM-002-STPS-2010 · 7.14",
+        "texto": "Acceso libre y sin obstrucciones",
+        "url": "https://dof.gob.mx/normasOficiales/4228/stps/stps.htm"
+      },
+      {
+        "id": "NOM-003-SEGOB-2011 · Tabla 1",
+        "texto": "Color de seguridad para equipo contra incendio",
+        "url": "https://dof.gob.mx/nota_detalle.php?codigo=5226545&fecha=23/12/2011"
+      }
+    ],
+    "faq": [
+      [
+        "¿Para qué sirve una estación manual dentro de un sistema de alarma?",
+        "Permite que cualquier ocupante active manualmente la alerta de incendio al detectar una emergencia antes de que respondan los sensores automáticos."
+      ],
+      [
+        "¿Qué exige el numeral 7.14 de la NOM-002 respecto a las estaciones manuales?",
+        "Prohíbe y ordena evitar que se almacenen materiales o coloquen objetos que obstruyan o interfieran el acceso a dispositivos de alarma o activación manual (pág. 9)."
+      ],
+      [
+        "¿Qué color de seguridad identifica estos dispositivos según la NOM-003?",
+        "La Tabla 1 de la NOM-003-SEGOB-2011 (pág. 18) asigna el color rojo para identificar equipo contra incendio."
+      ],
+      [
+        "¿Qué diferencia hay entre una estación de acción simple y una de doble acción?",
+        "La de acción simple se activa en un movimiento, mientras la de doble acción requiere dos pasos (por ejemplo, levantar y jalar) para reducir disparos accidentales; confirma el mecanismo en la ficha del fabricante."
+      ],
+      [
+        "¿Dónde suelen colocarse las estaciones manuales en un edificio?",
+        "En puntos visibles y despejados junto a accesos y salidas de evacuación, de acuerdo con el proyecto de detección del inmueble."
+      ],
+      [
+        "¿Funciona una estación manual de forma independiente sin panel de alarma?",
+        "Requiere conectarse al circuito o panel de alarma compatible con su diseño eléctrico; confírmalo en la ficha del fabricante."
+      ],
+      [
+        "¿Qué conviene revisar en inspecciones periódicas de la estación manual?",
+        "Que permanezca visible, libre de mobiliario o cajas frente a ella (7.14), íntegra físicamente y con llave o herramienta de restablecimiento localizada."
+      ],
+      [
+        "¿Qué datos preparar para cotizar estaciones manuales en CDMX?",
+        "Modelo del panel existente (convencional o direccionable), cantidad de salidas o niveles, montaje sobrepuesto o empotrado y si requiere tapa protectora."
+      ]
+    ],
+    "imagen": {
+      "src": "catalogo/estacion-manual-alarma",
+      "alt": "Estación manual de alarma contra incendio cuadrada roja brillante con palanca central blanca en T sobre fondo neutro sin textos ni logotipos",
+      "origen": "ia",
+      "licencia": "render-propio"
+    },
+    "publicable": true
+  },
+  "deteccion-y-alarma/sirena-con-estrobo": {
+    "ruta": "/deteccion-y-alarma/sirena-con-estrobo",
+    "familiaPadre": "/deteccion-y-alarma",
+    "tipo": "Sirena con estrobo contra incendio",
+    "h1": "Sirena con estrobo contra incendio: ficha técnica de alerta audiovisual en CDMX",
+    "fuente": "DATOS-BOMBEROCDMX-F2-L8",
+    "badges": [
+      "Tipo: Dispositivo de notificación audible y visible",
+      "Normativa: Acceso libre (NOM-002 7.14) y color rojo (NOM-003 Tabla 1)",
+      "Uso: Pasillos, áreas con ruido y espacios con público"
+    ],
+    "secciones": [
+      "Especificaciones de referencia y datos del fabricante",
+      "Aplicaciones por inmueble en CDMX",
+      "Qué pedir al fabricante sobre candelas, decibeles y voltaje",
+      "Visibilidad, acceso libre y pruebas",
+      "Equipos y servicios relacionados",
+      "Preguntas frecuentes sobre la sirena con estrobo"
+    ],
+    "enlaces": [
+      [
+        "/deteccion-y-alarma",
+        "catálogo de detección y alarma en CDMX"
+      ],
+      [
+        "/deteccion-y-alarma/panel-de-alarma-convencional",
+        "panel de alarma convencional"
+      ],
+      [
+        "/soluciones/escuelas-y-guarderias",
+        "alerta audiovisual para escuelas y guarderías"
+      ],
+      [
+        "/servicios/instalacion-de-sistemas",
+        "instalación de dispositivos de notificación en CDMX"
+      ]
+    ],
+    "modulos": [
+      "Sirena con Estrobo",
+      "Alerta Audiovisual",
+      "Bombero CDMX"
+    ],
+    "descripcion": "Revisa la sirena con estrobo para alerta audiovisual en inmuebles de CDMX: acceso libre NOM-002 7.14 y compatibilidad de panel en Bombero CDMX.",
+    "solucion": "/soluciones/escuelas-y-guarderias",
+    "servicio": "/servicios/instalacion-de-sistemas",
+    "claseDeFuego": null,
+    "usoPrevisto": "La sirena con estrobo ofrece aviso audible y visual para recintos donde el proyecto de alarma contempla ambos medios de notificación.",
+    "specs": [
+      {
+        "nombre": "Acceso libre y sin interferencias",
+        "valor": "Evitar objetos o materiales que obstruyan o interfieran con los dispositivos de alarma de incendio.",
+        "fuente": {
+          "cuaderno": "BOMBEROCDMX · Fuentes normativas",
+          "documento": "NOM-002-STPS-2010 · 7.14",
+          "pagina": 9,
+          "url": "https://dof.gob.mx/normasOficiales/4228/stps/stps.htm"
+        }
+      },
+      {
+        "nombre": "Color de seguridad para equipo contra incendio",
+        "valor": "Rojo identifica equipo contra incendio.",
+        "fuente": {
+          "cuaderno": "BOMBEROCDMX · Fuentes normativas",
+          "documento": "NOM-003-SEGOB-2011 · Tabla 1",
+          "pagina": 18,
+          "url": "https://dof.gob.mx/nota_detalle.php?codigo=5226545&fecha=23/12/2011"
+        }
+      },
+      {
+        "nombre": "Nivel sonoro (dB), intensidad luminosa (cd), voltaje y consumo",
+        "valor": "Según ficha del fabricante",
+        "fuente": "ficha del fabricante"
+      }
+    ],
+    "aplicaciones": [
+      "En una escuela, identifica los salones y pasillos que el proyecto de notificación trata por separado."
+    ],
+    "cotizacion": [
+      "Número de pasillos o salones, nivel aproximado de ruido ambiental, modelo del panel de alarma y si la instalación es en muro o techo."
+    ],
+    "mantenimiento": "Coordina las pruebas de notificación con el responsable del inmueble y documenta por separado el resultado audible y el visual.",
+    "normas": [
+      {
+        "id": "NOM-002-STPS-2010 · 7.14",
+        "texto": "Acceso libre y sin interferencias",
+        "url": "https://dof.gob.mx/normasOficiales/4228/stps/stps.htm"
+      },
+      {
+        "id": "NOM-003-SEGOB-2011 · Tabla 1",
+        "texto": "Color de seguridad para equipo contra incendio",
+        "url": "https://dof.gob.mx/nota_detalle.php?codigo=5226545&fecha=23/12/2011"
+      }
+    ],
+    "faq": [
+      [
+        "¿Por qué combinar sirena audible con luz estroboscópica en un mismo dispositivo?",
+        "Para alertar simultáneamente a personas en zonas con ruido ambiental alto y a personas con discapacidad auditiva en rutas y salones."
+      ],
+      [
+        "¿Dónde verifico los decibeles y candelas de una sirena con estrobo?",
+        "Directamente en la ficha técnica del fabricante del modelo, junto con el consumo de corriente en cada selección de candela."
+      ],
+      [
+        "¿Qué señala la NOM-002 numeral 7.14 sobre los dispositivos de alarma?",
+        "Prohíbe almacenar materiales o colocar objetos que obstruyan o interfieran con el acceso de los dispositivos de alarma (pág. 9)."
+      ],
+      [
+        "¿Qué debo confirmar antes de agregar sirenas a un panel existente?",
+        "El voltaje de salida del circuito de notificación (NAC) y la capacidad de corriente disponible en el panel o fuente auxiliar según la ficha del fabricante."
+      ],
+      [
+        "¿Sirve el mismo modelo de sirena con estrobo para interior y exterior?",
+        "No necesariamente; para exteriores o zonas húmedas debes solicitar explícitamente un modelo con carcasa para intemperie en la ficha del fabricante."
+      ],
+      [
+        "¿Qué color de identificación corresponde al equipo contra incendio según la NOM-003?",
+        "El color rojo conforme a la Tabla 1 de la NOM-003-SEGOB-2011 (pág. 18)."
+      ],
+      [
+        "¿Cómo se comprueba el funcionamiento de la sirena y el estrobo sin generar pánico?",
+        "Programando pruebas avisadas al personal o durante simulacros, registrando en bitácora la activación audible y visual de cada unidad."
+      ],
+      [
+        "¿Qué datos reunir para cotizar sirenas con estrobo en CDMX?",
+        "Número de pasillos o salones, nivel aproximado de ruido ambiental, modelo del panel de alarma y si la instalación es en muro o techo."
+      ]
+    ],
+    "imagen": {
+      "src": "catalogo/sirena-con-estrobo",
+      "alt": "Sirena con estrobo contra incendio roja de montaje mural con rejilla acústica inferior y domo estroboscópico transparente superior sin marcas",
+      "origen": "ia",
+      "licencia": "render-propio"
+    },
+    "publicable": true
+  },
+  "deteccion-y-alarma/panel-de-alarma-convencional": {
+    "ruta": "/deteccion-y-alarma/panel-de-alarma-convencional",
+    "familiaPadre": "/deteccion-y-alarma",
+    "tipo": "Panel de alarma convencional contra incendio",
+    "h1": "Panel de alarma convencional contra incendio: ficha técnica por zonas en CDMX",
+    "fuente": "DATOS-BOMBEROCDMX-F2-L8",
+    "badges": [
+      "Tipo: Central de control de alarma por zonas",
+      "Normativa: Acceso libre (NOM-002 7.14) y señalización roja (NOM-003)",
+      "Uso: Comercios, escuelas, oficinas y condominios medianos"
+    ],
+    "secciones": [
+      "Especificaciones de referencia y datos del fabricante",
+      "Aplicaciones por tipo de inmueble en CDMX",
+      "Qué pedir al fabricante sobre zonas, baterías y compatibilidad",
+      "Ubicación despejada y bitácora de pruebas",
+      "Equipos y servicios relacionados",
+      "Preguntas frecuentes sobre el panel de alarma convencional"
+    ],
+    "enlaces": [
+      [
+        "/deteccion-y-alarma",
+        "sistemas de detección y alarma contra incendio"
+      ],
+      [
+        "/deteccion-y-alarma/estacion-manual-de-alarma",
+        "estación manual de disparo de alarma"
+      ],
+      [
+        "/soluciones/condominios-y-edificios",
+        "detección y alarma para condominios y edificios"
+      ],
+      [
+        "/servicios/instalacion-de-sistemas",
+        "instalación de paneles de alarma en CDMX"
+      ]
+    ],
+    "modulos": [
+      "Panel Convencional",
+      "Central de Alarma",
+      "Bombero CDMX"
+    ],
+    "descripcion": "Consulta el panel convencional como central de alarma por zonas: acceso libre NOM-002 7.14, respaldo eléctrico y ficha técnica en Bombero CDMX.",
+    "solucion": "/soluciones/condominios-y-edificios",
+    "servicio": "/servicios/instalacion-de-sistemas",
+    "claseDeFuego": null,
+    "usoPrevisto": "Un panel convencional identifica por zona las señales de alarma. Se cotiza para inmuebles cuya administración necesita distinguir pisos o áreas.",
+    "specs": [
+      {
+        "nombre": "Acceso libre y despejado",
+        "valor": "Prohibir y evitar almacenar materiales u objetos que obstruyan el acceso al equipo contra incendio o dispositivos de alarma.",
+        "fuente": {
+          "cuaderno": "BOMBEROCDMX · Fuentes normativas",
+          "documento": "NOM-002-STPS-2010 · 7.14",
+          "pagina": 9,
+          "url": "https://dof.gob.mx/normasOficiales/4228/stps/stps.htm"
+        }
+      },
+      {
+        "nombre": "Color de identificación del equipo",
+        "valor": "Rojo identifica equipo contra incendio.",
+        "fuente": {
+          "cuaderno": "BOMBEROCDMX · Fuentes normativas",
+          "documento": "NOM-003-SEGOB-2011 · Tabla 1",
+          "pagina": 18,
+          "url": "https://dof.gob.mx/nota_detalle.php?codigo=5226545&fecha=23/12/2011"
+        }
+      },
+      {
+        "nombre": "Número de zonas, circuitos NAC, baterías de respaldo y compatibilidad",
+        "valor": "Según ficha del fabricante",
+        "fuente": "ficha del fabricante"
+      }
+    ],
+    "aplicaciones": [
+      "Para un condominio, describe qué áreas necesita reconocer el personal desde el tablero cuando llegue un aviso."
+    ],
+    "cotizacion": [
+      "Número de pisos o áreas a separar por zona, cantidad aproximada de detectores, estaciones manuales y sirenas, y si sustituye un tablero existente."
+    ],
+    "mantenimiento": "Mantén al día la correspondencia entre circuitos, etiquetas del tablero y áreas del plano.",
+    "normas": [
+      {
+        "id": "NOM-002-STPS-2010 · 7.14",
+        "texto": "Acceso libre y despejado",
+        "url": "https://dof.gob.mx/normasOficiales/4228/stps/stps.htm"
+      },
+      {
+        "id": "NOM-003-SEGOB-2011 · Tabla 1",
+        "texto": "Color de identificación del equipo",
+        "url": "https://dof.gob.mx/nota_detalle.php?codigo=5226545&fecha=23/12/2011"
+      }
+    ],
+    "faq": [
+      [
+        "¿Cómo funciona un panel de alarma convencional por zonas?",
+        "Agrupa detectores y estaciones manuales en circuitos llamados zonas, indicando en el tablero en qué zona se produjo la alarma o una falla."
+      ],
+      [
+        "¿Cuándo suele evaluarse un panel convencional frente a uno direccionable?",
+        "En inmuebles pequeños o medianos donde basta identificar el área o nivel por zona; cuando se requiere ubicar el punto exacto de cada sensor se evalúa un sistema direccionable."
+      ],
+      [
+        "¿Qué exige la NOM-002 numeral 7.14 sobre la ubicación del panel?",
+        "Que no se almacenen materiales ni se coloquen objetos que obstruyan o interfieran el acceso inmediato al equipo de alarma (pág. 9)."
+      ],
+      [
+        "¿Qué debo confirmar en la ficha del fabricante sobre el respaldo eléctrico?",
+        "El voltaje y capacidad de las baterías requeridas y la autonomía declarada en reposo y alarma para el modelo cotizado."
+      ],
+      [
+        "¿Puedo conectar detectores de cualquier marca a un panel convencional?",
+        "Solo los dispositivos listados como compatibles en la documentación técnica del fabricante del panel."
+      ],
+      [
+        "¿Dónde conviene instalar el panel de control dentro de un edificio?",
+        "En un punto accesible, visible y supervisado —como recepción o caseta de vigilancia— donde el personal escuche y lea de inmediato los indicadores."
+      ],
+      [
+        "¿Qué información debe quedar documentada junto al panel tras instalarlo?",
+        "Un plano o tabla de zonas que indique exactamente qué áreas cubre cada circuito, además del manual de operación y las llaves del gabinete."
+      ],
+      [
+        "¿Qué datos enviar para cotizar un panel convencional en CDMX?",
+        "Número de pisos o áreas a separar por zona, cantidad aproximada de detectores, estaciones manuales y sirenas, y si sustituye un tablero existente."
+      ]
+    ],
+    "imagen": {
+      "src": "catalogo/panel-alarma-convencional",
+      "alt": "Panel de control de alarma contra incendio metálico rojo de pared con puerta cerrada, cerradura de llave y mirilla con indicadores luminosos",
+      "origen": "ia",
+      "licencia": "render-propio"
+    },
+    "publicable": true
+  },
+  "hidrantes-y-mangueras/hidrantes/hidrante-de-pared": {
+    "ruta": "/hidrantes-y-mangueras/hidrantes/hidrante-de-pared",
+    "familiaPadre": "/hidrantes-y-mangueras/hidrantes",
+    "tipo": "Hidrante de pared contra incendio",
+    "h1": "Hidrante de pared contra incendio: ficha técnica de válvula angular en CDMX",
+    "fuente": "DATOS-BOMBEROCDMX-F2-L8",
+    "badges": [
+      "Tipo: Válvula angular de toma para red hidráulica",
+      "Referencia (Guía V orientativa): Presión mínima 7 kg/cm² en red",
+      "Uso: Edificios, estacionamientos, bodegas y naves"
+    ],
+    "secciones": [
+      "Especificaciones de referencia y datos del fabricante",
+      "Aplicaciones en redes hidráulicas de CDMX",
+      "Qué pedir al fabricante sobre rosca, diámetro y presión",
+      "Acceso libre, señalización roja y revisión",
+      "Equipos y servicios relacionados",
+      "Preguntas frecuentes sobre el hidrante de pared"
+    ],
+    "enlaces": [
+      [
+        "/hidrantes-y-mangueras/hidrantes",
+        "catálogo de hidrantes y siamesas en CDMX"
+      ],
+      [
+        "/hidrantes-y-mangueras/mangueras/manguera-contra-incendio-38-mm",
+        "manguera contra incendio de 38 mm"
+      ],
+      [
+        "/soluciones/industria-y-bodegas",
+        "redes hidráulicas para industria y bodegas"
+      ],
+      [
+        "/servicios/instalacion-de-sistemas",
+        "instalación de redes contra incendio en CDMX"
+      ]
+    ],
+    "modulos": [
+      "Hidrante de Pared",
+      "Válvula Angular",
+      "Bombero CDMX"
+    ],
+    "descripcion": "Conoce el hidrante de pared con válvula angular para redes hidráulicas: referencia orientativa Guía V NOM-002 y señal NOM-003 en Bombero CDMX.",
+    "solucion": "/soluciones/industria-y-bodegas",
+    "servicio": "/servicios/instalacion-de-sistemas",
+    "claseDeFuego": null,
+    "usoPrevisto": "El hidrante de pared ofrece un punto de conexión de manguera para inmuebles con red hidráulica contra incendio.",
+    "specs": [
+      {
+        "nombre": "Referencia orientativa de presión en red hidráulica",
+        "valor": "Presión mínima de 7 kg/cm² en toda la red (recomendación orientativa de sistema fijo).",
+        "fuente": {
+          "cuaderno": "BOMBEROCDMX · Fuentes normativas",
+          "documento": "NOM-002-STPS-2010 · Guía V, V.1 j) (orientativa)",
+          "pagina": 45,
+          "url": "https://dof.gob.mx/normasOficiales/4228/stps/stps.htm"
+        }
+      },
+      {
+        "nombre": "Acceso libre sin obstrucciones",
+        "valor": "Prohibir y evitar almacenar materiales u objetos que obstruyan el acceso al equipo contra incendio.",
+        "fuente": {
+          "cuaderno": "BOMBEROCDMX · Fuentes normativas",
+          "documento": "NOM-002-STPS-2010 · 7.14",
+          "pagina": 9,
+          "url": "https://dof.gob.mx/normasOficiales/4228/stps/stps.htm"
+        }
+      },
+      {
+        "nombre": "Señalización del hidrante",
+        "valor": "La Guía II orientativa incluye los hidrantes entre los equipos cuya señalización conviene mantener en buen estado.",
+        "fuente": {
+          "cuaderno": "BOMBEROCDMX · Fuentes normativas",
+          "documento": "NOM-002-STPS-2010 · Guía II.4 a) orientativa",
+          "pagina": 35,
+          "url": "https://dof.gob.mx/normasOficiales/4228/stps/stps.htm"
+        }
+      },
+      {
+        "nombre": "Señalización de hidrantes y color rojo",
+        "valor": "El rojo identifica equipo contra incendio.",
+        "fuente": {
+          "cuaderno": "BOMBEROCDMX · Fuentes normativas",
+          "documento": "NOM-003-SEGOB-2011 · Tabla 1",
+          "pagina": 18,
+          "url": "https://dof.gob.mx/nota_detalle.php?codigo=5226545&fecha=23/12/2011"
+        }
+      },
+      {
+        "nombre": "Diámetro nominal, tipo de rosca, material y presión de trabajo del modelo",
+        "valor": "Según ficha del fabricante",
+        "fuente": "ficha del fabricante"
+      }
+    ],
+    "aplicaciones": [
+      "En una bodega, documenta la estación de manguera y la conexión de la válvula que se pretende sustituir."
+    ],
+    "cotizacion": [
+      "Diámetro de la toma, tipo de rosca, presión de trabajo del proyecto, cantidad de estaciones y si se requiere gabinete o manguera."
+    ],
+    "mantenimiento": "Registra indicios de fuga o daño en la conexión y solicita la revisión de la válvula por personal responsable de la red.",
+    "normas": [
+      {
+        "id": "NOM-002-STPS-2010 · Guía V, V.1 j) (orientativa)",
+        "texto": "Referencia orientativa de presión en red hidráulica",
+        "url": "https://dof.gob.mx/normasOficiales/4228/stps/stps.htm"
+      },
+      {
+        "id": "NOM-002-STPS-2010 · 7.14",
+        "texto": "Acceso libre sin obstrucciones",
+        "url": "https://dof.gob.mx/normasOficiales/4228/stps/stps.htm"
+      },
+      {
+        "id": "NOM-002-STPS-2010 · Guía II.4 a) orientativa",
+        "texto": "Señalización del hidrante",
+        "url": "https://dof.gob.mx/normasOficiales/4228/stps/stps.htm"
+      },
+      {
+        "id": "NOM-003-SEGOB-2011 · Tabla 1",
+        "texto": "Señalización de hidrantes y color rojo",
+        "url": "https://dof.gob.mx/nota_detalle.php?codigo=5226545&fecha=23/12/2011"
+      }
+    ],
+    "faq": [
+      [
+        "¿Qué función cumple un hidrante de pared en la red contra incendio?",
+        "Es la válvula de toma conectada a la tubería presurizada que permite acoplar la manguera y abrir el suministro de agua ante un conato o incendio."
+      ],
+      [
+        "¿Qué presión mínima menciona la Guía V de la NOM-002 para redes hidráulicas?",
+        "Como recomendación orientativa (no obligatoria), el apartado V.1 j) (pág. 45) señala una presión mínima de 7 kg/cm² en toda la red."
+      ],
+      [
+        "¿Qué debo verificar sobre el tipo de rosca antes de comprar un hidrante de pared?",
+        "Confirma en la ficha del fabricante el diámetro de entrada y salida y el estándar de rosca para que acople con la tubería y los coples de tus mangueras."
+      ],
+      [
+        "¿Qué establece el numeral 7.14 de la NOM-002 respecto al espacio frente al hidrante?",
+        "Prohíbe almacenar materiales o colocar objetos que obstruyan o interfieran el acceso al equipo contra incendio (pág. 9)."
+      ],
+      [
+        "¿Con qué color debe señalizarse la ubicación de un hidrante?",
+        "Con color rojo conforme a la Tabla 1 de la NOM-003-SEGOB-2011 (pág. 18); la Guía II.4 a) (pág. 35, orientativa) también incluye los hidrantes en la señalización a mantener en buen estado."
+      ],
+      [
+        "¿Un hidrante de pared siempre va dentro de un gabinete metálico?",
+        "Puede instalarse dentro de gabinete con manguera o expuesto en patios y cuartos técnicos según el proyecto hidráulico del inmueble."
+      ],
+      [
+        "¿Qué conviene revisar físicamente en la válvula angular durante inspecciones?",
+        "Ausencia de fugas, giro libre del volante, integridad de la rosca de salida y presencia de tapa protectora."
+      ],
+      [
+        "¿Qué datos reunir para cotizar hidrantes de pared en CDMX?",
+        "Diámetro de la toma, tipo de rosca, presión de trabajo del proyecto, cantidad de estaciones y si se requiere gabinete o manguera."
+      ]
+    ],
+    "imagen": {
+      "src": "catalogo/hidrante-de-pared",
+      "alt": "Hidrante de pared tipo válvula angular en bronce fundido con volante superior rojo y salida roscada con tapa protectora de latón y cadena",
+      "origen": "ia",
+      "licencia": "render-propio"
+    },
+    "publicable": true
+  },
+  "hidrantes-y-mangueras/hidrantes/toma-siamesa": {
+    "ruta": "/hidrantes-y-mangueras/hidrantes/toma-siamesa",
+    "familiaPadre": "/hidrantes-y-mangueras/hidrantes",
+    "tipo": "Toma siamesa contra incendio",
+    "h1": "Toma siamesa contra incendio: ficha técnica de conexión de bomberos en CDMX",
+    "fuente": "DATOS-BOMBEROCDMX-F2-L8",
+    "badges": [
+      "Tipo: Conexión en Y de inyección a red fija",
+      "Referencia (Guía V orientativa): Accesible, visible y conectada a la red",
+      "Uso: Fachadas de edificios, plazas, hospitales y naves"
+    ],
+    "secciones": [
+      "Especificaciones de referencia y datos del fabricante",
+      "Aplicaciones en inmuebles con red fija en CDMX",
+      "Qué pedir al fabricante sobre entradas, roscas y tapas",
+      "Accesibilidad en fachada y señalización NOM-003",
+      "Equipos y servicios relacionados",
+      "Preguntas frecuentes sobre la toma siamesa"
+    ],
+    "enlaces": [
+      [
+        "/hidrantes-y-mangueras/hidrantes",
+        "hidrantes y tomas siamesas en CDMX"
+      ],
+      [
+        "/hidrantes-y-mangueras/hidrantes/hidrante-de-pared",
+        "hidrante de pared con válvula angular"
+      ],
+      [
+        "/soluciones/condominios-y-edificios",
+        "red hidráulica para condominios y torres"
+      ],
+      [
+        "/servicios/instalacion-de-sistemas",
+        "instalación de tomas siamesas y redes fijas"
+      ]
+    ],
+    "modulos": [
+      "Toma Siamesa",
+      "Conexión de Bomberos",
+      "Bombero CDMX"
+    ],
+    "descripcion": "Revisa la toma siamesa de conexión de bomberos a la red hidráulica: accesibilidad orientativa Guía V NOM-002 y datos de rosca en Bombero CDMX.",
+    "solucion": "/soluciones/condominios-y-edificios",
+    "servicio": "/servicios/instalacion-de-sistemas",
+    "claseDeFuego": null,
+    "usoPrevisto": "La toma siamesa ofrece al servicio de bomberos un punto de alimentación exterior para la red contra incendio del inmueble.",
+    "specs": [
+      {
+        "nombre": "Ubicación y conexión orientativa",
+        "valor": "Conexión siamesa accesible y visible para el servicio de bomberos, conectada a la red hidráulica y no a la cisterna.",
+        "fuente": {
+          "cuaderno": "BOMBEROCDMX · Fuentes normativas",
+          "documento": "NOM-002-STPS-2010 · Guía V, V.1 h) (orientativa)",
+          "pagina": 45,
+          "url": "https://dof.gob.mx/normasOficiales/4228/stps/stps.htm"
+        }
+      },
+      {
+        "nombre": "Abastecimiento y presión de referencia de red",
+        "valor": "V.1 j) recomienda 7 kg/cm² en la red en operación. V.1 d) propone al menos dos horas a 946 l/min o definir el abastecimiento según el riesgo, el área, cinco litros por metro cuadrado y un almacenamiento mínimo de 20 m³.",
+        "fuente": {
+          "cuaderno": "BOMBEROCDMX · Fuentes normativas",
+          "documento": "NOM-002-STPS-2010 · Guía V, V.1 d) y j) (orientativa)",
+          "pagina": 45,
+          "url": "https://dof.gob.mx/normasOficiales/4228/stps/stps.htm"
+        }
+      },
+      {
+        "nombre": "Color de seguridad",
+        "valor": "El rojo identifica equipo contra incendio.",
+        "fuente": {
+          "cuaderno": "BOMBEROCDMX · Fuentes normativas",
+          "documento": "NOM-003-SEGOB-2011 · Tabla 1",
+          "pagina": 18,
+          "url": "https://dof.gob.mx/nota_detalle.php?codigo=5226545&fecha=23/12/2011"
+        }
+      },
+      {
+        "nombre": "Acceso libre y señalización roja",
+        "valor": "Mantener el acceso libre de objetos que obstruyan la toma.",
+        "fuente": {
+          "cuaderno": "BOMBEROCDMX · Fuentes normativas",
+          "documento": "NOM-002-STPS-2010 · 7.14",
+          "pagina": 9,
+          "url": "https://dof.gob.mx/normasOficiales/4228/stps/stps.htm"
+        }
+      },
+      {
+        "nombre": "Diámetro de bocas, tipo de rosca, válvula check y acabado",
+        "valor": "Según ficha del fabricante",
+        "fuente": "ficha del fabricante"
+      }
+    ],
+    "aplicaciones": [
+      "En un edificio con acceso vehicular, registra el punto de fachada previsto y el trayecto libre hasta las bocas de conexión."
+    ],
+    "cotizacion": [
+      "Diámetro de la tubería de red, configuración de fachada (recta o empotrada), tipo de rosca requerido y si necesitas placa o señalización NOM-003."
+    ],
+    "mantenimiento": "Documenta el estado de las tapas y cualquier obstáculo observado frente a la conexión exterior.",
+    "normas": [
+      {
+        "id": "NOM-002-STPS-2010 · Guía V, V.1 h) (orientativa)",
+        "texto": "Ubicación y conexión orientativa",
+        "url": "https://dof.gob.mx/normasOficiales/4228/stps/stps.htm"
+      },
+      {
+        "id": "NOM-002-STPS-2010 · Guía V, V.1 d) y j) (orientativa)",
+        "texto": "Abastecimiento y presión de referencia de red",
+        "url": "https://dof.gob.mx/normasOficiales/4228/stps/stps.htm"
+      },
+      {
+        "id": "NOM-003-SEGOB-2011 · Tabla 1",
+        "texto": "Color de seguridad",
+        "url": "https://dof.gob.mx/nota_detalle.php?codigo=5226545&fecha=23/12/2011"
+      },
+      {
+        "id": "NOM-002-STPS-2010 · 7.14",
+        "texto": "Acceso libre y señalización roja",
+        "url": "https://dof.gob.mx/normasOficiales/4228/stps/stps.htm"
+      }
+    ],
+    "faq": [
+      [
+        "¿Para qué sirve una toma siamesa en la fachada de un inmueble?",
+        "Permite a los cuerpos de bomberos inyectar agua a presión directamente a la red contra incendio del edificio desde el exterior."
+      ],
+      [
+        "¿Dónde debe conectarse la toma siamesa según la Guía V de la NOM-002?",
+        "El apartado V.1 h) (pág. 45, orientativo) recomienda que esté conectada directamente a la red hidráulica y no a la cisterna, y que sea accesible y visible para bomberos."
+      ],
+      [
+        "¿Por qué lleva tapas protectoras en las dos bocas de entrada?",
+        "Para impedir que basura, polvo u objetos dañen las roscas o entren a la válvula check de la tubería."
+      ],
+      [
+        "¿Qué señala la NOM-002 numeral 7.14 respecto a los obstáculos frente a la toma?",
+        "Prohíbe colocar objetos o materiales que obstruyan el acceso al equipo contra incendio (pág. 9), lo que incluye estacionar vehículos o rejas bloqueando la fachada."
+      ],
+      [
+        "¿Qué debo confirmar en la ficha del fabricante antes de comprar una toma siamesa?",
+        "Diámetro de las entradas y de la salida trasera, estándar de rosca giratoria, presencia de válvulas check internas y montaje recto o a 90 grados."
+      ],
+      [
+        "¿Con qué color debe identificarse la señalización de una toma siamesa?",
+        "Con color rojo conforme a la Tabla 1 de la NOM-003-SEGOB-2011 (pág. 18), que identifica equipo contra incendio."
+      ],
+      [
+        "¿Qué referencias de cisterna y caudal trae la Guía V.1 de la NOM-002?",
+        "V.1 j) recomienda 7 kg/cm² en la red en operación. V.1 d) propone al menos dos horas a 946 l/min o definir el abastecimiento según el riesgo, el área, cinco litros por metro cuadrado y un almacenamiento mínimo de 20 m³."
+      ],
+      [
+        "¿Qué datos reunir para cotizar una toma siamesa en CDMX?",
+        "Diámetro de la tubería de red, configuración de fachada (recta o empotrada), tipo de rosca requerido y si necesitas placa o señalización NOM-003."
+      ]
+    ],
+    "imagen": {
+      "src": "catalogo/toma-siamesa",
+      "alt": "Toma siamesa contra incendio de bronce en forma de Y con dos bocas roscadas, tapas metálicas protectoras con cadenas y salida inferior única",
+      "origen": "ia",
+      "licencia": "render-propio"
+    },
+    "publicable": true
+  },
+  "hidrantes-y-mangueras/mangueras/manguera-contra-incendio-38-mm": {
+    "ruta": "/hidrantes-y-mangueras/mangueras/manguera-contra-incendio-38-mm",
+    "familiaPadre": "/hidrantes-y-mangueras/mangueras",
+    "tipo": "Manguera contra incendio de 38 mm",
+    "h1": "Manguera contra incendio de 38 mm: ficha técnica de tramo con coples en CDMX",
+    "fuente": "DATOS-BOMBEROCDMX-F2-L8",
+    "badges": [
+      "Tipo: Manguera plana tejida con coples",
+      "Normativa: Acceso libre (NOM-002 7.14) y señalización roja (NOM-003)",
+      "Uso: Gabinetes interiores, estacionamientos, edificios y bodegas"
+    ],
+    "secciones": [
+      "Especificaciones de referencia y datos del fabricante",
+      "Aplicaciones en gabinetes e hidrantes de CDMX",
+      "Qué pedir al fabricante sobre longitud, coples y presión",
+      "Almacenamiento, plegado y cuidado periódico",
+      "Equipos y servicios relacionados",
+      "Preguntas frecuentes sobre la manguera contra incendio de 38 mm"
+    ],
+    "enlaces": [
+      [
+        "/hidrantes-y-mangueras/mangueras",
+        "catálogo de mangueras y pitones en CDMX"
+      ],
+      [
+        "/hidrantes-y-mangueras/mangueras/piton-chorro-niebla",
+        "pitón chorro-niebla para manguera"
+      ],
+      [
+        "/soluciones/industria-y-bodegas",
+        "equipo hidráulico para industria y bodegas"
+      ],
+      [
+        "/servicios/instalacion-de-sistemas",
+        "instalación y reposición de mangueras contra incendio"
+      ]
+    ],
+    "modulos": [
+      "Manguera 38 mm",
+      "Tramo Contra Incendio",
+      "Bombero CDMX"
+    ],
+    "descripcion": "Consulta la manguera 38 mm como tramo contra incendio para gabinetes e hidrantes: coples, presión y ficha técnica del fabricante en Bombero CDMX.",
+    "solucion": "/soluciones/industria-y-bodegas",
+    "servicio": "/servicios/instalacion-de-sistemas",
+    "claseDeFuego": null,
+    "usoPrevisto": "Esta ficha orienta a responsables de gabinetes que buscan un tramo de manguera de diámetro nominal de 38 mm. Confirma la medida según ficha del fabricante.",
+    "specs": [
+      {
+        "nombre": "Acceso libre al gabinete o estación",
+        "valor": "Evitar objetos o materiales que obstruyan el acceso al equipo contra incendio.",
+        "fuente": {
+          "cuaderno": "BOMBEROCDMX · Fuentes normativas",
+          "documento": "NOM-002-STPS-2010 · 7.14",
+          "pagina": 9,
+          "url": "https://dof.gob.mx/normasOficiales/4228/stps/stps.htm"
+        }
+      },
+      {
+        "nombre": "Color de seguridad del equipo",
+        "valor": "Rojo identifica equipo contra incendio.",
+        "fuente": {
+          "cuaderno": "BOMBEROCDMX · Fuentes normativas",
+          "documento": "NOM-003-SEGOB-2011 · Tabla 1",
+          "pagina": 18,
+          "url": "https://dof.gob.mx/nota_detalle.php?codigo=5226545&fecha=23/12/2011"
+        }
+      },
+      {
+        "nombre": "Longitud del tramo, forro, material de coples, rosca y presión de trabajo/prueba",
+        "valor": "Según ficha del fabricante",
+        "fuente": "ficha del fabricante"
+      }
+    ],
+    "aplicaciones": [
+      "En una nave industrial con varios gabinetes, identifica el tramo por su ubicación y por ambos acoples antes de solicitar el reemplazo."
+    ],
+    "cotizacion": [
+      "Longitud requerida del tramo, tipo de forro, rosca de coples, cantidad de piezas y si requieres pitón o bastidor."
+    ],
+    "mantenimiento": "Consulta las instrucciones del fabricante para secado, inspección y almacenamiento del tramo tras su uso.",
+    "normas": [
+      {
+        "id": "NOM-002-STPS-2010 · 7.14",
+        "texto": "Acceso libre al gabinete o estación",
+        "url": "https://dof.gob.mx/normasOficiales/4228/stps/stps.htm"
+      },
+      {
+        "id": "NOM-003-SEGOB-2011 · Tabla 1",
+        "texto": "Color de seguridad del equipo",
+        "url": "https://dof.gob.mx/nota_detalle.php?codigo=5226545&fecha=23/12/2011"
+      }
+    ],
+    "faq": [
+      [
+        "¿Dónde suele utilizarse una manguera contra incendio de 38 mm (1.5 pulgadas)?",
+        "En gabinetes interiores de edificios, oficinas, plazas, estacionamientos y bodegas conectados a tomas de ese diámetro."
+      ],
+      [
+        "¿Dónde verifico la longitud exacta, presión de trabajo y tipo de forro de la manguera?",
+        "Directamente en la ficha técnica del fabricante del tramo cotizado (forro sencillo o doble, forro interior y presión de prueba)."
+      ],
+      [
+        "¿Qué debo confirmar sobre los coples antes de comprar un tramo de reemplazo?",
+        "El diámetro nominal, el estándar de rosca y el material de los coples para asegurar compatibilidad con la válvula del gabinete y el pitón existente."
+      ],
+      [
+        "¿Qué señala el numeral 7.14 de la NOM-002 sobre el acceso a la estación de manguera?",
+        "Prohíbe almacenar materiales o colocar objetos que obstruyan el acceso al equipo contra incendio (pág. 9)."
+      ],
+      [
+        "¿Conviene secar completamente la manguera después de cualquier prueba con agua?",
+        "Sí, guardar una manguera húmeda dentro del gabinete puede deteriorar el tejido y favorecer corrosión en empaques y coples; sigue las instrucciones del fabricante."
+      ],
+      [
+        "¿Cada cuánto conviene cambiar los dobleces de una manguera plegada en gabinete?",
+        "Según el plan de inspección del inmueble y recomendaciones del fabricante, repliegues periódicos ayudan a evitar marcas permanentes o grietas en el recubrimiento interno."
+      ],
+      [
+        "¿Una manguera de 38 mm incluye automáticamente el pitón o boquilla?",
+        "No siempre; confirma en la cotización si se entrega solo el tramo acoplado o el conjunto completo con pitón."
+      ],
+      [
+        "¿Qué datos enviar para cotizar mangueras de 38 mm en CDMX?",
+        "Longitud requerida del tramo, tipo de forro, rosca de coples, cantidad de piezas y si requieres pitón o bastidor."
+      ]
+    ],
+    "imagen": {
+      "src": "catalogo/manguera-contra-incendio-38-mm",
+      "alt": "Manguera contra incendio plana blanca tejida enrollada en espiral con coples metálicos roscados macho y hembra visibles sobre fondo neutro",
+      "origen": "ia",
+      "licencia": "render-propio"
+    },
+    "publicable": true
+  },
+  "hidrantes-y-mangueras/mangueras/piton-chorro-niebla": {
+    "ruta": "/hidrantes-y-mangueras/mangueras/piton-chorro-niebla",
+    "familiaPadre": "/hidrantes-y-mangueras/mangueras",
+    "tipo": "Pitón chorro-niebla contra incendio",
+    "h1": "Pitón chorro-niebla contra incendio: ficha técnica de boquilla en CDMX",
+    "fuente": "DATOS-BOMBEROCDMX-F2-L8",
+    "badges": [
+      "Tipo: Boquilla regulable chorro directo / niebla",
+      "Normativa: Acceso libre (NOM-002 7.14) y color rojo (NOM-003)",
+      "Uso: Gabinetes de manguera, hidrantes y brigadas"
+    ],
+    "secciones": [
+      "Especificaciones de referencia y datos del fabricante",
+      "Aplicaciones en redes hidráulicas y brigadas de CDMX",
+      "Qué pedir al fabricante sobre rosca, caudal y material",
+      "Inspección de empaques y cierre",
+      "Equipos y servicios relacionados",
+      "Preguntas frecuentes sobre el pitón chorro-niebla"
+    ],
+    "enlaces": [
+      [
+        "/hidrantes-y-mangueras/mangueras",
+        "mangueras y pitones contra incendio"
+      ],
+      [
+        "/hidrantes-y-mangueras/mangueras/manguera-contra-incendio-38-mm",
+        "manguera contra incendio de 38 mm"
+      ],
+      [
+        "/soluciones/industria-y-bodegas",
+        "equipos hidráulicos para industria y bodegas"
+      ],
+      [
+        "/servicios/capacitacion-de-brigadas",
+        "capacitación de brigadas contra incendio"
+      ]
+    ],
+    "modulos": [
+      "Pitón Chorro-Niebla",
+      "Boquilla Hidrante",
+      "Bombero CDMX"
+    ],
+    "descripcion": "Conoce el pitón chorro-niebla como boquilla hidrante para mangueras contra incendio: ajuste de patrón, rosca y ficha técnica en Bombero CDMX.",
+    "solucion": "/soluciones/industria-y-bodegas",
+    "servicio": "/servicios/capacitacion-de-brigadas",
+    "claseDeFuego": null,
+    "usoPrevisto": "El pitón chorro-niebla es una boquilla para brigadas que necesitan seleccionar el patrón de descarga de una manguera compatible.",
+    "specs": [
+      {
+        "nombre": "Acceso libre al conjunto de manguera",
+        "valor": "Evitar objetos que obstruyan el acceso al equipo contra incendio.",
+        "fuente": {
+          "cuaderno": "BOMBEROCDMX · Fuentes normativas",
+          "documento": "NOM-002-STPS-2010 · 7.14",
+          "pagina": 9,
+          "url": "https://dof.gob.mx/normasOficiales/4228/stps/stps.htm"
+        }
+      },
+      {
+        "nombre": "Color de identificación del equipo",
+        "valor": "Rojo identifica equipo contra incendio.",
+        "fuente": {
+          "cuaderno": "BOMBEROCDMX · Fuentes normativas",
+          "documento": "NOM-003-SEGOB-2011 · Tabla 1",
+          "pagina": 18,
+          "url": "https://dof.gob.mx/nota_detalle.php?codigo=5226545&fecha=23/12/2011"
+        }
+      },
+      {
+        "nombre": "Diámetro de entrada, tipo de rosca, caudal, patrón y presión de operación",
+        "valor": "Según ficha del fabricante",
+        "fuente": "ficha del fabricante"
+      }
+    ],
+    "aplicaciones": [
+      "Cuando se sustituye la boquilla de una estación, conserva la referencia de la manguera con la que se integrará."
+    ],
+    "cotizacion": [
+      "Diámetro y tipo de rosca de la manguera, material preferido, presión aproximada de la red y cantidad de piezas."
+    ],
+    "mantenimiento": "Revisa el estado del acople y registra daños visibles para que la brigada solicite la evaluación de la boquilla.",
+    "normas": [
+      {
+        "id": "NOM-002-STPS-2010 · 7.14",
+        "texto": "Acceso libre al conjunto de manguera",
+        "url": "https://dof.gob.mx/normasOficiales/4228/stps/stps.htm"
+      },
+      {
+        "id": "NOM-003-SEGOB-2011 · Tabla 1",
+        "texto": "Color de identificación del equipo",
+        "url": "https://dof.gob.mx/nota_detalle.php?codigo=5226545&fecha=23/12/2011"
+      }
+    ],
+    "faq": [
+      [
+        "¿Qué permite ajustar un pitón tipo chorro-niebla?",
+        "Permite pasar de un chorro compacto de mayor alcance a un abanico o cortina de niebla girando la boquilla, además de cerrar el paso según el diseño del modelo."
+      ],
+      [
+        "¿Cómo aseguro que el pitón acopla a mi manguera actual?",
+        "Comprueba el diámetro nominal y el estándar de rosca del cople según ficha del fabricante de ambos componentes."
+      ],
+      [
+        "¿Dónde consulto el gasto en litros por minuto y la presión de trabajo del pitón?",
+        "En la ficha técnica del fabricante del modelo elegido, donde constan también los materiales del cuerpo (bronce, aluminio o policarbonato)."
+      ],
+      [
+        "¿Qué conviene revisar físicamente en el pitón durante las inspecciones del gabinete?",
+        "Que la rosca y el empaque interior estén íntegros, que la boquilla gire suavemente sin trabarse y que no haya obstrucciones en la salida."
+      ],
+      [
+        "¿Un pitón metálico pesa y resiste distinto a uno de policarbonato?",
+        "Sí, el material influye en peso, resistencia a golpes y compatibilidad con la presión de la red; evalúa ambos contra las condiciones del inmueble en la ficha del fabricante."
+      ],
+      [
+        "¿Qué exige la NOM-002 numeral 7.14 respecto al gabinete donde se guarda el pitón?",
+        "Que permanezca libre de objetos o materiales que obstruyan el acceso inmediato al equipo contra incendio (pág. 9)."
+      ],
+      [
+        "¿Requiere práctica operar un pitón conectado a una red presurizada?",
+        "Sí, la reacción del chorro y el cambio de patrón conviene practicarlos dentro del entrenamiento de brigadas siguiendo las instrucciones del fabricante."
+      ],
+      [
+        "¿Qué datos compartir para cotizar pitones chorro-niebla en CDMX?",
+        "Diámetro y tipo de rosca de la manguera, material preferido, presión aproximada de la red y cantidad de piezas."
+      ]
+    ],
+    "imagen": {
+      "src": "catalogo/piton-chorro-niebla",
+      "alt": "Pitón regulable tipo chorro-niebla de bronce con empuñadura ergonómica, aro frontal de goma negra y conexión trasera roscada sobre fondo neutro",
+      "origen": "ia",
+      "licencia": "render-propio"
+    },
+    "publicable": true
+  },
+  "senalizacion-proteccion-civil/senales-fotoluminiscentes/senal-ruta-de-evacuacion": {
+    "ruta": "/senalizacion-proteccion-civil/senales-fotoluminiscentes/senal-ruta-de-evacuacion",
+    "familiaPadre": "/senalizacion-proteccion-civil/senales-fotoluminiscentes",
+    "tipo": "Señal fotoluminiscente de ruta de evacuación",
+    "h1": "Señal fotoluminiscente de ruta de evacuación: ficha técnica NOM-003 en CDMX",
+    "fuente": "DATOS-BOMBEROCDMX-F2-L8",
+    "badges": [
+      "Tipo: Señal informativa de condición segura",
+      "Normativa: Verde + amarillo verdoso fotoluminiscente (NOM-003 Tabla 1 y 6.5)",
+      "Uso: Pasillos, escaleras y salidas en inmuebles de CDMX"
+    ],
+    "secciones": [
+      "Especificaciones citadas de la NOM-003 y datos del fabricante",
+      "Aplicaciones en rutas de evacuación de CDMX",
+      "Qué pedir al fabricante sobre sustrato, tamaño y fijación",
+      "Tamaño por distancia de observación y visibilidad",
+      "Equipos y servicios relacionados",
+      "Preguntas frecuentes sobre la señal de ruta de evacuación"
+    ],
+    "enlaces": [
+      [
+        "/senalizacion-proteccion-civil/senales-fotoluminiscentes",
+        "catálogo de señales fotoluminiscentes NOM-003"
+      ],
+      [
+        "/senalizacion-proteccion-civil/lamparas-de-emergencia/lampara-led-dos-faros",
+        "lámpara de emergencia LED de dos faros"
+      ],
+      [
+        "/soluciones/oficinas-y-corporativos",
+        "señalización de evacuación para oficinas en CDMX"
+      ],
+      [
+        "/servicios/instalacion-de-sistemas",
+        "instalación de señalización de protección civil"
+      ]
+    ],
+    "modulos": [
+      "Señal Ruta Evacuación",
+      "Fotoluminiscente",
+      "Bombero CDMX"
+    ],
+    "descripcion": "Revisa la señal ruta evacuación en material fotoluminiscente: verde NOM-003, 125 cm² a 5 m y fórmula de tamaño por distancia en Bombero CDMX.",
+    "solucion": "/soluciones/oficinas-y-corporativos",
+    "servicio": "/servicios/instalacion-de-sistemas",
+    "claseDeFuego": null,
+    "usoPrevisto": "La señal fotoluminiscente de ruta indica la dirección de evacuación. Se cotiza por punto de lectura para responsables de señalización de inmuebles.",
+    "specs": [
+      {
+        "nombre": "Color de seguridad y contraste fotoluminiscente",
+        "valor": "Verde para condición segura; en señales fotoluminiscentes se permite contraste amarillo verdoso en lugar de blanco.",
+        "fuente": {
+          "cuaderno": "BOMBEROCDMX · Fuentes normativas",
+          "documento": "NOM-003-SEGOB-2011 · Tablas 1 y 2 y nota",
+          "pagina": 18,
+          "url": "https://dof.gob.mx/nota_detalle.php?codigo=5226545&fecha=23/12/2011"
+        }
+      },
+      {
+        "nombre": "Superficie mínima por distancia de observación (L)",
+        "valor": "Hasta 5 m: mínimo 125 cm²; para L > 5 m: S ≥ L²/2000 (10 m → 500 cm²; 15 m → 1 125 cm²; 20 m → 2 000 cm²).",
+        "fuente": {
+          "cuaderno": "BOMBEROCDMX · Fuentes normativas",
+          "documento": "NOM-003-SEGOB-2011 · 6.5 y Tabla 4",
+          "pagina": 20,
+          "url": "https://dof.gob.mx/nota_detalle.php?codigo=5226545&fecha=23/12/2011"
+        }
+      },
+      {
+        "nombre": "Obligación de señalizar rutas en centros de trabajo",
+        "valor": "Rutas de evacuación señalizadas en lugares visibles conforme a NOM-026 / NOM-003 o las que las sustituyan.",
+        "fuente": {
+          "cuaderno": "BOMBEROCDMX · Fuentes normativas",
+          "documento": "NOM-002-STPS-2010 · 7.15 a)",
+          "pagina": 9,
+          "url": "https://dof.gob.mx/normasOficiales/4228/stps/stps.htm"
+        }
+      },
+      {
+        "nombre": "Material base (estireno, PVC, aluminio), espesor, fotoluminiscencia y adhesivo",
+        "valor": "Según ficha del fabricante",
+        "fuente": "ficha del fabricante"
+      }
+    ],
+    "aplicaciones": [
+      "En un pasillo de oficinas con dos giros, registra desde dónde se ve cada flecha y qué salida señala."
+    ],
+    "cotizacion": [
+      "Cantidad por sentido de flecha, distancia máxima de lectura por pasillo o nave, tipo de muro y si requieres señales complementarias de salida o extintor."
+    ],
+    "mantenimiento": "Recorre el pasillo desde ambos accesos después de un cambio de mobiliario y comprueba si la placa sigue siendo legible.",
+    "normas": [
+      {
+        "id": "NOM-003-SEGOB-2011 · Tablas 1 y 2 y nota",
+        "texto": "Color de seguridad y contraste fotoluminiscente",
+        "url": "https://dof.gob.mx/nota_detalle.php?codigo=5226545&fecha=23/12/2011"
+      },
+      {
+        "id": "NOM-003-SEGOB-2011 · 6.5 y Tabla 4",
+        "texto": "Superficie mínima por distancia de observación (L)",
+        "url": "https://dof.gob.mx/nota_detalle.php?codigo=5226545&fecha=23/12/2011"
+      },
+      {
+        "id": "NOM-002-STPS-2010 · 7.15 a)",
+        "texto": "Obligación de señalizar rutas en centros de trabajo",
+        "url": "https://dof.gob.mx/normasOficiales/4228/stps/stps.htm"
+      }
+    ],
+    "faq": [
+      [
+        "¿Qué color de seguridad y contraste establece la NOM-003 para rutas de evacuación?",
+        "Fondo verde (condición segura) con contraste blanco, permitiendo amarillo verdoso como contraste en señales fotoluminiscentes (Tablas 1 y 2 y nota, pág. 18)."
+      ],
+      [
+        "¿Qué tamaño mínimo debe tener una señal de ruta a 5 m o 10 m de distancia?",
+        "La NOM-003 (6.5 y Tabla 4, págs. 20–21) fija al menos 125 cm² hasta 5 m y 500 cm² a 10 m aplicando S ≥ L²/2000."
+      ],
+      [
+        "¿Qué distingue a la señal fotoluminiscente de una lámpara?",
+        "La señal indica la dirección del recorrido mediante un símbolo y una flecha. Solicita por separado los datos del alumbrado previsto en el proyecto."
+      ],
+      [
+        "¿Qué señala la NOM-002 numeral 7.15 a) sobre señalizar rutas de evacuación?",
+        "Que las rutas deben estar señalizadas en lugares visibles conforme a la NOM-026-STPS-2008 o la NOM-003-SEGOB-2002, o las que las sustituyan (hoy NOM-003-SEGOB-2011)."
+      ],
+      [
+        "¿Qué debo pedir al fabricante sobre el sustrato y montaje de la señal?",
+        "Tipo de placa (estireno, PVC rígido o aluminio), espesor, método de fijación (adhesivo o perforaciones) y recomendaciones de exposición a luz para carga fotoluminiscente."
+      ],
+      [
+        "¿Debo especificar el sentido de la flecha al ordenar señales de ruta?",
+        "Sí, cada punto del plano requiere indicar si la flecha apunta a izquierda, derecha, adelante o bajada de escalera para no confundir el flujo."
+      ],
+      [
+        "¿Dónde evitar colocar una señal de ruta de evacuación?",
+        "Detrás de hojas de puertas abiertas, estantería alta, anuncios comerciales o columnas que rompan la línea de vista."
+      ],
+      [
+        "¿Qué datos preparar para cotizar señales fotoluminiscentes de ruta en CDMX?",
+        "Cantidad por sentido de flecha, distancia máxima de lectura por pasillo o nave, tipo de muro y si requieres señales complementarias de salida o extintor."
+      ]
+    ],
+    "imagen": {
+      "src": "catalogo/senal-ruta-de-evacuacion",
+      "alt": "Señal rígida rectangular verde con pictograma fotoluminiscente amarillo verdoso de persona corriendo hacia puerta y flecha direccional sin letras",
+      "origen": "ia",
+      "licencia": "render-propio"
+    },
+    "publicable": true
   }
 }
