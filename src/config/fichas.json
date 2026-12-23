@@ -1573,5 +1573,1388 @@
         "guía de la NOM-002-STPS-2010 y Guía IV"
       ]
     ]
+  },
+  "extintores/pqs/2-3-kg": {
+    "ruta": "/extintores/pqs/2-3-kg",
+    "familiaPadre": "/extintores/pqs",
+    "tipo": "Extintor PQS 2.3 kg",
+    "h1": "Extintor PQS 2.3 kg: ficha técnica Tipo I compacto en CDMX",
+    "badges": [
+      "Tipo: Portátil PQS Tipo I",
+      "Clases (Guía VII.1 orientativa): A, B, C (ABC) o B, C (BC)",
+      "Uso: Espacios reducidos, casetas y unidades compactas"
+    ],
+    "secciones": [
+      "Especificaciones de referencia Tipo I y fuentes",
+      "Aplicaciones en espacios reducidos en CDMX",
+      "Qué pedir al cotizar y al fabricante",
+      "Colocación, mantenimiento y prueba hidrostática",
+      "Equipos y servicios relacionados",
+      "Preguntas frecuentes sobre el extintor PQS 2.3 kg"
+    ],
+    "enlaces": [
+      [
+        "/extintores/pqs",
+        "catálogo de extintores PQS en CDMX"
+      ],
+      [
+        "/extintores/pqs/4-5-kg",
+        "extintor PQS de 4.5 kg para áreas generales"
+      ],
+      [
+        "/servicios/recarga-y-mantenimiento-de-extintores",
+        "recarga y mantenimiento de extintores NOM-154"
+      ],
+      [
+        "/soluciones/oficinas-y-corporativos",
+        "equipo contra incendio para oficinas y casetas"
+      ]
+    ],
+    "modulos": [
+      "Extintor PQS 2.3 kg",
+      "Tipo I Compacto",
+      "Bombero CDMX"
+    ],
+    "descripcion": "Consulta el extintor PQS 2.3 kg tipo I compacto: alcance y descarga orientativos de la Guía VII NOM-002 y qué pedir al cotizar en Bombero CDMX.",
+    "solucion": "/soluciones/oficinas-y-corporativos",
+    "servicio": "/servicios/recarga-y-mantenimiento-de-extintores",
+    "claseDeFuego": "Clases (Guía VII.1 orientativa): A, B, C (ABC) o B, C (BC)",
+    "usoPrevisto": "Compara el espacio disponible en la caseta con la altura del conjunto y su soporte antes de elegir la versión compacta.",
+    "specs": [
+      {
+        "nombre": "Referencia NOM-002 Guía VII (orientativa)",
+        "valor": "Tipo I · 0.75 a 2.3 kg · alcance mínimo 1.5 m · descarga 8 a 10 s · sin longitud mínima de manguera indicada",
+        "fuente": {
+          "cuaderno": "BOMBEROCDMX · Fuentes normativas",
+          "documento": "NOM-002-STPS-2010 · Tabla VII.2",
+          "pagina": 49,
+          "url": "https://dof.gob.mx/normasOficiales/4228/stps/stps.htm"
+        }
+      },
+      {
+        "nombre": "Clases de fuego por formulación",
+        "valor": "Polvo ABC para A, B y C. Polvo BC para B y C.",
+        "fuente": {
+          "cuaderno": "BOMBEROCDMX · Fuentes normativas",
+          "documento": "NOM-002-STPS-2010 · Tabla VII.1",
+          "pagina": 49,
+          "url": "https://dof.gob.mx/normasOficiales/4228/stps/stps.htm"
+        }
+      },
+      {
+        "nombre": "Altura máxima de colocación en centros de trabajo",
+        "valor": "1.50 m desde el piso hasta la parte más alta del extintor.",
+        "fuente": {
+          "cuaderno": "BOMBEROCDMX · Fuentes normativas",
+          "documento": "NOM-002-STPS-2010 · 7.17 f)",
+          "pagina": 10,
+          "url": "https://dof.gob.mx/normasOficiales/4228/stps/stps.htm"
+        }
+      },
+      {
+        "nombre": "Mantenimiento en centros de trabajo",
+        "valor": "Por lo menos una vez al año y como resultado de las revisiones mensuales, con reemplazo temporal del mismo tipo y capacidad.",
+        "fuente": {
+          "cuaderno": "BOMBEROCDMX · Fuentes normativas",
+          "documento": "NOM-002-STPS-2010 · 7.18",
+          "pagina": 10,
+          "url": "https://dof.gob.mx/normasOficiales/4228/stps/stps.htm"
+        }
+      },
+      {
+        "nombre": "Peso total cargado, dimensiones y soporte",
+        "valor": "Según ficha del fabricante",
+        "fuente": "ficha del fabricante"
+      }
+    ],
+    "aplicaciones": [
+      "Para un puesto de vigilancia, anota dónde abre la puerta y desde qué lado se alcanza el soporte."
+    ],
+    "cotizacion": [
+      "Solicita las dimensiones exteriores con boquilla instalada y la masa del conjunto cargado."
+    ],
+    "mantenimiento": "Identifica el soporte y el cilindro en la orden de servicio para que regresen al punto registrado.",
+    "normas": [
+      {
+        "id": "NOM-002-STPS-2010 · Tabla VII.2",
+        "texto": "Referencia orientativa. Referencia NOM-002 Guía VII (orientativa).",
+        "url": "https://dof.gob.mx/normasOficiales/4228/stps/stps.htm"
+      },
+      {
+        "id": "NOM-002-STPS-2010 · Tabla VII.1",
+        "texto": "Referencia orientativa. Clases de fuego por formulación.",
+        "url": "https://dof.gob.mx/normasOficiales/4228/stps/stps.htm"
+      },
+      {
+        "id": "NOM-002-STPS-2010 · 7.17 f)",
+        "texto": "Altura máxima de colocación en centros de trabajo.",
+        "url": "https://dof.gob.mx/normasOficiales/4228/stps/stps.htm"
+      },
+      {
+        "id": "NOM-002-STPS-2010 · 7.18",
+        "texto": "Mantenimiento en centros de trabajo.",
+        "url": "https://dof.gob.mx/normasOficiales/4228/stps/stps.htm"
+      }
+    ],
+    "faq": [
+      [
+        "¿Qué alcance y descarga señala la NOM-002 para un extintor PQS de 2.3 kg?",
+        "La Tabla VII.2 de la Guía de Referencia VII (pág. 49, orientativa) ubica al rango Tipo I de 0.75 a 2.3 kg con alcance mínimo de 1.5 m y descarga de 8 a 10 segundos."
+      ],
+      [
+        "¿Por qué un PQS de 2.3 kg suele traer boquilla directa en lugar de manguera larga?",
+        "Porque en el renglón Tipo I de 0.75 a 2.3 kg la Tabla VII.2 (orientativa) no fija una longitud mínima de manguera, a diferencia de las unidades de 4.5 kg en adelante."
+      ],
+      [
+        "¿Qué clases de fuego cubre el PQS de 2.3 kg?",
+        "Según la Tabla VII.1 (orientativa, pág. 49), la formulación ABC cubre clases A, B y C y la BC cubre B y C; confirma siempre la etiqueta del modelo."
+      ],
+      [
+        "¿Cuándo conviene preferir 4.5 kg en vez de 2.3 kg dentro de un local?",
+        "Cuando el análisis del inmueble requiere mayor alcance mínimo de referencia (3.0 m frente a 1.5 m en la Tabla VII.2 orientativa) y mayor tiempo de descarga."
+      ],
+      [
+        "¿A qué altura máxima se fija un extintor compacto en centro de trabajo?",
+        "El numeral 7.17 f) de la NOM-002-STPS-2010 (pág. 10) establece un máximo de 1.50 m desde el piso hasta la parte más alta del extintor."
+      ],
+      [
+        "¿Requiere mantenimiento anual igual que los formatos más grandes?",
+        "Sí, el numeral 7.18 de la NOM-002 (pág. 10) prevé mantenimiento por lo menos una vez al año y reemplazo temporal en la misma ubicación."
+      ],
+      [
+        "¿Qué documentación del polvo conviene pedir al fabricante?",
+        "La Guía de Referencia VIII (VIII.2, pág. 53, orientativa) señala que los documentos del producto deben incluir ingrediente activo, fórmula química y porcentaje."
+      ],
+      [
+        "¿Qué datos preparar para cotizar extintores PQS de 2.3 kg en CDMX?",
+        "Indica cantidad de piezas, si se requieren soportes para muro o abrazadera y el tipo de área donde se ubicarán."
+      ]
+    ],
+    "imagen": {
+      "src": "catalogo/extintor-pqs-2-3-kg",
+      "alt": "Extintor portátil compacto de polvo químico seco 2.3 kg Tipo I rojo con boquilla directa negra y manómetro en zona verde sobre fondo neutro",
+      "origen": "ia",
+      "licencia": "render-propio"
+    },
+    "publicable": true,
+    "fuente": "DATOS-BOMBEROCDMX-F2-L6"
+  },
+  "extintores/pqs/12-kg": {
+    "ruta": "/extintores/pqs/12-kg",
+    "familiaPadre": "/extintores/pqs",
+    "tipo": "Extintor PQS 12 kg",
+    "h1": "Extintor PQS 12 kg: ficha técnica portátil de gran carga en CDMX",
+    "badges": [
+      "Tipo: Portátil PQS gran carga (Tipo I/II)",
+      "Clases (Guía VII.1 orientativa): A, B, C o B, C",
+      "Uso: Bodegas, patios techados y áreas amplias"
+    ],
+    "secciones": [
+      "Parámetros de referencia y fuentes",
+      "Aplicaciones en bodegas y naves de CDMX",
+      "Qué confirmar en la ficha del fabricante",
+      "Peso, colocación y servicio NOM-154",
+      "Comparativa con 9 kg y móvil 50 kg",
+      "Preguntas frecuentes sobre el extintor PQS 12 kg"
+    ],
+    "enlaces": [
+      [
+        "/extintores/pqs",
+        "extintores de polvo químico seco PQS"
+      ],
+      [
+        "/extintores/pqs/9-kg",
+        "extintor PQS de 9 kg"
+      ],
+      [
+        "/soluciones/industria-y-bodegas",
+        "protección contra incendio para industria y bodegas"
+      ],
+      [
+        "/servicios/recarga-y-mantenimiento-de-extintores",
+        "recarga y mantenimiento de extintores NOM-154"
+      ]
+    ],
+    "modulos": [
+      "Extintor PQS 12 kg",
+      "Portátil Gran Carga",
+      "Bombero CDMX"
+    ],
+    "descripcion": "Revisa el extintor PQS 12 kg portátil gran carga: criterios de la Guía VII NOM-002, colocación a 1.50 m y mantenimiento NOM-154 en Bombero CDMX.",
+    "solucion": "/soluciones/industria-y-bodegas",
+    "servicio": "/servicios/recarga-y-mantenimiento-de-extintores",
+    "claseDeFuego": "Clases (Guía VII.1 orientativa): A, B, C o B, C",
+    "usoPrevisto": "En una bodega, la capacidad de polvo y el peso total del equipo son dos datos distintos para elegir el soporte.",
+    "specs": [
+      {
+        "nombre": "Referencia NOM-002 Guía VII (orientativa)",
+        "valor": "Tipo I/II · 4.5 hasta 27.2 kg · alcance mínimo 3.0 m · descarga 8 a 25 s · manguera mínima 40/50 cm",
+        "fuente": {
+          "cuaderno": "BOMBEROCDMX · Fuentes normativas",
+          "documento": "NOM-002-STPS-2010 · Tabla VII.2",
+          "pagina": 49,
+          "url": "https://dof.gob.mx/normasOficiales/4228/stps/stps.htm"
+        }
+      },
+      {
+        "nombre": "Clases de fuego por formulación",
+        "valor": "Polvo ABC para A, B y C. Polvo BC para B y C.",
+        "fuente": {
+          "cuaderno": "BOMBEROCDMX · Fuentes normativas",
+          "documento": "NOM-002-STPS-2010 · Tabla VII.1",
+          "pagina": 49,
+          "url": "https://dof.gob.mx/normasOficiales/4228/stps/stps.htm"
+        }
+      },
+      {
+        "nombre": "Límite orientativo para formato móvil",
+        "valor": "Los extintores de más de 20 kg deben ser móviles (sobre ruedas); el formato de 12 kg permanece portátil.",
+        "fuente": {
+          "cuaderno": "BOMBEROCDMX · Fuentes normativas",
+          "documento": "NOM-002-STPS-2010 · Nota Tabla VII.2",
+          "pagina": 49,
+          "url": "https://dof.gob.mx/normasOficiales/4228/stps/stps.htm"
+        }
+      },
+      {
+        "nombre": "Altura máxima de colocación y mantenimiento",
+        "valor": "Máximo 1.50 m del piso a la parte más alta; mantenimiento al menos anual con reemplazo temporal.",
+        "fuente": {
+          "cuaderno": "BOMBEROCDMX · Fuentes normativas",
+          "documento": "NOM-002-STPS-2010 · 7.17 f) y 7.18",
+          "pagina": 10,
+          "url": "https://dof.gob.mx/normasOficiales/4228/stps/stps.htm"
+        }
+      },
+      {
+        "nombre": "Peso total cargado y dimensiones del cilindro",
+        "valor": "Según ficha del fabricante",
+        "fuente": "ficha del fabricante"
+      }
+    ],
+    "aplicaciones": [
+      "En el andén verifica la ubicación de las columnas y el paso libre entre tarimas hasta el equipo."
+    ],
+    "cotizacion": [
+      "Pide el plano de fijación y la masa en servicio del cilindro antes de especificar el anclaje."
+    ],
+    "mantenimiento": "Registra el equipo sustituto y comprueba el número de identificación cuando el cilindro vuelva al andén.",
+    "normas": [
+      {
+        "id": "NOM-002-STPS-2010 · Tabla VII.2",
+        "texto": "Referencia orientativa. Referencia NOM-002 Guía VII (orientativa).",
+        "url": "https://dof.gob.mx/normasOficiales/4228/stps/stps.htm"
+      },
+      {
+        "id": "NOM-002-STPS-2010 · Tabla VII.1",
+        "texto": "Referencia orientativa. Clases de fuego por formulación.",
+        "url": "https://dof.gob.mx/normasOficiales/4228/stps/stps.htm"
+      },
+      {
+        "id": "NOM-002-STPS-2010 · Nota Tabla VII.2",
+        "texto": "Referencia orientativa. Límite orientativo para formato móvil.",
+        "url": "https://dof.gob.mx/normasOficiales/4228/stps/stps.htm"
+      },
+      {
+        "id": "NOM-002-STPS-2010 · 7.17 f) y 7.18",
+        "texto": "Altura máxima de colocación y mantenimiento.",
+        "url": "https://dof.gob.mx/normasOficiales/4228/stps/stps.htm"
+      }
+    ],
+    "faq": [
+      [
+        "¿En qué rango de la NOM-002 entra un extintor PQS de 12 kg?",
+        "Entra en el renglón Tipo I/II de 4.5 hasta 27.2 kg de la Tabla VII.2 (pág. 49, orientativa), con alcance mínimo de 3.0 m, descarga de 8 a 25 s y manguera de 40/50 cm."
+      ],
+      [
+        "¿Un extintor PQS de 12 kg necesita carro con ruedas?",
+        "No, la nota de la Tabla VII.2 (pág. 49, orientativa) señala ruedas para extintores de más de 20 kg; el de 12 kg sigue siendo portátil, aunque conviene revisar su peso total cargado."
+      ],
+      [
+        "¿Qué ventaja busca quien evalúa 12 kg frente a 6 o 9 kg?",
+        "Concentrar mayor masa de agente extintor en una sola unidad portátil para naves, talleres o andenes, verificando siempre que el personal pueda manipularlo con seguridad."
+      ],
+      [
+        "¿Qué debe revisarse en el muro o columna donde se cuelga un cilindro de 12 kg?",
+        "El peso bruto cargado en la ficha del fabricante, el tipo de anclaje del soporte y que la parte superior del equipo no rebase 1.50 m desde el piso (numeral 7.17 f)."
+      ],
+      [
+        "¿Qué distancia máxima de recorrido aplica en una bodega con PQS de 12 kg?",
+        "La Tabla 1 del numeral 7.17 d) (pág. 10) establece 23 m para clases A, C y D, y para clase B fija 15 m en riesgo ordinario y 10 m en riesgo alto."
+      ],
+      [
+        "¿Cada cuánto corresponde la prueba hidrostática orientativa del cilindro?",
+        "La Tabla VII.5 de la NOM-002 (pág. 51, orientativa) señala 5 años para presión contenida con costuras de soldadura y 12 años para cartucho exterior."
+      ],
+      [
+        "¿Aplica collarín de verificación al dar mantenimiento a un PQS de 12 kg?",
+        "Sí, cuando se trata de polvo químico seco de presión contenida con manómetro, conforme al numeral 7.2 de la NOM-154-SCFI-2005."
+      ],
+      [
+        "¿Qué datos facilitan cotizar extintores PQS de 12 kg en CDMX?",
+        "Comparte cantidad de unidades, tipo de muro o base requerida, grado de riesgo del inmueble y si se acompaña de señalización NOM-003."
+      ]
+    ],
+    "imagen": {
+      "src": "catalogo/extintor-pqs-12-kg",
+      "alt": "Extintor portátil de polvo químico seco de 12 kg rojo de gran capacidad con cinturón sujetador, manómetro en verde y manguera con boquilla negra",
+      "origen": "ia",
+      "licencia": "render-propio"
+    },
+    "publicable": true,
+    "fuente": "DATOS-BOMBEROCDMX-F2-L6"
+  },
+  "extintores/co2-y-clase-k/co2-movil": {
+    "ruta": "/extintores/co2-y-clase-k/co2-movil",
+    "familiaPadre": "/extintores/co2-y-clase-k",
+    "tipo": "Extintor CO2 Móvil",
+    "h1": "Extintor CO2 móvil sobre ruedas: ficha técnica para áreas técnicas en CDMX",
+    "badges": [
+      "Tipo: Móvil bióxido de carbono (CO₂)",
+      "Clases (Guía VII.1 orientativa): B y C",
+      "Uso: Subestaciones, cuartos eléctricos amplios y plantas"
+    ],
+    "secciones": [
+      "Especificaciones citadas y datos del fabricante",
+      "Aplicaciones en instalaciones técnicas de CDMX",
+      "Qué pedir al fabricante sobre carro, válvula y manguera",
+      "Distancias, mantenimiento y prueba hidrostática",
+      "Equipos y servicios relacionados",
+      "Preguntas frecuentes sobre el extintor CO2 móvil"
+    ],
+    "enlaces": [
+      [
+        "/extintores/co2-y-clase-k",
+        "catálogo de extintores CO2 y clase K"
+      ],
+      [
+        "/extintores/co2-y-clase-k/co2-9-kg",
+        "extintor CO2 portátil de 9 kg"
+      ],
+      [
+        "/soluciones/industria-y-bodegas",
+        "protección contra incendio para industria y subestaciones"
+      ],
+      [
+        "/servicios/prueba-hidrostatica",
+        "servicio de prueba hidrostática para cilindros de CO2"
+      ]
+    ],
+    "modulos": [
+      "Extintor CO2 Móvil",
+      "Unidad Sobre Ruedas",
+      "Bombero CDMX"
+    ],
+    "descripcion": "Conoce el extintor CO2 móvil como unidad sobre ruedas para áreas técnicas y eléctricas: clases B y C orientativas y ficha fabricante en Bombero CDMX.",
+    "solucion": "/soluciones/industria-y-bodegas",
+    "servicio": "/servicios/prueba-hidrostatica",
+    "claseDeFuego": "Clases (Guía VII.1 orientativa): B y C",
+    "usoPrevisto": "Para evaluar una unidad con carro, contrasta las medidas del conjunto con las puertas y los giros del recorrido.",
+    "specs": [
+      {
+        "nombre": "Referencia NOM-002 Guía VII (orientativa)",
+        "valor": "B y C (bióxido de carbono)",
+        "fuente": {
+          "cuaderno": "BOMBEROCDMX · Fuentes normativas",
+          "documento": "NOM-002-STPS-2010 · Tabla VII.1",
+          "pagina": 49,
+          "url": "https://dof.gob.mx/normasOficiales/4228/stps/stps.htm"
+        }
+      },
+      {
+        "nombre": "Distancia máxima de recorrido (riesgo alto clase B móvil)",
+        "valor": "Clase B riesgo alto con equipo móvil: hasta 15 m. Clase C: 23 m.",
+        "fuente": {
+          "cuaderno": "BOMBEROCDMX · Fuentes normativas",
+          "documento": "NOM-002-STPS-2010 · 7.17 d), Tabla 1",
+          "pagina": 10,
+          "url": "https://dof.gob.mx/normasOficiales/4228/stps/stps.htm"
+        }
+      },
+      {
+        "nombre": "Intervalo orientativo de prueba hidrostática",
+        "valor": "5 años (bióxido de carbono)",
+        "fuente": {
+          "cuaderno": "BOMBEROCDMX · Fuentes normativas",
+          "documento": "NOM-002-STPS-2010 · Tabla VII.5",
+          "pagina": 51,
+          "url": "https://dof.gob.mx/normasOficiales/4228/stps/stps.htm"
+        }
+      },
+      {
+        "nombre": "Mantenimiento en centros de trabajo",
+        "valor": "Al menos una vez al año y tras revisiones mensuales, con reemplazo temporal del mismo tipo y capacidad.",
+        "fuente": {
+          "cuaderno": "BOMBEROCDMX · Fuentes normativas",
+          "documento": "NOM-002-STPS-2010 · 7.18",
+          "pagina": 10,
+          "url": "https://dof.gob.mx/normasOficiales/4228/stps/stps.htm"
+        }
+      },
+      {
+        "nombre": "Capacidad nominal, peso total, manguera y alcance",
+        "valor": "Según ficha del fabricante",
+        "fuente": "ficha del fabricante"
+      }
+    ],
+    "aplicaciones": [
+      "En el acceso a un cuarto eléctrico, mide el tramo más estrecho y documenta los cambios de nivel."
+    ],
+    "cotizacion": [
+      "Pide el ancho entre ruedas y el espacio que ocupa la manguera recogida."
+    ],
+    "mantenimiento": "Consulta en el manual del carro los puntos de inspección de ruedas, sujeciones y manguera.",
+    "normas": [
+      {
+        "id": "NOM-002-STPS-2010 · Tabla VII.1",
+        "texto": "Referencia orientativa. Referencia NOM-002 Guía VII (orientativa).",
+        "url": "https://dof.gob.mx/normasOficiales/4228/stps/stps.htm"
+      },
+      {
+        "id": "NOM-002-STPS-2010 · 7.17 d), Tabla 1",
+        "texto": "Distancia máxima de recorrido (riesgo alto clase B móvil).",
+        "url": "https://dof.gob.mx/normasOficiales/4228/stps/stps.htm"
+      },
+      {
+        "id": "NOM-002-STPS-2010 · Tabla VII.5",
+        "texto": "Referencia orientativa. Intervalo orientativo de prueba hidrostática.",
+        "url": "https://dof.gob.mx/normasOficiales/4228/stps/stps.htm"
+      },
+      {
+        "id": "NOM-002-STPS-2010 · 7.18",
+        "texto": "Mantenimiento en centros de trabajo.",
+        "url": "https://dof.gob.mx/normasOficiales/4228/stps/stps.htm"
+      }
+    ],
+    "faq": [
+      [
+        "¿Para qué clases de fuego se destina un extintor CO₂ móvil?",
+        "La Tabla VII.1 de la Guía VII (pág. 49, orientativa) asocia el bióxido de carbono a fuegos clase B (líquidos inflamables) y clase C (equipo eléctrico energizado)."
+      ],
+      [
+        "¿Dónde verifico la capacidad en kg, largo de manguera y alcance de un CO₂ móvil?",
+        "Directamente en la ficha técnica del fabricante del modelo, ya que la Tabla VII.2 de la NOM-002 corresponde exclusivamente a extintores de polvo químico seco."
+      ],
+      [
+        "¿Dónde se consulta el procedimiento de revisión de la carga del CO₂ móvil?",
+        "Solicita el manual del modelo y el procedimiento de revisión que aplica el prestador al cilindro identificado en la cotización."
+      ],
+      [
+        "¿Qué ventaja tiene el formato móvil en áreas de riesgo alto clase B?",
+        "La nota de la Tabla 1 del numeral 7.17 d) de la NOM-002 (pág. 10) permite ampliar la distancia máxima de recorrido en clase B riesgo alto de 10 m hasta 15 m para equipos móviles."
+      ],
+      [
+        "¿Qué debo comprobar en pasillos y accesos antes de adquirir una unidad CO₂ móvil?",
+        "El ancho total del carro y radio de giro en la ficha del fabricante contra puertas, rampas y accesos al cuarto eléctrico o nave."
+      ],
+      [
+        "¿Cada cuánto señala la Guía VII la prueba hidrostática para cilindros de CO₂?",
+        "La Tabla VII.5 (pág. 51, orientativa y no obligatoria) indica un intervalo de 5 años para bióxido de carbono."
+      ],
+      [
+        "¿Aplica el collarín de verificación de la NOM-154 en un CO₂ móvil?",
+        "No, el numeral 7.2 de la NOM-154-SCFI-2005 aplica específicamente a extintores de polvo químico seco de presión contenida con manómetro."
+      ],
+      [
+        "¿Qué datos reunir para cotizar un extintor CO₂ móvil en CDMX?",
+        "Indica el tipo de instalación técnica, ancho de accesos, capacidad deseada según proyecto y si requieres señalización NOM-003."
+      ]
+    ],
+    "imagen": {
+      "src": "catalogo/extintor-co2-movil",
+      "alt": "Extintor móvil de bióxido de carbono CO2 rojo sobre carro metálico negro con dos ruedas, válvula sin manómetro, manguera enrollada y bocina negra",
+      "origen": "ia",
+      "licencia": "render-propio"
+    },
+    "publicable": true,
+    "fuente": "DATOS-BOMBEROCDMX-F2-L6"
+  },
+  "extintores/agentes-limpios/agente-limpio-9-kg": {
+    "ruta": "/extintores/agentes-limpios/agente-limpio-9-kg",
+    "familiaPadre": "/extintores/agentes-limpios",
+    "tipo": "Agente Limpio 9 kg",
+    "h1": "Extintor de agente limpio 9 kg: ficha técnica de mayor capacidad en CDMX",
+    "badges": [
+      "Tipo: Portátil agente limpio mayor capacidad",
+      "Clases (Guía VII.1 orientativa): A, B y C",
+      "Uso: Centros de datos, telecomunicaciones y laboratorios"
+    ],
+    "secciones": [
+      "Especificaciones de referencia y ficha del fabricante",
+      "Aplicaciones en cuartos críticos de CDMX",
+      "Qué pedir al fabricante sobre formulación y peso",
+      "Colocación, mantenimiento e intervalo hidrostático",
+      "Equipos y servicios relacionados",
+      "Preguntas frecuentes sobre el agente limpio 9 kg"
+    ],
+    "enlaces": [
+      [
+        "/extintores/agentes-limpios",
+        "catálogo de extintores de agentes limpios"
+      ],
+      [
+        "/extintores/agentes-limpios/agente-limpio-4-5-kg",
+        "extintor de agente limpio de 4.5 kg"
+      ],
+      [
+        "/soluciones/oficinas-y-corporativos",
+        "protección para oficinas y centros de cómputo"
+      ],
+      [
+        "/servicios/recarga-y-mantenimiento-de-extintores",
+        "servicio de recarga y mantenimiento de extintores"
+      ]
+    ],
+    "modulos": [
+      "Agente Limpio 9 kg",
+      "Mayor Capacidad",
+      "Bombero CDMX"
+    ],
+    "descripcion": "Revisa el agente limpio 9 kg de mayor capacidad para cuartos de servidores y equipos sensibles: clases A, B y C y datos NOM-002 en Bombero CDMX.",
+    "solucion": "/soluciones/oficinas-y-corporativos",
+    "servicio": "/servicios/recarga-y-mantenimiento-de-extintores",
+    "claseDeFuego": "Clases (Guía VII.1 orientativa): A, B y C",
+    "usoPrevisto": "La denominación del agente y la etiqueta del cilindro permiten comparar opciones para una sala de servidores.",
+    "specs": [
+      {
+        "nombre": "Referencia NOM-002 Guía VII (orientativa)",
+        "valor": "A, B y C (nota: halón restringido)",
+        "fuente": {
+          "cuaderno": "BOMBEROCDMX · Fuentes normativas",
+          "documento": "NOM-002-STPS-2010 · Tabla VII.1",
+          "pagina": 49,
+          "url": "https://dof.gob.mx/normasOficiales/4228/stps/stps.htm"
+        }
+      },
+      {
+        "nombre": "Altura máxima de colocación en centros de trabajo",
+        "valor": "1.50 m desde el piso hasta la parte más alta del extintor.",
+        "fuente": {
+          "cuaderno": "BOMBEROCDMX · Fuentes normativas",
+          "documento": "NOM-002-STPS-2010 · 7.17 f)",
+          "pagina": 10,
+          "url": "https://dof.gob.mx/normasOficiales/4228/stps/stps.htm"
+        }
+      },
+      {
+        "nombre": "Intervalo orientativo de prueba hidrostática",
+        "valor": "5 años (agentes limpios)",
+        "fuente": {
+          "cuaderno": "BOMBEROCDMX · Fuentes normativas",
+          "documento": "NOM-002-STPS-2010 · Tabla VII.5",
+          "pagina": 51,
+          "url": "https://dof.gob.mx/normasOficiales/4228/stps/stps.htm"
+        }
+      },
+      {
+        "nombre": "Mantenimiento en centros de trabajo",
+        "valor": "Por lo menos una vez al año y como resultado de revisiones mensuales, con reemplazo temporal.",
+        "fuente": {
+          "cuaderno": "BOMBEROCDMX · Fuentes normativas",
+          "documento": "NOM-002-STPS-2010 · 7.18",
+          "pagina": 10,
+          "url": "https://dof.gob.mx/normasOficiales/4228/stps/stps.htm"
+        }
+      },
+      {
+        "nombre": "Capacidad nominal, agente exacto, alcance y peso cargado",
+        "valor": "Según ficha del fabricante",
+        "fuente": "ficha del fabricante"
+      }
+    ],
+    "aplicaciones": [
+      "Para cada sala técnica identifica el equipo sensible y solicita la documentación del agente propuesto."
+    ],
+    "cotizacion": [
+      "Solicita por separado el contenido neto, la masa del cilindro lleno y las medidas del soporte."
+    ],
+    "mantenimiento": "Conserva el registro de servicio junto a la identificación del agente para cotejarlo al recibir el cilindro.",
+    "normas": [
+      {
+        "id": "NOM-002-STPS-2010 · Tabla VII.1",
+        "texto": "Referencia orientativa. Referencia NOM-002 Guía VII (orientativa).",
+        "url": "https://dof.gob.mx/normasOficiales/4228/stps/stps.htm"
+      },
+      {
+        "id": "NOM-002-STPS-2010 · 7.17 f)",
+        "texto": "Altura máxima de colocación en centros de trabajo.",
+        "url": "https://dof.gob.mx/normasOficiales/4228/stps/stps.htm"
+      },
+      {
+        "id": "NOM-002-STPS-2010 · Tabla VII.5",
+        "texto": "Referencia orientativa. Intervalo orientativo de prueba hidrostática.",
+        "url": "https://dof.gob.mx/normasOficiales/4228/stps/stps.htm"
+      },
+      {
+        "id": "NOM-002-STPS-2010 · 7.18",
+        "texto": "Mantenimiento en centros de trabajo.",
+        "url": "https://dof.gob.mx/normasOficiales/4228/stps/stps.htm"
+      }
+    ],
+    "faq": [
+      [
+        "¿Qué clases de fuego señala la NOM-002 para un extintor de agente limpio de 9 kg?",
+        "La Tabla VII.1 (pág. 49, orientativa) indica clases A, B y C, con nota expresa sobre la restricción del halón; confirma siempre la formulación en la etiqueta del modelo."
+      ],
+      [
+        "¿Cuándo suele evaluarse un agente limpio de 9 kg frente al formato de 4.5 kg?",
+        "En salas de servidores amplias, centros de monitoreo o laboratorios donde se busca mayor cantidad de agente sin residuo sólido que en la unidad de 4.5 kg."
+      ],
+      [
+        "¿Qué información química debe entregar el fabricante junto con el equipo?",
+        "Conforme a la Guía VIII.2 de la NOM-002 (pág. 53, orientativa), los documentos del producto deben señalar nombre del ingrediente activo, fórmula química y porcentaje."
+      ],
+      [
+        "¿Dónde consulto el alcance y tiempo de descarga de un agente limpio de 9 kg?",
+        "En la ficha técnica del fabricante del modelo ofertado, pues la Tabla VII.2 de la NOM-002 es exclusiva para polvo químico seco."
+      ],
+      [
+        "¿Qué intervalo orientativo marca la Guía VII para prueba hidrostática de agentes limpios?",
+        "La Tabla VII.5 de la NOM-002 (pág. 51, orientativa y no obligatoria) señala 5 años."
+      ],
+      [
+        "¿Qué revisar sobre el soporte mural antes de instalar un cilindro de 9 kg?",
+        "Verifica el peso total cargado en la ficha del fabricante y respeta la altura máxima de 1.50 m desde el piso hasta la parte superior del extintor."
+      ],
+      [
+        "¿Qué debe ocurrir cuando la unidad sale a mantenimiento anual?",
+        "El numeral 7.18 de la NOM-002 (pág. 10) establece sustituirlo temporalmente en la misma ubicación por otro equipo de al menos el mismo tipo y capacidad."
+      ],
+      [
+        "¿Qué datos ayudan a cotizar extintores de agente limpio de 9 kg en CDMX?",
+        "Describe el tipo de sala técnica, superficie, cantidad de equipos, ventilación del recinto y si necesitas soporte o gabinete."
+      ]
+    ],
+    "imagen": {
+      "src": "catalogo/extintor-agente-limpio-9-kg",
+      "alt": "Extintor portátil de agente limpio de 9 kg en cilindro metálico cepillado con franja roja, manómetro en zona verde y manguera con boquilla negra",
+      "origen": "ia",
+      "licencia": "render-propio"
+    },
+    "publicable": true,
+    "fuente": "DATOS-BOMBEROCDMX-F2-L6"
+  },
+  "hidrantes-y-mangueras/gabinetes/gabinete-para-extintor": {
+    "ruta": "/hidrantes-y-mangueras/gabinetes/gabinete-para-extintor",
+    "familiaPadre": "/hidrantes-y-mangueras/gabinetes",
+    "tipo": "Gabinete para Extintor",
+    "h1": "Gabinete para extintor: ficha técnica de protección mural en CDMX",
+    "badges": [
+      "Tipo: Gabinete metálico de resguardo para extintor",
+      "Señalización (NOM-003): Rojo identifica equipo contra incendio",
+      "Uso: Pasillos, exteriores cubiertos, condominios y oficinas"
+    ],
+    "secciones": [
+      "Especificaciones de referencia y datos del fabricante",
+      "Aplicaciones por inmueble en CDMX",
+      "Qué pedir al fabricante sobre medidas y montaje",
+      "Señalización roja NOM-003 y altura de colocación",
+      "Equipos y servicios relacionados",
+      "Preguntas frecuentes sobre el gabinete para extintor"
+    ],
+    "enlaces": [
+      [
+        "/hidrantes-y-mangueras/gabinetes",
+        "catálogo de gabinetes contra incendio en CDMX"
+      ],
+      [
+        "/extintores/pqs/6-kg",
+        "extintor PQS de 6 kg"
+      ],
+      [
+        "/soluciones/condominios-y-edificios",
+        "equipo contra incendio para condominios y edificios"
+      ],
+      [
+        "/servicios/instalacion-de-sistemas",
+        "servicio de instalación de equipos contra incendio"
+      ]
+    ],
+    "modulos": [
+      "Gabinete para Extintor",
+      "Protección Mural",
+      "Bombero CDMX"
+    ],
+    "descripcion": "Consulta el gabinete para extintor de protección mural: resguardo del equipo, señalización roja NOM-003 y medidas del fabricante en Bombero CDMX.",
+    "solucion": "/soluciones/condominios-y-edificios",
+    "servicio": "/servicios/instalacion-de-sistemas",
+    "claseDeFuego": null,
+    "usoPrevisto": "Para cotizar el gabinete mural, mide el extintor completo con su válvula y accesorios antes de definir el espacio interior.",
+    "specs": [
+      {
+        "nombre": "Color de seguridad para equipo contra incendio",
+        "valor": "Rojo para identificar equipo y dispositivos contra incendio.",
+        "fuente": {
+          "cuaderno": "BOMBEROCDMX · Fuentes normativas",
+          "documento": "NOM-003-SEGOB-2011 · Tabla 1",
+          "pagina": 18,
+          "url": "https://dof.gob.mx/nota_detalle.php?codigo=5226545&fecha=23/12/2011"
+        }
+      },
+      {
+        "nombre": "Dimensiones internas, calibre, tipo de puerta y montaje",
+        "valor": "Según ficha del fabricante",
+        "fuente": "ficha del fabricante"
+      }
+    ],
+    "aplicaciones": [
+      "En un pasillo registra el sentido de apertura de la puerta del gabinete y el espacio disponible para retirar el cilindro."
+    ],
+    "cotizacion": [
+      "Pide medidas interiores útiles, tipo de fijación y dibujo de la puerta abierta."
+    ],
+    "mantenimiento": "Consulta las indicaciones del fabricante para revisar bisagras, cierre y acabado según el lugar de instalación.",
+    "normas": [
+      {
+        "id": "NOM-003-SEGOB-2011 · Tabla 1",
+        "texto": "Color de seguridad para equipo contra incendio.",
+        "url": "https://dof.gob.mx/nota_detalle.php?codigo=5226545&fecha=23/12/2011"
+      }
+    ],
+    "faq": [
+      [
+        "¿Para qué sirve alojar un extintor portátil dentro de un gabinete metálico?",
+        "Resguarda el cilindro de polvo, golpes accidentales o manipulación indebida en pasillos de alto tránsito y áreas semicubiertas, manteniendo acceso rápido ante emergencia."
+      ],
+      [
+        "¿Cómo confirmo si mi extintor cabe dentro de un gabinete específico?",
+        "Compara el diámetro, altura total y ancho con manguera del extintor contra las dimensiones interiores útiles publicadas en la ficha del fabricante del gabinete."
+      ],
+      [
+        "¿Qué color de señalización identifica el equipo contra incendio según la NOM-003?",
+        "La Tabla 1 de la NOM-003-SEGOB-2011 (pág. 18) asigna el color rojo para identificar ubicación de equipo contra incendio."
+      ],
+      [
+        "¿Qué medida sirve para confirmar el espacio de instalación?",
+        "Contrasta el dibujo de montaje del fabricante con el ancho del muro y el espacio libre frente a la puerta abierta."
+      ],
+      [
+        "¿Qué diferencia hay entre gabinete de sobreponer y de empotrar?",
+        "El de sobreponer se fija directamente sobre el muro terminado, mientras el de empotrar requiere vano o nicho en obra; confirma medidas de vano en la ficha del fabricante."
+      ],
+      [
+        "¿Qué conviene revisar sobre la puerta o mirilla del gabinete?",
+        "Verifica en la ficha del fabricante el tipo de chapa o manija, si permite inspección visual del manómetro y qué tipo de vidrio o acrílico emplea."
+      ],
+      [
+        "¿Puedo colocar un gabinete en exterior expuesto a lluvia?",
+        "Solo si el modelo del fabricante contempla acabado y sellado para intemperie; indícalo expresamente al solicitar cotización."
+      ],
+      [
+        "¿Qué datos enviar para cotizar gabinetes para extintor en CDMX?",
+        "Indica la capacidad del extintor que alojará, cantidad de piezas, si es sobrepuesto o empotrado y si se instala en interior o exterior."
+      ]
+    ],
+    "imagen": {
+      "src": "catalogo/gabinete-para-extintor",
+      "alt": "Gabinete metálico rojo para extintor de pared con puerta de cristal transparente, bisagras laterales y manija cromada sobre fondo neutro de estudio",
+      "origen": "ia",
+      "licencia": "render-propio"
+    },
+    "publicable": true,
+    "fuente": "DATOS-BOMBEROCDMX-F2-L6"
+  },
+  "hidrantes-y-mangueras/gabinetes/gabinete-de-manguera": {
+    "ruta": "/hidrantes-y-mangueras/gabinetes/gabinete-de-manguera",
+    "familiaPadre": "/hidrantes-y-mangueras/gabinetes",
+    "tipo": "Gabinete de Manguera",
+    "h1": "Gabinete de manguera contra incendio: ficha técnica de red hidráulica en CDMX",
+    "badges": [
+      "Tipo: Gabinete equipado para red hidráulica",
+      "Señalización (NOM-003): Rojo para equipo contra incendio",
+      "Uso: Edificios, estacionamientos, bodegas y naves"
+    ],
+    "secciones": [
+      "Especificaciones de referencia y datos del fabricante",
+      "Aplicaciones en inmuebles con red hidráulica en CDMX",
+      "Qué pedir al cotizar el conjunto completo",
+      "Señalización NOM-003 y revisión periódica",
+      "Equipos y servicios relacionados",
+      "Preguntas frecuentes sobre el gabinete de manguera"
+    ],
+    "enlaces": [
+      [
+        "/hidrantes-y-mangueras/gabinetes",
+        "gabinetes para manguera y extintor en CDMX"
+      ],
+      [
+        "/hidrantes-y-mangueras",
+        "redes hidráulicas, hidrantes y mangueras"
+      ],
+      [
+        "/soluciones/industria-y-bodegas",
+        "protección hidráulica para industria y bodegas"
+      ],
+      [
+        "/servicios/instalacion-de-sistemas",
+        "instalación y adecuación de sistemas contra incendio"
+      ]
+    ],
+    "modulos": [
+      "Gabinete de Manguera",
+      "Toma Hidrante",
+      "Bombero CDMX"
+    ],
+    "descripcion": "Conoce el gabinete de manguera con toma hidrante para red contra incendio: válvula, bastidor, señal roja NOM-003 y cotización en Bombero CDMX.",
+    "solucion": "/soluciones/industria-y-bodegas",
+    "servicio": "/servicios/instalacion-de-sistemas",
+    "claseDeFuego": null,
+    "usoPrevisto": "La toma existente y el espacio de apertura de la puerta determinan qué gabinete conviene cotizar.",
+    "specs": [
+      {
+        "nombre": "Color de seguridad para equipo contra incendio",
+        "valor": "Rojo para identificar equipo y dispositivos contra incendio.",
+        "fuente": {
+          "cuaderno": "BOMBEROCDMX · Fuentes normativas",
+          "documento": "NOM-003-SEGOB-2011 · Tabla 1",
+          "pagina": 18,
+          "url": "https://dof.gob.mx/nota_detalle.php?codigo=5226545&fecha=23/12/2011"
+        }
+      },
+      {
+        "nombre": "Revisión e inspección en el inmueble",
+        "valor": "Revisión periódica de accesibilidad, válvula, manguera y boquilla según el programa interno de mantenimiento y manual del fabricante.",
+        "fuente": "ficha del fabricante"
+      },
+      {
+        "nombre": "Dimensiones, diámetro de toma, longitud de manguera y presión de trabajo",
+        "valor": "Según ficha del fabricante y proyecto hidráulico del inmueble",
+        "fuente": "ficha del fabricante"
+      }
+    ],
+    "aplicaciones": [
+      "En un estacionamiento, documenta la posición de la tubería y el sentido de apertura del gabinete."
+    ],
+    "cotizacion": [
+      "Solicita el despiece del conjunto para distinguir los accesorios incluidos en la propuesta."
+    ],
+    "mantenimiento": "Registra las observaciones sobre puerta y válvula conforme al programa del inmueble y al manual.",
+    "normas": [
+      {
+        "id": "NOM-003-SEGOB-2011 · Tabla 1",
+        "texto": "Color de seguridad para equipo contra incendio.",
+        "url": "https://dof.gob.mx/nota_detalle.php?codigo=5226545&fecha=23/12/2011"
+      }
+    ],
+    "faq": [
+      [
+        "¿Qué componentes suele integrar un gabinete de manguera equipado?",
+        "Caja metálica con puerta, válvula angular de toma, bastidor o devanadera, manguera contra incendio con coples y boquilla o chiflón; confirma el listado exacto en la cotización."
+      ],
+      [
+        "¿Cómo sé qué diámetro de válvula y longitud de manguera requiere mi inmueble?",
+        "Deben corresponder al proyecto hidráulico y al diámetro de la tubería instalada en el edificio; solicita compatibilidad de rosca y presión en la ficha del fabricante."
+      ],
+      [
+        "¿Qué color de señalización aplica para ubicar un gabinete de manguera?",
+        "El color rojo conforme a la Tabla 1 de la NOM-003-SEGOB-2011 (pág. 18), que identifica equipos contra incendio."
+      ],
+      [
+        "¿Qué conviene revisar del gabinete antes de recibirlo en obra?",
+        "Dimensiones exteriores e interiores, calibre de lámina, tipo de montaje (sobrepuesto o empotrado), sentido de apertura de puerta y estado de empaques y coples."
+      ],
+      [
+        "¿Por qué es importante verificar el estado de la manguera plegada periódicamente?",
+        "Para detectar humedad, dobleces permanentes, obstrucciones en boquilla o corrosión en coples y válvula antes de una emergencia."
+      ],
+      [
+        "¿El gabinete de manguera puede instalarse sin red hidráulica presurizada?",
+        "No, requiere estar conectado a la red contra incendio del inmueble con suministro y presión definidos por el proyecto hidráulico."
+      ],
+      [
+        "¿Qué diferencia hay entre bastidor de pliegue y devanadera o carrete?",
+        "Cambia la forma en que se almacena y despliega la manguera y el espacio interior necesario; confirma cuál requiere el proyecto en la ficha del fabricante."
+      ],
+      [
+        "¿Qué datos compartir para cotizar gabinetes de manguera en CDMX?",
+        "Indica si requieres solo caja o conjunto equipado, diámetro de toma, longitud de manguera, montaje sobrepuesto o empotrado y cantidad de estaciones."
+      ]
+    ],
+    "imagen": {
+      "src": "catalogo/gabinete-de-manguera",
+      "alt": "Gabinete metálico rojo contra incendio con puerta de vidrio mostrando válvula angular de bronce, manguera blanca plegada en bastidor y boquilla metálica",
+      "origen": "ia",
+      "licencia": "render-propio"
+    },
+    "publicable": true,
+    "fuente": "DATOS-BOMBEROCDMX-F2-L6"
+  },
+  "brigadas-y-primeros-auxilios/botiquines-y-camillas/botiquin-de-brigada": {
+    "ruta": "/brigadas-y-primeros-auxilios/botiquines-y-camillas/botiquin-de-brigada",
+    "familiaPadre": "/brigadas-y-primeros-auxilios/botiquines-y-camillas",
+    "tipo": "Botiquín de Brigada",
+    "h1": "Botiquín de brigada de primeros auxilios: ficha técnica para inmuebles en CDMX",
+    "badges": [
+      "Tipo: Botiquín portátil o mural para brigada",
+      "Señalización (NOM-003): Verde para condición segura / primeros auxilios",
+      "Uso: Oficinas, escuelas, comercios y plantas"
+    ],
+    "secciones": [
+      "Especificaciones de referencia y datos del fabricante",
+      "Aplicaciones por tipo de inmueble en CDMX",
+      "Qué pedir al cotizar el contenido y estuche",
+      "Señalización verde NOM-003 y control de vigencia",
+      "Equipos y servicios relacionados",
+      "Preguntas frecuentes sobre el botiquín de brigada"
+    ],
+    "enlaces": [
+      [
+        "/brigadas-y-primeros-auxilios/botiquines-y-camillas",
+        "botiquines y camillas para brigadas"
+      ],
+      [
+        "/brigadas-y-primeros-auxilios/botiquines-y-camillas/camilla-rigida",
+        "camilla rígida de traslado"
+      ],
+      [
+        "/soluciones/escuelas-y-guarderias",
+        "equipamiento de brigadas para escuelas y guarderías"
+      ],
+      [
+        "/servicios/capacitacion-de-brigadas",
+        "capacitación de brigadas de emergencia"
+      ]
+    ],
+    "modulos": [
+      "Botiquín de Brigada",
+      "Atención Inicial",
+      "Bombero CDMX"
+    ],
+    "descripcion": "Revisa el botiquín de brigada para atención inicial en centros de trabajo en CDMX: criterios de contenido, resguardo y cotización en Bombero CDMX.",
+    "solucion": "/soluciones/escuelas-y-guarderias",
+    "servicio": "/servicios/capacitacion-de-brigadas",
+    "claseDeFuego": null,
+    "usoPrevisto": "El inventario de insumos permite comparar estuches y preparar la reposición para cada turno.",
+    "specs": [
+      {
+        "nombre": "Color de seguridad para primeros auxilios",
+        "valor": "Verde para condición segura (rutas, zonas de seguridad y primeros auxilios).",
+        "fuente": {
+          "cuaderno": "BOMBEROCDMX · Fuentes normativas",
+          "documento": "NOM-003-SEGOB-2011 · Tabla 1",
+          "pagina": 18,
+          "url": "https://dof.gob.mx/nota_detalle.php?codigo=5226545&fecha=23/12/2011"
+        }
+      },
+      {
+        "nombre": "Ubicación y control de insumos en el inmueble",
+        "valor": "Según criterio del responsable de seguridad y ficha del fabricante.",
+        "fuente": "ficha del fabricante"
+      },
+      {
+        "nombre": "Lista de insumos, dimensiones del estuche y sellado",
+        "valor": "Según ficha del fabricante y listado definido por el responsable de seguridad",
+        "fuente": "ficha del fabricante"
+      }
+    ],
+    "aplicaciones": [
+      "Distingue el puesto fijo de atención de los recorridos que requieren llevar el botiquín."
+    ],
+    "cotizacion": [
+      "Pide la lista de empaque con la presentación de cada insumo y el tipo de cierre."
+    ],
+    "mantenimiento": "Asigna a una persona la revisión de existencias y el registro de reposiciones.",
+    "normas": [
+      {
+        "id": "NOM-003-SEGOB-2011 · Tabla 1",
+        "texto": "Color de seguridad para primeros auxilios.",
+        "url": "https://dof.gob.mx/nota_detalle.php?codigo=5226545&fecha=23/12/2011"
+      }
+    ],
+    "faq": [
+      [
+        "¿Qué diferencia a un botiquín de brigada de uno doméstico?",
+        "Su estuche está pensado para traslado rápido o fijación visible en centros de trabajo y su contenido se define según la población y riesgos del inmueble."
+      ],
+      [
+        "¿Qué color identifica la ubicación de primeros auxilios según la NOM-003?",
+        "La Tabla 1 de la NOM-003-SEGOB-2011 (pág. 18) asigna el color verde a las señales de condición segura y auxilio."
+      ],
+      [
+        "¿Dónde verifico la lista exacta de materiales que incluye un botiquín?",
+        "En la ficha técnica y lista de empaque del fabricante o proveedor antes de comprar, revisando fechas de caducidad de cada insumo estéril."
+      ],
+      [
+        "¿Conviene elegir estuche rígido mural o mochila portátil para la brigada?",
+        "Depende de si el botiquín permanecerá fijo en un punto de atención o si la brigada debe desplazarse por varios pisos o patios; evalúa ambos formatos."
+      ],
+      [
+        "¿Qué revisión periódica requiere un botiquín en un centro de trabajo?",
+        "Revisar integridad del sello o cierre, reponer insumos utilizados y sustituir cualquier material próximo a vencer en la bitácora del responsable."
+      ],
+      [
+        "¿Debe cerrarse con candado un botiquín de primeros auxilios?",
+        "No conviene bloquear el acceso inmediato en emergencia; suele emplearse broche de apertura rápida o sello testigo fácil de romper."
+      ],
+      [
+        "¿Quién debe definir cuántos botiquines requiere un inmueble en CDMX?",
+        "El responsable de seguridad o el Programa Interno de Protección Civil del inmueble según niveles, turnos y distribución de personal."
+      ],
+      [
+        "¿Qué datos preparar para cotizar botiquines de brigada en CDMX?",
+        "Indica cantidad de unidades, tipo de estuche (mural rígido o portátil), número aproximado de ocupantes y si requieres señalización verde NOM-003."
+      ]
+    ],
+    "imagen": {
+      "src": "catalogo/botiquin-de-brigada",
+      "alt": "Botiquín rígido rojo y blanco para brigada de primeros auxilios abierto con gasas estériles, vendas elásticas, tijeras de trauma y guantes de nitrilo",
+      "origen": "ia",
+      "licencia": "render-propio"
+    },
+    "publicable": true,
+    "fuente": "DATOS-BOMBEROCDMX-F2-L6"
+  },
+  "brigadas-y-primeros-auxilios/botiquines-y-camillas/camilla-rigida": {
+    "ruta": "/brigadas-y-primeros-auxilios/botiquines-y-camillas/camilla-rigida",
+    "familiaPadre": "/brigadas-y-primeros-auxilios/botiquines-y-camillas",
+    "tipo": "Camilla Rígida",
+    "h1": "Camilla rígida para brigada: ficha técnica de traslado en emergencias CDMX",
+    "badges": [
+      "Tipo: Tabla espinal rígida con correas",
+      "Señalización (NOM-003): Verde para equipo de auxilio",
+      "Uso: Brigadas de emergencia, escuelas, corporativos y naves"
+    ],
+    "secciones": [
+      "Especificaciones de referencia y datos del fabricante",
+      "Aplicaciones por inmueble y brigadas en CDMX",
+      "Qué pedir al fabricante sobre carga y accesorios",
+      "Almacenamiento, inspección y capacitación",
+      "Equipos y servicios relacionados",
+      "Preguntas frecuentes sobre la camilla rígida"
+    ],
+    "enlaces": [
+      [
+        "/brigadas-y-primeros-auxilios/botiquines-y-camillas",
+        "catálogo de botiquines y camillas en CDMX"
+      ],
+      [
+        "/brigadas-y-primeros-auxilios/botiquines-y-camillas/botiquin-de-brigada",
+        "botiquín de brigada de primeros auxilios"
+      ],
+      [
+        "/soluciones/condominios-y-edificios",
+        "equipo de brigada para condominios y torres"
+      ],
+      [
+        "/servicios/capacitacion-de-brigadas",
+        "capacitación práctica de brigadas"
+      ]
+    ],
+    "modulos": [
+      "Camilla Rígida",
+      "Traslado de Brigada",
+      "Bombero CDMX"
+    ],
+    "descripcion": "Consulta la camilla rígida para traslado de brigada en emergencias: correas de sujeción, compatibilidad y datos del fabricante en Bombero CDMX.",
+    "solucion": "/soluciones/condominios-y-edificios",
+    "servicio": "/servicios/capacitacion-de-brigadas",
+    "claseDeFuego": null,
+    "usoPrevisto": "La ficha del tablero y sus accesorios permite comprobar qué conjunto recibirá la brigada.",
+    "specs": [
+      {
+        "nombre": "Color de señalización del puesto de auxilio",
+        "valor": "Verde para condición segura y equipo de auxilio.",
+        "fuente": {
+          "cuaderno": "BOMBEROCDMX · Fuentes normativas",
+          "documento": "NOM-003-SEGOB-2011 · Tabla 1",
+          "pagina": 18,
+          "url": "https://dof.gob.mx/nota_detalle.php?codigo=5226545&fecha=23/12/2011"
+        }
+      },
+      {
+        "nombre": "Uso y práctica del personal que opera la camilla",
+        "valor": "Según criterio del responsable de seguridad y manual del fabricante.",
+        "fuente": "ficha del fabricante"
+      },
+      {
+        "nombre": "Capacidad de carga, dimensiones, material, correas e inmovilizador",
+        "valor": "Según ficha del fabricante",
+        "fuente": "ficha del fabricante"
+      }
+    ],
+    "aplicaciones": [
+      "Revisa el espacio de resguardo disponible antes de elegir entre soporte mural y gabinete."
+    ],
+    "cotizacion": [
+      "Solicita el peso propio, las medidas y la relación de correas incluidas en la entrega."
+    ],
+    "mantenimiento": "Identifica el manual del modelo antes de definir el procedimiento de limpieza del tablero.",
+    "normas": [
+      {
+        "id": "NOM-003-SEGOB-2011 · Tabla 1",
+        "texto": "Color de señalización del puesto de auxilio.",
+        "url": "https://dof.gob.mx/nota_detalle.php?codigo=5226545&fecha=23/12/2011"
+      }
+    ],
+    "faq": [
+      [
+        "¿Para qué se utiliza una camilla rígida en la brigada de un inmueble?",
+        "Sirve como superficie firme de inmovilización y traslado coordinado de una persona lesionada hacia zona segura o punto de entrega a servicios médicos."
+      ],
+      [
+        "¿Dónde verifico la capacidad máxima de carga y peso propio de la camilla?",
+        "En la ficha técnica del fabricante del modelo cotizado, donde también constan el largo, ancho y espesor del tablero."
+      ],
+      [
+        "¿Qué accesorios conviene confirmar al cotizar una camilla rígida?",
+        "Si incluye juego de correas de sujeción (o araña) y compatibilidad con inmovilizador craneal y soporte mural de resguardo."
+      ],
+      [
+        "¿Qué conviene revisar físicamente en la camilla durante inspecciones periódicas?",
+        "Integridad del tablero sin fisuras, estado de las aberturas de agarre, costuras y hebillas de las correas, y limpieza de la superficie."
+      ],
+      [
+        "¿Por qué es importante el entrenamiento de brigadistas antes de usarla?",
+        "Porque el levantamiento y sujeción incorrectos pueden agravar lesiones; su manejo forma parte de la práctica de la brigada del inmueble."
+      ],
+      [
+        "¿Dónde conviene resguardar una camilla rígida dentro de un edificio?",
+        "En un punto accesible, protegido del sol directo y señalizado, cerca de rutas de circulación amplias y del botiquín de brigada."
+      ],
+      [
+        "¿Todas las camillas rígidas son translúcidas a rayos X o flotantes?",
+        "No, esas propiedades dependen del material y diseño del fabricante; solicítalas explícitamente en la ficha técnica si tu operación las requiere."
+      ],
+      [
+        "¿Qué datos enviar para cotizar camillas rígidas en CDMX?",
+        "Indica cantidad de unidades, si requieres correas tipo araña, inmovilizador craneal o soporte mural y el giro del inmueble."
+      ]
+    ],
+    "imagen": {
+      "src": "catalogo/camilla-rigida",
+      "alt": "Camilla rígida tipo tabla espinal de polietileno naranja con aberturas perimetrales de agarre y tres correas negras con hebillas sobre fondo neutro",
+      "origen": "ia",
+      "licencia": "render-propio"
+    },
+    "publicable": true,
+    "fuente": "DATOS-BOMBEROCDMX-F2-L6"
+  },
+  "equipo-para-bomberos/trajes-y-cascos/casco-estructural": {
+    "ruta": "/equipo-para-bomberos/trajes-y-cascos/casco-estructural",
+    "familiaPadre": "/equipo-para-bomberos/trajes-y-cascos",
+    "tipo": "Casco Estructural",
+    "h1": "Casco estructural para bomberos: ficha técnica de protección de cabeza en CDMX",
+    "badges": [
+      "Tipo: Casco estructural de combate de incendios",
+      "Norma de referencia: NFPA 1971 (confirmar en ficha del fabricante)",
+      "Uso: Brigadas industriales y cuerpos de bomberos"
+    ],
+    "secciones": [
+      "Componentes y referencias del fabricante",
+      "Aplicaciones en brigadas y combate estructural",
+      "Qué pedir al fabricante antes de comprar",
+      "Inspección, limpieza y resguardo",
+      "Equipos y servicios relacionados",
+      "Preguntas frecuentes sobre el casco estructural"
+    ],
+    "enlaces": [
+      [
+        "/equipo-para-bomberos/trajes-y-cascos",
+        "trajes estructurales y cascos para bomberos"
+      ],
+      [
+        "/equipo-para-bomberos/respiracion-autonoma-scba/equipo-scba",
+        "equipo de respiración autónoma SCBA"
+      ],
+      [
+        "/soluciones/industria-y-bodegas",
+        "equipamiento de brigadas para industria y bodegas"
+      ],
+      [
+        "/servicios/capacitacion-nfpa",
+        "capacitación técnica con referencia NFPA"
+      ]
+    ],
+    "modulos": [
+      "Casco Estructural",
+      "Protección Cabeza",
+      "Bombero CDMX"
+    ],
+    "descripcion": "Conoce el casco estructural de protección cabeza para bomberos: referencia NFPA 1971, componentes y qué confirmar con el fabricante en Bombero CDMX.",
+    "solucion": "/soluciones/industria-y-bodegas",
+    "servicio": "/servicios/capacitacion-nfpa",
+    "claseDeFuego": null,
+    "usoPrevisto": "El ajuste del casco y su compatibilidad con la máscara se revisan con la documentación del conjunto.",
+    "specs": [
+      {
+        "nombre": "Norma de referencia sectorial",
+        "valor": "Según ficha del fabricante",
+        "fuente": "ficha del fabricante"
+      },
+      {
+        "nombre": "Material del casco, sistema de suspensión, visor y protector de nuca",
+        "valor": "Según ficha del fabricante",
+        "fuente": "ficha del fabricante"
+      },
+      {
+        "nombre": "Peso, tallas ajustables y compatibilidad con máscara SCBA",
+        "valor": "Según ficha del fabricante",
+        "fuente": "ficha del fabricante"
+      }
+    ],
+    "aplicaciones": [
+      "Compara el ajuste del visor con la protección facial utilizada por la brigada industrial."
+    ],
+    "cotizacion": [
+      "Indica tallas y solicita la lista de refacciones compatibles con la suspensión."
+    ],
+    "mantenimiento": "Conserva las instrucciones del fabricante para decidir cuándo retirar de servicio una carcasa dañada.",
+    "normas": [],
+    "faq": [
+      [
+        "¿Qué protege un casco estructural de bombero?",
+        "Protege la cabeza, rostro y nuca frente a impactos, calor radiante y salpicaduras durante labores de combate estructural según el diseño declarado por el fabricante."
+      ],
+      [
+        "¿Cómo verifico la documentación de referencia NFPA 1971 de un casco?",
+        "Solicitando directamente la ficha técnica y la documentación del fabricante correspondiente al modelo y lote cotizado."
+      ],
+      [
+        "¿Qué componentes conviene revisar en la ficha técnica antes de comprar?",
+        "Material de la carcasa, tipo de visor o goggles integrados, protector de orejas y nuca, ajuste de suspensión y refacciones disponibles."
+      ],
+      [
+        "¿Debe comprobarse compatibilidad del casco con la máscara de un equipo SCBA?",
+        "Sí, antes de adquirir lotes conviene confirmar que el barboquejo y el visor permitan el sello correcto de la máscara facial del SCBA en uso."
+      ],
+      [
+        "¿Qué revisión física conviene hacer después de cada práctica o intervención?",
+        "Revisar la carcasa en busca de grietas, deformaciones por calor, estado del arnés interno, barboquejo y transparencia del visor."
+      ],
+      [
+        "¿Un casco industrial de obra sustituye a un casco estructural de bombero?",
+        "No, los cascos de obra no están diseñados para exposición térmica ni combate de incendios estructurales; selecciona EPP específico según el riesgo."
+      ],
+      [
+        "¿Se pueden reemplazar piezas como el visor o el protector de nuca?",
+        "Depende del diseño del fabricante; pregunta por la disponibilidad de refacciones y el procedimiento de mantenimiento autorizado."
+      ],
+      [
+        "¿Qué datos compartir para cotizar cascos estructurales en CDMX?",
+        "Indica cantidad de piezas, color requerido por rol o brigada, tipo de visor o goggles y si requieres compatibilidad con un equipo SCBA existente."
+      ]
+    ],
+    "imagen": {
+      "src": "catalogo/casco-estructural",
+      "alt": "Casco estructural amarillo mate para bombero con visera transparente abatible, barboquejo y cubrenuca negro sin escudo frontal sobre fondo neutro",
+      "origen": "ia",
+      "licencia": "render-propio"
+    },
+    "publicable": true,
+    "fuente": "DATOS-BOMBEROCDMX-F2-L6"
+  },
+  "equipo-para-bomberos/respiracion-autonoma-scba/equipo-scba": {
+    "ruta": "/equipo-para-bomberos/respiracion-autonoma-scba/equipo-scba",
+    "familiaPadre": "/equipo-para-bomberos/respiracion-autonoma-scba",
+    "tipo": "Equipo SCBA",
+    "h1": "Equipo SCBA de respiración autónoma: ficha técnica de aire comprimido en CDMX",
+    "badges": [
+      "Tipo: Equipo autónomo de aire comprimido (SCBA)",
+      "Norma de referencia: NFPA 1981 (confirmar en ficha del fabricante)",
+      "Uso: Brigadas industriales, espacios confinados y bomberos"
+    ],
+    "secciones": [
+      "Componentes principales y referencias del fabricante",
+      "Aplicaciones en brigadas y operaciones críticas",
+      "Qué pedir al fabricante al cotizar un SCBA",
+      "Pruebas, recarga de aire y mantenimiento",
+      "Equipos y servicios relacionados",
+      "Preguntas frecuentes sobre el equipo SCBA"
+    ],
+    "enlaces": [
+      [
+        "/equipo-para-bomberos/respiracion-autonoma-scba",
+        "equipos de respiración autónoma SCBA"
+      ],
+      [
+        "/equipo-para-bomberos/trajes-y-cascos/casco-estructural",
+        "casco estructural para bomberos"
+      ],
+      [
+        "/soluciones/industria-y-bodegas",
+        "protección respiratoria para brigadas de industria y bodegas"
+      ],
+      [
+        "/servicios/mantenimiento-scba",
+        "servicio de mantenimiento para equipos SCBA"
+      ]
+    ],
+    "modulos": [
+      "Equipo SCBA",
+      "Aire Comprimido",
+      "Bombero CDMX"
+    ],
+    "descripcion": "Revisa el equipo SCBA de aire comprimido para bomberos y brigadas: referencia NFPA 1981, arnés, cilindro y ficha del fabricante en Bombero CDMX.",
+    "solucion": "/soluciones/industria-y-bodegas",
+    "servicio": "/servicios/mantenimiento-scba",
+    "claseDeFuego": null,
+    "usoPrevisto": "Para comparar conjuntos de respiración autónoma conviene identificar por separado cilindro, máscara y arnés.",
+    "specs": [
+      {
+        "nombre": "Norma de referencia sectorial",
+        "valor": "Según ficha del fabricante",
+        "fuente": "ficha del fabricante"
+      },
+      {
+        "nombre": "Presión de trabajo, duración nominal y material del cilindro",
+        "valor": "Según ficha del fabricante",
+        "fuente": "ficha del fabricante"
+      },
+      {
+        "nombre": "Máscara facial, regulador, arnés y alarmas integradas",
+        "valor": "Según ficha del fabricante",
+        "fuente": "ficha del fabricante"
+      }
+    ],
+    "aplicaciones": [
+      "Para una brigada industrial, documenta qué estación de llenado y qué tallas de máscara se consideran."
+    ],
+    "cotizacion": [
+      "Pide el listado de piezas autorizadas para el conjunto, junto con el manual en español."
+    ],
+    "mantenimiento": "Usa los registros individuales de cilindro y arnés para localizar sus instrucciones de inspección.",
+    "normas": [],
+    "faq": [
+      [
+        "¿Qué componentes integran un equipo de respiración autónoma SCBA?",
+        "Arnés dorsal, cilindro de aire comprimido, reductor y mangueras de presión, manómetro, regulador de demanda y máscara facial completa, según configuración del fabricante."
+      ],
+      [
+        "¿Cómo verifico la documentación NFPA 1981 y la vida útil del cilindro?",
+        "Consultando directamente la ficha técnica del fabricante y el marcado de fabricación y prueba hidrostática impreso en el cilindro."
+      ],
+      [
+        "¿De qué depende la duración real de aire de un cilindro SCBA?",
+        "De la capacidad y presión del cilindro declaradas por el fabricante y del ritmo respiratorio y esfuerzo físico del usuario durante la operación."
+      ],
+      [
+        "¿Qué debo confirmar sobre tallas de máscara antes de comprar un SCBA?",
+        "Que el fabricante ofrezca tallas acordes al personal y realizar pruebas de ajuste (fit test) para verificar el sello facial."
+      ],
+      [
+        "¿Qué mantenimiento requiere un equipo SCBA después de usarse?",
+        "Limpieza y desinfección de la máscara, inspección de arnés, válvula y regulador, recarga con aire respirable grado aplicable y pruebas funcionales según manual del fabricante."
+      ],
+      [
+        "¿Por qué conviene capacitar al personal antes de operar un SCBA?",
+        "El entrenamiento práctico previo en colocación, lectura de presión, alarmas y procedimientos de salida ayuda a operar el equipo con seguridad conforme al manual del fabricante."
+      ],
+      [
+        "¿Pueden intercambiarse cilindros o máscaras entre distintos fabricantes?",
+        "No debe asumirse compatibilidad cruzada; confirma siempre con el fabricante las piezas y conexiones autorizadas para el conjunto."
+      ],
+      [
+        "¿Qué datos reunir para cotizar equipos SCBA en CDMX?",
+        "Indica cantidad de conjuntos completos, si necesitas cilindros de repuesto, presión de trabajo requerida por tu estación de llenado y tallas de máscara."
+      ]
+    ],
+    "imagen": {
+      "src": "catalogo/equipo-scba",
+      "alt": "Equipo de respiración autónoma SCBA completo con arnés dorsal negro, cilindro compuesto amarillo sin etiquetas, manómetro analógico y máscara panorámica",
+      "origen": "ia",
+      "licencia": "render-propio"
+    },
+    "publicable": true,
+    "fuente": "DATOS-BOMBEROCDMX-F2-L6"
   }
 }

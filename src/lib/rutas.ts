@@ -13,10 +13,10 @@ export const fichas = ficha.array().parse(Object.values(registros));
 const editoriales = fichas.filter(f => f.publicable).map(f => ({
   ruta: f.ruta, consulta: f.tipo, estado: "aprobada",
   preview: {
-    fuente: "DATOS-BOMBEROCDMX-F2-L5", h1: f.h1, resumen: f.usoPrevisto,
+    fuente: f.fuente ?? "DATOS-BOMBEROCDMX-F2-L5", h1: f.h1, resumen: f.usoPrevisto,
     modulos: f.modulos, descripcion: f.descripcion, secciones: f.secciones,
     enlaces: f.enlaces, faq: f.faq,
-    foto: { direccion: "catalogo", nombre: f.imagen.src.split("/")[1] },
+    foto: f.imagen ? { direccion: "catalogo", nombre: f.imagen.src.split("/")[1] } : undefined,
   },
 }));
 export const manifiesto = pagina.array().parse([...mapa, ...editoriales]);

@@ -31,6 +31,7 @@ const cotizar = entrada.ruta === '/cotizar'
       </div>
     </div>
     {foto ? <figure class="foto-interior"><Foto {...foto} prioritaria sizes={tamanosInterior}/><figcaption>Ilustración generada con IA.</figcaption></figure>
+      : badges ? <aside class="tarjeta"><p>Fotografía del equipo pendiente.</p></aside>
       : <aside class="tarjeta"><strong>Datos para preparar tu consulta</strong><p>Tipo de inmueble, equipo y cantidades.</p><a href="/cotizar">Guía de cotización</a></aside>}
   </div>
 </section>

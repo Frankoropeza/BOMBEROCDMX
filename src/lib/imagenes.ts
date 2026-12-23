@@ -3,7 +3,11 @@ import registros from "../config/imagenes.json";
 import type { ImageMetadata } from "astro";
 import { imagenDocumentada as ficha } from "../schemas/editorial";
 import fichas from "../config/fichas.json";
-const fotosFichas = Object.values(fichas).map(({ imagen: { src, ...datos } }) => [src, datos]);
+const fotosFichas = Object.values(fichas).flatMap(({ imagen }) => {
+  if (!imagen) return [];
+  const { src, ...datos } = imagen;
+  return [[src, datos]];
+});
 const imagenes = z.record(z.string(), ficha).parse({ ...registros, ...Object.fromEntries(fotosFichas) });
 const assets = import.meta.glob<{ default: ImageMetadata }>(
   ["../assets/referencia/*/*.webp", "../assets/catalogo/*.webp"],

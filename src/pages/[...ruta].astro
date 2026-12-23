@@ -89,7 +89,8 @@ if (ficha) {
   web.mainEntity = { '@id': productId }
   nodos.push({
     '@type': 'Product', '@id': productId, name: ficha.tipo, description: ficha.usoPrevisto,
-    category: superior?.consulta, image: new URL(rutaSocial(social), SITE.url).href,
+    category: superior?.consulta,
+    ...(social && { image: new URL(rutaSocial(social), SITE.url).href }),
     additionalProperty: ficha.specs.flatMap(s => typeof s.fuente === 'object' ? [{
       '@type': 'PropertyValue', name: s.nombre, value: s.valor, description: s.fuente.documento + ', pág. ' + s.fuente.pagina
     }] : []),

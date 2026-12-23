@@ -12,6 +12,7 @@ export const especificacion = z.object({
 );
 
 export const ficha = z.object({
+  fuente: texto.optional(),
   ruta,
   familiaPadre: ruta,
   tipo: texto,
@@ -31,6 +32,6 @@ export const ficha = z.object({
   mantenimiento: texto,
   normas: z.array(z.object({ id: texto, texto, url: z.httpUrl() }).strict()),
   faq: z.array(z.tuple([texto, texto])).length(8),
-  imagen: imagenDocumentada.extend({ src: texto }).strict(),
+  imagen: imagenDocumentada.extend({ src: texto }).strict().nullable(),
   publicable: z.boolean(),
 }).strict().refine(f => f.ruta.slice(0, f.ruta.lastIndexOf("/")) === f.familiaPadre, "La ficha requiere su padre inmediato");
