@@ -1,0 +1,15 @@
+---
+import type { Entrada } from '../lib/rutas'
+import { nombreFicha } from '../lib/rutas'
+interface Props { paginas: Entrada[]; actual: string }
+const { paginas, actual } = Astro.props
+const familias = paginas.filter(p => p.ruta !== '/catalogo' && p.ruta.lastIndexOf('/') === 0 && (p.preview?.familia || p.ruta === '/extintores'))
+const enlaces = [['/servicios','Servicios'], ['/normativa-cdmx','Normativa CDMX'], ['/soluciones','Soluciones'], ['/cobertura-cdmx','Cobertura']]
+---
+<nav aria-label="Navegación principal">
+  <details class:list={['categorias', { activa: actual === '/catalogo' || familias.some(f => actual === f.ruta || actual.startsWith(f.ruta + '/')) }]}><summary>Catálogo</summary><ul>
+    <li><a href="/catalogo" aria-current={actual === '/catalogo' ? 'page' : undefined}>Catálogo de equipo</a></li>
+    {familias.map(p => <li><a href={p.ruta} aria-current={actual === p.ruta ? 'page' : undefined}>{nombreFicha(p)}</a></li>)}
+  </ul></details>
+  {enlaces.map(([ruta,texto]) => <a href={ruta} aria-current={ruta === actual ? 'page' : undefined}>{texto}</a>)}
+</nav>

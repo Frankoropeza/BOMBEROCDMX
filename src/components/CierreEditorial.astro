@@ -1,0 +1,23 @@
+---
+import type { Entrada } from '../lib/rutas'
+import Preguntas from './Preguntas.astro'
+interface Props {
+  entrada: Entrada
+  relacionados: string[][]
+  disponibles: Set<string>
+  canonical: string
+  nodos: Record<string, unknown>[]
+}
+const { entrada, relacionados, disponibles, canonical, nodos } = Astro.props
+const instalacion = '/servicios/instalacion-de-sistemas'
+const norma = '/normativa-cdmx/nom-154-scfi'
+---
+{relacionados.length > 0 && <nav class="wrap relacionados" aria-label="Páginas relacionadas"><ul>{relacionados.map(([ruta, texto]) => <li><a href={ruta}>{texto}</a></li>)}</ul></nav>}
+<Preguntas enlace={entrada.ruta === '/deteccion-y-alarma' && disponibles.has(instalacion)
+  ? { frase: 'instalación de sistemas contra incendio', ruta: instalacion } : undefined} titulo={entrada.preview?.secciones[5]} faqId={canonical + "#faq"} nodos={nodos} editorial={entrada.preview?.faq}>
+  {entrada.ruta === norma && <ul>
+    <li>Comprueba el número y la vigencia del dictamen del prestador.</li>
+    <li>Coteja el número del dictamen con la etiqueta y revisa el mes y el año del servicio.</li>
+    <li>Revisa el collarín cuando el extintor sea de polvo químico seco de presión contenida con manómetro.</li>
+  </ul>}
+</Preguntas>

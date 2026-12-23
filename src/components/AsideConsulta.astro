@@ -1,0 +1,18 @@
+---
+import Icono from './Icono.astro'
+interface Props { guia: boolean; titulos: string[]; normaEspecial: boolean; relacionado: string[] }
+const { guia, titulos, normaEspecial, relacionado } = Astro.props
+---
+<aside class="lateral">
+  {guia ? <>
+    <nav class="tarjeta" aria-label="En esta página"><strong>En esta página</strong><ul>
+      {titulos.slice(0,5).map((titulo,i) => <li><a href={'#seccion-' + (i+1)}>{titulo}</a></li>)}
+      {normaEspecial && <li><a href="#fuentes">Fuentes</a></li>}
+      <li><a href="#preguntas">{titulos[5]}</a></li>
+    </ul></nav>
+    <div class="tarjeta"><strong>Fuentes verificadas</strong><a href="#fuentes">Fuentes del documento</a></div>
+  </> : <section class="tarjeta"><strong>Resumen de consulta</strong><ul class="resumen">
+    {['Tipo de inmueble','Equipo o servicio requerido','Cantidad aproximada'].map(texto => <li><Icono nombre="util-verificacion"/>{texto}</li>)}
+  </ul><a class="btn primario" href="/cotizar">Preparar cotización</a></section>}
+  <a href={relacionado[0]}>{relacionado[1]}</a>
+</aside>

@@ -9,7 +9,7 @@ const fuenteDe = (clave: string) => citas.fuentes[clave as keyof typeof citas.fu
 const fuentes = [...new Set(pasajes.map(p => p.fuente))].map(fuenteDe)
 ---
 <aside aria-label="En corto"><strong>En corto</strong><p>{guia.corto}</p></aside>
-<table>
+<table id="pasajes">
   <caption>Pasajes del texto consultado por tema</caption>
   <thead><tr><th scope="col">Referencia</th><th scope="col">Texto del documento</th></tr></thead>
   <tbody>{pasajes.map(p => <tr>
@@ -19,7 +19,7 @@ const fuentes = [...new Set(pasajes.map(p => p.fuente))].map(fuenteDe)
     </td>
   </tr>)}</tbody>
 </table>
-<section aria-label="Fuentes"><h3>Fuentes</h3>
+<section aria-label="Fuentes"><h3 id="fuentes">Fuentes</h3>
   <p>La página indicada en cada fila corresponde a la edición que se identifica aquí. Consulta el apartado completo para leer el pasaje en su contexto.</p>
   <ul>{fuentes.map(f =>
   <li><a data-fuente href={f.url}>{f.titulo}</a>. {f.version}</li>

@@ -1,11 +1,29 @@
 ---
 import { Picture } from 'astro:assets'
-import { imagen } from '../lib/imagenes'
-interface Props {direccion:string; nombre:string; sizes:string}
-const {direccion,nombre,sizes} = Astro.props
-const foto = imagen(direccion,nombre)
-const hero = nombre === 'hero'
-const maximo = Math.min(1600, foto.src.width)
-const anchos = [...[360,480,640,800,1120].filter(w => w < maximo), maximo]
+import { imagen, variantesFoto } from '../lib/imagenes'
+
+interface Props {
+  direccion: string
+  nombre: string
+  sizes: string
+  prioritaria?: boolean
+}
+
+const { direccion, nombre, sizes, prioritaria = false } = Astro.props
+const foto = imagen(direccion, nombre)
+const prioridadAlta = prioritaria || nombre === 'hero'
+const variantes = variantesFoto(foto.src, prioridadAlta)
+const loading = prioridadAlta ? 'eager' : 'lazy'
+const fetchpriority = prioridadAlta ? 'high' : 'auto'
 ---
-<Picture src={foto.src} alt={foto.alt} formats={['avif']} fallbackFormat="webp" widths={anchos} width={Math.min(hero ? 1600 : 800, maximo)} sizes={sizes} quality={50} loading={hero ? 'eager' : 'lazy'} fetchpriority={hero ? 'high' : 'auto'} data-origen={foto.origen} data-licencia={foto.licencia}/>
+<Picture
+  {...variantes}
+  alt={foto.alt}
+  formats={['avif']}
+  fallbackFormat="webp"
+  {sizes}
+  {loading}
+  {fetchpriority}
+  data-origen={foto.origen}
+  data-licencia={foto.licencia}
+/>

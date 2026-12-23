@@ -1,0 +1,35 @@
+---
+import type { Entrada } from '../lib/rutas'
+import Icono from './Icono.astro'
+import { tamanosInterior } from '../lib/imagenes'
+import Foto from './Foto.astro'
+interface Props {
+  entrada: Entrada
+  migas: { ruta: string; nombre: string }[]
+  secundario: string[]
+  guia: boolean
+}
+const { entrada, migas, secundario, guia } = Astro.props
+const foto = entrada.preview?.foto
+const etiqueta = guia ? 'Guía normativa' : entrada.ruta.startsWith('/servicios/') ? 'Servicio'
+  : entrada.preview?.familia || entrada.ruta === '/extintores' ? 'Familia de catálogo'
+  : entrada.ruta.startsWith('/soluciones/') ? 'Soluciones por giro' : 'Bombero CDMX'
+const cotizar = entrada.ruta === '/cotizar'
+---
+<section class:list={['cabecera-interior', {'sin-foto': !foto}]}>
+  <nav class="migas" aria-label="Ruta de navegación"><ol>
+    {migas.map((m,i) => i === migas.length - 1 ? <li aria-current="page">{m.nombre}</li> : <li><a href={m.ruta}>{m.nombre}</a></li>)}
+  </ol></nav>
+  <div class="hero-dividido">
+    <div><span class="etiqueta"><Icono ruta={entrada.ruta}/>{etiqueta} · CDMX</span><h1>{entrada.consulta}</h1><p class="intro">{entrada.contenido}</p>
+      <div class="acciones">
+        {guia ? <a class="btn primario" href="#pasajes">Tabla de pasajes normativos</a>
+          : cotizar ? <a class="btn primario" href="#preparacion">Datos para la cotización</a>
+          : <a class="btn primario" href="/cotizar">Preparar cotización</a>}
+        <a class="btn secundario" href={secundario[0]}>{secundario[0] === '/servicios/recarga-y-mantenimiento-de-extintores' ? 'Recarga de extintores' : secundario[1]}</a>
+      </div>
+    </div>
+    {foto ? <figure class="foto-interior"><Foto {...foto} prioritaria sizes={tamanosInterior}/><figcaption>Ilustración generada con IA.</figcaption></figure>
+      : <aside class="tarjeta"><strong>Datos para preparar tu consulta</strong><p>Tipo de inmueble, equipo y cantidades.</p><a href="/cotizar">Guía de cotización</a></aside>}
+  </div>
+</section>

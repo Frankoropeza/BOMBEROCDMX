@@ -1,4 +1,5 @@
 ---
+import Icono from './Icono.astro'
 import normas from '../config/normas-catalogo.json'
 import { nombreFicha as nombre } from '../lib/rutas'
 import type { Entrada } from '../lib/rutas'
@@ -9,28 +10,23 @@ const indice = entrada.ruta === catalogo
 const fichas = paginas.filter(p => p.ruta === '/extintores' || p.preview?.familia)
 const familias = fichas.filter(p => p.ruta !== catalogo && p.ruta.lastIndexOf('/') === 0)
 const hijos = (ruta: string) => fichas.filter(p => p.ruta.startsWith(ruta + '/'))
-const padre = familias.find(p => entrada.ruta.startsWith(p.ruta + '/'))
+const subfamilias = hijos(entrada.ruta)
 const ficha = entrada.preview?.familia
 const titulos = entrada.preview?.secciones ?? []
 ---
-<nav class="migas" aria-label="Ruta de navegación"><ol>
-  <li><a href="/">Bombero CDMX</a></li>
-  {!indice && paginas.some(p => p.ruta === catalogo) && <li><a href={catalogo}>Catálogo de equipo</a></li>}
-  {padre && <li><a href={padre.ruta}>{nombre(padre)}</a></li>}
-  <li aria-current="page">{nombre(entrada)}</li>
-</ol></nav>
-<h1>{entrada.consulta}</h1><p class="intro">{entrada.contenido}</p>
-<slot/>
-{hijos(entrada.ruta).length > 0 && <nav aria-label="Tipos de equipo">
-  <ul>{hijos(entrada.ruta).map(h => <li><a href={h.ruta}>{nombre(h)}</a></li>)}</ul>
-</nav>}
+{subfamilias.length > 0 && <section aria-label="Tipos de equipo">
+  <ul class="rejilla">{subfamilias.map(h => <li>
+    <Icono ruta={h.ruta}/><a href={h.ruta}>{nombre(h)}</a>
+    {h.preview?.familia && <p>{h.preview.familia.aplicacion}</p>}
+  </li>)}</ul>
+</section>}
 {ficha && <article class="lectura">
   {ficha.parrafos.map((parrafo, i) => <section>
     <h2>{titulos[i]}</h2><p>{parrafo}</p>
     {i === 0 && <p>{ficha.aplicacion}</p>}
     {i === 0 && indice && <section aria-label="Familias de equipo"><div class="familias catalogo">
-  {familias.map(f => <article><h3><a href={f.ruta}>{nombre(f)}</a></h3><p>{f.contenido}</p>
-    {hijos(f.ruta).length > 0 && <ul>{hijos(f.ruta).map(h => <li><a href={h.ruta}>{nombre(h)}</a></li>)}</ul>}
+  {familias.map(f => <article><Icono ruta={f.ruta}/><h3><a href={f.ruta}>{nombre(f)}</a></h3><p>{f.contenido}</p>
+    {hijos(f.ruta).length > 0 && <ul>{hijos(f.ruta).map(h => <li><Icono ruta={h.ruta}/><a href={h.ruta}>{nombre(h)}</a></li>)}</ul>}
   </article>)}
 </div></section>}
     {i === 4 && <>

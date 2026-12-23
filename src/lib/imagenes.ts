@@ -15,3 +15,15 @@ export function imagen(direccion: string, nombre: string) {
     throw new Error("Imagen sin procedencia: " + clave);
   return { src, ...imagenes[clave] };
 }
+
+export const tamanosInterior = '(max-width: 959px) calc(100vw - 32px), (max-width: 1248px) 40vw, 493px';
+
+export function variantesFoto(src: ImageMetadata, prioritaria: boolean) {
+  const maximo = Math.min(1600, src.width);
+  return {
+    src,
+    widths: [...[360, 480, 640, 800, 1120].filter(w => w < maximo), maximo],
+    width: Math.min(prioritaria ? 1600 : 800, maximo),
+    quality: 50,
+  };
+}

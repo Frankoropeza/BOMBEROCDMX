@@ -29,18 +29,18 @@ const requisitos = [
     <a data-fuente href={modificacion}>Modificación de la NOM-154, numeral 10.1</a>
   </section>
 </article> : <article class="lectura">
-<aside><h2>{titulos[0]}</h2><p>Antes de contratar, identifica al prestador. Al recibir el extintor, coteja el <strong>número de dictamen</strong> con la etiqueta del servicio.</p></aside>
-<table><caption>Documentos y marcas del servicio</caption>
+<aside><h2 id="seccion-1">{titulos[0]}</h2><p>Antes de contratar, identifica al prestador. Al recibir el extintor, coteja el <strong>número de dictamen</strong> con la etiqueta del servicio.</p></aside>
+<table id="pasajes"><caption>Documentos y marcas del servicio</caption>
   <thead><tr><th>Elemento</th><th>Qué identificar</th></tr></thead><tbody>
     <tr><th scope="row">Etiqueta</th><td>Prestador, fecha y número de dictamen</td></tr>
     <tr><th scope="row">Collarín</th><td>Prestador y fecha, cuando aplica el numeral 7.2</td></tr>
     <tr><th scope="row">Dictamen</th><td>Prestador y unidad de verificación</td></tr>
   </tbody></table>
 {requisitos.map(([n,titulo,clave,detalle], i) => <section>
-  {i > 0 && i < 5 ? <h2>{titulos[i]}</h2> : <h3>{titulo}</h3>}<p><strong>{clave}</strong> {detalle}</p>
+  {i > 0 && i < 5 ? <h2 id={'seccion-' + (i+1)}>{titulos[i]}</h2> : <h3>{titulo}</h3>}<p><strong>{clave}</strong> {detalle}</p>
   <a data-fuente href={['7.1','7.2','10.2'].includes(n) ? original : modificacion}>DOF · NOM-154-SCFI-2005, numeral {n}</a>
 </section>)}
-<section><h2>Fuentes</h2><ul>
+<section><h2 id="fuentes">Fuentes</h2><ul>
   <li><a data-fuente href={original}>NOM-154-SCFI-2005, texto original en el DOF</a></li>
   <li><a data-fuente href={modificacion}>Modificación de la NOM-154-SCFI-2005 en el DOF</a></li>
 </ul></section>

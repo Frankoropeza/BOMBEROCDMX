@@ -1,0 +1,13 @@
+---
+import Marca from './Marca.astro'
+import Navegacion from './Navegacion.astro'
+import type { Entrada } from '../lib/rutas'
+interface Props { paginas: Entrada[]; actual: string }
+const { paginas, actual } = Astro.props
+---
+<header><div class="wrap cabecera">
+  <Marca oscuro={actual === '/'}/>
+  <div class="nav-escritorio"><Navegacion {actual} {paginas}/></div>
+  <a class="btn primario" href="/cotizar" aria-current={actual === '/cotizar' ? 'page' : undefined}>Cotizar</a>
+  <details class="nav-movil"><summary>Menú</summary><Navegacion {actual} {paginas}/></details>
+</div></header>

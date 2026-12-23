@@ -1,0 +1,23 @@
+---
+interface Props { nombre?: string; ruta?: string }
+const { nombre, ruta = '' } = Astro.props
+const archivos = import.meta.glob<string>('../assets/iconos/*.svg', { eager: true, query: '?raw', import: 'default' })
+const familias: Record<string,string> = {
+  extintores: 'extintores', 'equipo-para-bomberos': 'equipo-bomberos',
+  'deteccion-y-alarma': 'deteccion-alarma', 'senalizacion-proteccion-civil': 'senalizacion',
+  'hidrantes-y-mangueras': 'hidrantes-mangueras', 'brigadas-y-primeros-auxilios': 'brigadas-primeros-auxilios'
+}
+const servicios: Record<string,string> = {
+  'recarga-y-mantenimiento-de-extintores': 'recarga', 'instalacion-de-sistemas': 'instalacion',
+  'capacitacion-de-brigadas': 'capacitacion-brigadas', 'programa-interno-proteccion-civil': 'pipc',
+  'documentacion-para-licitaciones': 'licitaciones'
+}
+const [, tipo, servicio] = ruta.split('/')
+const clave = nombre ?? (familias[tipo] ? 'familia-' + familias[tipo]
+  : tipo === 'normativa-cdmx' ? 'norma-documento'
+  : tipo === 'servicios' && servicio ? 'servicio-' + (servicios[servicio] ?? servicio)
+  : 'util-verificacion')
+const svg = archivos['../assets/iconos/' + clave + '.svg']
+if (!svg) throw new Error('Icono desconocido: ' + clave)
+---
+<span class="icono" aria-hidden="true" set:html={svg}/>
