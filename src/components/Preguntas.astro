@@ -3,14 +3,15 @@ import { preguntas } from '../config/catalogo'
 import { serializeJsonLd } from '../lib/seo'
 interface Props {
   enlace?: { frase: string; ruta: string }
+  faqId?: string
   titulo?: string
   nodos?: Record<string, unknown>[]
   editorial?: [string, string][] | null
 }
-const { enlace, nodos, editorial, titulo = "Preguntas frecuentes" } = Astro.props
+const { faqId, enlace, nodos, editorial, titulo = "Preguntas frecuentes" } = Astro.props
 const visibles = editorial ?? preguntas
 const faq = {
-  '@type': 'FAQPage',
+  '@type': 'FAQPage', '@id': faqId,
   mainEntity: visibles.map(([name, text]) => ({
     '@type': 'Question', name, acceptedAnswer: { '@type': 'Answer', text }
   }))

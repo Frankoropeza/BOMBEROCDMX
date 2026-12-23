@@ -1,16 +1,17 @@
 ---
 import { SITE } from '../config/site'
-interface Props { title: string; description: string; canonical: string; imagen?: string }
-const { title, description, canonical, imagen = SITE.tarjetaPredeterminada } = Astro.props
+interface Props { title: string; description: string; canonical?: string; imagen?: string; alt?: string; articulo?: boolean }
+const { title, description, canonical, articulo, alt = "Bombero CDMX — Equipo contra incendio y para bomberos en CDMX", imagen = SITE.tarjetaPredeterminada } = Astro.props
 const urlImagen = new URL(imagen, SITE.url).href
 ---
 <meta property="og:title" content={title}/>
 <meta property="og:description" content={description}/>
-<meta property="og:url" content={canonical}/>
-<meta property="og:type" content="website"/>
+{canonical && <meta property="og:url" content={canonical}/>}
+<meta property="og:type" content={articulo ? "article" : "website"}/>
 <meta property="og:locale" content="es_MX"/>
 <meta property="og:site_name" content={SITE.nombreSocial}/>
 <meta property="og:image" content={urlImagen}/>
+<meta property="og:image:alt" content={alt}/>
 <meta property="og:image:width" content="1200"/>
 <meta property="og:image:height" content="630"/>
 <meta name="twitter:card" content="summary_large_image"/>

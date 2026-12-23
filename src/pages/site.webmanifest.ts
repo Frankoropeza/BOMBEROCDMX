@@ -4,6 +4,7 @@ export function GET() {
   const manifest = {
     name: SITE.nombreSocial,
     short_name: SITE.nombreSocial,
+    description: "Equipo contra incendio, equipo para bomberos, servicios técnicos y guías normativas en la Ciudad de México.",
     lang: "es-MX",
     start_url: "/",
     display: "standalone",
@@ -12,6 +13,7 @@ export function GET() {
     icons: [192, 512].map(size => ({
       src: `/marca/${SITE.conceptoLogo}/icon-${size}.png`,
       sizes: `${size}x${size}`,
+      purpose: "any",
       type: "image/png",
     })),
   };

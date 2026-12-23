@@ -6,6 +6,7 @@ import { SITE } from '../config/site'
 import ServiciosSeccion from '../components/ServiciosSeccion.astro'
 import { familias } from '../config/catalogo'
 import MetasSociales from '../components/MetasSociales.astro'
+import { imagen } from '../lib/imagenes'
 import { fotoSocial, rutaSocial } from '../lib/foto-social'
 import { buildMeta, nodosPagina } from '../lib/seo'
 import Marca from '../components/Marca.astro'
@@ -36,8 +37,8 @@ const relacionados = (entrada.preview?.enlaces ?? []).filter(([ruta]) => disponi
 const institucionales = ['/nosotros', '/cotizar', '/preguntas-frecuentes', '/cobertura-cdmx']
 const cotizar = entrada.ruta === '/cotizar'
 const indice = ['/normativa-cdmx', '/soluciones'].includes(entrada.ruta)
-const padre = paginas.find(p => ['/normativa-cdmx','/soluciones'].includes(p.ruta) && entrada.ruta.startsWith(p.ruta + '/'))
 const indiceServicios = entrada.ruta === '/servicios'
+const padre = paginas.find(p => ['/normativa-cdmx','/soluciones'].includes(p.ruta) && entrada.ruta.startsWith(p.ruta + '/'))
 const esServicio = entrada.ruta.startsWith('/servicios/')
 const servicio = entrada.preview?.servicio
 const asociados = fichaCatalogo ? paginas.filter(p => p.ruta.startsWith('/servicios/') &&
@@ -52,7 +53,14 @@ if (superior) {
   migas.push({ ruta: superior.ruta, nombre })
 }
 if (!portada) migas.push({ ruta: entrada.ruta, nombre: fichaCatalogo ? nombreFicha(entrada) : entrada.consulta })
-const nodos = nodosPagina(entrada.ruta, entrada.consulta, migas)
+const esFamilia = (p: typeof entrada) => p.ruta !== '/catalogo' && p.ruta.lastIndexOf('/') === 0 && (p.ruta === '/extintores' || !!p.preview?.familia)
+const coleccion = indice || indiceServicios || entrada.ruta === '/catalogo' || esFamilia(entrada)
+const elementos = entrada.ruta === '/catalogo' ? paginas.filter(esFamilia) : paginas.filter(p => p.ruta.startsWith(entrada.ruta + '/'))
+const lista = portada
+  ? familias.filter(f => disponibles.has('/'+f.id)).map(f => ({ ruta: '/'+f.id, nombre: f.nombre }))
+  : coleccion ? elementos.map(p => ({ ruta: p.ruta, nombre: fichaCatalogo ? nombreFicha(p) : p.consulta })) : []
+const nodos = nodosPagina(entrada.ruta, meta, { migas, lista, coleccion, encabezado: entrada.consulta })
+const social = fotoSocial(entrada)
 const instalacion = '/servicios/instalacion-de-sistemas'
 const agentes = [
   ['Polvo químico seco (PQS)', 'La clasificación depende de la formulación. Un equipo marcado ABC contempla sólidos combustibles, líquidos inflamables y equipo eléctrico energizado.'],
@@ -64,7 +72,7 @@ const agentes = [
 <!doctype html>
 <html lang="es-MX"><head>
   <meta charset="utf-8"/><meta name="viewport" content="width=device-width,initial-scale=1"/>
-  <MetasSociales {...meta} imagen={rutaSocial(fotoSocial(entrada))}/>
+  <MetasSociales {...meta} imagen={rutaSocial(social)} alt={social && imagen(social.direccion, social.nombre).alt} articulo={entrada.ruta.startsWith('/normativa-cdmx/')}/>
   <IconosMarca/><title>{meta.title}</title><meta name="description" content={meta.description}/>
   <link rel="canonical" href={meta.canonical}/>
 </head><body class:list={[{portada}]}>
@@ -92,7 +100,7 @@ const agentes = [
   {fichaCatalogo ? <FamiliaCatalogo entrada={entrada} paginas={paginas}>
     {foto && <figure class="foto-interior"><Foto {...foto} sizes="(max-width: 888px) 90vw, 800px"/><figcaption>Ilustración generada con IA.</figcaption></figure>}
   </FamiliaCatalogo> : <>
-    {(esServicio || indiceServicios || indice || padre || institucionales.includes(entrada.ruta)) && <nav class="migas" aria-label="Ruta de navegación"><ol>
+    {(entrada.ruta === '/contacto' || esServicio || indiceServicios || indice || padre || institucionales.includes(entrada.ruta)) && <nav class="migas" aria-label="Ruta de navegación"><ol>
       <li><a href="/">Bombero CDMX</a></li>
       {padre && <li><a href={padre.ruta}>{padre.consulta}</a></li>}
       {esServicio && disponibles.has('/servicios') && <li><a href="/servicios">Servicios contra incendio</a></li>}
@@ -145,7 +153,7 @@ const agentes = [
 </div>}
 {relacionados.length > 0 && <nav class="wrap relacionados" aria-label="Páginas relacionadas"><ul>{relacionados.map(([ruta, texto]) => <li><a href={ruta}>{texto}</a></li>)}</ul></nav>}
 <Preguntas enlace={entrada.ruta === '/deteccion-y-alarma' && disponibles.has(instalacion)
-  ? { frase: 'instalación de sistemas contra incendio', ruta: instalacion } : undefined} titulo={h2[5]} nodos={nodos} editorial={entrada.preview?.faq}>
+  ? { frase: 'instalación de sistemas contra incendio', ruta: instalacion } : undefined} titulo={h2[5]} faqId={meta.canonical + "#faq"} nodos={nodos} editorial={entrada.preview?.faq}>
   {entrada.ruta === norma && <ul>
     <li>Comprueba el número y la vigencia del dictamen del prestador.</li>
     <li>Coteja el número del dictamen con la etiqueta y revisa el mes y el año del servicio.</li>
