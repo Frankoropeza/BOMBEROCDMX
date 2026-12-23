@@ -28,7 +28,7 @@ faqs:
   - question: "¿Un extintor PQS puede sustituir al clase K en la línea de cocción?"
     answer: "No según la Tabla VII.1 orientativa, que no asigna el polvo químico seco a fuegos clase K; el PQS se evalúa para áreas generales fuera de la línea de aceites."
   - question: "¿A qué altura máxima debe colgarse un extintor clase K en cocina?"
-    answer: "A no más de 1.50 m medidos desde el piso terminado hasta la parte más alta del extintor (NOM-002 7.17 f, pág. 10)."
+    answer: "A no más de 1.50 m medidos desde el nivel del piso hasta la parte más alta del extintor (NOM-002 7.17 f, pág. 10)."
   - question: "¿Cómo comprobar que el extintor de la cocina seguirá accesible durante el turno?"
     answer: "Recorre el paso con los carros y mesas en su posición habitual y corrige cualquier obstrucción al acceso al equipo, conforme a 7.14 (pág. 9)."
   - question: "¿Cada cuánto requiere mantenimiento un extintor clase K en un restaurante?"
@@ -44,7 +44,7 @@ faqs:
 
 Empieza por el combustible de cada área. En un restaurante con freidora, el aceite de cocción plantea un riesgo diferente del mobiliario del comedor. La tabla VII.1 de la Guía de Referencia VII de la NOM-002 (pág. 49), orientativa, relaciona el **agente químico húmedo** con las clases A, B y K. En esa tabla, el polvo químico seco ABC y el BC carecen de indicación para la clase K.
 
-En el croquis marca la **línea donde** se manejan aceites o grasas calientes y distingue los equipos destinados a otros riesgos del local. Antes de aceptar una cotización, compara la clasificación que figura en la etiqueta del modelo con la clase identificada para esa zona. Si la propuesta dice únicamente «extintor para restaurante», pide la identificación del agente y las clases de fuego de cada equipo ofrecido.
+En el croquis marca la línea donde se manejan **aceites o grasas calientes** y distingue los equipos destinados a otros riesgos del local. Antes de aceptar una cotización, compara la clasificación que figura en la etiqueta del modelo con la clase identificada para esa zona. Si la propuesta dice únicamente «extintor para restaurante», pide la identificación del agente y las clases de fuego de cada equipo ofrecido.
 
 ## Dónde colocarlo: distancia máxima de 10 m, altura de 1.50 m y acceso libre
 
