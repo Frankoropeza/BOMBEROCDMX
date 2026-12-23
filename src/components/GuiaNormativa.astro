@@ -2,21 +2,30 @@
 import citas from '../config/pasajes-normativos.json'
 import type { Entrada } from '../lib/rutas'
 type Guia = NonNullable<NonNullable<Entrada['preview']>['guia']>
-interface Props { guia: Guia }
-const { guia } = Astro.props
+interface Props { guia: Guia; incluirAplicacion?: boolean }
+const { guia, incluirAplicacion = false } = Astro.props
+const aplicacion: Partial<Record<keyof typeof citas.pasajes, string>> = {
+  habitacional: 'Delimitar torres y áreas comunes que administra el conjunto.',
+  publico: 'Identificar la dependencia responsable del inmueble de servicio público.',
+  mercantil: 'Relacionar el local con el resultado del cuestionario clasificatorio.',
+  industrial: 'Identificar el establecimiento industrial descrito en el expediente.',
+  seguro: 'Cotejar el inmueble amparado con el que requiere el Programa Interno.',
+  revalidacion: 'Precisar la fecha y el trámite al consultar a la Alcaldía o la SGIRPC.',
+}
 const pasajes = guia.pasajes.map(id => citas.pasajes[id])
 const fuenteDe = (clave: string) => citas.fuentes[clave as keyof typeof citas.fuentes]
 const fuentes = [...new Set(pasajes.map(p => p.fuente))].map(fuenteDe)
 ---
 <aside aria-label="En corto"><strong>En corto</strong><p>{guia.corto}</p></aside>
-<table id="pasajes">
+<table id="pasajes" class:list={[{ "con-aplicacion": incluirAplicacion }]}>
   <caption>Pasajes del texto consultado por tema</caption>
-  <thead><tr><th scope="col">Referencia</th><th scope="col">Texto del documento</th></tr></thead>
-  <tbody>{pasajes.map(p => <tr>
+  <thead><tr><th scope="col">Referencia</th><th scope="col">Texto del documento</th>{incluirAplicacion && <th scope="col">Relación con el inmueble y su equipo</th>}</tr></thead>
+  <tbody>{pasajes.map((p, i) => <tr>
     <th scope="row">{p.tema}</th>
     <td>{p.apartado === 'Art. 10, fr. XII' && 'Para establecimientos que no requieren programa interno: '}{'«'}{p.texto}»
       <p><a data-fuente href={fuenteDe(p.fuente).url}>{fuenteDe(p.fuente).titulo} · {p.apartado} · pág. {p.pagina}</a></p>
     </td>
+    {incluirAplicacion && <td>{aplicacion[guia.pasajes[i]]}</td>}
   </tr>)}</tbody>
 </table>
 <section aria-label="Fuentes"><h3 id="fuentes">Fuentes</h3>
@@ -24,3 +33,11 @@ const fuentes = [...new Set(pasajes.map(p => p.fuente))].map(fuenteDe)
   <ul>{fuentes.map(f =>
   <li><a data-fuente href={f.url}>{f.titulo}</a>. {f.version}</li>
 )}</ul></section>
+
+<style>
+  @media (max-width: 42rem) {
+    .con-aplicacion { table-layout: fixed; overflow-wrap: anywhere }
+    .con-aplicacion th:first-child { width: 24% }
+    .con-aplicacion th:nth-child(2) { width: 42% }
+  }
+</style>

@@ -133,7 +133,7 @@ const agentes = [
       {bloque.rutas && <ul class="rejilla">{bloque.rutas.map(r => paginas.find(p => p.ruta === r)).map(p =>
         p && <li class="tarjeta"><Icono ruta={p.ruta}/><a href={p.ruta}>{p.consulta}</a></li>
       )}</ul>}
-      {i === 0 && entrada.preview?.guia && <GuiaNormativa guia={entrada.preview.guia}/>}
+      {i === 0 && entrada.preview?.guia && <GuiaNormativa guia={entrada.preview.guia} incluirAplicacion={entrada.ruta === "/normativa-cdmx/ley-proteccion-civil-cdmx"}/>}
     </section>)}
   </article>}
   {indiceServicios && <ServiciosSeccion titulo={h2[0]}/>}
@@ -157,8 +157,8 @@ const agentes = [
     <section><h2>{h2[4]}</h2><p>Consulta la ficha técnica del modelo y comprueba las clases de fuego indicadas en la etiqueta.</p></section>
   </article>}
   {entrada.ruta === "/extintores" && <AmpliacionExtintores/>}
-  {Ampliacion && <article class="lectura"><Ampliacion/></article>}
   {(entrada.ruta === norma || entrada.ruta === recarga) && <RequisitosNom guia={entrada.ruta === norma} titulos={h2}/>}
+  {Ampliacion && <article class="lectura"><Ampliacion/></article>}
   {entrada.ruta === '/contacto' && <article class="lectura">
     <section><h2>{h2[0]}</h2><p>La <a href="/cotizar">guía de cotización por equipo y servicio</a> reúne los datos para describir tu solicitud.</p></section>
     <section><h2>{h2[1]}</h2><p>Identifica el tipo de inmueble, la cantidad aproximada de equipos y el servicio que necesitas.</p></section>
