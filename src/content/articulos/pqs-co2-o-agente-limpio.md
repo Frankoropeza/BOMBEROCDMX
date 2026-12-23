@@ -23,15 +23,15 @@ relacionados:
   - ["/soluciones/oficinas-y-corporativos", "equipo contra incendio para oficinas y servidores"]
 faqs:
   - question: "¿Puedo usar un extintor PQS en un cuarto de servidores?"
-    answer: "Aunque el PQS ABC cubre clase C según la Tabla VII.1 (orientativa), su polvo sólido puede dañar tarjetas electrónicas, por lo que en cuartos de cómputo suelen evaluarse CO₂ o agentes limpios."
+    answer: "El PQS ABC figura para clase C, pero esa clasificación por sí sola no determina su conveniencia para una sala de servidores. Compara las clases presentes y las condiciones de uso indicadas por el fabricante."
   - question: "¿Un extintor de CO₂ apaga madera o papel (clase A)?"
     answer: "La Tabla VII.1 (pág. 49, orientativa) asigna el CO₂ a clases B y C y no a clase A; para sólidos comunes se evalúan agentes que incluyan clase A."
   - question: "¿Qué diferencia clave hay entre CO₂ y agente limpio?"
     answer: "Según la Tabla VII.1 orientativa, los agentes limpios cubren A, B y C mientras el CO₂ cubre B y C; ambos requieren confirmar especificaciones en la ficha del fabricante."
-  - question: "¿Sigue permitido comprar extintores de halón?"
+  - question: "¿Qué advierte la guía sobre los agentes a base de halón?"
     answer: "La nota de la Tabla VII.1 de la NOM-002 señala expresamente que el halón está restringido; exige el ingrediente activo y fórmula al fabricante."
-  - question: "¿Por qué el CO₂ no trae manómetro y el PQS sí?"
-    answer: "Porque el CO₂ se almacena licuado a alta presión y su carga se verifica por peso, mientras el PQS de presión contenida utiliza manómetro."
+  - question: "¿Se puede tomar el alcance del PQS como referencia para el CO₂?"
+    answer: "No. La Tabla VII.2 corresponde al polvo químico seco. Para el CO₂ móvil o portátil, solicita los datos de descarga del modelo."
   - question: "¿Cada cuánto marca la Guía VII la prueba hidrostática de estos tres agentes?"
     answer: "La Tabla VII.5 (pág. 51, orientativa) indica 5 años para CO₂, agentes limpios y PQS de presión contenida con costuras de soldadura, y 12 años para PQS con cartucho exterior."
   - question: "¿Dónde verifico que el agente cargado coincide con el cilindro?"
@@ -45,18 +45,30 @@ faqs:
 
 La tabla orientativa distingue la **formulación ABC** de la **formulación BC** aunque ambas se vendan como polvo. Lee las letras en la etiqueta antes de comparar capacidades.
 
+En la Tabla VII.1 de la NOM-002 (pág. 49), el polvo ABC aparece para fuegos A, B y C. Al pasar al renglón del polvo BC desaparece la cobertura de A. La diferencia importa en un archivo con papel y mobiliario: cualquiera de los dos cilindros podría llevar las siglas PQS, pero solo uno de esos renglones incluye sólidos comunes.
+
+El CO₂ aparece para B y C. Los agentes limpios aparecen para A, B y C, con una nota sobre la restricción de los gases halón. Para decidir qué cotizar en el archivo, pide que se identifique la formulación y que la clase A figure en la documentación del equipo.
+
 ## Qué áreas suelen evaluar PQS, CO2 o agente limpio en un inmueble
 
 Identifica el **combustible presente** en cada zona. Un tablero energizado y una cocina con aceites requieren evaluaciones distintas, aunque compartan pasillo.
+
+Recorre por separado los lugares que cumplen funciones distintas. En una bodega, registra si hay cajas de cartón, líquidos inflamables o equipo eléctrico energizado. Frente a un tablero, anota también lo que puede arder alrededor.
+
+La clasificación C del tablero no describe por sí sola los materiales de los estantes. La Tabla VII.1 (pág. 49) permite comprobar qué renglones reúnen las clases encontradas. En una cocina con freidora, incorpora la clase K a la revisión: la tabla asigna el químico húmedo a ese fuego. En un archivo con papel considera PQS ABC; para un tablero con riesgo B o C puede evaluarse CO₂. Para una sala de servidores compara también el agente limpio y las condiciones del modelo.
 
 ## Tabla comparativa de agentes, clases, descarga y prueba hidrostática
 
 Para interpretar los valores de PQS hay que ubicar el cilindro en su **rango de carga**. La tabla de descarga de polvo no proporciona prestaciones para gases.
 
+La Tabla VII.2 (pág. 49) organiza el polvo por carga nominal y tipo. Para el intervalo de 0.75 a 2.3 kg indica 1.5 m de alcance mínimo y de 8 a 10 segundos de descarga. Para el de 4.5 a 27.2 kg indica 3.0 m y de 8 a 25 segundos.
+
+Estos renglones describen el equipo y no la distancia que recorre una persona para llegar a él. Al comparar dos propuestas, escribe la carga junto a cada valor. Para CO₂ y agente limpio deja el alcance y la descarga sujetos al modelo. La referencia para prueba del cilindro se lee aparte en la Tabla VII.5 (pág. 51).
+
 | Agente | Clases (Guía VII.1 orientativa) | Alcance / descarga (Guía VII.2 orientativa) | Prueba hidrostática (Guía VII.5 orientativa) | Fuente |
 | --- | --- | --- | --- | --- |
-| PQS ABC | A, B, C | Tipo I, 0.75–2.3 kg: alcance mínimo 1.5 m y descarga de 8–10 s | 5 años presión contenida / 12 años cartucho ext. | NOM-002 págs. 49 y 51 |
-| PQS BC | B, C | Tipo I/II, 4.5–27.2 kg: alcance mínimo 3.0 m y descarga de 8–25 s | 5 / 12 años | NOM-002 págs. 49 y 51 |
+| PQS ABC | A, B, C | Depende del tipo y carga del cilindro (Tabla VII.2) | 5 años presión contenida con costuras / 12 años cartucho ext. | NOM-002 págs. 49 y 51 |
+| PQS BC | B, C | También depende del tipo y carga (Tabla VII.2) | 5 años presión contenida con costuras / 12 años cartucho ext. | NOM-002 págs. 49 y 51 |
 | CO₂ | B, C | Según ficha del fabricante | 5 años | NOM-002 págs. 49 y 51 / fabricante |
 | Agente limpio | A, B, C; halón restringido | Según ficha del fabricante | 5 años | NOM-002 págs. 49 y 51 / fabricante |
 
@@ -64,9 +76,17 @@ Para interpretar los valores de PQS hay que ubicar el cilindro en su **rango de 
 
 Pide al fabricante que describa el **residuo de descarga** y las condiciones de ventilación del recinto. Conserva esa respuesta junto a la ficha del modelo.
 
+La tabla orientativa resuelve una pregunta sobre clases de fuego. Para una sala de servidores queda otra decisión pendiente: qué consecuencias tendría la descarga en el equipo cercano y qué condiciones de uso especifica el fabricante para ese recinto.
+
+El polvo descargado deja partículas; para una alternativa gaseosa, pregunta por el agente y la ventilación prevista. La comparación debe incluir la limpieza que requerirían los gabinetes electrónicos y las restricciones de uso que aparezcan en la documentación de cada agente. Si una propuesta solo dice «agente limpio», pide el nombre de la sustancia y sus instrucciones antes de aceptarla. Ni la letra C ni la ausencia de polvo permiten deducir por sí solas las condiciones de ventilación o de ocupación permitidas.
+
 ## Qué revisar en la etiqueta y documentación del fabricante
 
 Compara el **agente declarado** y las **clases indicadas** en la etiqueta con los riesgos que quedaron anotados en el croquis.
+
+El numeral 7.1 de la NOM-154 describe la etiqueta colocada por el prestador tras el servicio. Debe indicar el tipo y contenido neto del agente, las clases de fuego y el mes y año del servicio, entre otros campos.
+
+En la recepción de un cilindro, coteja primero el nombre del agente con el pedido y después las clases con el uso previsto. Si para el archivo se pidió polvo ABC y la etiqueta indica BC, registra la discrepancia antes de asignarlo al punto. Para un cilindro de gas solicita además la ficha del modelo: la capacidad expresada en la etiqueta no informa cuánto dura la descarga.
 
 ## Fuentes
 

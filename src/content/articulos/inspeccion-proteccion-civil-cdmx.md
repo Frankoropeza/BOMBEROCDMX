@@ -28,7 +28,7 @@ faqs:
   - question: "¿Todos los locales necesitan exactamente los mismos documentos?"
     answer: "No, las obligaciones varían según el tipo de establecimiento, impacto, superficie y aforo previstos en la normativa local aplicable."
   - question: "¿Qué revisan sobre los extintores durante un recorrido de inspección?"
-    answer: "Que estén colocados en lugares visibles y sin obstrucciones, con presión o carga adecuada, etiqueta de mantenimiento vigente y señalización correspondiente."
+    answer: "En materia de señalización, que se identifique el lugar del equipo contra incendio. La Tabla 1 de la NOM-003 asigna el rojo a esa función."
   - question: "¿Qué colores de señalización contempla la NOM-003-SEGOB-2011?"
     answer: "La Tabla 1 (pág. 18) establece rojo para paro/prohibición/equipo contra incendio, amarillo para advertencia, verde para condición segura y azul para obligación."
   - question: "¿Conviene tener el PIPC en versión física dentro del establecimiento?"
@@ -36,7 +36,7 @@ faqs:
   - question: "¿Cada cuánto se actualiza el PIPC en CDMX?"
     answer: "Existen referencias a 2 años y vigencias diferenciadas según normativa y reglamento aplicables; conviene verificar el plazo vigente para tu giro directamente con la SGIRPC."
   - question: "¿Un proveedor de extintores puede expedir la autorización de Protección Civil?"
-    answer: "No, el trámite y la validación corresponden a la autoridad competente (SGIRPC / alcaldía) conforme a los procedimientos oficiales."
+    answer: "No. El oficio con QR se obtiene al registrar el PIPC en la Plataforma Digital mediante el trámite 1727. Un documento comercial del proveedor tiene otra finalidad."
   - question: "¿Cómo prepararse antes de solicitar una revisión interna preventiva?"
     answer: "Reúne el croquis del local, inventario de extintores con fechas de servicio, fotografías de señalización y documentación previa de protección civil."
 ---
@@ -46,27 +46,47 @@ faqs:
 
 Empieza por el **giro registrado** y el **aforo del establecimiento**. El artículo 8 VI contiene un supuesto específico para giros de impacto zonal.
 
+Para un establecimiento de impacto zonal, el artículo 8, fracción VI, de la Ley de Establecimientos Mercantiles (pág. 8) vincula el aforo superior a cien personas con el programa interno previo a la solicitud de permiso. El artículo 58 distingue también inmuebles de servicio público y establecimientos mercantiles o industriales de mediano y alto riesgo. La frase sobre el giro zonal reúne dos condiciones; conocer solo el aforo deja abierta la pregunta sobre el giro.
+
+La ley de gestión de riesgos tiene además sus propios supuestos en el artículo 58 (pág. 31). Para preparar la visita de un negocio, identifica en qué documento consta su giro y dónde se asentó su clasificación de riesgo. Con ambos datos se puede explicar al inspector por qué la carpeta corresponde al establecimiento que recorre.
+
 ## Documentación del Programa Interno y registro ante la SGIRPC
 
-Identifica el **supuesto aplicable** antes de buscar la constancia del programa. La póliza del artículo 62 corresponde a quienes deben contar con él.
+Para el **supuesto aplicable**, la LEM 10 XI cita revalidación cada dos años; GIR 58 distingue, entre otras vigencias, cinco años en mercantiles de mediano o alto riesgo. Lleva ambos textos a la autoridad.
+
+Cuando el inmueble requiere programa interno, separa el programa de la evidencia de su registro. Mediante el trámite SGIRPC-1727 se registra el PIPC en la Plataforma Digital y se obtiene un oficio de registro con código QR que permite corroborar su validez. Localiza el oficio del domicilio bajo revisión y ten disponible el programa al que corresponde.
+
+Hay además un documento con otra función: el artículo 62 de la ley de riesgos (pág. 34) exige a los obligados una póliza de responsabilidad civil no cancelable. Si la carpeta contiene una póliza y aún falta el oficio, sigue pendiente la evidencia del registro. Una factura por asesoría tampoco acredita esa gestión.
 
 ## Tabla de verificación previa para el titular del inmueble
 
-Separa las **acciones de emergencia** que se exhiben al público de los documentos que conserva la administración. La fracción XII menciona sismos e incendios.
+Separa las **acciones de emergencia** que se exhiben al público de los documentos que conserva la administración. Cuando el establecimiento no requiera PIPC, el artículo 10 XII (pág. 11) pide exhibir el 911 en el inciso c) y señalizar las acciones ante sismos e incendios en el inciso d).
+
+Usa una fila por asunto y asigna una evidencia que realmente permita comprobarlo. Para el giro y el aforo, registra de dónde tomó esos datos la administración. Para la señalización de acciones ante una emergencia, recorre el lugar donde está exhibida: la fracción XII del artículo 10 (pág. 11) menciona al menos sismos e incendios.
+
+Para el seguro, localiza la póliza y el inmueble al que corresponde. En una plaza con varios establecimientos puede haber avisos en áreas comunes y documentos de distintos titulares. Deja indicado cuál corresponde al negocio visitado y qué aspecto debe aclararse con quien administra el conjunto.
 
 | Qué revisar | Alcance | Fuente |
 | --- | --- | --- |
 | Giro de impacto zonal | Supuesto de aforo superior a cien personas | LEM, art. 8 VI |
-| Avisos visibles | Acciones en sismos e incendios | LEM, art. 10 XII |
+| Sin obligación de PIPC | Exhibir el 911 y las acciones a seguir en sismos e incendios | LEM, art. 10 XII |
 | Seguro | Póliza para obligados a contar con programa interno | LGIRPC, art. 62 |
 
 ## Señalización visible y colores de seguridad en el recorrido
 
-Contrasta el croquis con la **ubicación visible** del equipo. La Tabla 1 de la NOM-003 vincula el rojo con el equipo contra incendio y el verde con condición segura y primeros auxilios.
+Contrasta el croquis con la **ubicación visible** del equipo. Localiza cada señal desde el acceso que usaría una persona que visita por primera vez.
+
+En la Tabla 1 de la NOM-003 (pág. 18) el rojo identifica equipo contra incendio y también puede significar alto o prohibición. La forma y el mensaje de la señal ayudan a interpretar cuál es el caso. El verde se asocia con condición segura y primeros auxilios, el amarillo con precaución o riesgo y el azul con obligación.
+
+En un pasillo comercial, distingue el aviso que ubica el extintor del que describe las acciones ante sismos e incendios. Comprueba desde dónde puede leerse cada uno con la puerta y la exhibición comercial en su posición habitual. Registra el lugar concreto de cualquier aviso tapado.
 
 ## Cómo ordenar la carpeta física y el recorrido antes de la visita
 
 Guarda una lista con el **documento revisado**, la **fecha de consulta** y el asunto que debe confirmar el responsable ante la autoridad.
+
+Organiza el recorrido en el mismo orden que la carpeta. Al llegar al acceso podrás identificar el establecimiento; frente al tablero de avisos podrás ubicar las instrucciones para emergencias; con el responsable podrás revisar el programa, el oficio y la póliza cuando procedan.
+
+Anota las fechas tal como figuran en cada documento. La ley mercantil habla de revalidación cada dos años en el artículo 10 XI (pág. 10); el artículo 58 de la ley de riesgos establece vigencias diferenciadas. Si esas referencias dejan una duda para el giro, conserva los dos textos junto al oficio y solicita el criterio aplicable antes de dar el expediente por vigente.
 
 ## Fuentes
 
