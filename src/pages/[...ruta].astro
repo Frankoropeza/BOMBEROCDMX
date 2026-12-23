@@ -22,6 +22,7 @@ import FamiliaCatalogo from '../components/FamiliaCatalogo.astro'
 import Foto from '../components/Foto.astro'
 import CierreEditorial from '../components/CierreEditorial.astro'
 import BarraContacto from '../components/BarraContacto.astro'
+import AmpliacionExtintores from "../components/ampliaciones/Extintores.astro"
 import GuiaNormativa from "../components/GuiaNormativa.astro"
 import RequisitosNom from '../components/RequisitosNom.astro'
 import '../styles/sitio.css'
@@ -30,6 +31,9 @@ export function getStaticPaths() {
   return publicables().map(entrada => ({params:{ruta:entrada.ruta.slice(1) || undefined}, props:{entrada}}))
 }
 const { entrada } = Astro.props
+const ampliaciones = import.meta.glob<{ Content: typeof AmpliacionExtintores }>('../components/ampliaciones/*.md', { eager: true })
+const claveAmpliacion = entrada.ruta.slice(1).replaceAll('/', '--')
+const Ampliacion = ampliaciones[`../components/ampliaciones/${claveAmpliacion}.md`]?.Content
 const meta = buildMeta(entrada.ruta, entrada.modulos!, entrada.descripcion!)
 const portada = entrada.ruta === '/'
 const recarga = '/servicios/recarga-y-mantenimiento-de-extintores'
@@ -152,6 +156,8 @@ const agentes = [
     <section><h2>{h2[3]}</h2><p>{agentes[2][1]}</p></section>
     <section><h2>{h2[4]}</h2><p>Consulta la ficha técnica del modelo y comprueba las clases de fuego indicadas en la etiqueta.</p></section>
   </article>}
+  {entrada.ruta === "/extintores" && <AmpliacionExtintores/>}
+  {Ampliacion && <article class="lectura"><Ampliacion/></article>}
   {(entrada.ruta === norma || entrada.ruta === recarga) && <RequisitosNom guia={entrada.ruta === norma} titulos={h2}/>}
   {entrada.ruta === '/contacto' && <article class="lectura">
     <section><h2>{h2[0]}</h2><p>La <a href="/cotizar">guía de cotización por equipo y servicio</a> reúne los datos para describir tu solicitud.</p></section>
