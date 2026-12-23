@@ -3,6 +3,9 @@ import mapa from "../config/mapa-keywords.json" with { type: "json" };
 import { pagina } from "../schemas/editorial.ts";
 import type { z } from "astro/zod";
 export type Entrada = z.output<typeof pagina>;
+export function nombreFicha(entrada: Entrada) {
+  return entrada.ruta === "/extintores" ? "Extintores" : entrada.preview?.h1 ?? entrada.consulta;
+}
 export const manifiesto = pagina.array().parse(mapa);
 const destino = process.env.BOMBEROCDMX_DESTINO;
 const previewLocal = destino === "preview" && !process.env.CF_PAGES && process.env.CI !== "true"

@@ -1,5 +1,6 @@
 ---
 import normas from '../config/normas-catalogo.json'
+import { nombreFicha as nombre } from '../lib/rutas'
 import type { Entrada } from '../lib/rutas'
 interface Props { entrada: Entrada; paginas: Entrada[] }
 const { entrada, paginas } = Astro.props
@@ -9,7 +10,6 @@ const fichas = paginas.filter(p => p.ruta === '/extintores' || p.preview?.famili
 const familias = fichas.filter(p => p.ruta !== catalogo && p.ruta.lastIndexOf('/') === 0)
 const hijos = (ruta: string) => fichas.filter(p => p.ruta.startsWith(ruta + '/'))
 const padre = familias.find(p => entrada.ruta.startsWith(p.ruta + '/'))
-const nombre = (p: Entrada) => p.ruta === '/extintores' ? 'Extintores' : p.preview?.h1 ?? p.consulta
 const ficha = entrada.preview?.familia
 const titulos = entrada.preview?.secciones ?? []
 ---

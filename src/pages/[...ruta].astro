@@ -1,11 +1,13 @@
 ---
-import { esPreview, publicables } from '../lib/rutas'
+import { nombreFicha, publicables } from '../lib/rutas'
 import fuentes from '../config/normas-catalogo.json'
 import FormularioCotizacion from '../components/FormularioCotizacion.astro'
 import { SITE } from '../config/site'
 import ServiciosSeccion from '../components/ServiciosSeccion.astro'
 import { familias } from '../config/catalogo'
-import { buildMeta } from '../lib/seo'
+import MetasSociales from '../components/MetasSociales.astro'
+import { fotoSocial, rutaSocial } from '../lib/foto-social'
+import { buildMeta, nodosPagina } from '../lib/seo'
 import Marca from '../components/Marca.astro'
 import IconosMarca from '../components/IconosMarca.astro'
 import FamiliaCatalogo from '../components/FamiliaCatalogo.astro'
@@ -21,10 +23,6 @@ export function getStaticPaths() {
 }
 const { entrada } = Astro.props
 const meta = buildMeta(entrada.ruta, entrada.modulos!, entrada.descripcion!)
-const nodos = [
-  {'@type':'Organization', name:SITE.name, url:SITE.url},
-  {'@type':'WebPage', name:entrada.consulta, url:meta.canonical},
-]
 const portada = entrada.ruta === '/'
 const recarga = '/servicios/recarga-y-mantenimiento-de-extintores'
 const norma = '/normativa-cdmx/nom-154-scfi'
@@ -44,6 +42,17 @@ const esServicio = entrada.ruta.startsWith('/servicios/')
 const servicio = entrada.preview?.servicio
 const asociados = fichaCatalogo ? paginas.filter(p => p.ruta.startsWith('/servicios/') &&
   [...(p.preview?.enlaces ?? []), ...(p.preview?.servicio?.familias ?? [])].some(([r]) => r === entrada.ruta) && !relacionados.some(([r]) => r === p.ruta)) : []
+const migas: { ruta: string; nombre: string }[] = []
+if (!portada) migas.push({ ruta: '/', nombre: SITE.nombreSocial })
+if (fichaCatalogo && entrada.ruta !== '/catalogo' && disponibles.has('/catalogo'))
+  migas.push({ ruta: '/catalogo', nombre: 'Catálogo de equipo' })
+const superior = paginas.find(p => p.ruta !== '/' && p.ruta === entrada.ruta.slice(0, entrada.ruta.lastIndexOf('/')))
+if (superior) {
+  const nombre = fichaCatalogo ? nombreFicha(superior) : superior.ruta === '/servicios' ? 'Servicios contra incendio' : superior.consulta
+  migas.push({ ruta: superior.ruta, nombre })
+}
+if (!portada) migas.push({ ruta: entrada.ruta, nombre: fichaCatalogo ? nombreFicha(entrada) : entrada.consulta })
+const nodos = nodosPagina(entrada.ruta, entrada.consulta, migas)
 const instalacion = '/servicios/instalacion-de-sistemas'
 const agentes = [
   ['Polvo químico seco (PQS)', 'La clasificación depende de la formulación. Un equipo marcado ABC contempla sólidos combustibles, líquidos inflamables y equipo eléctrico energizado.'],
@@ -55,7 +64,7 @@ const agentes = [
 <!doctype html>
 <html lang="es-MX"><head>
   <meta charset="utf-8"/><meta name="viewport" content="width=device-width,initial-scale=1"/>
-  {!esPreview && <meta name="theme-color" content={SITE.themeColor}/>}
+  <MetasSociales {...meta} imagen={rutaSocial(fotoSocial(entrada))}/>
   <IconosMarca/><title>{meta.title}</title><meta name="description" content={meta.description}/>
   <link rel="canonical" href={meta.canonical}/>
 </head><body class:list={[{portada}]}>
