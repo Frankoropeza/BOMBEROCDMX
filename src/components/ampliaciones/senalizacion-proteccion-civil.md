@@ -16,6 +16,7 @@ Para una señal fotoluminiscente, la nota del numeral 6.2 de la NOM-003, pág. 1
 
 Para los establecimientos sin Programa Interno comprendidos en el artículo 10, fracción XII, de la Ley de Establecimientos Mercantiles para la Ciudad de México, el texto consultado con reforma del 21/08/2026, pág. 11, prevé exhibir el 911 y colocar en lugar visible las acciones ante emergencias, al menos para sismos e incendios. El aviso de acciones y la señal que identifica un equipo resuelven necesidades diferentes. Registra dónde buscaría el personal las instrucciones y desde dónde podría verlas una persona que visita por primera vez.
 
+<div class="tabla-desplazable" role="region" aria-label="Colores de seguridad de la NOM-003-SEGOB-2011, numeral 6.2, tabla 1, pág. 18" tabindex="0">
 <table>
 <caption>Colores de seguridad de la NOM-003-SEGOB-2011, numeral 6.2, tabla 1, pág. 18</caption>
 <thead><tr><th scope="col">Color</th><th scope="col">Significado</th><th scope="col">Ejemplo de lectura</th></tr></thead>
@@ -26,6 +27,7 @@ Para los establecimientos sin Programa Interno comprendidos en el artículo 10, 
 <tr><th scope="row">Azul</th><td>Obligación</td><td>Acción indicada antes del acceso</td></tr>
 </tbody>
 </table>
+</div>
 
 ### Consultas relacionadas
 

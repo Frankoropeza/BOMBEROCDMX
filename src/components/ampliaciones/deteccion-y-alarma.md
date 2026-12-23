@@ -22,6 +22,7 @@ Un croquis de plafones ayuda a distinguir el techo visible desde el piso de los 
 
 Pregunta cómo se distingue una prueba del detector de una prueba del aviso en el panel y de los dispositivos que alertan al personal. Solicita que el alcance identifique quién observa cada resultado, qué ocurre con el respaldo de alimentación y cómo se registra un punto que quedó inaccesible. Si el espacio cambia de uso, conserva el plano anterior e identifica las modificaciones para la siguiente revisión.
 
+<div class="tabla-desplazable" role="region" aria-label="Comparación orientativa de tecnologías de detección. NOM-002-STPS-2010, Guía IV.1, pág. 38" tabindex="0">
 <table>
 <caption>Comparación orientativa de tecnologías de detección. NOM-002-STPS-2010, Guía IV.1, pág. 38</caption>
 <thead><tr><th scope="col">Detector</th><th scope="col">Fenómeno</th><th scope="col">Pregunta para el levantamiento</th></tr></thead>
@@ -33,6 +34,7 @@ Pregunta cómo se distingue una prueba del detector de una prueba del aviso en e
 <tr><th scope="row">Otros</th><td>Indicador específico</td><td>¿Qué aplicación respalda la ficha del modelo?</td></tr>
 </tbody>
 </table>
+</div>
 
 ### Consultas relacionadas
 

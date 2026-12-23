@@ -31,9 +31,10 @@ export function getStaticPaths() {
   return publicables().map(entrada => ({params:{ruta:entrada.ruta.slice(1) || undefined}, props:{entrada}}))
 }
 const { entrada } = Astro.props
-const ampliaciones = import.meta.glob<{ Content: typeof AmpliacionExtintores }>('../components/ampliaciones/*.md', { eager: true })
+const ampliaciones = import.meta.glob<Pick<import('astro').MarkdownInstance<Record<string, unknown>>, 'Content' | 'getHeadings'>>('../components/ampliaciones/*.md', { eager: true })
 const claveAmpliacion = entrada.ruta.slice(1).replaceAll('/', '--')
-const Ampliacion = ampliaciones[`../components/ampliaciones/${claveAmpliacion}.md`]?.Content
+const documento = ampliaciones[`../components/ampliaciones/${claveAmpliacion}.md`]
+const Ampliacion = documento?.Content
 const meta = buildMeta(entrada.ruta, entrada.modulos!, entrada.descripcion!)
 const portada = entrada.ruta === '/'
 const recarga = '/servicios/recarga-y-mantenimiento-de-extintores'
@@ -117,7 +118,7 @@ const agentes = [
 </> : <div class="wrap interior">
   <CabeceraInterior {entrada} {migas} {guia} {secundario}/>
   <div class:list={[{'con-lateral': guia || esServicio}]}>
-  {(guia || esServicio) && <AsideConsulta {guia} titulos={h2} normaEspecial={entrada.ruta === norma} relacionado={secundario}/>}
+  {(guia || esServicio) && <AsideConsulta {guia} titulos={h2} encabezados={guia ? documento?.getHeadings().filter(h => h.depth === 2) : undefined} normaEspecial={entrada.ruta === norma} relacionado={secundario}/>}
   <div class="principal">
   {fichaCatalogo && <FamiliaCatalogo {entrada} {paginas}/>}
   {cotizar && <section class="lectura" id="preparacion" aria-label="Lista para preparar la cotización"><ol class="rejilla">

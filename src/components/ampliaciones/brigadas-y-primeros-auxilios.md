@@ -16,6 +16,7 @@ Para recoger tallas, usa la función asignada como referencia y conserva por sep
 
 Aprovecha el simulacro para observar si la identificación se entiende a distancia, si el personal reconoce el punto de reunión y si localiza los materiales desde su puesto. Al documentar un problema, indica lugar, turno y circunstancia. Una nota que describe un botiquín oculto por mercancía permite decidir si corresponde despejar el acceso o cambiar el punto de resguardo. El equipo que funciona en oficinas puede requerir otras condiciones de disponibilidad cuando el inmueble recibe grupos escolares o visitantes.
 
+<div class="tabla-desplazable" role="region" aria-label="Equipo de brigada y preguntas de inventario" tabindex="0">
 <table>
 <caption>Equipo de brigada y preguntas de inventario</caption>
 <thead><tr><th scope="col">Componente</th><th scope="col">Función</th><th scope="col">Qué revisar</th></tr></thead>
@@ -26,6 +27,7 @@ Aprovecha el simulacro para observar si la identificación se entiende a distanc
 <tr><th scope="row">Medio de comunicación</th><td>Coordinar al personal</td><td>Recepción en las áreas del recorrido</td></tr>
 </tbody>
 </table>
+</div>
 
 ### Consultas relacionadas
 

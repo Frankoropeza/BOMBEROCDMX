@@ -16,6 +16,7 @@ En las áreas a las que aplica la NOM-002, su numeral 7.18, pág. 10, establece 
 
 Prepara una hoja por torre y otra para las instalaciones compartidas. Incluye quién facilita las llaves del cuarto de bombas o del acceso a la azotea. Si vigilancia reporta una señal tapada por vehículos, pide la vista desde el carril de circulación. Esa información permite a la mesa directiva diferenciar una compra de una acción de mantenimiento o de organización de los espacios comunes.
 
+<div class="tabla-desplazable" role="region" aria-label="Áreas comunes y alcance de la consulta" tabindex="0">
 <table>
 <caption>Áreas comunes y alcance de la consulta</caption>
 <thead><tr><th scope="col">Área</th><th scope="col">Equipo o documento</th><th scope="col">Qué identificar</th></tr></thead>
@@ -26,6 +27,7 @@ Prepara una hoja por torre y otra para las instalaciones compartidas. Incluye qu
 <tr><th scope="row">Cuarto de trabajo</th><td>Extintor de reemplazo</td><td>Identificador de la unidad en taller</td></tr>
 </tbody>
 </table>
+</div>
 
 ### Consultas relacionadas
 

@@ -18,6 +18,7 @@ Para el recipiente del extintor, distingue el numeral 5.6 de la NOM-154-SCFI-200
 
 Para licitar, proporciona una relación de posiciones con ubicación, descripción del equipo y alcance solicitado. En otra columna identifica si el proveedor puede revisar físicamente el punto durante una visita. Marca los requerimientos documentales que provienen de las bases de la licitación. Así se pueden comparar propuestas cuando una incluye instalación, otra únicamente suministro y alguna requiere confirmar compatibilidad con la red existente.
 
+<div class="tabla-desplazable" role="region" aria-label="Qué levantar en una nave industrial" tabindex="0">
 <table>
 <caption>Qué levantar en una nave industrial</caption>
 <thead><tr><th scope="col">Zona</th><th scope="col">Condición a registrar</th><th scope="col">Consulta asociada</th></tr></thead>
@@ -28,6 +29,7 @@ Para licitar, proporciona una relación de posiciones con ubicación, descripci�
 <tr><th scope="row">Vestidor de brigada</th><td>Disponibilidad en cada turno</td><td>Integración, NOM-002 9.1</td></tr>
 </tbody>
 </table>
+</div>
 
 ### Consultas relacionadas
 

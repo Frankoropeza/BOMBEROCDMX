@@ -12,6 +12,7 @@ En un inmueble mixto dibuja los límites entre usos. Identifica en otra capa los
 
 Agrupa las necesidades por quien puede autorizar el acceso y por la actividad que se evaluará. Marca los casos donde se requiere confirmar una condición antes de elegir equipo. Con esa separación se puede pedir una visita para áreas comunes y una propuesta específica para el local sin perder la continuidad del recorrido.
 
+<div class="tabla-desplazable" role="region" aria-label="Comparación de perfiles por lugar y referencia" tabindex="0">
 <table>
 <caption>Comparación de perfiles por lugar y referencia</caption>
 <thead><tr><th scope="col">Perfil</th><th scope="col">Qué cambia el recorrido</th><th scope="col">Referencia para la consulta</th></tr></thead>
@@ -23,6 +24,7 @@ Agrupa las necesidades por quien puede autorizar el acceso y por la actividad qu
 <tr><th scope="row">Escuelas</th><td>Llegada de visitantes y cambios de nivel</td><td>NOM-003, 6.5.1</td></tr>
 </tbody>
 </table>
+</div>
 
 ### Consultas relacionadas
 

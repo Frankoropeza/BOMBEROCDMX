@@ -28,6 +28,7 @@ Inicia el recorrido desde una entrada que usaría una persona ajena al inmueble.
 
 Clasifica después las intervenciones por causa. Si una pieza está deteriorada, conserva el mensaje que debe reponerse. Si hay una obstrucción, indica si es fija o cambia con el horario. Si el destino se modificó tras una remodelación, revisa la secuencia completa antes de pedir otra flecha. Esta separación ayuda a que mantenimiento, administración y compras hablen del mismo problema cuando comparan alternativas.
 
+<div class="tabla-desplazable" role="region" aria-label="Significados de la NOM-003-SEGOB-2011, numeral 6.2, tabla 1, pág. 18" tabindex="0">
 <table>
 <caption>Significados de la NOM-003-SEGOB-2011, numeral 6.2, tabla 1, pág. 18</caption>
 <thead><tr><th scope="col">Color</th><th scope="col">Significado de seguridad</th><th scope="col">Aplicación en el recorrido</th></tr></thead>
@@ -38,6 +39,7 @@ Clasifica después las intervenciones por causa. Si una pieza está deteriorada,
 <tr><th scope="row">Azul</th><td>Obligación</td><td>Reconocer una acción exigida en el acceso</td></tr>
 </tbody>
 </table>
+</div>
 
 ### Consultas relacionadas
 

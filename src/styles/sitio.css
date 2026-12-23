@@ -73,8 +73,15 @@ footer { background: var(--ink); color: white; padding-block: 2rem }
   header nav { gap: .85rem }
 }
 .lectura table { width: 100%; margin-block: 2rem; border-collapse: collapse }
+.tabla-desplazable { max-width: 100%; overflow-x: auto; margin-block: 2rem }
+.lectura .tabla-desplazable table { margin-block: 0 }
+.tabla-desplazable:focus-visible { outline: 2px solid currentColor; outline-offset: 2px }
+.tarjeta-fuentes { display: grid; gap: .5rem }
 .lectura caption { text-align: left; font-weight: 600; margin-bottom: .6rem }
 .lectura th,.lectura td { text-align: left; padding: .65rem; border-bottom: 1px solid var(--border) }
+@media (max-width: 420px) {
+  .tabla-desplazable th,.tabla-desplazable td { padding: .35rem .45rem }
+}
 .marca svg { display: block; width: 184px; height: auto }
 .aplicaciones { display: grid; grid-template-columns: repeat(auto-fit,minmax(min(100%,20rem),1fr)); gap: 2rem; margin-top: 3rem }
 .aplicaciones h2 { font-size: 1.6rem }

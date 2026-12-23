@@ -10,6 +10,7 @@ Describe al personal responsable el recorrido desde el lugar de resguardo hasta 
 
 La NOM-003-SEGOB-2011, numeral 6.2, tabla 1, pág. 18, asigna al verde los significados de condición segura y primeros auxilios. Observa si el símbolo permite localizar el botiquín desde el punto donde se pediría apoyo. Si el material portátil se entrega a una brigada durante un evento, define cómo se comunica al resto del personal su ubicación temporal. Esto ayuda a evitar que una señal permanezca apuntando a un punto vacío sin que recepción pueda indicar dónde quedó el equipo disponible.
 
+<div class="tabla-desplazable" role="region" aria-label="Equipo de primeros auxilios según su resguardo" tabindex="0">
 <table>
 <caption>Equipo de primeros auxilios según su resguardo</caption>
 <thead><tr><th scope="col">Equipo</th><th scope="col">Uso general</th><th scope="col">Qué registrar</th></tr></thead>
@@ -20,6 +21,7 @@ La NOM-003-SEGOB-2011, numeral 6.2, tabla 1, pág. 18, asigna al verde los signi
 <tr><th scope="row">Accesorios</th><td>Complemento del equipo seleccionado</td><td>Compatibilidad con el conjunto</td></tr>
 </tbody>
 </table>
+</div>
 
 ### Consultas relacionadas
 

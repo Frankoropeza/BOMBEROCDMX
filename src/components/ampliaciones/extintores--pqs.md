@@ -10,6 +10,7 @@ La NOM-002, numeral 7.18, pág. 10, señala mantenimiento al menos anual y reemp
 
 Antes de especificar polvo para todo el edificio, identifica las áreas donde el residuo podría afectar bienes sensibles o interrumpir un proceso. Describe al proveedor el material almacenado y los equipos en operación. Si una zona combina archivo y equipo eléctrico, conserva ambas condiciones en la solicitud. La selección se contrasta con la etiqueta del modelo y las características del ambiente.
 
+<div class="tabla-desplazable" role="region" aria-label="Selección de PQS por escenario" tabindex="0">
 <table>
 <caption>Selección de PQS por escenario</caption>
 <thead><tr><th scope="col">Escenario</th><th scope="col">Qué confirmar</th><th scope="col">Dato para la propuesta</th></tr></thead>
@@ -19,6 +20,7 @@ Antes de especificar polvo para todo el edificio, identifica las áreas donde el
 <tr><th scope="row">Reposición del recipiente</th><td>Construcción y forma de presurización</td><td>Descripción completa del equipo retirado</td></tr>
 </tbody>
 </table>
+</div>
 
 ### Consultas relacionadas
 

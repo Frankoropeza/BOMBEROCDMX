@@ -16,6 +16,7 @@ Ubica el extintor en la fotografía junto con el piso terminado. El numeral 7.17
 
 Anota los cambios que ocurren entre preparación y servicio. Una puerta abierta durante la mañana puede quedar cerrada cuando llegan los comensales. Las mesas móviles también pueden modificar la aproximación al equipo. Incluye fotos de ambos estados si influyen en la selección. En una plaza, separa lo que cubre el arrendador en los pasillos comunes de lo que quedará dentro del local.
 
+<div class="tabla-desplazable" role="region" aria-label="Puntos de revisión en un restaurante" tabindex="0">
 <table>
 <caption>Puntos de revisión en un restaurante</caption>
 <thead><tr><th scope="col">Zona</th><th scope="col">Pregunta para el recorrido</th><th scope="col">Referencia</th></tr></thead>
@@ -26,6 +27,7 @@ Anota los cambios que ocurren entre preparación y servicio. Una puerta abierta 
 <tr><th scope="row">Área de servicio</th><td>¿En qué sitio quedará el sustituto?</td><td>NOM-002, 7.18</td></tr>
 </tbody>
 </table>
+</div>
 
 ### Consultas relacionadas
 

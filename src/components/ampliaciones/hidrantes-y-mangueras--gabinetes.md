@@ -10,6 +10,7 @@ La NOM-003-SEGOB-2011, numeral 6.2, tabla 1, pág. 18, asocia rojo con la identi
 
 Dibuja el espacio de instalación de frente y en planta. Registra el ancho, el fondo disponible y el sentido de apertura sin estimar las medidas por una fotografía. Si es una columna, describe las caras accesibles, el paso de personas y cualquier elemento que limite la fijación. En muros terminados, identifica quién puede autorizar la intervención y qué datos existen sobre las instalaciones ocultas. Pide que se aclare el alcance de montaje y acabados para comparar propuestas equivalentes.
 
+<div class="tabla-desplazable" role="region" aria-label="Gabinetes según equipo y montaje" tabindex="0">
 <table>
 <caption>Gabinetes según equipo y montaje</caption>
 <thead><tr><th scope="col">Tipo</th><th scope="col">Contenido</th><th scope="col">Dato determinante</th></tr></thead>
@@ -20,6 +21,7 @@ Dibuja el espacio de instalación de frente y en planta. Registra el ancho, el f
 <tr><th scope="row">Reposición de puerta</th><td>Gabinete existente</td><td>Medidas del marco y sentido de apertura</td></tr>
 </tbody>
 </table>
+</div>
 
 ### Consultas relacionadas
 

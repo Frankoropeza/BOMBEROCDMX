@@ -14,6 +14,7 @@ Un simulacro por turno permite observar cómo se incorpora el personal que recib
 
 Usa los nombres que reconoce la comunidad escolar. Cuando un edificio tenga un nombre administrativo distinto del que se utiliza en el patio, conserva ambos en la hoja del levantamiento. Anota si el acceso se comparte con otro turno o institución. Para comparar cotizaciones, identifica los avisos que acompañan todo el recorrido y aquellos que corresponden a un destino concreto, como enfermería o un gabinete.
 
+<div class="tabla-desplazable" role="region" aria-label="Levantamiento del plantel por espacio" tabindex="0">
 <table>
 <caption>Levantamiento del plantel por espacio</caption>
 <thead><tr><th scope="col">Espacio</th><th scope="col">Qué identificar</th><th scope="col">Referencia</th></tr></thead>
@@ -24,6 +25,7 @@ Usa los nombres que reconoce la comunidad escolar. Cuando un edificio tenga un n
 <tr><th scope="row">Acceso compartido</th><td>Participación por turno</td><td>NOM-002, 10.1</td></tr>
 </tbody>
 </table>
+</div>
 
 ### Consultas relacionadas
 

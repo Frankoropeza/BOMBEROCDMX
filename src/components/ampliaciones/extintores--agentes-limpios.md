@@ -10,6 +10,7 @@ Comprueba la altura sobre el equipo instalado. La NOM-002-STPS-2010, numeral 7.1
 
 Adjunta al pedido una vista general del cuarto, el tipo de equipos sensibles y el punto donde se considera instalar el extintor. Señala si el edificio también tiene detección o supresión fija. Distinguir esas instalaciones del equipo portátil permite al proveedor describir exactamente qué parte cotiza. Incluye quién autoriza acceder al área y qué condiciones exige la operación para una visita. En un archivo, anota si los estantes cambian de posición o si se recibe material temporal que altere el recorrido.
 
+<div class="tabla-desplazable" role="region" aria-label="Agentes que suelen compararse para bienes sensibles" tabindex="0">
 <table>
 <caption>Agentes que suelen compararse para bienes sensibles</caption>
 <thead><tr><th scope="col">Agente</th><th scope="col">Aspecto que interesa al responsable</th><th scope="col">Qué aclarar con el proveedor</th></tr></thead>
@@ -19,6 +20,7 @@ Adjunta al pedido una vista general del cuarto, el tipo de equipos sensibles y e
 <tr><th scope="row">PQS</th><td>Consecuencias del depósito de polvo</td><td>Limpieza posterior y compatibilidad con el entorno</td></tr>
 </tbody>
 </table>
+</div>
 
 ### Consultas relacionadas
 

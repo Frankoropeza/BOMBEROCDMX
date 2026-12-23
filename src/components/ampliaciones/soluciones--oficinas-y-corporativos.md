@@ -16,6 +16,7 @@ Conforme a la NOM-002, numerales 10.1 y 11.1, págs. 11–12, los simulacros pue
 
 Distingue las áreas que puede modificar el arrendatario de las que controla la administración del edificio. Entrega un plano con el nombre que usa el personal para cada sala. Si la sala de equipos tiene una clave distinta en el panel, anótala junto al nombre cotidiano. Adjunta los equipos actuales y la condición que motivó cada solicitud. Esto evita cotizar reposición donde la necesidad es ajustar una ubicación después de una remodelación.
 
+<div class="tabla-desplazable" role="region" aria-label="Levantamiento de una oficina por área" tabindex="0">
 <table>
 <caption>Levantamiento de una oficina por área</caption>
 <thead><tr><th scope="col">Área</th><th scope="col">Qué evaluar</th><th scope="col">Dato para la consulta</th></tr></thead>
@@ -26,6 +27,7 @@ Distingue las áreas que puede modificar el arrendatario de las que controla la 
 <tr><th scope="row">Escalera común</th><td>Señalización y alumbrado</td><td>Responsable de administración</td></tr>
 </tbody>
 </table>
+</div>
 
 ### Consultas relacionadas
 

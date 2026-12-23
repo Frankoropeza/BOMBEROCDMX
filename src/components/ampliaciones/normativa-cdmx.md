@@ -12,6 +12,7 @@ En la NOM-002-STPS-2010, la Guía de Referencia IV.1 sobre detectores, pág. 38,
 
 Relaciona las dudas con un dato que puedas comprobar. Para el artículo 58 de la LGIRPC prepara la descripción del inmueble. Para el artículo 10 de la LEM identifica el tipo de establecimiento y su documentación. Para la revisión del equipo conserva punto, agente y etiqueta. Cuando una sola observación plantee preguntas distintas, divídela. Por ejemplo, una señal junto a un extintor puede requerir comprobar la distancia de lectura del aviso y, en otra consulta, el trayecto físico hasta el equipo. Llevar ambos recorridos en el plano facilita obtener una respuesta precisa.
 
+<div class="tabla-desplazable" role="region" aria-label="Referencias del índice normativo y pregunta principal" tabindex="0">
 <table>
 <caption>Referencias del índice normativo y pregunta principal</caption>
 <thead><tr><th scope="col">Documento</th><th scope="col">Ámbito</th><th scope="col">Referencia de consulta</th></tr></thead>
@@ -23,6 +24,7 @@ Relaciona las dudas con un dato que puedas comprobar. Para el artículo 58 de la
 <tr><th scope="row">NOM-154-SCFI-2005</th><td>Federal</td><td>7.1, identificación del servicio en etiqueta</td></tr>
 </tbody>
 </table>
+</div>
 
 ### Consultas relacionadas
 

@@ -12,6 +12,7 @@ En una planta con brigadistas que cambian de área, documenta dónde se resguard
 
 Solicita identificación de modelo, composición declarada, tabla de tallas, instrucciones de cuidado y documentación de compatibilidad. Si el fabricante presenta una certificación, comprueba qué modelo y configuración cubre. Registra por separado los accesorios incluidos y los que aparecen únicamente en las imágenes del folleto. Esto evita comparar un conjunto completo con una propuesta que contempla solo la prenda principal.
 
+<div class="tabla-desplazable" role="region" aria-label="Equipo personal y documentación que ayuda a seleccionarlo" tabindex="0">
 <table>
 <caption>Equipo personal y documentación que ayuda a seleccionarlo</caption>
 <thead><tr><th scope="col">Subfamilia</th><th scope="col">Aspecto de protección</th><th scope="col">Documento a solicitar</th></tr></thead>
@@ -22,6 +23,7 @@ Solicita identificación de modelo, composición declarada, tabla de tallas, ins
 <tr><th scope="row">Equipo autónomo</th><td>Protección respiratoria según la tarea</td><td>Configuración y manual del conjunto</td></tr>
 </tbody>
 </table>
+</div>
 
 ### Consultas relacionadas
 

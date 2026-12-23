@@ -10,6 +10,7 @@ Considera dónde cambia la geometría del recorrido. Un tramo recto permite mira
 
 Prepara un croquis por nivel con los puntos donde ya existen luminarias y sus datos legibles. Señala cuáles se quieren reemplazar y dónde se evalúa una nueva instalación. Anota quién controla el circuito y cómo se accede al punto de montaje para revisión posterior. Para cada equipo propuesto, solicita su ficha y el procedimiento de prueba que corresponda. Esto permite comparar soluciones sin asumir que dos luminarias de aspecto similar ofrecen el mismo comportamiento o que una sola puede resolver espacios separados por muros.
 
+<div class="tabla-desplazable" role="region" aria-label="Lectura de la ruta durante una interrupción eléctrica" tabindex="0">
 <table>
 <caption>Lectura de la ruta durante una interrupción eléctrica</caption>
 <thead><tr><th scope="col">Espacio</th><th scope="col">Problema que conviene documentar</th><th scope="col">Qué observar</th></tr></thead>
@@ -20,6 +21,7 @@ Prepara un croquis por nivel con los puntos donde ya existen luminarias y sus da
 <tr><th scope="row">Salida interior</th><td>Cambio entre ambientes</td><td>Continuidad visual del recorrido</td></tr>
 </tbody>
 </table>
+</div>
 
 ### Consultas relacionadas
 

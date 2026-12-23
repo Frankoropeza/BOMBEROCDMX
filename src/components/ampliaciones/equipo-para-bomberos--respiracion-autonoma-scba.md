@@ -10,6 +10,7 @@ La selección depende de la función asignada, de la evaluación del ambiente y 
 
 Antes de enviar un cilindro o conjunto al taller, conserva el identificador que permita relacionarlo con su historial. Adjunta reportes de revisiones anteriores, el motivo de retiro y cualquier cambio de componente que reconozca el responsable. Pide que la propuesta delimite qué elementos se reciben, qué documentos se devuelven y cómo se relaciona cada resultado con la pieza evaluada. Si falta una marca de identificación legible, registra el problema y solicita indicaciones al servicio especializado. Evita sustituir un antecedente desconocido por el de otro cilindro con aspecto similar.
 
+<div class="tabla-desplazable" role="region" aria-label="Componentes de un SCBA y su registro" tabindex="0">
 <table>
 <caption>Componentes de un SCBA y su registro</caption>
 <thead><tr><th scope="col">Componente</th><th scope="col">Función general</th><th scope="col">Qué documentar</th></tr></thead>
@@ -20,6 +21,7 @@ Antes de enviar un cilindro o conjunto al taller, conserva el identificador que 
 <tr><th scope="row">Máscara</th><td>Interfaz con el usuario</td><td>Talla, referencia y condiciones de cuidado</td></tr>
 </tbody>
 </table>
+</div>
 
 ### Consultas relacionadas
 

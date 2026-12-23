@@ -12,6 +12,7 @@ Incluye en la consulta cualquier accesorio que cambie el ajuste. Una pieza agreg
 
 Organiza tallas por prenda y distingue lo asignado personalmente de las existencias de reserva. Para un cambio de turno, registra qué pieza quedó fuera de uso y con quién se encuentra. Una revisión visual puede identificar desgaste, costuras abiertas o un visor deteriorado para remitir la pieza a evaluación. La decisión sobre reparación, sustitución o retorno corresponde a la documentación técnica y a quien evalúe el equipo, considerando también su historial.
 
+<div class="tabla-desplazable" role="region" aria-label="Piezas del conjunto estructural" tabindex="0">
 <table>
 <caption>Piezas del conjunto estructural</caption>
 <thead><tr><th scope="col">Elemento</th><th scope="col">Qué contrastar en ficha</th><th scope="col">Dato para reposición</th></tr></thead>
@@ -23,6 +24,7 @@ Organiza tallas por prenda y distingue lo asignado personalmente de las existenc
 <tr><th scope="row">Botas</th><td>Cobertura y ajuste</td><td>Uso con el pantalón habitual</td></tr>
 </tbody>
 </table>
+</div>
 
 ### Consultas relacionadas
 

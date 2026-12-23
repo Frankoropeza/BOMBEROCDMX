@@ -16,6 +16,7 @@ El artículo 10, fracción XI, pág. 10 de la Ley de Establecimientos Mercantile
 
 En el inventario que acompaña al expediente incluye el nombre cotidiano de cada área y un punto de referencia en el plano. Para extintores de centros de trabajo, los incisos b) y c) del numeral 7.17 de la NOM-002-STPS-2010 relacionan cantidad con superficie y riesgo. El numeral 10.1 permite simulacros por área o para todo el centro. Para el color de las señales consulta la NOM-003-SEGOB-2011, numeral 6.2, tabla 1. Mantener estos datos ligados al espacio observado permite revisar cambios en el sitio mientras se aclaran por separado las condiciones administrativas.
 
+<div class="tabla-desplazable" role="region" aria-label="Cómo preparar la consulta de un inmueble de uso compartido" tabindex="0">
 <table>
 <caption>Cómo preparar la consulta de un inmueble de uso compartido</caption>
 <thead><tr><th scope="col">Pregunta</th><th scope="col">Dato del expediente</th><th scope="col">Norma o ley consultada</th></tr></thead>
@@ -25,6 +26,7 @@ En el inventario que acompaña al expediente incluye el nombre cotidiano de cada
 <tr><th scope="row">¿Qué plazo desea aclararse?</th><td>Vigencia o revalidación y versión legal</td><td>LEM, art. 10, fr. XI, y LGIRPC, art. 58</td></tr>
 </tbody>
 </table>
+</div>
 
 ### Consultas relacionadas
 

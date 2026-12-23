@@ -10,6 +10,7 @@ La NOM-002-STPS-2010, numeral 7.17 b) y c), pág. 10, relaciona la dotación de 
 
 Organiza el pedido por ubicación antes de sumar piezas. Un mismo gabinete puede aparecer en la hoja de instalaciones y en la de extintores. Identificar su contenido y punto de montaje evita duplicar la compra. Conserva una columna para lo que ya existe y otra para lo solicitado. En los renglones que requieren una visita, indica el motivo: acceso limitado, etiqueta ilegible o falta de documentación del conjunto existente.
 
+<div class="tabla-desplazable" role="region" aria-label="Familias del catálogo y punto de partida" tabindex="0">
 <table>
 <caption>Familias del catálogo y punto de partida</caption>
 <thead><tr><th scope="col">Familia</th><th scope="col">Pregunta del inmueble</th><th scope="col">Dónde continuar</th></tr></thead>
@@ -22,6 +23,7 @@ Organiza el pedido por ubicación antes de sumar piezas. Un mismo gabinete puede
 <tr><th scope="row">Protección personal</th><td>¿Qué tarea realizará el usuario?</td><td>Conjunto y ficha técnica</td></tr>
 </tbody>
 </table>
+</div>
 
 ### Consultas relacionadas
 

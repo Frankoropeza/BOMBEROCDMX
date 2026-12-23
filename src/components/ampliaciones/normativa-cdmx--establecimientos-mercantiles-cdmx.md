@@ -18,6 +18,7 @@ La LEM, artículo 10, fracción XI, pág. 10 de la edición del 21/08/2026, indi
 
 Describe por separado los accesos al establecimiento y los que administra un tercero. En una plaza o edificio mixto puede haber señalización del local y señalización general del conjunto. Incluye quién puede modificar cada aviso, el giro documentado, el aforo del expediente y cualquier configuración que cambie durante el servicio. Con esos datos es más sencillo relacionar la respuesta de la autoridad con una acción específica de la administración o del ocupante.
 
+<div class="tabla-desplazable" role="region" aria-label="Supuestos del establecimiento en la edición de la LEM del 21/08/2026" tabindex="0">
 <table>
 <caption>Supuestos del establecimiento en la edición de la LEM del 21/08/2026</caption>
 <thead><tr><th scope="col">Supuesto</th><th scope="col">Referencia</th><th scope="col">Información que conviene reunir</th></tr></thead>
@@ -27,6 +28,7 @@ Describe por separado los accesos al establecimiento y los que administra un ter
 <tr><th scope="row">Local sin obligación de Programa Interno</th><td>Art. 10, fr. XII, pág. 11</td><td>Ubicación del 911 y de los avisos de acciones</td></tr>
 </tbody>
 </table>
+</div>
 
 ### Consultas relacionadas
 

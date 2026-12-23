@@ -8,7 +8,9 @@ La pregunta sobre cuántos extintores comprar empieza con la clasificación del 
 
 La tabla 1 del numeral 7.17 d), pág. 10, considera la distancia para acceder al extintor. Dibuja la ruta desde el puesto de trabajo y comprueba las vueltas necesarias para llegar. Una línea que atraviesa estantería, una barra de atención o un muro no representa el recorrido disponible. En una misma planta puede haber equipos cercanos en el plano cuyos accesos se encuentran en pasillos diferentes.
 
+<div class="tabla-desplazable" role="region" aria-label="NOM-002-STPS-2010, numeral 7.17 d), tabla 1, pág. 10. Distancia máxima al extintor en metros" tabindex="0">
 <table><caption>NOM-002-STPS-2010, numeral 7.17 d), tabla 1, pág. 10. Distancia máxima al extintor en metros</caption><thead><tr><th scope="col">Riesgo de incendio</th><th scope="col">Clases A, C y D</th><th scope="col">Clase B</th><th scope="col">Clase K</th></tr></thead><tbody><tr><th scope="row">Ordinario</th><td>23</td><td>15</td><td>10</td></tr><tr><th scope="row">Alto</th><td>23</td><td>10*</td><td>10</td></tr></tbody></table>
+</div>
 
 *La nota de la tabla permite hasta 15 m en riesgo alto y fuego clase B cuando el extintor es del tipo móvil. Identifica esa característica en la ficha del equipo antes de aplicar la nota. El inciso f) del mismo numeral establece una altura máxima de 1.50 m, medida desde el piso hasta la parte más alta del extintor. Un registro de la altura del gabinete por sí solo deja abierta la pregunta sobre la posición del equipo alojado en él.
 
@@ -36,6 +38,7 @@ Prepara un expediente de trabajo que permita regresar desde una observación has
 
 Al presentar una duda normativa, identifica la edición consultada y el numeral que originó la pregunta. Si también se revisa el Programa Interno, anota por separado la disposición local y el supuesto del inmueble. Una medida de distancia, una fecha de servicio y una vigencia administrativa describen aspectos diferentes aunque aparezcan en el mismo expediente.
 
+<div class="tabla-desplazable" role="region" aria-label="NOM-002-STPS-2010, Guía de Referencia VII, apartado VII.7, tabla VII.5, pág. 51. Intervalos orientativos de prueba hidrostática, no obligatorios" tabindex="0">
 <table>
 <caption>NOM-002-STPS-2010, Guía de Referencia VII, apartado VII.7, tabla VII.5, pág. 51. Intervalos orientativos de prueba hidrostática, no obligatorios</caption>
 <thead><tr><th scope="col">Tipo de extintor</th><th scope="col">Intervalo de prueba en años</th></tr></thead>
@@ -50,6 +53,7 @@ Al presentar una duda normativa, identifica la edición consultada y el numeral 
 <tr><th scope="row">Agentes limpios</th><td>5</td></tr>
 </tbody>
 </table>
+</div>
 
 ### Consultas relacionadas
 

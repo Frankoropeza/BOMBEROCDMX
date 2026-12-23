@@ -22,6 +22,7 @@ El collarín del numeral 7.2 se refiere a los extintores de polvo químico seco 
 
 Termina en el lugar donde quedará el equipo. Comprueba que corresponda al punto registrado y que el sustituto sea retirado conforme al acuerdo de entrega. En centros de trabajo, el numeral 7.17 f) de la NOM-002, pág. 10, limita a 1.50 m la altura desde el piso hasta la parte más alta del extintor. Si se cambió el modelo, revisa el resultado con el equipo colocado en su soporte. Deja registrada la nueva identificación para que la siguiente visita no parta de una relación desactualizada.
 
+<div class="tabla-desplazable" role="region" aria-label="Recepción documental y física de extintores" tabindex="0">
 <table>
 <caption>Recepción documental y física de extintores</caption>
 <thead><tr><th scope="col">Elemento</th><th scope="col">Qué cotejar</th><th scope="col">Referencia</th></tr></thead>
@@ -33,6 +34,7 @@ Termina en el lugar donde quedará el equipo. Comprueba que corresponda al punto
 <tr><th scope="row">Colocación después de entrega</th><td>Altura medida sobre la unidad</td><td>NOM-002, 7.17 f)</td></tr>
 </tbody>
 </table>
+</div>
 
 ### Consultas relacionadas
 

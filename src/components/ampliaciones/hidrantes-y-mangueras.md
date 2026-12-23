@@ -10,6 +10,7 @@ En condominios separa los gabinetes de los estacionamientos de los instalados en
 
 En el numeral 6.2, tabla 1, pág. 18, de la NOM-003-SEGOB-2011, el rojo identifica equipo contra incendio. Para dimensionar la señal se considera la distancia de observación conforme al numeral 6.5.1, págs. 20–21. Revisa el punto desde donde se aproxima el personal y comprueba que la puerta del gabinete pueda abrirse con la configuración habitual del espacio. En zonas de carga conviene identificar obstáculos móviles, como tarimas que solo se colocan durante las entregas. Registra la condición observada en vez de dar por libre el acceso porque aparezca despejado en el plano.
 
+<div class="tabla-desplazable" role="region" aria-label="Elementos que conviene identificar en la estación" tabindex="0">
 <table>
 <caption>Elementos que conviene identificar en la estación</caption>
 <thead><tr><th scope="col">Elemento</th><th scope="col">Función</th><th scope="col">Qué registrar</th></tr></thead>
@@ -20,6 +21,7 @@ En el numeral 6.2, tabla 1, pág. 18, de la NOM-003-SEGOB-2011, el rojo identifi
 <tr><th scope="row">Gabinete</th><td>Alojamiento y acceso</td><td>Apertura, interior y entorno</td></tr>
 </tbody>
 </table>
+</div>
 
 ### Consultas relacionadas
 

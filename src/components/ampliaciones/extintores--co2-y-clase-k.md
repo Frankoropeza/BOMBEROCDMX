@@ -10,6 +10,7 @@ La NOM-002, numeral 7.17 f), pág. 10, establece un máximo de 1.50 m del piso h
 
 Fotografía la identificación del recipiente, la clase marcada y la información del servicio anterior. Usa un nombre de ubicación que distinga cocina, cuarto técnico y área de atención. Para aclarar el alcance de la reposición, anota si se conserva el soporte y si el equipo sustituto cabe físicamente en ese punto. La etiqueta de servicio se consulta en la NOM-154-SCFI-2005, numeral 7.1. Conserva legibles los datos existentes para que el taller pueda identificar la unidad al recibirla.
 
+<div class="tabla-desplazable" role="region" aria-label="Comparación para una cocina con área técnica" tabindex="0">
 <table>
 <caption>Comparación para una cocina con área técnica</caption>
 <thead><tr><th scope="col">Equipo</th><th scope="col">Aplicación a revisar</th><th scope="col">Dato de identificación</th></tr></thead>
@@ -19,6 +20,7 @@ Fotografía la identificación del recipiente, la clase marcada y la informació
 <tr><th scope="row">Equipo temporal</th><td>Continuidad durante el servicio</td><td>Tipo, capacidad y punto de reemplazo</td></tr>
 </tbody>
 </table>
+</div>
 
 ### Consultas relacionadas
 
