@@ -1,9 +1,11 @@
 import { defineCollection } from "astro:content";
-import { file } from "astro/loaders";
+import { articulo } from "./schemas/articulos";
+import { glob, file } from "astro/loaders";
 import { pagina } from "./schemas/editorial";
 import { producto, marca } from "./schemas/productos";
 import { ficha } from "./schemas/fichas";
 export const collections = {
+  articulos: defineCollection({ loader: glob({ base: "./src/content/articulos", pattern: "*.md" }), schema: articulo }),
   fichas: defineCollection({ loader: file("src/config/fichas.json"), schema: ficha }),
   editorial: defineCollection({
     loader: file("src/config/mapa-keywords.json", {

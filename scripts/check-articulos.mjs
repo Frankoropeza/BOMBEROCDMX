@@ -9,6 +9,10 @@
 // ============================================================================
 import fs from 'node:fs';
 import path from 'node:path';
+import { parse } from 'yaml';
+import { articulo } from '../src/schemas/articulos.ts';
+import { publicables, fichas } from '../src/lib/rutas.ts';
+import imagenes from '../src/config/imagenes.json' with { type: 'json' };
 import { analizarArticulo, claveFaqDominante, medidaLectura, partir, PERFILES } from './lib/con07.mjs';
 
 const DIR = 'src/content/articulos';
@@ -23,12 +27,30 @@ const fuentes = archivos.map((f) => fs.readFileSync(path.join(DIR, f), 'utf8'));
 const claveFaq = claveFaqDominante(fuentes.map((raw) => partir(raw)?.fm ?? ''));
 
 const fallos = [];
+const rutas = new Set(publicables().map(p => p.ruta));
+const rutasFicha = new Set(fichas.map(f => f.ruta));
+const familias = new Set(publicables().filter(p => p.preview?.familia || p.ruta === '/extintores').map(p => p.ruta));
 let revisados = 0;
 
 archivos.forEach((f, i) => {
-  const { borrador, problemas } = analizarArticulo(fuentes[i], { claveFaq });
+  const { borrador, problemas } = analizarArticulo(fuentes[i], { claveFaq, imagenesEnEtiqueta: true,
+    clavesFrontmatter: ['title:', 'tripleta:', 'description:', 'heroImage:', 'fecha:', 'alt:'] });
   if (borrador) return;
   revisados++;
+  const partes = partir(fuentes[i]);
+  const registro = partes && articulo.safeParse(parse(partes.fm));
+  if (!registro?.success) problemas.push('frontmatter incompleto o inválido');
+  else {
+    const g = registro.data;
+    const destinos = [...new Set(g.relacionados.map(([ruta]) => ruta))];
+    if (destinos.some(r => !rutas.has(r)) || destinos.filter(r => rutasFicha.has(r)).length < 2 ||
+        !destinos.some(r => familias.has(r)) || !destinos.some(r => r.startsWith('/servicios/')) ||
+        !destinos.some(r => r.startsWith('/soluciones/'))) problemas.push('enlaces CON-02 incompletos');
+    if (imagenes['catalogo/' + g.heroImage]?.alt !== g.alt) problemas.push('alt distinto de la ilustración');
+    for (const fuente of g.fuentes) {
+      if (!partes.cuerpo.includes('](' + fuente.url + ')')) problemas.push('fuente ausente del cuerpo: ' + fuente.titulo);
+    }
+  }
   if (problemas.length) fallos.push(`  ${f} — ${problemas.join('; ')}`);
 });
 

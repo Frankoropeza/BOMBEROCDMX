@@ -13,6 +13,7 @@
  */
 import { existsSync, readdirSync, readFileSync } from 'node:fs';
 import path from 'node:path';
+import { cargarPaginas } from './gates/lib.mjs';
 
 function walkMarkdown(dir) {
   if (!existsSync(dir)) return [];
@@ -148,6 +149,29 @@ if (existsSync(archivoFichas)) {
   }
   console.log('check-duplicacion: %d fichas · %d textos repetidos.', fichas.length, duplicadosFicha);
 }
-if (strict && (repeatedFaqs.length > 0 || twinPairs.length > 0 || duplicadosFicha > 0)) {
+// Compara la prosa renderizada: incluye ampliaciones Markdown y texto generado desde JSON.
+const paginas = cargarPaginas(path.join(targetRepo, 'dist'));
+const catalogo = new Map();
+for (const p of paginas.filter(p => !p.ruta.startsWith('/guias'))) {
+  for (const el of p.raiz.querySelectorAll('main article p, main .intro, main .faq__a')) {
+    catalogo.set(normalize(el.text), p.ruta);
+  }
+}
+let parrafosRepetidos = 0;
+for (const p of paginas.filter(p => p.ruta.startsWith('/guias/'))) {
+  for (const el of p.raiz.querySelectorAll('main article p, main .intro, main .faq__a')) {
+    if (el.querySelector('time')) continue;
+    const clave = normalize(el.text);
+    if (!clave) continue;
+    const anterior = catalogo.get(clave);
+    if (anterior && anterior !== p.ruta) {
+      console.error('Párrafo repetido:', anterior, p.ruta, el.text);
+      parrafosRepetidos++;
+    }
+    catalogo.set(clave, p.ruta);
+  }
+}
+console.log('check-duplicacion: %d párrafos repetidos en guías.', parrafosRepetidos);
+if (strict && (parrafosRepetidos || repeatedFaqs.length > 0 || twinPairs.length > 0 || duplicadosFicha > 0)) {
   process.exit(1);
 }

@@ -1,4 +1,6 @@
 ---
+import ArticuloGuia from "../components/ArticuloGuia.astro"
+import IndiceGuias from "../components/IndiceGuias.astro"
 import FichaEquipo from '../components/FichaEquipo.astro'
 import { fichas, nombreFicha, publicables } from '../lib/rutas'
 import fuentes from '../config/normas-catalogo.json'
@@ -48,7 +50,8 @@ const h2 = entrada.preview?.secciones ?? []
 const relacionados = (entrada.preview?.enlaces ?? []).filter(([ruta]) => disponibles.has(ruta))
 const institucionales = ['/nosotros', '/cotizar', '/preguntas-frecuentes', '/cobertura-cdmx']
 const cotizar = entrada.ruta === '/cotizar'
-const indice = ['/normativa-cdmx', '/soluciones'].includes(entrada.ruta)
+const esArticulo = entrada.ruta.startsWith('/guias/')
+const indice = ['/normativa-cdmx', '/soluciones', '/guias'].includes(entrada.ruta)
 const indiceServicios = entrada.ruta === '/servicios'
 const esServicio = entrada.ruta.startsWith('/servicios/')
 const servicio = entrada.preview?.servicio
@@ -112,7 +115,7 @@ const agentes = [
   <meta charset="utf-8"/><meta name="viewport" content="width=device-width,initial-scale=1"/>
   {fotoPrioritaria && <link rel="preload" as="image" type="image/avif" imagesrcset={fotoPrioritaria.srcSet.attribute} imagesizes={portada ? '100vw' : tamanosInterior} fetchpriority="high"/>}
   {[fuenteDisplay, fuenteCuerpo, fuenteControles].map(href => <link rel="preload" as="font" href={href} type="font/woff2" crossorigin/>)}
-  <MetasSociales {...meta} imagen={rutaSocial(social)} alt={social && imagen(social.direccion, social.nombre).alt} articulo={entrada.ruta.startsWith('/normativa-cdmx/')}/>
+  <MetasSociales {...meta} imagen={rutaSocial(social)} alt={social && imagen(social.direccion, social.nombre).alt} articulo={guia || esArticulo}/>
   <IconosMarca/><title>{meta.title}</title><meta name="description" content={meta.description}/>
   <link rel="canonical" href={meta.canonical}/>
 </head><body class:list={[{portada}]}>
@@ -140,6 +143,8 @@ const agentes = [
   <div class:list={[{'con-lateral': guia || esServicio}]}>
   {(guia || esServicio) && <AsideConsulta {guia} titulos={h2} encabezados={guia ? documento?.getHeadings().filter(h => h.depth === 2) : undefined} normaEspecial={entrada.ruta === norma} relacionado={secundario}/>}
   <div class="principal">
+  {esArticulo && <ArticuloGuia ruta={entrada.ruta}/>}
+  {entrada.ruta === "/guias" && <IndiceGuias/>}
   {ficha && <FichaEquipo {ficha} servicio={secundario}/>}
   {hijas.length > 0 && <section><h2>Fichas técnicas por equipo</h2><ul>{hijas.map(f => <li><a href={f.ruta}>{f.tipo}</a></li>)}</ul></section>}
   {fichaCatalogo && <FamiliaCatalogo {entrada} {paginas}/>}
@@ -194,6 +199,6 @@ const agentes = [
 </div>}
 
 </main><footer><div class="wrap">BOMBERO CDMX · Ciudad de México
-  <nav aria-label="Guías e información del sitio">{paginas.filter(p => ['/normativa-cdmx','/soluciones', ...institucionales].includes(p.ruta)).map(p => <a href={p.ruta}>{p.consulta}</a>)}</nav></div></footer>
+  <nav aria-label="Guías e información del sitio">{paginas.filter(p => ['/guias','/normativa-cdmx','/soluciones', ...institucionales].includes(p.ruta)).map(p => <a href={p.ruta}>{p.consulta}</a>)}</nav></div></footer>
 {!cotizar && <BarraContacto/>}
 </body></html>

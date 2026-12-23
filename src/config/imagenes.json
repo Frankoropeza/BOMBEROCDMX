@@ -278,5 +278,45 @@
     "alt": "Estantería metálica gris en espacio interior luminoso con cuatro extintores rojos idénticos y dos gabinetes metálicos rojos cerrados sin etiquetas",
     "origen": "ia",
     "licencia": "generada-para-BOMBEROCDMX"
+  },
+  "catalogo/guia-pqs-co2-agente-limpio": {
+    "alt": "Tres extintores portátiles genéricos alineados sobre piso claro: rojo PQS con manómetro, rojo CO2 con bocina negra sin manómetro y cilindro metálico de agente limpio",
+    "origen": "ia",
+    "licencia": "render-propio"
+  },
+  "catalogo/guia-cuantos-extintores-local": {
+    "alt": "Pasillo comercial moderno y despejado con un extintor rojo liso montado en soporte de muro a altura accesible sin obstrucciones ni textos visibles",
+    "origen": "ia",
+    "licencia": "render-propio"
+  },
+  "catalogo/guia-inspeccion-proteccion-civil": {
+    "alt": "Inspector de seguridad visto de espaldas con chaleco de alta visibilidad sin textos y carpeta revisando el manómetro de un extintor rojo montado en muro",
+    "origen": "ia",
+    "licencia": "render-propio"
+  },
+  "catalogo/guia-pipc-quien-esta-obligado": {
+    "alt": "Escritorio luminoso con plano esquemático de evacuación con flechas verdes y puntos rojos sin textos, carpeta cerrada, casco blanco liso y bolígrafo",
+    "origen": "ia",
+    "licencia": "render-propio"
+  },
+  "catalogo/guia-etiqueta-collarin-extintor": {
+    "alt": "Primer plano técnico de la válvula de bronce, manómetro en zona verde, anillo de seguridad y collarín amarillo liso en el cuello de un extintor rojo",
+    "origen": "ia",
+    "licencia": "render-propio"
+  },
+  "catalogo/guia-brigadas-capacitacion": {
+    "alt": "Tres brigadistas vistos de espaldas con cascos y chalecos de alta visibilidad lisos practicando postura con un extintor rojo en un patio de concreto limpio",
+    "origen": "ia",
+    "licencia": "render-propio"
+  },
+  "catalogo/guia-senalizacion-colores-tamanos": {
+    "alt": "Pasillo de evacuación luminoso con señal verde de ruta con pictograma y flecha sin texto, lámpara LED de dos faros arriba y extintor rojo en muro",
+    "origen": "ia",
+    "licencia": "render-propio"
+  },
+  "catalogo/guia-prueba-hidrostatica-cuando-toca": {
+    "alt": "Taller técnico limpio con banco de prueba hidrostática, manómetros analógicos, mangueras trenzadas y cilindro rojo liso asegurado dentro de jaula metálica",
+    "origen": "ia",
+    "licencia": "render-propio"
   }
 }

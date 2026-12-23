@@ -64,10 +64,10 @@ test("la tripleta exige los tres módulos aprobados en título y descripción", 
   );
 });
 
-test("producción publica las mismas 64 páginas editoriales que preview", async () => {
+test("producción publica las mismas 73 páginas editoriales que preview", async () => {
   const { manifiesto } = await import("../../src/lib/rutas.ts");
   const preview = publicables(manifiesto, true);
-  assert.equal(preview.length, 64);
+  assert.equal(preview.length, 73);
   for (const ruta of ["/nosotros", "/cotizar", "/preguntas-frecuentes", "/cobertura-cdmx"])
     assert.ok(preview.some(e => e.ruta === ruta), ruta);
   assert.ok(!preview.some(e => e.ruta === "/aviso-de-privacidad"));
@@ -166,4 +166,25 @@ test("la FAQ institucional remite a sus fuentes y evita duplicados literales", (
   const preguntas = general.raiz.querySelectorAll(".faq__q").map(q => q.text.trim());
   assert.equal(new Set(preguntas).size, 8);
   for (const q of preguntas) assert.ok(!preguntasPrevias.has(q), q);
+});
+
+test("CON-07 rechaza una guía sin tabla, resumen, FAQ, fuente o alt", async () => {
+  const { analizarArticulo } = await import("../lib/con07.mjs");
+  const { articulo } = await import("../../src/schemas/articulos.ts");
+  const { articulos } = await import("../../src/lib/articulos.ts");
+  const original = await readFile("src/content/articulos/cuantos-extintores-necesita-un-local.md", "utf8");
+  for (const [patron, problema] of [
+    [/^\|.*$/gm, /sin tabla/],
+    [/^> \*\*En corto\*\*.*$/gm, /sin resumen/],
+    [/^  - question:.*$/gm, /preguntas en faqs/],
+    [/^## Fuentes$/gm, /sin sección de fuentes/],
+  ]) {
+    const prueba = analizarArticulo(original.replace(patron, ""), { clavesFrontmatter: [] });
+    assert.ok(prueba.problemas.some(p => problema.test(p)), String(problema));
+  }
+  assert.ok(analizarArticulo(original + "\n![](equipo.webp)").problemas.some(p => p.includes("sin alt")));
+  const { ruta, ...frontmatter } = articulos[0];
+  assert.ok(articulo.safeParse(frontmatter).success, ruta);
+  assert.equal(articulo.safeParse({ ...frontmatter, alt: "" }).success, false);
+  assert.equal(articulo.safeParse({ ...frontmatter, fuentes: [] }).success, false);
 });

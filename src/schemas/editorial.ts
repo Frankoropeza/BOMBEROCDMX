@@ -41,8 +41,8 @@ export const pagina = z
       h1: texto,
       modulos: z.tuple([texto, texto, texto]),
       descripcion: texto.min(110).max(155),
-      secciones: z.array(texto).length(6),
-      enlaces: z.array(z.tuple([ruta, texto])).length(4),
+      secciones: z.array(texto).min(1),
+      enlaces: z.array(z.tuple([ruta, texto])).min(4),
       faq: z.array(z.tuple([texto, texto])).min(8).nullable(),
     }).strict().optional(),
     estado: z.enum(["cerrada", "aprobada"]).default("cerrada"),
@@ -55,4 +55,11 @@ export const pagina = z
       .optional(),
     descripcion: texto.optional(),
   })
-  .strict();
+  .strict().superRefine((e, ctx) => {
+    if (!e.preview) return;
+    const guia = e.ruta.startsWith("/guias/");
+    const cantidad = guia ? 1 : e.ruta === "/guias" ? 4 : 6;
+    if (e.preview.secciones.length !== cantidad || (!guia && e.preview.enlaces.length !== 4)) {
+      ctx.addIssue({ code: "custom", message: "Secciones o enlaces incompatibles con el molde editorial" });
+    }
+  });

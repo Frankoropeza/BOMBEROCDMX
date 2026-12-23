@@ -13,6 +13,7 @@ interface Props {
 const { entrada, migas, secundario, guia, badges } = Astro.props
 const foto = entrada.preview?.foto
 const etiqueta = badges ? 'Ficha técnica' : guia ? 'Guía normativa' : entrada.ruta.startsWith('/servicios/') ? 'Servicio'
+  : entrada.ruta.startsWith('/guias') ? 'Guías de decisión'
   : entrada.preview?.familia || entrada.ruta === '/extintores' ? 'Familia de catálogo'
   : entrada.ruta.startsWith('/soluciones/') ? 'Soluciones por giro' : 'Bombero CDMX'
 const cotizar = entrada.ruta === '/cotizar'

@@ -1,0 +1,24 @@
+---
+import { getEntry, render } from "astro:content";
+import { execFileSync } from "node:child_process";
+import "../styles/typography.css";
+
+interface Props { ruta: string }
+const { ruta } = Astro.props;
+const slug = ruta.split("/").pop()!;
+const guia = await getEntry("articulos", slug);
+if (!guia) throw new Error("Guía ausente en la colección: " + ruta);
+const { Content, headings } = await render(guia);
+const fecha = execFileSync("git", ["log", "-1", "--format=%cs", "--", "src/content/articulos/" + slug + ".md"], { encoding: "utf8" }).trim() || guia.data.fecha;
+---
+<div class="con-lateral cuerpo-guia">
+  <aside class="tarjeta indice-guia" aria-label="Índice del artículo">
+    <strong>En esta guía</strong>
+    <ul>{headings.filter(h => h.depth === 2).map(h => <li><a href={'#'+h.slug}>{h.text}</a></li>)}
+      <li><a href="#preguntas">{guia.data.faqTitulo}</a></li></ul>
+  </aside>
+  <article class="principal lectura prosa--medida">
+    <p>Fecha de edición <time datetime={fecha}>{fecha}</time></p>
+    <Content/>
+  </article>
+</div>

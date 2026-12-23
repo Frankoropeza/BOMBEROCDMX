@@ -19,7 +19,19 @@ const editoriales = fichas.filter(f => f.publicable).map(f => ({
     foto: f.imagen ? { direccion: "catalogo", nombre: f.imagen.src.split("/")[1] } : undefined,
   },
 }));
-export const manifiesto = pagina.array().parse([...mapa, ...editoriales]);
+import { articulos } from "./articulos.ts";
+
+const guias = articulos.map(g => ({
+  ruta: g.ruta, consulta: g.title, estado: "aprobada",
+  preview: {
+    fuente: g.fuentes.map(f => f.titulo).join(" · "), h1: g.title, resumen: g.apertura,
+    modulos: g.tripleta, descripcion: g.description,
+    enlaces: g.relacionados, faq: g.faqs.map(f => [f.question, f.answer]),
+    foto: { direccion: "catalogo", nombre: g.heroImage },
+    secciones: [g.faqTitulo],
+  },
+}));
+export const manifiesto = pagina.array().parse([...mapa, ...editoriales, ...guias]);
 const destino = process.env.BOMBEROCDMX_DESTINO;
 const previewLocal = destino === "preview" && !process.env.CF_PAGES && process.env.CI !== "true"
   && process.env.BOMBEROCDMX_PRODUCCION !== "1";

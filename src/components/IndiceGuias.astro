@@ -1,0 +1,15 @@
+---
+import { articulos } from "../lib/articulos";
+import Foto from "./Foto.astro";
+const grupos = [
+  ["Extintores", "Guías sobre selección y mantenimiento de extintores"],
+  ["Protección civil", "Guías sobre inspección, PIPC y señalización en CDMX"],
+  ["Brigadas", "Guía sobre brigadas contra incendio"],
+];
+---
+{grupos.map(([grupo, titulo]) => <section><h2>{titulo}</h2>
+  <ul class="rejilla tarjetas-servicios">{articulos.filter(g => g.grupo === grupo).map(g => <li class="tarjeta">
+    <figure><Foto direccion="catalogo" nombre={g.heroImage} sizes="(max-width:600px) 90vw, 32vw"/><figcaption>Ilustración generada con IA.</figcaption></figure>
+    <h3><a href={g.ruta}>{g.title}</a></h3><p>{g.pregunta}</p>
+  </li>)}</ul>
+</section>)}
