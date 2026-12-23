@@ -4918,15 +4918,5 @@
         "nombre": "senalizacion-proteccion-civil"
       }
     }
-  },
-  {
-    "ruta": "/guias/rutas-de-evacuacion-y-lamparas-de-emergencia",
-    "consulta": "rutas de evacuacion y lamparas de emergencia",
-    "estado": "cerrada"
-  },
-  {
-    "ruta": "/guias/extintor-clase-k-en-cocinas",
-    "consulta": "extintor clase k en cocinas",
-    "estado": "cerrada"
   }
 ]

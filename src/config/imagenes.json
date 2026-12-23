@@ -318,5 +318,15 @@
     "alt": "Taller técnico limpio con banco de prueba hidrostática, manómetros analógicos, mangueras trenzadas y cilindro rojo liso asegurado dentro de jaula metálica",
     "origen": "ia",
     "licencia": "render-propio"
+  },
+  "catalogo/guia-rutas-evacuacion-lamparas": {
+    "alt": "Pasillo de evacuación despejado con puerta de emergencia con barra de empuje, señal verde con pictograma y lámpara LED de dos faros encendida",
+    "origen": "ia",
+    "licencia": "render-propio"
+  },
+  "catalogo/guia-extintor-clase-k-cocinas": {
+    "alt": "Cocina industrial limpia de acero inoxidable con freidoras y campana junto a un extintor rojo liso montado en muro al lado de la puerta de salida",
+    "origen": "ia",
+    "licencia": "render-propio"
   }
 }

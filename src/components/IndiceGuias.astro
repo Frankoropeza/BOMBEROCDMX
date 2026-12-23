@@ -1,14 +1,27 @@
 ---
 import { articulos } from "../lib/articulos";
 import Foto from "./Foto.astro";
+const orden = [
+  "/guias/pqs-co2-o-agente-limpio",
+  "/guias/cuantos-extintores-necesita-un-local",
+  "/guias/extintor-clase-k-en-cocinas",
+  "/guias/como-leer-etiqueta-y-collarin-del-extintor",
+  "/guias/prueba-hidrostatica-cuando-toca",
+  "/guias/rutas-de-evacuacion-y-lamparas-de-emergencia",
+  "/guias/senalizacion-de-emergencia-colores-y-tamanos",
+  "/guias/inspeccion-proteccion-civil-cdmx",
+  "/guias/programa-interno-proteccion-civil-quien-esta-obligado",
+  "/guias/brigadas-contra-incendio-integrantes-y-capacitacion"
+];
+const ordenados = [...articulos].sort((a, b) => orden.indexOf(a.ruta) - orden.indexOf(b.ruta));
 const grupos = [
-  ["Extintores", "Guías sobre selección y mantenimiento de extintores"],
-  ["Protección civil", "Guías sobre inspección, PIPC y señalización en CDMX"],
-  ["Brigadas", "Guía sobre brigadas contra incendio"],
+  ["Extintores", "Extintores y mantenimiento"],
+  ["Protección civil", "Evacuación, señalización y protección civil en CDMX"],
+  ["Brigadas", "Brigadas y capacitación"],
 ];
 ---
 {grupos.map(([grupo, titulo]) => <section><h2>{titulo}</h2>
-  <ul class="rejilla tarjetas-servicios">{articulos.filter(g => g.grupo === grupo).map(g => <li class="tarjeta">
+  <ul class="rejilla tarjetas-servicios">{ordenados.filter(g => g.grupo === grupo).map(g => <li class="tarjeta">
     <figure><Foto direccion="catalogo" nombre={g.heroImage} sizes="(max-width:600px) 90vw, 32vw"/><figcaption>Ilustración generada con IA.</figcaption></figure>
     <h3><a href={g.ruta}>{g.title}</a></h3><p>{g.pregunta}</p>
   </li>)}</ul>
