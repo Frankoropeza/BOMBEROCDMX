@@ -11,7 +11,7 @@
       "Leyes y NOMs",
       "Bombero CDMX"
     ],
-    "descripcion": "Consulta la normativa incendios CDMX: guías técnicas de leyes y NOMs federales y locales con enlaces oficiales y citas verificadas en Bombero CDMX.",
+    "descripcion": "Normativa contra incendios en CDMX: leyes locales y NOMs federales explicadas con citas verificadas y enlaces a la fuente oficial, por Bombero CDMX.",
     "secciones": [
       "Leyes locales aplicables en la Ciudad de México",
       "Normas Oficiales Mexicanas (NOM) en materia de incendios y señalización",
@@ -109,7 +109,7 @@
   },
   "variantesDescripcion": [
     [
-      "normativa contra incendios en CDMX"
+      "Normativa contra incendios en CDMX"
     ],
     [
       "leyes locales y NOMs federales"

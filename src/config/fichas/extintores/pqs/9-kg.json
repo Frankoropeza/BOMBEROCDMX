@@ -122,7 +122,7 @@
     "Mayor Capacidad CDMX",
     "Bombero CDMX"
   ],
-  "descripcion": "Conoce el extintor PQS 9 kg de mayor capacidad CDMX: especificaciones citadas de la Guía VII NOM-002, colocación y mantenimiento en Bombero CDMX.",
+  "descripcion": "Extintor PQS 9 kg de mayor capacidad para inmuebles de CDMX: especificaciones de la Guía VII de la NOM-002, colocación y mantenimiento. Bombero CDMX.",
   "publicable": true,
   "h1": "Extintor PQS 9 kg: ficha técnica de mayor capacidad portátil en CDMX",
   "badges": [
@@ -156,5 +156,12 @@
       "servicio de prueba hidrostática de cilindros"
     ]
   ],
-  "actualizacion": "2026-12-23"
+  "actualizacion": "2026-12-23",
+  "variantesDescripcion": [
+    [],
+    [
+      "mayor capacidad para inmuebles de CDMX"
+    ],
+    []
+  ]
 }

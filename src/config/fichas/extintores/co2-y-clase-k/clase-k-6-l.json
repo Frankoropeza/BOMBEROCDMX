@@ -122,7 +122,7 @@
     "Químico Húmedo CDMX",
     "Bombero CDMX"
   ],
-  "descripcion": "Conoce el extintor Clase K 6 L de químico húmedo CDMX para cocinas comerciales y freidoras: distancia máxima 10 m NOM-002 y revisión en Bombero CDMX.",
+  "descripcion": "Extintor Clase K 6 L de químico húmedo para cocinas comerciales y freidoras en CDMX: distancia máxima de 10 m según la NOM-002, en Bombero CDMX.",
   "publicable": true,
   "h1": "Extintor Clase K 6 L: ficha técnica para cocinas comerciales en CDMX",
   "badges": [
@@ -156,5 +156,12 @@
       "recarga y mantenimiento de extintores NOM-154"
     ]
   ],
-  "actualizacion": "2026-12-23"
+  "actualizacion": "2026-12-23",
+  "variantesDescripcion": [
+    [],
+    [
+      "químico húmedo para cocinas comerciales y freidoras en CDMX"
+    ],
+    []
+  ]
 }

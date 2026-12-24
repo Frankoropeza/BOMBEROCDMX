@@ -11,7 +11,7 @@
       "CDMX NOM-003",
       "Bombero CDMX"
     ],
-    "descripcion": "Orientación de señalización protección civil en CDMX NOM-003 para rutas de evacuación, salidas de emergencia y equipos en inmuebles con Bombero CDMX.",
+    "descripcion": "Señalización de protección civil en CDMX conforme a la NOM-003: rutas de evacuación, salidas de emergencia y equipo contra incendio en Bombero CDMX.",
     "faq": [
       [
         "¿Cuál es la función de la señalización de protección civil en un inmueble?",
@@ -93,10 +93,10 @@
   },
   "variantesDescripcion": [
     [
-      "señalización de protección civil"
+      "Señalización de protección civil"
     ],
     [
-      "CDMX y referencia NOM-003"
+      "CDMX conforme a la NOM-003"
     ],
     []
   ],

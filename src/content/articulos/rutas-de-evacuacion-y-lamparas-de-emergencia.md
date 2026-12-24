@@ -1,7 +1,8 @@
 ---
 title: "Rutas de evacuación y lámparas de emergencia en CDMX: qué exige la NOM-002"
 tripleta: ["Rutas de Evacuación", "Lámparas NOM-002", "Bombero CDMX"]
-description: "Revisa rutas de evacuación y lámparas NOM-002 en Bombero CDMX: distancia a la ruta, tiempo de evacuación, apertura de salidas y tamaño de señales."
+description: "Rutas de evacuación y lámparas de emergencia según la NOM-002: distancia a la ruta, tiempo de evacuación y tamaño de señales. Guía de Bombero CDMX."
+variantesDescripcion: [[], ["lámparas de emergencia según la NOM-002"], []]
 actualizacion: "2026-12-23"
 relatedServices: ["/servicios/programa-interno-proteccion-civil", "/servicios/asesoria-tecnica"]
 fecha: "2026-12-23"
