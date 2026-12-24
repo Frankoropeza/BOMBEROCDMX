@@ -2,6 +2,6 @@
 import { CIERRE } from '../config/site'
 ---
 <section class="section cierre-cta" data-modulo="cta" aria-labelledby="inventario-cdmx"><div class="container">
-  <p class="kicker">{CIERRE.badge}</p><h2 id="inventario-cdmx">{CIERRE.title}</h2><p>{CIERRE.desc}</p>
+  <div><p class="kicker">{CIERRE.badge}</p><h2 id="inventario-cdmx">{CIERRE.title}</h2><p>{CIERRE.desc}</p></div>
   <div class="acciones">{CIERRE.ctas.map(([href,texto]) => <a class="btn secundario" href={href}>{texto}</a>)}</div>
 </div></section>

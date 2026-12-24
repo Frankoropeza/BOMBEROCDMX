@@ -187,9 +187,14 @@ header .cabecera { min-height: var(--header-height); width: var(--container-max)
 .nav-escritorio .categorias { position: static }
 .nav-escritorio .categorias ul { width: 100%; inset: 100% 0 auto; grid-template-columns: repeat(3,minmax(0,1fr)) }
 .nav-escritorio .categorias[open] ul { display: grid }
-.portada .secmenu small { display: block; font-weight: 400 }
-.portada .secmenu a { text-decoration: none; line-height: 1.35; gap: .4rem; padding-inline: .75rem }
-.portada .secmenu a:hover { text-decoration: underline }
-.portada .secmenu .secbtn__top { font-weight: 600 }
 .portada .category-card img { aspect-ratio: 16/9 }
 .portada [data-modulo="familias"] li:nth-child(2) picture img,.portada [data-modulo="familias"] li:nth-child(6) picture img { object-position: center 20% }
+
+.cabecera .marca { min-height: 44px; display: inline-flex; align-items: center }
+.cabecera summary { list-style: none; display: flex; align-items: center; gap: .4rem }
+.cabecera summary::marker { content: "" }
+.cabecera summary::-webkit-details-marker { display: none }
+.categorias > summary::after { content: ""; width: .45em; height: .45em; border: solid currentColor; border-width: 0 1.5px 1.5px 0; transform: rotate(45deg) }
+.categorias[open] > summary::after { transform: rotate(225deg) }
+.nav-movil > summary { border: 1px solid var(--c-line-strong); border-radius: var(--radius-btn); padding-inline: .6rem }
+.canales-cotizacion { display: flex; flex-wrap: wrap; gap: 1rem; }

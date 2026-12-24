@@ -9,8 +9,8 @@ const { detalle:d } = Astro.props
 <article class="detalle-familia">
   <div><p class="kicker">{d.eyebrow}</p><h3>{d.title}</h3><p><strong>{d.tagline}</strong></p>
     {d.body.map(texto => <p class="argumento">{texto}</p>)}
-    <ul>{d.points.map(p => <li>{typeof p === 'string' ? p : <><a href={p.href}>{p.text}</a> · {p.desc}</>}</li>)}</ul>
-    <div class="acciones"><a href={d.cta.href}>{d.cta.text}</a><a href={d.link.href}>{d.link.text}</a></div>
+    <ul class="lista-criterios">{d.points.map(p => <li>{typeof p === 'string' ? p : <><a href={p.href}>{p.text}</a> · {p.desc}</>}</li>)}</ul>
+    <div class="acciones"><a class="btn primario" href={d.cta.href}>{d.cta.text}</a><a href={d.link.href}>{d.link.text}</a></div>
   </div>
   <div class="galeria">{d.gallery.map((ruta,i) => {
     const [direccion,nombre] = ruta.split('/')

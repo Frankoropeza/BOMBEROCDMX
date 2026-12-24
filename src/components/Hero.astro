@@ -13,5 +13,17 @@ const { badge, title, accent, subtitle, descRight, ctas } = Astro.props
 .hero__inner { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); align-items: center; gap: var(--space-fluid-32-80) }
 h1 { font-size: var(--text-fluid-40-68) }
 h1 span { color: var(--c-primary-on-dark) }
-@media (max-width: 768px) { .hero__inner { grid-template-columns: 1fr } }
+.acciones .btn { flex: 0 1 auto; padding-inline: .85rem; font-size: var(--text-sm); text-align: center }
+@media (min-width: 1280px) {
+  .hero-portada { display: grid; align-items: center; min-block-size: 38.0625rem }
+}
+@media (max-width: 768px) {
+  .hero-portada { padding-block: var(--space-fluid-24-36) }
+  .hero__inner { grid-template-columns: 1fr; gap: var(--space-fluid-20-32) }
+  h1 { font-size: var(--text-fluid-32-52); margin-block-end: .35em }
+  .hero__inner p { margin-block: 0 .75em }
+  .hero__right { font-size: .9375rem; line-height: 1.45 }
+  .hero__right p:last-child { margin-bottom: 0 }
+  .acciones { margin-top: .75rem; gap: .5rem }
+}
 </style>

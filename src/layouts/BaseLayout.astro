@@ -1,4 +1,5 @@
 ---
+import '../styles/typography.css'
 import TopBar from '../components/TopBar.astro'
 import Footer from '../components/Footer.astro'
 import MetasSociales from '../components/MetasSociales.astro'
@@ -9,14 +10,11 @@ import fuenteDisplay from '../assets/fuentes/barlow-condensed-es-700.woff2?url'
 import { imagen, tamanosInterior, variantesFoto } from '../lib/imagenes'
 import Breadcrumbs from '../components/Breadcrumbs.astro'
 import Header from '../components/Header.astro'
-import IconosMarca from '../components/IconosMarca.astro'
+import HeadSitio from '../components/HeadSitio.astro'
 import BarraContacto from '../components/BarraContacto.astro'
 import { publicables } from '../lib/rutas'
 import { fotoSocial, rutaSocial } from '../lib/foto-social'
 import { buildMeta } from '../lib/seo'
-import '../styles/sitio.css'
-import '../styles/typography.css'
-import '../styles/mobile.css'
 interface Props { entrada: ReturnType<typeof publicables>[number]; migas?: { ruta:string; nombre:string }[] }
 const { entrada, migas } = Astro.props
 const portada = entrada.ruta === '/'
@@ -30,11 +28,11 @@ const fotoPrioritaria = !portada && social && await getImage({
 ---
 <!doctype html>
 <html lang="es-MX"><head>
-  <meta charset="utf-8"/><meta name="viewport" content="width=device-width,initial-scale=1"/>
+  <HeadSitio/>
   {fotoPrioritaria && <link rel="preload" as="image" type="image/avif" imagesrcset={fotoPrioritaria.srcSet.attribute} imagesizes={tamanosInterior} fetchpriority="high"/>}
   {[fuenteDisplay, fuenteCuerpo, fuenteControles].map(href => <link rel="preload" as="font" href={href} type="font/woff2" crossorigin/>)}
   <MetasSociales {...meta} imagen={rutaSocial(social)} alt={social && imagen(social.direccion, social.nombre).alt} {articulo}/>
-  <IconosMarca/><title>{meta.title}</title><meta name="description" content={meta.description}/>
+  <title>{meta.title}</title><meta name="description" content={meta.description}/>
   <link rel="canonical" href={meta.canonical}/>
 </head><body id="inicio" class:list={[{portada}]}>
 <TopBar/>

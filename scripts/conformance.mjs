@@ -1,9 +1,11 @@
 import assert from 'node:assert/strict';
+import { comprobarCascada } from './gates/cascada.mjs';
 import { cargarPaginas } from './gates/lib.mjs';
 import { familias } from '../src/config/catalogo.ts';
 import mapa from '../src/config/mapa-keywords.json' with { type: 'json' };
 
 const paginas = cargarPaginas();
+comprobarCascada(paginas);
 const { raiz } = paginas.find(p => p.ruta === '/') ?? {};
 assert.ok(raiz, 'Portada compilada ausente');
 const hijos = raiz.querySelector('main').childNodes.filter(n => n.nodeType === 1);
@@ -34,7 +36,14 @@ assert.equal(fotos.length, 59);
 assert.equal(new Set(fotos.map(f => f.getAttribute('src'))).size, 59);
 assert.ok(fotos.every(f => f.getAttribute('loading') === 'lazy' && f.getAttribute('decoding') === 'async'));
 assert.ok(bloques.familias.querySelector('img'));
-assert.equal(raiz.text.split('Imagen ilustrativa').length - 1, 1);
+for (const modulo of hijos) {
+  const rotulos = modulo.querySelectorAll('.rotulo-foto').map(el => el.text.trim());
+  assert.deepEqual(rotulos, modulo.querySelector('img') ? ['Imagen ilustrativa'] : []);
+}
+for (const enlace of raiz.querySelectorAll('.secbtn')) {
+  assert.ok(enlace.querySelector('.secbtn__top')?.text.trim() && enlace.querySelector('small')?.text.trim());
+  assert.equal(enlace.hasAttribute('aria-label'), false, 'La franja toma el nombre de su texto visible');
+}
 assert.equal(bloques.guias.querySelectorAll('h3 a').length, 4);
 assert.deepEqual(bloques.faq.querySelectorAll('details').map(d => [
   d.querySelector('summary').text.trim(), d.querySelector('.faq__a').text.trim(),

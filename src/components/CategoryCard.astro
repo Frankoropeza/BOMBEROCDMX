@@ -12,6 +12,6 @@ const [direccion,nombre] = card.foto.split('/')
   <div class="card-body"><span class="kicker">{card.badge}</span>
     <Titulo><a href={card.href}>{card.title}</a></Titulo><p>{card.blurb}</p>
     {card.links && <ul>{card.links.map(l => <li><a href={l.href}>{l.text}</a></li>)}</ul>}
-    <a class="card-link" href={card.href}>{card.cta}</a>
+    <a class="btn primario card-link" href={card.href}>{card.cta}</a>
   </div>
 </article>

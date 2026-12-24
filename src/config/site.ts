@@ -211,7 +211,7 @@ export const CONTENIDO_PORTADA = {
     },
     {
       title: "Documentación a revisar en mantenimiento y prueba hidrostática",
-      body: "Al contratar [recarga y mantenimiento de extintores](/servicios/recarga-y-mantenimiento-de-extintores), la [guía de la NOM-154-SCFI-2005](/normativa-cdmx/nom-154-scfi) explica cómo comprobar el **dictamen del prestador, la etiqueta de servicio y el collarín** en cilindros PQS de presión contenida con manómetro. Conforme a la referencia de la NOM-154-SCFI-2005, cuando un cilindro no cuenta con marca clara de la fecha de prueba hidrostática corresponde efectuar la prueba y colocar una placa permanente.",
+      body: "Al contratar [recarga y mantenimiento de extintores](/servicios/recarga-y-mantenimiento-de-extintores), la [guía de la NOM-154-SCFI-2005](/normativa-cdmx/nom-154-scfi) explica cómo comprobar el **dictamen del prestador, la etiqueta de servicio y el collarín** en cilindros PQS de presión contenida con manómetro. Conforme a la referencia de la NOM-154-SCFI-2005, cuando un cilindro no cuenta con marca clara de la fecha de [prueba hidrostática](/servicios/prueba-hidrostatica) corresponde efectuar la prueba y colocar una placa permanente.",
     },
     {
       title: "Cómo organizar el inventario según el uso del edificio",

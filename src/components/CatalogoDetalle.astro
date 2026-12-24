@@ -10,6 +10,6 @@ const {direccion} = Astro.props
   <section class="detalle"><div class="wrap bloque"><h2>Equipo por familia</h2>{familiasMuestra.map((f,i) => <article><div><h3 id={f.id}>{f.nombre}</h3><p>{f.detalle}</p></div><Foto direccion={direccion} nombre={'fam-'+(i+1)} sizes="(max-width: 620px) 92vw, 36vw"/></article>)}</div></section>
 ) : (
   <section data-modulo="detalle" class="section"><div class="container">
-    <SectionHeading modulo="detalle"/>
+    <SectionHeading modulo="detalle" conFoto/>
     {FAMILIAS_PORTADA.map(f => <CategoryDetail detalle={f.detalle}/>)}</div></section>
 )}

@@ -2,4 +2,6 @@
 import { SITE } from '../config/site'
 ---
 <aside class="topbar"><div class="wrap">{SITE.topbarClaim}</div></aside>
-<style>.topbar { background: var(--c-ink); color: var(--c-on-dark); border-bottom: 2px solid var(--c-primary); padding-block: .375rem }</style>
+<style>.topbar { background: var(--c-ink); color: var(--c-on-dark); border-bottom: 2px solid var(--c-primary); padding-block: .375rem }
+@media (max-width: 480px) { .topbar { padding-block: .125rem } }
+</style>

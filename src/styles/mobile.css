@@ -23,5 +23,5 @@
 }
 
 @media (max-width: 480px) {
-  .topbar .wrap { font-size: .625rem; white-space: nowrap; overflow: hidden; text-overflow: ellipsis }
+  .topbar .wrap { font-size: .625rem; white-space: normal; text-wrap: balance; letter-spacing: .035em }
 }

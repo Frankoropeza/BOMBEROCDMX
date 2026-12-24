@@ -4,13 +4,20 @@ interface Props { items: {href:string; text:string; sub:string}[]; cierre?: bool
 const { items, cierre } = Astro.props
 ---
 <nav data-modulo={cierre ? "cierre" : "menu"} class="secmenu" aria-label={cierre ? "Accesos finales del sitio" : "Secciones de la portada"}><div class="container">
-  {items.map(({href,text,sub}) => <a class="secbtn" href={href} aria-label={text}><span class="secbtn__top">{text}</span><small>{sub}</small></a>)}
-  <a class="secbtn secbtn--cta" href={MENU_COTIZAR.href} aria-label={MENU_COTIZAR.text}>{MENU_COTIZAR.text}<small>{MENU_COTIZAR.sub}</small></a>
+  {items.map(({href,text,sub}) => <a class="secbtn" href={href}><span class="secbtn__top">{text}</span><small>{sub}</small></a>)}
+  <a class="secbtn secbtn--cta" href={MENU_COTIZAR.href}><span class="secbtn__top">{MENU_COTIZAR.text}</span><small>{MENU_COTIZAR.sub}</small></a>
 </div></nav>
 <style>
+.secmenu { border-block: 1px solid var(--c-border); background: var(--c-card) }
 .secmenu .container { display: grid; grid-template-columns: repeat(7,minmax(0,1fr)) }
-.secbtn { min-width: 0; padding: 1rem; border: 1px solid var(--c-border); display: grid; align-items: center; }
-.secbtn__top { min-width: 0; }
+.secbtn { min-width: 0; padding: 1rem .625rem; border-inline-start: 1px solid var(--c-border);
+  display: flex; flex-direction: column; align-items: center; justify-content: center;
+  gap: .25rem; text-align: center; text-decoration: none; line-height: 1.35; color: var(--c-ink); }
+.secbtn__top { min-width: 0; font-weight: 600 }
+.secbtn small { color: var(--c-muted) }
+.secbtn:hover .secbtn__top { text-decoration: underline }
+.secbtn--cta small { color: inherit }
 .secbtn--cta { background: var(--c-primary); color: var(--c-on-primary) }
-@media (max-width: 768px) { .secmenu .container { grid-template-columns: 1fr 1fr } }
+@media (max-width: 768px) {
+.secmenu .container { grid-template-columns: 1fr 1fr } .secbtn { border-bottom: 1px solid var(--c-border) } }
 </style>
