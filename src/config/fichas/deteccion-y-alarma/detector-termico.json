@@ -44,7 +44,6 @@
   "solucion": "/soluciones/restaurantes-y-cocinas",
   "servicio": "/servicios/instalacion-de-sistemas",
   "claseDeFuego": null,
-  "usoPrevisto": "El detector térmico se cotiza para cocinas y cuartos de máquinas donde el proyecto contemple detección por temperatura.",
   "specs": [
     {
       "nombre": "Acceso sin obstrucciones",
@@ -117,5 +116,6 @@
     "licencia": "render-propio"
   },
   "publicable": true,
-  "actualizacion": "2026-12-23"
+  "actualizacion": "2026-12-23",
+  "definicion": "El detector térmico se cotiza para cocinas y cuartos de máquinas donde el proyecto contemple detección por temperatura."
 }

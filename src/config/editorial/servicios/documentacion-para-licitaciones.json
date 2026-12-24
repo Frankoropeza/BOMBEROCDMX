@@ -5,13 +5,13 @@
   "preview": {
     "fuente": "SEO-BOMBEROCDMX-F1-L5 · DATOS-BOMBEROCDMX-F1-L5",
     "h1": "Documentación para licitaciones de equipo contra incendio en CDMX",
-    "resumen": "BOMBERO CDMX ofrece documentación para licitaciones en la Ciudad de México.",
+    "resumen": "El servicio ayuda a organizar la información de equipo que pide una convocatoria. Comparte bases, anexos técnicos y partidas, y pide la relación de documentos por partida.",
     "modulos": [
-      "Documentación Licitaciones",
-      "Equipo en CDMX",
+      "Documentación para Licitación",
+      "Equipo CDMX",
       "Bombero CDMX"
     ],
-    "descripcion": "Documentación para licitaciones de equipo en CDMX: integración de fichas técnicas, manuales y especificaciones del catálogo, con Bombero CDMX.",
+    "descripcion": "Documentación para licitación de equipo en CDMX: fichas técnicas, manuales y relación de documentos por partida de la convocatoria, con Bombero CDMX.",
     "secciones": [
       "Qué abarca el apoyo en documentación para licitaciones",
       "Organizaciones y áreas de compras que lo utilizan",
@@ -101,10 +101,10 @@
     }
   },
   "variantesDescripcion": [
-    [
-      "Documentación para licitaciones"
-    ],
     [],
+    [
+      "equipo en CDMX"
+    ],
     []
   ],
   "actualizacion": "2026-12-22"

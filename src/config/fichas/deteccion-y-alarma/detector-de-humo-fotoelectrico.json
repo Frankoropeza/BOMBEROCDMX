@@ -3,7 +3,6 @@
   "familiaPadre": "/deteccion-y-alarma",
   "tipo": "Detector de humo fotoeléctrico",
   "claseDeFuego": null,
-  "usoPrevisto": "Para ampliar la detección de humo en oficinas, el instalador puede cotizar un detector fotoeléctrico identificando primero el sistema que recibirá la señal.",
   "specs": [
     {
       "nombre": "Clasificación orientativa",
@@ -32,6 +31,7 @@
     }
   ],
   "aplicaciones": [
+    "Para ampliar la detección de humo en oficinas, el instalador puede cotizar un detector fotoeléctrico identificando primero el sistema que recibirá la señal.",
     "En una remodelación, documenta la ubicación de las divisiones y el plafón junto con la referencia del panel existente."
   ],
   "cotizacion": [
@@ -126,5 +126,6 @@
       "guía de la NOM-002-STPS-2010 y Guía IV"
     ]
   ],
-  "actualizacion": "2026-12-23"
+  "actualizacion": "2026-12-23",
+  "definicion": "El detector fotoeléctrico para detección de humo."
 }

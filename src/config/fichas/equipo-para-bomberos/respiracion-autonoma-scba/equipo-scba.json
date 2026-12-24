@@ -43,7 +43,6 @@
   "solucion": "/soluciones/industria-y-bodegas",
   "servicio": "/servicios/mantenimiento-scba",
   "claseDeFuego": null,
-  "usoPrevisto": "Para comparar conjuntos de respiración autónoma conviene identificar por separado cilindro, máscara y arnés.",
   "specs": [
     {
       "nombre": "Norma de referencia sectorial",
@@ -62,6 +61,7 @@
     }
   ],
   "aplicaciones": [
+    "Para comparar conjuntos de respiración autónoma conviene identificar por separado cilindro, máscara y arnés.",
     "Para una brigada industrial, documenta qué estación de llenado y qué tallas de máscara se consideran."
   ],
   "cotizacion": [
@@ -111,5 +111,6 @@
   },
   "publicable": true,
   "fuente": "DATOS-BOMBEROCDMX-F2-L6",
-  "actualizacion": "2026-12-23"
+  "actualizacion": "2026-12-23",
+  "definicion": "El equipo SCBA de aire comprimido para bomberos y brigadas."
 }

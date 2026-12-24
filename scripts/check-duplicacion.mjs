@@ -140,7 +140,7 @@ if (existsSync(archivoFichas) || existsSync(carpetaFichas)) {
     : Object.values(JSON.parse(readFileSync(archivoFichas, 'utf8')));
   const vistos = new Map();
   for (const f of fichas) {
-    const textos = [f.usoPrevisto, ...f.aplicaciones, ...f.cotizacion, f.mantenimiento, ...f.faq.flat()];
+    const textos = [f.definicion, ...f.aplicaciones, ...f.cotizacion, f.mantenimiento, ...f.faq.flat()];
     for (const texto of textos) {
       const clave = normalize(texto);
       const anterior = vistos.get(clave);

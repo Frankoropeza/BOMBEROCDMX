@@ -3,7 +3,6 @@
   "familiaPadre": "/extintores/co2-y-clase-k",
   "tipo": "Extintor de químico húmedo · variante 6 L",
   "claseDeFuego": "A, B y K",
-  "usoPrevisto": "Para una cocina comercial se puede cotizar un extintor de químico húmedo a partir de los equipos de cocción y del agente descrito por el fabricante.",
   "specs": [
     {
       "nombre": "Referencia NOM-002 Guía VII (orientativa)",
@@ -52,6 +51,7 @@
     }
   ],
   "aplicaciones": [
+    "Para una cocina comercial se puede cotizar un extintor de químico húmedo a partir de los equipos de cocción y del agente descrito por el fabricante.",
     "En un restaurante, enumera las freidoras y entrega un croquis que distinga la línea caliente de la zona de lavado."
   ],
   "cotizacion": [
@@ -163,5 +163,6 @@
       "químico húmedo para cocinas comerciales y freidoras en CDMX"
     ],
     []
-  ]
+  ],
+  "definicion": "Extintor Clase K 6 L de químico húmedo para cocinas comerciales y freidoras en CDMX."
 }

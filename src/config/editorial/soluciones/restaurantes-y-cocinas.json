@@ -7,11 +7,11 @@
     "h1": "Equipo contra incendio para restaurantes y cocinas comerciales en CDMX",
     "resumen": "Separa la cocina del comedor al preparar una consulta de equipo contra incendio. Describe los aparatos de cocción y transcribe la etiqueta de cada extintor.",
     "modulos": [
-      "Extintores Restaurantes",
-      "Cocinas en CDMX",
+      "Extintores para Restaurantes",
+      "Cocinas CDMX",
       "Bombero CDMX"
     ],
-    "descripcion": "Extintores para restaurantes y cocinas en CDMX: clase K, polvo químico seco, señalización de emergencia y servicios técnicos, con Bombero CDMX.",
+    "descripcion": "Extintores para restaurantes y cocinas de CDMX: clase K, polvo químico seco, señalización de emergencia y servicios técnicos, con Bombero CDMX.",
     "secciones": [
       "Riesgos térmicos en cocinas, freidoras, campanas y áreas de comensales",
       "Extintores clase K para aceites y grasas y PQS para áreas generales",
@@ -98,10 +98,10 @@
     ]
   },
   "variantesDescripcion": [
-    [
-      "Extintores para restaurantes"
-    ],
     [],
+    [
+      "cocinas de CDMX"
+    ],
     []
   ],
   "actualizacion": "2026-12-22"

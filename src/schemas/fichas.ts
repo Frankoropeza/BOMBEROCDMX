@@ -27,7 +27,7 @@ export const ficha = z.object({
   solucion: ruta,
   servicio: ruta,
   claseDeFuego: texto.nullable(),
-  usoPrevisto: texto,
+  definicion: texto,
   specs: z.array(especificacion).min(1),
   aplicaciones: z.array(texto).min(1),
   cotizacion: z.array(texto).min(1),

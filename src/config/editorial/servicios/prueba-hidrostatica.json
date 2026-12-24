@@ -5,13 +5,13 @@
   "preview": {
     "fuente": "SEO-BOMBEROCDMX-F1-L5 · DATOS-BOMBEROCDMX-F1-L5",
     "h1": "Prueba hidrostática de extintores en CDMX",
-    "resumen": "BOMBERO CDMX ofrece prueba hidrostática en la Ciudad de México.",
+    "resumen": "La prueba hidrostática evalúa el cilindro del extintor bajo presión hidráulica. Identifica el cilindro por sus marcas, reúne sus pruebas anteriores y pide el reporte del resultado.",
     "modulos": [
       "Prueba Hidrostática CDMX",
-      "Cilindros Equipo",
+      "Para Extintores",
       "Bombero CDMX"
     ],
-    "descripcion": "Prueba hidrostática en CDMX para cilindros de equipo contra incendio, con referencia al numeral 5.6 de la NOM-154-SCFI. Servicio en Bombero CDMX.",
+    "descripcion": "Prueba hidrostática en CDMX para extintores y sus cilindros, con referencia al numeral 5.6 de la NOM-154-SCFI: qué reporte pedir. Bombero CDMX.",
     "secciones": [
       "Qué es la prueba hidrostática en cilindros de extintores",
       "Referencia del numeral 5.6 de la NOM-154-SCFI-2005",
@@ -106,9 +106,7 @@
     [
       "Prueba hidrostática en CDMX"
     ],
-    [
-      "cilindros de equipo"
-    ],
+    [],
     []
   ],
   "actualizacion": "2026-12-22"

@@ -3,7 +3,6 @@
   "familiaPadre": "/extintores/agentes-limpios",
   "tipo": "Extintor de agente limpio · variante 4.5 kg",
   "claseDeFuego": "A, B y C",
-  "usoPrevisto": "En salas de equipos, el responsable del inmueble puede solicitar un extintor de agente limpio identificando desde la cotización la sustancia ofrecida.",
   "specs": [
     {
       "nombre": "Referencia NOM-002 Guía VII (orientativa)",
@@ -52,6 +51,7 @@
     }
   ],
   "aplicaciones": [
+    "En salas de equipos, el responsable del inmueble puede solicitar un extintor de agente limpio identificando desde la cotización la sustancia ofrecida.",
     "En una sala de servidores, adjunta el inventario de equipos y las condiciones del recinto para la revisión del responsable técnico."
   ],
   "cotizacion": [
@@ -156,5 +156,6 @@
       "guía técnica de la NOM-002-STPS-2010"
     ]
   ],
-  "actualizacion": "2026-12-23"
+  "actualizacion": "2026-12-23",
+  "definicion": "Agente limpio 4.5 kg, extintor sin residuo para salas de cómputo y equipo electrónico."
 }

@@ -7,11 +7,11 @@
     "h1": "Soluciones contra incendio por tipo de inmueble en CDMX",
     "resumen": "Elige el uso del inmueble para organizar el inventario, identificar el equipo y preparar una consulta con el servicio correspondiente.",
     "modulos": [
-      "Soluciones por Inmueble",
-      "Giro en CDMX",
+      "Soluciones Contra Incendio",
+      "Empresas en CDMX",
       "Bombero CDMX"
     ],
-    "descripcion": "Explora soluciones por inmueble según el giro en CDMX: oficinas, restaurantes, condominios, industria y escuelas con equipo en Bombero CDMX.",
+    "descripcion": "Soluciones contra incendio para empresas en CDMX por tipo de inmueble: oficinas, restaurantes, condominios, industria y escuelas, en Bombero CDMX.",
     "secciones": [
       "Por qué el equipo contra incendio cambia según el giro del inmueble",
       "Oficinas, restaurantes y establecimientos comerciales",

@@ -43,7 +43,6 @@
   "solucion": "/soluciones/industria-y-bodegas",
   "servicio": "/servicios/instalacion-de-sistemas",
   "claseDeFuego": null,
-  "usoPrevisto": "La toma existente y el espacio de apertura de la puerta determinan qué gabinete conviene cotizar.",
   "specs": [
     {
       "nombre": "Color de seguridad para equipo contra incendio",
@@ -67,6 +66,7 @@
     }
   ],
   "aplicaciones": [
+    "La toma existente y el espacio de apertura de la puerta determinan qué gabinete conviene cotizar.",
     "En un estacionamiento, documenta la posición de la tubería y el sentido de apertura del gabinete."
   ],
   "cotizacion": [
@@ -122,5 +122,6 @@
   },
   "publicable": true,
   "fuente": "DATOS-BOMBEROCDMX-F2-L6",
-  "actualizacion": "2026-12-23"
+  "actualizacion": "2026-12-23",
+  "definicion": "El gabinete de manguera con toma hidrante para red contra incendio."
 }

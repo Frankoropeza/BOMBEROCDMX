@@ -43,7 +43,6 @@
   "solucion": "/soluciones/industria-y-bodegas",
   "servicio": "/servicios/prueba-hidrostatica",
   "claseDeFuego": "Clases (Guía VII.1 orientativa): B y C",
-  "usoPrevisto": "Para evaluar una unidad con carro, contrasta las medidas del conjunto con las puertas y los giros del recorrido.",
   "specs": [
     {
       "nombre": "Referencia NOM-002 Guía VII (orientativa)",
@@ -92,6 +91,7 @@
     }
   ],
   "aplicaciones": [
+    "Para evaluar una unidad con carro, contrasta las medidas del conjunto con las puertas y los giros del recorrido.",
     "En el acceso a un cuarto eléctrico, mide el tramo más estrecho y documenta los cambios de nivel."
   ],
   "cotizacion": [
@@ -162,5 +162,6 @@
   },
   "publicable": true,
   "fuente": "DATOS-BOMBEROCDMX-F2-L6",
-  "actualizacion": "2026-12-23"
+  "actualizacion": "2026-12-23",
+  "definicion": "El extintor CO2 móvil como unidad sobre ruedas para áreas técnicas y eléctricas."
 }

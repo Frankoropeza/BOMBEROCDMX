@@ -3,7 +3,6 @@
   "familiaPadre": "/extintores/pqs",
   "tipo": "Extintor PQS de 4.5 kg",
   "claseDeFuego": "ABC o BC, según formulación",
-  "usoPrevisto": "La administración de una oficina puede cotizar un extintor portátil de polvo químico seco tomando como referencia el punto de montaje previsto.",
   "specs": [
     {
       "nombre": "Referencia NOM-002 Guía VII (orientativa)",
@@ -52,6 +51,7 @@
     }
   ],
   "aplicaciones": [
+    "La administración de una oficina puede cotizar un extintor portátil de polvo químico seco tomando como referencia el punto de montaje previsto.",
     "En un pasillo de oficinas, registra el espacio libre junto al soporte y el sentido de apertura de la puerta más cercana."
   ],
   "cotizacion": [
@@ -163,5 +163,6 @@
       "ficha técnica para CDMX"
     ],
     []
-  ]
+  ],
+  "definicion": "Un extintor portátil de polvo químico seco."
 }

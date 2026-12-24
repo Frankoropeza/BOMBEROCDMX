@@ -7,11 +7,11 @@
     "h1": "Equipo contra incendio para condominios y edificios habitacionales en CDMX",
     "resumen": "Organiza el inventario de áreas comunes por torre y nivel. Indica qué equipos comparte todo el conjunto y cuáles pertenecen a una sola sección.",
     "modulos": [
-      "Seguridad Condominios CDMX",
-      "Áreas Comunes",
+      "Extintores para Condominios",
+      "Edificios CDMX",
       "Bombero CDMX"
     ],
-    "descripcion": "Seguridad en condominios de CDMX y sus áreas comunes: extintores, hidrantes, señalización y referencia al artículo 58 de la GIRPC. Bombero CDMX.",
+    "descripcion": "Extintores para condominios y edificios de CDMX: áreas comunes, hidrantes, señalización y referencia al artículo 58 de la GIRPC, con Bombero CDMX.",
     "secciones": [
       "Áreas comunes críticas: estacionamientos, cubos de escaleras y cuartos de máquinas",
       "Extintores portátiles y gabinetes o hidrantes en torres habitacionales",
@@ -98,10 +98,10 @@
     ]
   },
   "variantesDescripcion": [
-    [
-      "Seguridad en condominios de CDMX"
-    ],
     [],
+    [
+      "edificios de CDMX"
+    ],
     []
   ],
   "actualizacion": "2026-12-22"

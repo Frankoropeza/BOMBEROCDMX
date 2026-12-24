@@ -1,3 +1,4 @@
+import { FAMILIAS_PORTADA } from '../config/familias-portada';
 import { fotoSocial, rutaSocial } from './foto-social';
 import { porRuta } from './rutas';
 import { CONTACT, SITE } from "../config/site";
@@ -38,10 +39,12 @@ export function nodosPagina(ruta: string, meta: { title: string; description: st
     ...(entrada && { dateModified: entrada.actualizacion, primaryImageOfPage: imagen }),
     inLanguage: "es-MX", isPartOf: sitio, about: organizacion,
   };
+  const descripcionSitio = porRuta.get("/")?.descripcion;
   const nodos: Record<string, unknown>[] = [
     { "@type": "Organization", ...organizacion, name: SITE.nombreSocial, url: SITE.url + "/",
+      description: descripcionSitio, knowsAbout: [...FAMILIAS_PORTADA.map(f => f.title), "protección civil en Ciudad de México"],
       logo: { "@type": "ImageObject", url: new URL(CONTACT.logo, SITE.url).href }, areaServed: ciudad },
-    { "@type": "WebSite", ...sitio, name: SITE.nombreSocial, url: SITE.url + "/", inLanguage: "es-MX", publisher: organizacion },
+    { "@type": "WebSite", ...sitio, description: descripcionSitio, name: SITE.nombreSocial, url: SITE.url + "/", inLanguage: "es-MX", publisher: organizacion },
     pagina,
   ];
   if (opciones.migas?.length) {
@@ -68,7 +71,7 @@ export function nodosPagina(ruta: string, meta: { title: string; description: st
     pagina.mainEntity = id("service");
     nodos.push({
       "@type": "Service", ...id("service"), name: opciones.encabezado, description: meta.description, url,
-      serviceType: opciones.encabezado?.replace(/ en CDMX$/i, ""), provider: organizacion, areaServed: ciudad,
+      category: "Servicios contra incendio", serviceType: opciones.encabezado?.replace(/ en CDMX$/i, ""), provider: organizacion, areaServed: ciudad,
     });
   }
   if (entrada && (ruta.startsWith("/normativa-cdmx/") || ruta.startsWith("/guias/"))) {

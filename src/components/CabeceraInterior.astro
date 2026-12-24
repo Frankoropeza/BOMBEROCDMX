@@ -1,4 +1,5 @@
 ---
+import { kicker } from '../config/plantillas'
 import { NAV } from "../config/site"
 import { consulta, etiquetasCortas } from '../config/interiores'
 import type { Entrada } from '../lib/rutas'
@@ -17,15 +18,12 @@ const corto = etiquetasCortas[secundario[0]] ?? nombres.get(secundario[0]) ?? se
 const etiquetaSecundaria = corto.charAt(0).toLocaleUpperCase('es-MX') + corto.slice(1)
 const contacto = entrada.ruta === '/contacto'
 const foto = entrada.preview?.foto
-const etiqueta = badges ? 'Ficha técnica' : guia ? 'Guía normativa' : entrada.ruta.startsWith('/servicios/') ? 'Servicio'
-  : entrada.ruta.startsWith('/guias') ? 'Guías de decisión'
-  : entrada.preview?.familia || entrada.ruta === '/extintores' ? 'Familia de catálogo'
-  : entrada.ruta.startsWith('/soluciones/') ? 'Soluciones por giro' : 'Bombero CDMX'
+const etiqueta = kicker(entrada.ruta, !!badges)
 const cotizar = entrada.ruta === '/cotizar'
 ---
 <section class:list={['cabecera-interior', {'sin-foto': !foto}]}>
   <div class="hero-dividido">
-    <div><span class="etiqueta"><Icono ruta={entrada.ruta}/>{etiqueta} · CDMX</span><h1>{entrada.consulta}</h1>{badges && <ul class="datos-equipo">{badges.map(t => <li>{t}</li>)}</ul>}<p class="intro">{entrada.contenido}</p>
+    <div><span class="etiqueta"><Icono ruta={entrada.ruta}/>{etiqueta}</span><h1>{entrada.consulta}</h1>{badges && <ul class="datos-equipo">{badges.map(t => <li>{t}</li>)}</ul>}<p class="intro">{entrada.contenido}</p>
       <div class="acciones">
         {guia ? <a class="btn primario" href="#pasajes">Tabla de pasajes normativos</a>
           : cotizar ? <a class="btn primario" href="#preparacion">Datos para la cotización</a>

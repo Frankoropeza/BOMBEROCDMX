@@ -3,7 +3,6 @@
   "familiaPadre": "/extintores/pqs",
   "tipo": "Extintor PQS de 9 kg",
   "claseDeFuego": "ABC o BC, según formulación",
-  "usoPrevisto": "La ficha permite a compras de una bodega comparar propuestas de extintores portátiles con la misma capacidad nominal de polvo.",
   "specs": [
     {
       "nombre": "Referencia NOM-002 Guía VII (orientativa)",
@@ -52,6 +51,7 @@
     }
   ],
   "aplicaciones": [
+    "La ficha permite a compras de una bodega comparar propuestas de extintores portátiles con la misma capacidad nominal de polvo.",
     "En almacenes, indica si el punto propuesto se encuentra junto a un andén, un pasillo de racks o un recinto separado."
   ],
   "cotizacion": [
@@ -163,5 +163,6 @@
       "mayor capacidad para inmuebles de CDMX"
     ],
     []
-  ]
+  ],
+  "definicion": "Extintor PQS 9 kg de mayor capacidad para inmuebles de CDMX."
 }

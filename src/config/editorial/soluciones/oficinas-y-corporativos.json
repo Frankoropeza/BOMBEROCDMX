@@ -7,11 +7,11 @@
     "h1": "Equipo contra incendio para oficinas y corporativos en CDMX",
     "resumen": "Identifica qué equipos administra el edificio y cuáles corresponden a los espacios de la oficina. Usa esa división al solicitar una revisión.",
     "modulos": [
-      "Equipo para Oficinas",
-      "Espacios Laborales",
+      "Extintores para Oficinas CDMX",
+      "Corporativos",
       "Bombero CDMX"
     ],
-    "descripcion": "Orientación de equipo para oficinas y espacios laborales en CDMX: extintores, detección, señalización y capacitación de brigadas en Bombero CDMX.",
+    "descripcion": "Extintores para oficinas de CDMX y corporativos: equipo por área, detección de humo, señalización y capacitación de brigadas, orientado por Bombero CDMX.",
     "secciones": [
       "Riesgos frecuentes en oficinas, salas de juntas y cuartos de servidores",
       "Extintores adecuados para áreas administrativas y equipo electrónico",
@@ -98,7 +98,9 @@
     ]
   },
   "variantesDescripcion": [
-    [],
+    [
+      "Extintores para oficinas de CDMX"
+    ],
     [],
     []
   ],

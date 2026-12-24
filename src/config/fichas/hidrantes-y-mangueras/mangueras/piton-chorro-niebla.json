@@ -44,7 +44,6 @@
   "solucion": "/soluciones/industria-y-bodegas",
   "servicio": "/servicios/capacitacion-de-brigadas",
   "claseDeFuego": null,
-  "usoPrevisto": "El pitón chorro-niebla es una boquilla para brigadas que necesitan seleccionar el patrón de descarga de una manguera compatible.",
   "specs": [
     {
       "nombre": "Acceso libre al conjunto de manguera",
@@ -132,5 +131,6 @@
     "licencia": "render-propio"
   },
   "publicable": true,
-  "actualizacion": "2026-12-23"
+  "actualizacion": "2026-12-23",
+  "definicion": "El pitón chorro-niebla es una boquilla para brigadas que necesitan seleccionar el patrón de descarga de una manguera compatible."
 }

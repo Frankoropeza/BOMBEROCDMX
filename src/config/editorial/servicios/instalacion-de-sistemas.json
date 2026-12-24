@@ -5,13 +5,13 @@
   "preview": {
     "fuente": "SEO-BOMBEROCDMX-F1-L5 · DATOS-BOMBEROCDMX-F1-L5",
     "h1": "Instalación de sistemas contra incendio en CDMX",
-    "resumen": "BOMBERO CDMX ofrece instalación de sistemas en la Ciudad de México.",
+    "resumen": "La instalación relaciona detectores, alarmas, gabinetes e hidrantes con las áreas que requieren atención. Reúne planos y dispositivos existentes, y solicita la relación de componentes instalados.",
     "modulos": [
-      "Instalación de Sistemas",
-      "Protección en CDMX",
+      "Instalación Detectores de Humo",
+      "Alarmas CDMX",
       "Bombero CDMX"
     ],
-    "descripcion": "Servicio de instalación de sistemas de protección en CDMX: detectores de humo, alarmas, gabinetes e hidrantes para inmuebles con Bombero CDMX.",
+    "descripcion": "Instalación de detectores de humo y alarmas en CDMX, además de gabinetes e hidrantes: qué planos reunir y qué relación de componentes pedir. Bombero CDMX.",
     "secciones": [
       "Qué abarca la instalación de sistemas contra incendio",
       "Detección y alarma, hidrantes y gabinetes en inmuebles",
@@ -104,8 +104,12 @@
     }
   },
   "variantesDescripcion": [
-    [],
-    [],
+    [
+      "Instalación de detectores de humo"
+    ],
+    [
+      "alarmas en CDMX"
+    ],
     []
   ],
   "actualizacion": "2026-12-22"

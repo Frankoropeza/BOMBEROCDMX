@@ -44,7 +44,6 @@
   "solucion": "/soluciones/oficinas-y-corporativos",
   "servicio": "/servicios/instalacion-de-sistemas",
   "claseDeFuego": null,
-  "usoPrevisto": "La estación manual permite a los ocupantes de un inmueble avisar de un incendio mediante el sistema de alarma instalado.",
   "specs": [
     {
       "nombre": "Acceso libre y sin obstrucciones",
@@ -132,5 +131,6 @@
     "licencia": "render-propio"
   },
   "publicable": true,
-  "actualizacion": "2026-12-23"
+  "actualizacion": "2026-12-23",
+  "definicion": "La estación manual permite a los ocupantes de un inmueble avisar de un incendio mediante el sistema de alarma instalado."
 }

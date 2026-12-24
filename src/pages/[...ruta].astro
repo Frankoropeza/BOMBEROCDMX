@@ -89,7 +89,7 @@ if (ficha) {
   if (!web) throw new Error('Falta el nodo WebPage de ' + entrada.ruta)
   web.mainEntity = { '@id': productId }
   nodos.push({
-    '@type': 'Product', '@id': productId, name: ficha.tipo, description: ficha.descripcion,
+    '@type': 'Product', '@id': productId, name: ficha.tipo, description: ficha.definicion,
     category: superior?.consulta,
     ...(social && { image: new URL(rutaSocial(social), SITE.url).href }),
     additionalProperty: ficha.specs.flatMap(s => typeof s.fuente === 'object' ? [{

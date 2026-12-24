@@ -8,10 +8,10 @@
     "resumen": "Estas respuestas reúnen consultas del catálogo y de las guías. Cada tema enlaza a la página que desarrolla la respuesta.",
     "modulos": [
       "Preguntas Frecuentes",
-      "Dudas Generales",
+      "Extintores y Normativa",
       "Bombero CDMX"
     ],
-    "descripcion": "Consulta las preguntas frecuentes y dudas generales de Bombero CDMX sobre extintores, servicios técnicos, normativa local y soluciones por inmueble.",
+    "descripcion": "Preguntas frecuentes sobre extintores y normativa en CDMX: servicios técnicos, protección civil y soluciones por inmueble, respondidas por Bombero CDMX.",
     "secciones": [
       "Dudas generales sobre selección de extintores y familias de equipo",
       "Mantenimiento, recarga, prueba hidrostática y otros servicios",
@@ -110,5 +110,10 @@
       "nombre": "preguntas-frecuentes"
     }
   },
-  "actualizacion": "2026-12-22"
+  "actualizacion": "2026-12-22",
+  "variantesDescripcion": [
+    [],
+    [],
+    []
+  ]
 }

@@ -44,7 +44,6 @@
   "solucion": "/soluciones/oficinas-y-corporativos",
   "servicio": "/servicios/instalacion-de-sistemas",
   "claseDeFuego": null,
-  "usoPrevisto": "Responsables de oficinas pueden cotizar detectores iónicos para un proyecto de detección de humo con panel y bases identificados.",
   "specs": [
     {
       "nombre": "Espaciamiento orientativo según altura del techo",
@@ -83,6 +82,7 @@
     }
   ],
   "aplicaciones": [
+    "Responsables de oficinas pueden cotizar detectores iónicos para un proyecto de detección de humo con panel y bases identificados.",
     "En una remodelación de oficinas, identifica si se conservarán las bases existentes antes de pedir detectores para el nuevo plafón."
   ],
   "cotizacion": [
@@ -147,5 +147,6 @@
     "licencia": "render-propio"
   },
   "publicable": true,
-  "actualizacion": "2026-12-23"
+  "actualizacion": "2026-12-23",
+  "definicion": "Detectores iónicos para un proyecto de detección de humo."
 }

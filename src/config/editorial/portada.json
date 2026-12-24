@@ -7,11 +7,11 @@
     "h1": "Equipo contra incendio y para bomberos en CDMX",
     "resumen": "Equipo para bomberos y brigadas, detección, señalización y servicios para inmuebles en la Ciudad de México.",
     "modulos": [
-      "Equipo Contra Incendio",
-      "Bomberos y Servicios",
+      "Equipo Contra Incendio CDMX",
+      "Para Bomberos",
       "Bombero CDMX"
     ],
-    "descripcion": "Bombero CDMX reúne equipo contra incendio, equipo para bomberos y servicios técnicos para inmuebles, comercios y brigadas en la Ciudad de México.",
+    "descripcion": "Equipo contra incendio en CDMX y equipo para bomberos: extintores, detección, hidrantes, señalización y diez servicios técnicos, reunidos en Bombero CDMX.",
     "faq": [
       [
         "¿Qué alcance geográfico atiende Bombero CDMX?",
@@ -73,5 +73,12 @@
       ]
     ]
   },
-  "actualizacion": "2026-12-23"
+  "actualizacion": "2026-12-23",
+  "variantesDescripcion": [
+    [
+      "Equipo contra incendio en CDMX"
+    ],
+    [],
+    []
+  ]
 }

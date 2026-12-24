@@ -3,7 +3,6 @@
   "familiaPadre": "/extintores/co2-y-clase-k",
   "tipo": "Extintor de CO₂ · variante 4.5 kg",
   "claseDeFuego": "B y C",
-  "usoPrevisto": "Quien equipa un cuarto de instalaciones puede solicitar un extintor de bióxido de carbono y cotejar la variante solicitada con la placa del fabricante.",
   "specs": [
     {
       "nombre": "Referencia NOM-002 Guía VII (orientativa)",
@@ -62,6 +61,7 @@
     }
   ],
   "aplicaciones": [
+    "Quien equipa un cuarto de instalaciones puede solicitar un extintor de bióxido de carbono y cotejar la variante solicitada con la placa del fabricante.",
     "Para un cuarto eléctrico de oficinas, describe los equipos presentes y entrega al responsable técnico el croquis del recinto."
   ],
   "cotizacion": [
@@ -166,5 +166,6 @@
       "guía de mantenimiento y etiqueta NOM-154-SCFI"
     ]
   ],
-  "actualizacion": "2026-12-23"
+  "actualizacion": "2026-12-23",
+  "definicion": "Extintor CO2 4.5 kg para fuegos clase B y C."
 }

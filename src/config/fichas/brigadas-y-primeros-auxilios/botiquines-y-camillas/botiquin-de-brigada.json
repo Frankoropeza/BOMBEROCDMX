@@ -43,7 +43,6 @@
   "solucion": "/soluciones/escuelas-y-guarderias",
   "servicio": "/servicios/capacitacion-de-brigadas",
   "claseDeFuego": null,
-  "usoPrevisto": "El inventario de insumos permite comparar estuches y preparar la reposición para cada turno.",
   "specs": [
     {
       "nombre": "Color de seguridad para primeros auxilios",
@@ -67,6 +66,7 @@
     }
   ],
   "aplicaciones": [
+    "El inventario de insumos permite comparar estuches y preparar la reposición para cada turno.",
     "Distingue el puesto fijo de atención de los recorridos que requieren llevar el botiquín."
   ],
   "cotizacion": [
@@ -122,5 +122,6 @@
   },
   "publicable": true,
   "fuente": "DATOS-BOMBEROCDMX-F2-L6",
-  "actualizacion": "2026-12-23"
+  "actualizacion": "2026-12-23",
+  "definicion": "El botiquín de brigada para atención inicial en centros de trabajo en CDMX."
 }

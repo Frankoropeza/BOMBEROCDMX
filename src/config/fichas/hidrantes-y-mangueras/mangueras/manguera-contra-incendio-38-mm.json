@@ -44,7 +44,6 @@
   "solucion": "/soluciones/industria-y-bodegas",
   "servicio": "/servicios/instalacion-de-sistemas",
   "claseDeFuego": null,
-  "usoPrevisto": "Esta ficha orienta a responsables de gabinetes que buscan un tramo de manguera de diámetro nominal de 38 mm. Confirma la medida según ficha del fabricante.",
   "specs": [
     {
       "nombre": "Acceso libre al gabinete o estación",
@@ -73,6 +72,7 @@
     }
   ],
   "aplicaciones": [
+    "Esta ficha orienta a responsables de gabinetes que buscan un tramo de manguera de diámetro nominal de 38 mm. Confirma la medida según ficha del fabricante.",
     "En una nave industrial con varios gabinetes, identifica el tramo por su ubicación y por ambos acoples antes de solicitar el reemplazo."
   ],
   "cotizacion": [
@@ -132,5 +132,6 @@
     "licencia": "render-propio"
   },
   "publicable": true,
-  "actualizacion": "2026-12-23"
+  "actualizacion": "2026-12-23",
+  "definicion": "La manguera 38 mm como tramo contra incendio para gabinetes e hidrantes."
 }

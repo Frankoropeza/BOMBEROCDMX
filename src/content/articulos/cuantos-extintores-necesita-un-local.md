@@ -1,8 +1,8 @@
 ---
 title: "Cuántos extintores necesita un local en CDMX y a qué distancia colocarlos"
-tripleta: ["Cuántos Extintores", "Distancias Local", "Bombero CDMX"]
-description: "Cuántos extintores necesita un local y a qué distancias colocarlos según la NOM-002-STPS-2010: dotación por m² y altura de 1.50 m, en Bombero CDMX."
-variantesDescripcion: [[], ["un local y a qué distancias colocarlos"], []]
+tripleta: ["Cuántos Extintores Necesito", "Por Local CDMX", "Bombero CDMX"]
+description: "Cuántos extintores necesito por local en CDMX y a qué distancias colocarlos según la NOM-002-STPS-2010: dotación por m² y altura de 1.50 m. Bombero CDMX."
+variantesDescripcion: [[], ["por local en CDMX"], []]
 actualizacion: "2026-12-23"
 relatedServices: ["/servicios/asesoria-tecnica", "/servicios/recarga-y-mantenimiento-de-extintores"]
 fecha: "2026-12-23"

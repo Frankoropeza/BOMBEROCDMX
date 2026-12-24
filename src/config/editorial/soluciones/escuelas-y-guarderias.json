@@ -7,11 +7,11 @@
     "h1": "Seguridad contra incendio para escuelas y guarderías en CDMX",
     "resumen": "Prepara una relación de los espacios que utiliza cada grupo y de los equipos que tiene a su alcance el personal responsable. Distingue aulas y áreas compartidas.",
     "modulos": [
-      "Seguridad Escuelas CDMX",
-      "Aulas y Evacuación",
+      "Extintores para Escuelas",
+      "Guarderías CDMX",
       "Bombero CDMX"
     ],
-    "descripcion": "Seguridad en escuelas de CDMX para aulas y evacuación: señalización, lámparas de emergencia, botiquines y brigadas, orientada por Bombero CDMX.",
+    "descripcion": "Extintores para escuelas y guarderías de CDMX: aulas y evacuación, señalización, lámparas de emergencia, botiquines y brigadas, con Bombero CDMX.",
     "secciones": [
       "Prioridades en planteles escolares: evacuación clara, pasillos libres y prevención",
       "Señalización de rutas de evacuación y lámparas de emergencia en aulas y escaleras",
@@ -98,10 +98,10 @@
     ]
   },
   "variantesDescripcion": [
-    [
-      "Seguridad en escuelas de CDMX"
-    ],
     [],
+    [
+      "guarderías de CDMX"
+    ],
     []
   ],
   "actualizacion": "2026-12-22"

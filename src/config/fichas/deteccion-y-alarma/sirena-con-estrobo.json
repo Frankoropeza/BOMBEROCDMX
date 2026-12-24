@@ -44,7 +44,6 @@
   "solucion": "/soluciones/escuelas-y-guarderias",
   "servicio": "/servicios/instalacion-de-sistemas",
   "claseDeFuego": null,
-  "usoPrevisto": "La sirena con estrobo ofrece aviso audible y visual para recintos donde el proyecto de alarma contempla ambos medios de notificación.",
   "specs": [
     {
       "nombre": "Acceso libre y sin interferencias",
@@ -132,5 +131,6 @@
     "licencia": "render-propio"
   },
   "publicable": true,
-  "actualizacion": "2026-12-23"
+  "actualizacion": "2026-12-23",
+  "definicion": "La sirena con estrobo ofrece aviso audible y visual para recintos donde el proyecto de alarma contempla ambos medios de notificación."
 }

@@ -44,7 +44,6 @@
   "solucion": "/soluciones/condominios-y-edificios",
   "servicio": "/servicios/instalacion-de-sistemas",
   "claseDeFuego": null,
-  "usoPrevisto": "Un panel convencional identifica por zona las señales de alarma. Se cotiza para inmuebles cuya administración necesita distinguir pisos o áreas.",
   "specs": [
     {
       "nombre": "Acceso libre y despejado",
@@ -73,6 +72,7 @@
     }
   ],
   "aplicaciones": [
+    "Se cotiza para inmuebles cuya administración necesita distinguir pisos o áreas.",
     "Para un condominio, describe qué áreas necesita reconocer el personal desde el tablero cuando llegue un aviso."
   ],
   "cotizacion": [
@@ -132,5 +132,6 @@
     "licencia": "render-propio"
   },
   "publicable": true,
-  "actualizacion": "2026-12-23"
+  "actualizacion": "2026-12-23",
+  "definicion": "Un panel convencional identifica por zona las señales de alarma."
 }

@@ -5,10 +5,10 @@
   "preview": {
     "fuente": "SEO-BOMBEROCDMX-F1-L5 · DATOS-BOMBEROCDMX-F1-L5",
     "h1": "Apoyo para programa interno de protección civil en CDMX",
-    "resumen": "BOMBERO CDMX ofrece programa interno de protección civil en la Ciudad de México.",
+    "resumen": "El programa interno reúne la información del inmueble y la organización de sus responsables ante una emergencia. Reúne planos, usos de las áreas y funciones de las brigadas.",
     "modulos": [
       "Programa Interno PC CDMX",
-      "Gestión Riesgos",
+      "Gestión de Riesgos",
       "Bombero CDMX"
     ],
     "descripcion": "Apoyo para el Programa Interno de PC en CDMX y la gestión de riesgos del inmueble: trámite oficial de la SGIRPC y guías técnicas de Bombero CDMX.",
@@ -111,9 +111,7 @@
     [
       "Programa Interno de PC en CDMX"
     ],
-    [
-      "gestión de riesgos"
-    ],
+    [],
     []
   ],
   "actualizacion": "2026-12-22"

@@ -43,7 +43,6 @@
   "solucion": "/soluciones/industria-y-bodegas",
   "servicio": "/servicios/recarga-y-mantenimiento-de-extintores",
   "claseDeFuego": "Clases (Guía VII.1 orientativa): A, B, C o B, C",
-  "usoPrevisto": "En una bodega, la capacidad de polvo y el peso total del equipo son dos datos distintos para elegir el soporte.",
   "specs": [
     {
       "nombre": "Referencia NOM-002 Guía VII (orientativa)",
@@ -92,6 +91,7 @@
     }
   ],
   "aplicaciones": [
+    "En una bodega, la capacidad de polvo y el peso total del equipo son dos datos distintos para elegir el soporte.",
     "En el andén verifica la ubicación de las columnas y el paso libre entre tarimas hasta el equipo."
   ],
   "cotizacion": [
@@ -169,5 +169,6 @@
       "portátil de gran carga"
     ],
     []
-  ]
+  ],
+  "definicion": "Extintor PQS 12 kg, portátil de gran carga."
 }

@@ -43,7 +43,6 @@
   "solucion": "/soluciones/oficinas-y-corporativos",
   "servicio": "/servicios/recarga-y-mantenimiento-de-extintores",
   "claseDeFuego": "Clases (Guía VII.1 orientativa): A, B, C (ABC) o B, C (BC)",
-  "usoPrevisto": "Compara el espacio disponible en la caseta con la altura del conjunto y su soporte antes de elegir la versión compacta.",
   "specs": [
     {
       "nombre": "Referencia NOM-002 Guía VII (orientativa)",
@@ -92,6 +91,7 @@
     }
   ],
   "aplicaciones": [
+    "Compara el espacio disponible en la caseta con la altura del conjunto y su soporte antes de elegir la versión compacta.",
     "Para un puesto de vigilancia, anota dónde abre la puerta y desde qué lado se alcanza el soporte."
   ],
   "cotizacion": [
@@ -162,5 +162,6 @@
   },
   "publicable": true,
   "fuente": "DATOS-BOMBEROCDMX-F2-L6",
-  "actualizacion": "2026-12-23"
+  "actualizacion": "2026-12-23",
+  "definicion": "El extintor PQS 2.3 kg tipo I compacto."
 }

@@ -3,7 +3,6 @@
   "familiaPadre": "/senalizacion-proteccion-civil/lamparas-de-emergencia",
   "tipo": "Lámpara de emergencia LED de dos faros",
   "claseDeFuego": null,
-  "usoPrevisto": "Para escaleras y pasillos comunes, administración puede cotizar una luminaria de emergencia de dos faros con los datos del recorrido que necesita iluminar.",
   "specs": [
     {
       "nombre": "Uso previsto en la ruta de evacuación",
@@ -32,6 +31,7 @@
     }
   ],
   "aplicaciones": [
+    "Para escaleras y pasillos comunes, administración puede cotizar una luminaria de emergencia de dos faros con los datos del recorrido que necesita iluminar.",
     "En un condominio, señala en el plano los descansos y cambios de dirección. Indica dónde se interrumpe la iluminación ordinaria."
   ],
   "cotizacion": [
@@ -140,5 +140,6 @@
       "alumbrado de emergencia"
     ],
     []
-  ]
+  ],
+  "definicion": "Lámpara LED de dos faros para alumbrado de emergencia en pasillos y escaleras."
 }

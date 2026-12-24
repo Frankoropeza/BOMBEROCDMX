@@ -7,11 +7,11 @@
     "h1": "Cómo preparar tu solicitud para cotizar equipo y servicios en CDMX",
     "resumen": "Prepara una lista por área del inmueble. Así podrás distinguir qué equipo necesitas, cuántas piezas son y qué servicio quieres solicitar.",
     "modulos": [
-      "Cotizar Equipo",
-      "Datos Previos",
+      "Cotizar Extintores CDMX",
+      "Equipo y Servicios",
       "Bombero CDMX"
     ],
-    "descripcion": "Prepara tu solicitud para cotizar equipo contra incendio en CDMX: datos previos del inmueble, catálogo, servicios y guías técnicas en Bombero CDMX.",
+    "descripcion": "Cotizar extintores en CDMX, equipo y servicios contra incendio: arma tu hoja de requerimiento por área del inmueble y cópiala o imprímela. Bombero CDMX.",
     "secciones": [
       "Datos del inmueble para una cotización",
       "Cómo detallar cantidades y características de equipo del catálogo",
@@ -94,5 +94,12 @@
       "nombre": "cotizar"
     }
   },
-  "actualizacion": "2026-12-22"
+  "actualizacion": "2026-12-22",
+  "variantesDescripcion": [
+    [
+      "Cotizar extintores en CDMX"
+    ],
+    [],
+    []
+  ]
 }

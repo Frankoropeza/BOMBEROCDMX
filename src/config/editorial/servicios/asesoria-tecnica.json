@@ -5,13 +5,13 @@
   "preview": {
     "fuente": "SEO-BOMBEROCDMX-F1-L5 · DATOS-BOMBEROCDMX-F1-L5",
     "h1": "Asesoría técnica contra incendio en CDMX",
-    "resumen": "BOMBERO CDMX ofrece asesoría técnica en la Ciudad de México.",
+    "resumen": "La asesoría ayuda a comparar opciones de equipo para cada área del inmueble. Describe el uso de las áreas y el equipo que ya tienes, y pide la relación de opciones revisadas.",
     "modulos": [
-      "Asesoría Técnica Incendio",
-      "Inmuebles CDMX",
+      "Asesoría Contra Incendio",
+      "Inmuebles en CDMX",
       "Bombero CDMX"
     ],
-    "descripcion": "Asesoría técnica contra incendio para inmuebles de CDMX: orientación para seleccionar equipo y revisar necesidades técnicas, con Bombero CDMX.",
+    "descripcion": "Asesoría contra incendio para inmuebles en CDMX: comparación de opciones de equipo por área y criterios para elegirlas, orientada por Bombero CDMX.",
     "secciones": [
       "En qué consiste la asesoría técnica contra incendio",
       "Para qué inmuebles y organizaciones está pensada",
@@ -103,12 +103,8 @@
     }
   },
   "variantesDescripcion": [
-    [
-      "Asesoría técnica contra incendio"
-    ],
-    [
-      "inmuebles de CDMX"
-    ],
+    [],
+    [],
     []
   ],
   "actualizacion": "2026-12-22"

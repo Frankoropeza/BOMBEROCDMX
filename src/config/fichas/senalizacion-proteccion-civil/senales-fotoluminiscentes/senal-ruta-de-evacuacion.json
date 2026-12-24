@@ -44,7 +44,6 @@
   "solucion": "/soluciones/oficinas-y-corporativos",
   "servicio": "/servicios/instalacion-de-sistemas",
   "claseDeFuego": null,
-  "usoPrevisto": "La señal fotoluminiscente de ruta indica la dirección de evacuación. Se cotiza por punto de lectura para responsables de señalización de inmuebles.",
   "specs": [
     {
       "nombre": "Color de seguridad y contraste fotoluminiscente",
@@ -83,6 +82,7 @@
     }
   ],
   "aplicaciones": [
+    "Se cotiza por punto de lectura para responsables de señalización de inmuebles.",
     "En un pasillo de oficinas con dos giros, registra desde dónde se ve cada flecha y qué salida señala."
   ],
   "cotizacion": [
@@ -154,5 +154,6 @@
     ],
     [],
     []
-  ]
+  ],
+  "definicion": "La señal fotoluminiscente de ruta indica la dirección de evacuación."
 }

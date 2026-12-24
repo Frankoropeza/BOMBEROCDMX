@@ -3,7 +3,6 @@
   "familiaPadre": "/extintores/pqs",
   "tipo": "Extintor móvil PQS de 50 kg",
   "claseDeFuego": "ABC o BC, según formulación",
-  "usoPrevisto": "Para una nave industrial, la cotización de un extintor móvil de polvo incluye tanto el agente como el carro que soporta el recipiente.",
   "specs": [
     {
       "nombre": "Referencia NOM-002 Guía VII (orientativa)",
@@ -62,6 +61,7 @@
     }
   ],
   "aplicaciones": [
+    "Para una nave industrial, la cotización de un extintor móvil de polvo incluye tanto el agente como el carro que soporta el recipiente.",
     "En una nave con andenes, documenta el ancho de puertas y los cambios de nivel entre la posición prevista y el área de interés."
   ],
   "cotizacion": [
@@ -166,5 +166,6 @@
       "guía de la NOM-002-STPS-2010 y Tabla 1"
     ]
   ],
-  "actualizacion": "2026-12-23"
+  "actualizacion": "2026-12-23",
+  "definicion": "Extintor móvil PQS 50 kg en carro con ruedas."
 }

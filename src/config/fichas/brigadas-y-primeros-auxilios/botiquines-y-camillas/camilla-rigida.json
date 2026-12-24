@@ -43,7 +43,6 @@
   "solucion": "/soluciones/condominios-y-edificios",
   "servicio": "/servicios/capacitacion-de-brigadas",
   "claseDeFuego": null,
-  "usoPrevisto": "La ficha del tablero y sus accesorios permite comprobar qué conjunto recibirá la brigada.",
   "specs": [
     {
       "nombre": "Color de señalización del puesto de auxilio",
@@ -67,6 +66,7 @@
     }
   ],
   "aplicaciones": [
+    "La ficha del tablero y sus accesorios permite comprobar qué conjunto recibirá la brigada.",
     "Revisa el espacio de resguardo disponible antes de elegir entre soporte mural y gabinete."
   ],
   "cotizacion": [
@@ -122,5 +122,6 @@
   },
   "publicable": true,
   "fuente": "DATOS-BOMBEROCDMX-F2-L6",
-  "actualizacion": "2026-12-23"
+  "actualizacion": "2026-12-23",
+  "definicion": "La camilla rígida para traslado de brigada en emergencias."
 }

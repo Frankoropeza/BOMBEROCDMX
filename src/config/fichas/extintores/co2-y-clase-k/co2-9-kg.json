@@ -3,7 +3,6 @@
   "familiaPadre": "/extintores/co2-y-clase-k",
   "tipo": "Extintor de CO₂ · variante 9 kg",
   "claseDeFuego": "B y C",
-  "usoPrevisto": "En una planta con equipos eléctricos, compras puede usar esta ficha para solicitar una propuesta de bióxido de carbono con sus datos de manejo y montaje.",
   "specs": [
     {
       "nombre": "Referencia NOM-002 Guía VII (orientativa)",
@@ -62,6 +61,7 @@
     }
   ],
   "aplicaciones": [
+    "En una planta con equipos eléctricos, compras puede usar esta ficha para solicitar una propuesta de bióxido de carbono con sus datos de manejo y montaje.",
     "Para un tablero dentro de una nave, identifica el acceso al recinto y pide al responsable de seguridad que valore la selección del agente."
   ],
   "cotizacion": [
@@ -166,5 +166,6 @@
       "servicio de recarga y mantenimiento de extintores"
     ]
   ],
-  "actualizacion": "2026-12-23"
+  "actualizacion": "2026-12-23",
+  "definicion": "El extintor CO2 9 kg de bióxido de carbono para cuartos eléctricos y tableros."
 }

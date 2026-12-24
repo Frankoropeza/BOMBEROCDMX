@@ -43,7 +43,6 @@
   "solucion": "/soluciones/industria-y-bodegas",
   "servicio": "/servicios/capacitacion-nfpa",
   "claseDeFuego": null,
-  "usoPrevisto": "El ajuste del casco y su compatibilidad con la máscara se revisan con la documentación del conjunto.",
   "specs": [
     {
       "nombre": "Norma de referencia sectorial",
@@ -62,6 +61,7 @@
     }
   ],
   "aplicaciones": [
+    "El ajuste del casco y su compatibilidad con la máscara se revisan con la documentación del conjunto.",
     "Compara el ajuste del visor con la protección facial utilizada por la brigada industrial."
   ],
   "cotizacion": [
@@ -118,5 +118,6 @@
       "protección de cabeza"
     ],
     []
-  ]
+  ],
+  "definicion": "Casco estructural para protección de cabeza del bombero."
 }

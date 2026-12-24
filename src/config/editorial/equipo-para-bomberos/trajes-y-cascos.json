@@ -7,11 +7,11 @@
     "h1": "Trajes y cascos para bomberos en CDMX",
     "resumen": "El traje estructural y el casco son piezas de protección personal para bomberos.",
     "modulos": [
-      "Trajes y Cascos Bombero",
+      "Trajes y Cascos de Bombero",
       "EPP Estructural",
       "Bombero CDMX"
     ],
-    "descripcion": "Trajes y cascos de bombero, EPP estructural completo: chaquetón, pantalón, visera, guantes y botas de intervención en CDMX. Catálogo de Bombero CDMX.",
+    "descripcion": "Trajes y cascos de bombero, EPP estructural en CDMX: chaquetón, pantalón, visera, guantes y botas de intervención. Catálogo y fichas de Bombero CDMX.",
     "faq": [
       [
         "¿Qué prendas forman un traje estructural para bombero?",
@@ -92,9 +92,7 @@
     }
   },
   "variantesDescripcion": [
-    [
-      "Trajes y cascos de bombero"
-    ],
+    [],
     [],
     []
   ],

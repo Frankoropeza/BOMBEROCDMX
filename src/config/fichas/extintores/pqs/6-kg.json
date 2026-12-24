@@ -3,7 +3,6 @@
   "familiaPadre": "/extintores/pqs",
   "tipo": "Extintor PQS de 6 kg",
   "claseDeFuego": "ABC o BC, según formulación",
-  "usoPrevisto": "Para cotizar equipos portátiles de polvo químico seco en un plantel, el responsable de compras puede organizar la solicitud por edificio y por nivel.",
   "specs": [
     {
       "nombre": "Referencia NOM-002 Guía VII (orientativa)",
@@ -62,6 +61,7 @@
     }
   ],
   "aplicaciones": [
+    "Para cotizar equipos portátiles de polvo químico seco en un plantel, el responsable de compras puede organizar la solicitud por edificio y por nivel.",
     "En aulas y corredores, ubica en el croquis los equipos existentes antes de pedir su reposición. Identifica los soportes que se pretenda conservar."
   ],
   "cotizacion": [
@@ -166,5 +166,6 @@
       "guía de mantenimiento y etiqueta NOM-154-SCFI"
     ]
   ],
-  "actualizacion": "2026-12-23"
+  "actualizacion": "2026-12-23",
+  "definicion": "El extintor PQS 6 kg de polvo químico portátil."
 }

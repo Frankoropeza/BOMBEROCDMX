@@ -7,11 +7,11 @@
     "h1": "Guías de decisión contra incendio y protección civil en CDMX",
     "resumen": "Estas guías reúnen referencias del DOF y de la legislación de la Ciudad de México. La revisión del responsable de seguridad y el dictamen de la autoridad corresponden a cada inmueble.",
     "modulos": [
-      "Guías de Decisión",
-      "Criterios CDMX",
+      "Guías Contra Incendio",
+      "Protección Civil CDMX",
       "Bombero CDMX"
     ],
-    "descripcion": "Guías de decisión con criterios para CDMX: selección de extintores, inspección, PIPC, brigadas y prueba hidrostática, con fuentes oficiales. Bombero CDMX.",
+    "descripcion": "Guías contra incendio y de protección civil en CDMX: selección de extintores, inspección, PIPC, brigadas y prueba hidrostática, en Bombero CDMX.",
     "secciones": [
       "Guías sobre selección y mantenimiento de extintores",
       "Guías sobre inspección, PIPC y señalización en CDMX",
@@ -75,7 +75,7 @@
   "variantesDescripcion": [
     [],
     [
-      "criterios para CDMX"
+      "protección civil en CDMX"
     ],
     []
   ]

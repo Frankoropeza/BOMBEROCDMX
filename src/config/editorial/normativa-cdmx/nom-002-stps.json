@@ -8,10 +8,10 @@
     "resumen": "Al preparar la capacitación de un centro de trabajo, separa dos preguntas: cómo se integra la brigada y qué riesgos enfrenta el personal en su área.",
     "modulos": [
       "NOM-002-STPS-2010",
-      "Prevención en Trabajo",
+      "Resumen y Cumplimiento",
       "Bombero CDMX"
     ],
-    "descripcion": "NOM-002-STPS-2010 de prevención contra incendios en el trabajo: brigadas 9.1, capacitación 11.1 y equipo en centros laborales. Guía de Bombero CDMX.",
+    "descripcion": "NOM-002-STPS-2010, resumen y cumplimiento: prevención de incendios en el trabajo, brigadas 9.1, capacitación 11.1 y equipo. Guía de Bombero CDMX.",
     "secciones": [
       "Qué regula la NOM-002-STPS-2010 en los centros de trabajo",
       "Numeral 9.1: integración de brigadas contra incendio",
@@ -106,9 +106,7 @@
   },
   "variantesDescripcion": [
     [],
-    [
-      "prevención contra incendios en el trabajo"
-    ],
+    [],
     []
   ],
   "actualizacion": "2026-12-22",
