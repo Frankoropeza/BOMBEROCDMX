@@ -58,7 +58,7 @@ for (const p of paginas) {
     "Ruta no aprobada " + p.ruta,
   );
   verificar(
-    esNoindex(p) === (!produccion && !esperadas.has(p.ruta)),
+    esNoindex(p) === (p.ruta === "/404" || (!produccion && !esperadas.has(p.ruta))),
     "Robots incorrecto " + p.ruta,
   );
   for (const a of p.raiz.querySelectorAll("a[href]")) {

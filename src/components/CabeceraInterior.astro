@@ -1,5 +1,6 @@
 ---
-import { consulta } from '../config/interiores'
+import { NAV } from "../config/site"
+import { consulta, etiquetasCortas } from '../config/interiores'
 import type { Entrada } from '../lib/rutas'
 import Icono from './Icono.astro'
 import { tamanosInterior } from '../lib/imagenes'
@@ -11,10 +12,10 @@ interface Props {
   guia: boolean
 }
 const { entrada, secundario, guia, badges } = Astro.props
-const textoSecundario = secundario[0] === '/servicios/recarga-y-mantenimiento-de-extintores' ? 'Recarga de extintores' : secundario[1]
-const etiquetaSecundaria = entrada.ruta.startsWith('/guias/')
-  ? textoSecundario.charAt(0).toLocaleUpperCase('es-MX') + textoSecundario.slice(1)
-  : textoSecundario
+const nombres = new Map<string,string>(NAV.flatMap(n => [[n.href,n.label] as [string,string], ...n.children.map(c => [c.href,c.text] as [string,string])]))
+const corto = etiquetasCortas[secundario[0]] ?? nombres.get(secundario[0]) ?? secundario[1]
+const etiquetaSecundaria = corto.charAt(0).toLocaleUpperCase('es-MX') + corto.slice(1)
+const contacto = entrada.ruta === '/contacto'
 const foto = entrada.preview?.foto
 const etiqueta = badges ? 'Ficha técnica' : guia ? 'Guía normativa' : entrada.ruta.startsWith('/servicios/') ? 'Servicio'
   : entrada.ruta.startsWith('/guias') ? 'Guías de decisión'
@@ -29,12 +30,12 @@ const cotizar = entrada.ruta === '/cotizar'
         {guia ? <a class="btn primario" href="#pasajes">Tabla de pasajes normativos</a>
           : cotizar ? <a class="btn primario" href="#preparacion">Datos para la cotización</a>
           : <a class="btn primario" href="/cotizar">{consulta.preparar}</a>}
-        <a class="btn secundario" href={secundario[0]}>{etiquetaSecundaria}</a>
+        {!contacto && <a class="btn secundario" href={secundario[0]}>{etiquetaSecundaria}</a>}
       </div>
     </div>
     {foto ? <figure class="foto-interior"><Foto {...foto} prioritaria sizes={tamanosInterior}/><figcaption>{consulta.ilustracion}</figcaption></figure>
       : badges ? <aside class="tarjeta"><p>{consulta.sinFoto}</p></aside>
-      : <aside class="tarjeta"><strong>{consulta.titulo}</strong><p>{consulta.resumen}</p><a href="/cotizar">{consulta.guia}</a></aside>}
+      : !contacto && <aside class="tarjeta"><strong>{consulta.titulo}</strong><p>{consulta.resumen}</p><a href="/cotizar">{consulta.guia}</a></aside>}
   </div>
 </section>
 <style>

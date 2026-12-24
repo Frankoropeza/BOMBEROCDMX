@@ -10,5 +10,5 @@ const enlaces = NAV.filter(item => Astro.props.publicadas.has(item.href))
   <Marca/>
   <div class="nav-escritorio"><Navegacion {enlaces} {actual}/></div>
   <a class="btn primario" href="/cotizar" aria-current={actual === '/cotizar' ? 'page' : undefined}><span class="cta-larga">Cotización de equipo</span><span class="cta-corta">Cotizar</span></a>
-  <details class="nav-movil"><summary><span aria-hidden="true">☰</span> <span class="hdr-burger__txt">Menú</span></summary><Navegacion {enlaces} {actual}/></details>
+  <details class="nav-movil"><summary><span class="abrir-menu">☰ Menú</span><span class="cerrar-menu">× Cerrar</span></summary><Navegacion {enlaces} {actual} movil/></details>
 </div></header>

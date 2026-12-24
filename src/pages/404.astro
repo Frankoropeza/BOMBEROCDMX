@@ -1,14 +1,15 @@
 ---
+import BaseLayout from '../layouts/BaseLayout.astro'
 import { grafo, nodosPagina, serializeJsonLd } from '../lib/seo'
-import MetasSociales from '../components/MetasSociales.astro'
-import { esPreview } from '../lib/rutas'
-import HeadSitio from '../components/HeadSitio.astro'
-import BarraContacto from '../components/BarraContacto.astro'
-const title = esPreview ? 'Página no encontrada | BOMBERO CDMX' : 'Error 404 | Página no encontrada | BOMBERO CDMX'
-const description = 'Error 404. Página no encontrada en BOMBERO CDMX.'
+import { SITE } from '../config/site'
+import { porRuta } from '../lib/rutas'
 const ruta = '/404'
-const schema = grafo(nodosPagina(ruta, {title, description}))
+const entrada = {ruta, consulta:'Página no encontrada', estado:'cerrada' as const, draft:false}
+const meta = {title:'Error 404 | Página no encontrada | BOMBERO CDMX', description:'Error 404. Página no encontrada en BOMBERO CDMX.', canonical:new URL(ruta, SITE.url).href}
+const rutas = ['/', '/catalogo', '/servicios', '/guias', '/cotizar']
 ---
-<!doctype html><html lang="es-MX"><head><HeadSitio/>{esPreview && <meta name="robots" content="noindex"/>}<title>{title}</title>
-<MetasSociales {title} {description}/>
-<script type="application/ld+json" set:html={serializeJsonLd(schema)}/><meta name="description" content={description}/></head><body><main class="wrap bloque"><h1>Página no encontrada</h1><p>La dirección solicitada no está disponible.</p></main><BarraContacto/></body></html>
+<BaseLayout {entrada} {meta} noindex>
+  <section class="wrap bloque"><h1>{entrada.consulta}</h1><p>La dirección solicitada no está disponible.</p>
+    <ul class="rejilla">{rutas.map(r => <li><a href={r}>{porRuta.get(r)?.consulta}</a></li>)}</ul></section>
+  <script type="application/ld+json" set:html={serializeJsonLd(grafo(nodosPagina(ruta, meta)))}/>
+</BaseLayout>

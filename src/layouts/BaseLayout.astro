@@ -15,7 +15,7 @@ import BarraContacto from '../components/BarraContacto.astro'
 import { disponibles, type Entrada } from '../lib/rutas'
 import { fotoSocial, rutaSocial } from '../lib/foto-social'
 import type { buildMeta } from '../lib/seo'
-interface Props { meta: ReturnType<typeof buildMeta>; entrada: Entrada; migas?: { ruta:string; nombre:string }[] }
+interface Props { noindex?: boolean; meta: ReturnType<typeof buildMeta>; entrada: Entrada; migas?: { ruta:string; nombre:string }[] }
 const { entrada, migas, meta } = Astro.props
 const portada = entrada.ruta === '/'
 const cotizar = entrada.ruta === '/cotizar'
@@ -28,17 +28,20 @@ const fotoPrioritaria = !portada && social && await getImage({
 <!doctype html>
 <html lang="es-MX"><head>
   <HeadSitio/>
+  {Astro.props.noindex && <meta name="robots" content="noindex"/>}
   {fotoPrioritaria && <link rel="preload" as="image" type="image/avif" imagesrcset={fotoPrioritaria.srcSet.attribute} imagesizes={tamanosInterior} fetchpriority="high"/>}
   {[fuenteDisplay, fuenteCuerpo, fuenteControles].map(href => <link rel="preload" as="font" href={href} type="font/woff2" crossorigin/>)}
   <MetasSociales {...meta} imagen={rutaSocial(social)} alt={social && imagen(social.direccion, social.nombre).alt} {articulo}/>
   <title>{meta.title}</title><meta name="description" content={meta.description}/>
   <link rel="canonical" href={meta.canonical}/>
 </head><body id="inicio" class:list={[{portada}]}>
+<a class="skip-link" href="#contenido">Saltar al contenido principal</a>
 <TopBar/>
 <Header publicadas={disponibles} actual={entrada.ruta}/>
 {migas && <Breadcrumbs {migas}/>}
-<main>
+<main id="contenido" tabindex="-1">
 <slot/>
 </main><Footer/>
 {!cotizar && <BarraContacto/>}
+<script src="../scripts/interfaz.js"></script>
 </body></html>

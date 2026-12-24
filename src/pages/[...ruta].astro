@@ -5,6 +5,7 @@ import IndiceGuias from "../components/IndiceGuias.astro"
 import FichaEquipo from '../components/FichaEquipo.astro'
 import { disponibles, fichas, nombreFicha, paginas, porRuta } from '../lib/rutas'
 import fuentes from '../config/normas-catalogo.json'
+import HojaRequerimiento from "../components/HojaRequerimiento.astro"
 import FormularioCotizacion from '../components/FormularioCotizacion.astro'
 import { SITE } from '../config/site'
 import ServiciosSeccion from '../components/ServiciosSeccion.astro'
@@ -108,11 +109,11 @@ if (ficha) {
   {esArticulo && <ArticuloGuia ruta={entrada.ruta}/>}
   {entrada.ruta === "/guias" && <IndiceGuias/>}
   {ficha && <FichaEquipo {ficha} servicio={secundario}/>}
-  {hijas.length > 0 && <section><h2>Fichas técnicas por equipo</h2><ul>{hijas.map(f => <li><a href={f.ruta}>{f.tipo}</a></li>)}</ul></section>}
+  {hijas.length > 0 && <section><h2>Fichas técnicas por equipo</h2><ul class="rejilla">{hijas.map(f => <li><a href={f.ruta}>{f.tipo}</a></li>)}</ul></section>}
   {fichaCatalogo && <FamiliaCatalogo {entrada} {paginas}/>}
   {cotizar && <section class="lectura" id="preparacion" aria-label="Lista para preparar la cotización"><ol class="rejilla">
     {entrada.preview?.bloques?.map((b,i) => <li class="tarjeta"><Icono nombre={pasos[i]}/><h2>{h2[i]}</h2><p>{b.texto}</p></li>)}
-  </ol><FormularioCotizacion/></section>}
+  </ol><HojaRequerimiento/><FormularioCotizacion/></section>}
   {!cotizar && entrada.preview?.bloques && <article class="lectura">
     {entrada.preview.bloques.map((bloque, i) => <section>
       <h2 id={guia ? 'seccion-' + (i+1) : undefined}>{h2[i]}</h2>
@@ -126,7 +127,7 @@ if (ficha) {
       {i === 0 && entrada.preview?.guia && <GuiaNormativa guia={entrada.preview.guia} incluirAplicacion={entrada.ruta === "/normativa-cdmx/ley-proteccion-civil-cdmx"}/>}
     </section>)}
   </article>}
-  {indiceServicios && <ServiciosSeccion titulo={h2[0]}/>}
+  {indiceServicios && <ServiciosSeccion indice titulo={h2[0]}/>}
   {servicio && <article class="lectura">
     {servicio.parrafos.map((parrafo,i) => (!indiceServicios || i > 0) && <section>
       <h2>{h2[i]}</h2><p>{parrafo}</p>
@@ -150,13 +151,15 @@ if (ficha) {
   {(entrada.ruta === norma || entrada.ruta === recarga) && <RequisitosNom guia={entrada.ruta === norma} titulos={h2}/>}
   {Ampliacion && <article class="lectura"><Ampliacion/></article>}
   {entrada.ruta === '/contacto' && <article class="lectura">
-    <section><h2>{h2[0]}</h2><p>La <a href="/cotizar">guía de cotización por equipo y servicio</a> reúne los datos para describir tu solicitud.</p></section>
+    <ul class="rejilla">{[['/catalogo','Catálogo de equipo'],['/servicios','Servicios técnicos'],['/normativa-cdmx','Normativa contra incendios']].map(([r,n]) =>
+      <li><a href={r}>{n}</a>{r === '/normativa-cdmx' && <> · <a href="/guias">Guías de decisión</a></>}</li>)}</ul>
+    <section><h2>{h2[0]}</h2><p>La guía de cotización por equipo y servicio reúne los datos para describir tu solicitud.</p></section>
     <section><h2>{h2[1]}</h2><p>Identifica el tipo de inmueble, la cantidad aproximada de equipos y el servicio que necesitas.</p></section>
     <section><h2>{h2[2]}</h2><p>La atención de Bombero CDMX se concentra en inmuebles y proyectos de la Ciudad de México.</p></section>
     <section><h2>{h2[3]}</h2><p>El catálogo reúne extintores, detección y alarma, señalización y equipo para bomberos y brigadas.</p></section>
     <section><h2>{h2[4]}</h2><p>Entre los servicios se encuentran la asesoría técnica, el mantenimiento de equipos SCBA y la capacitación de brigadas.</p></section>
   </article>}
-  <CierreEditorial {entrada} {relacionados} {disponibles} canonical={meta.canonical} {nodos}/>
+  <CierreEditorial {entrada} relacionados={relacionados.filter(([r]) => r !== entrada.ruta && !(entrada.ruta === '/contacto' && r === '/cotizar'))} {disponibles} canonical={meta.canonical} {nodos}/>
   </div></div>
 </div>
 </BaseLayout>

@@ -3,6 +3,6 @@
 .prosa--medida { max-width: 72ch; min-width: 0; }
 .cuerpo-guia { align-items: start; }
 .cuerpo-guia .indice-guia { height: fit-content; }
-.prosa--medida table { display: block; max-width: 100%; overflow-x: auto; border-collapse: collapse; }
+.prosa--medida table { width: 100%; border-collapse: collapse; }
 .prosa--medida th, .prosa--medida td { text-align: left; vertical-align: top; padding: .6rem; border-bottom: 1px solid var(--dark-muted); }
 .prosa--medida blockquote { margin-inline: 0; padding: 1rem; background: var(--quote-bg); border-inline-start: 4px solid var(--quote-border); }

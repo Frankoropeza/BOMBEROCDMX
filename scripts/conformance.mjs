@@ -38,7 +38,7 @@ assert.ok(fotos.every(f => f.getAttribute('loading') === 'lazy' && f.getAttribut
 assert.ok(bloques.familias.querySelector('img'));
 for (const modulo of hijos) {
   const rotulos = modulo.querySelectorAll('.rotulo-foto').map(el => el.text.trim());
-  assert.deepEqual(rotulos, modulo.querySelector('img') ? ['Imagen ilustrativa'] : []);
+  assert.deepEqual(rotulos, modulo.querySelector('img') ? ['Imagen ilustrativa generada con IA.'] : []);
 }
 for (const enlace of raiz.querySelectorAll('.secbtn')) {
   assert.ok(enlace.querySelector('.secbtn__top')?.text.trim() && enlace.querySelector('small')?.text.trim());

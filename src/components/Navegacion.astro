@@ -1,10 +1,10 @@
 ---
 import type { NAV } from '../config/site'
-interface Props { enlaces: typeof NAV; actual:string }
+interface Props { enlaces: typeof NAV; actual:string; movil?: boolean }
 const { enlaces, actual } = Astro.props
 ---
 <nav aria-label="Navegación principal">{enlaces.map(n => n.children.length ?
-  <details name="secciones" class="categorias"><summary>{n.label}</summary><ul>
+  <details name="secciones" class="categorias"><summary class:list={[{activo:actual === n.href || n.children.some(c => actual === c.href || actual.startsWith(c.href+"/"))}]}>{n.label}</summary><ul>
     {n.children.map(l => <li><a href={l.href} aria-current={actual === l.href ? 'page' : undefined}>{l.text}</a></li>)}
-    <li><a href={n.href}>{n.indice}</a></li></ul>
-  </details> : <a href={n.href} aria-current={actual === n.href ? 'page' : undefined}>{n.label}</a>)}</nav>
+    <li><a href={n.href} aria-current={actual === n.href ? 'page' : undefined}>{n.indice}</a></li></ul>
+  </details> : <a href={n.href} aria-current={actual === n.href ? 'page' : undefined}>{n.label}</a>)}{Astro.props.movil && <div class="enlaces-moviles">{[['/nosotros','Nosotros'],['/preguntas-frecuentes','Preguntas frecuentes'],['/contacto','Contacto']].map(([href,texto]) => <a {href} aria-current={href === actual ? 'page' : undefined}>{texto}</a>)}</div>}</nav>

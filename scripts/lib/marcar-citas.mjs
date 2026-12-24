@@ -8,3 +8,15 @@ export const marcarCitas = {
     },
   },
 };
+
+export const tablasAccesibles = {
+  name: 'tablas-accesibles',
+  element: {
+    filter: ['table'],
+    visit(nodo) {
+      return { type:'element', tagName:'div', properties:{
+        className:['tabla-desplazable'], role:'region', tabIndex:0, ariaLabel:'Tabla comparativa desplazable',
+      }, children:[nodo] };
+    },
+  },
+};

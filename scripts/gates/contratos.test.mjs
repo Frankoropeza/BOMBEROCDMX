@@ -133,7 +133,14 @@ test("la barra se renderiza con NAP de prueba y se omite en las páginas sin NAP
   assert.deepEqual(links, ["tel:+12025550100", "https://wa.me/12025550101"]);
   for (const { raiz, ruta } of cargarPaginas()) {
     assert.equal(raiz.querySelector('.contacto-movil, .canales-cotizacion, form, a[href^="tel:"], a[href^="mailto:"], a[href*="wa.me/"]'), null, ruta);
-    for (const script of raiz.querySelectorAll("script")) {
+    const modulos = raiz.querySelectorAll('script[src]');
+    assert.equal(modulos.length, ruta.startsWith('/referencia/') ? 0 : 1, ruta);
+    for (const modulo of modulos) {
+      assert.match(modulo.getAttribute('src'), /^\/_astro\/[\w.-]+\.js$/);
+      assert.equal(modulo.getAttribute('type'), 'module');
+      assert.equal(modulo.innerHTML.trim(), '');
+    }
+    for (const script of raiz.querySelectorAll("script:not([src])")) {
       assert.equal(script.getAttribute("type"), "application/ld+json", ruta);
       const datos = JSON.parse(script.innerHTML);
       assert.doesNotMatch(JSON.stringify(datos), /"LocalBusiness"|"address":|"telephone":/, ruta);

@@ -1,5 +1,6 @@
 ---
 import { articulos } from "../lib/articulos";
+import { consulta } from "../config/interiores";
 import Foto from "./Foto.astro";
 const orden = [
   "/guias/pqs-co2-o-agente-limpio",
@@ -22,7 +23,8 @@ const grupos = [
 ---
 {grupos.map(([grupo, titulo]) => <section><h2>{titulo}</h2>
   <ul class="rejilla tarjetas-servicios">{ordenados.filter(g => g.grupo === grupo).map(g => <li class="tarjeta">
-    <figure><Foto direccion="catalogo" nombre={g.heroImage} sizes="(max-width:600px) 90vw, 32vw"/><figcaption>Ilustración generada con IA.</figcaption></figure>
+    <figure><Foto direccion="catalogo" nombre={g.heroImage} sizes="(max-width:600px) 90vw, 32vw"/></figure>
     <h3><a href={g.ruta}>{g.title}</a></h3><p>{g.pregunta}</p>
   </li>)}</ul>
+  <p class="rotulo-foto">{consulta.ilustracion}</p>
 </section>)}

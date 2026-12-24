@@ -7,10 +7,19 @@ export const agentes = [
 
 export const consulta = {
   preparar: "Preparar cotización",
-  ilustracion: "Ilustración generada con IA.",
+  ilustracion: "Imagen ilustrativa generada con IA.",
   datos: ["Tipo de inmueble", "Equipo o servicio requerido", "Cantidad aproximada"],
   sinFoto: "Fotografía del equipo pendiente.",
   titulo: "Datos para preparar tu consulta",
   resumen: "Tipo de inmueble, equipo y cantidades.",
   guia: "Guía de cotización",
+};
+
+export const etiquetasCortas: Record<string,string> = {
+  '/servicios/recarga-y-mantenimiento-de-extintores': 'Recarga de extintores',
+  '/servicios/programa-interno-proteccion-civil': 'Programa Interno de PC',
+  '/servicios/documentacion-para-licitaciones': 'Documentación para licitaciones',
+  '/servicios/instalacion-de-sistemas': 'Instalación de sistemas',
+  '/servicios/capacitacion-de-brigadas': 'Capacitación de brigadas',
+  '/normativa-cdmx/establecimientos-mercantiles-cdmx': 'Establecimientos mercantiles',
 };

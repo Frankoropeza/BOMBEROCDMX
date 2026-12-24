@@ -3,10 +3,10 @@ import { consulta } from '../config/interiores'
 import { paginas, disponibles } from '../lib/rutas'
 import Icono from './Icono.astro'
 import Foto from './Foto.astro'
-interface Props { titulo?: string; portada?: boolean }
+interface Props { titulo?: string; portada?: boolean; indice?: boolean }
 const { titulo = 'Servicios contra incendio' } = Astro.props
 const servicios = paginas.filter(p => p.ruta.startsWith('/servicios/'))
-const enlazarIndice = Astro.url.pathname !== '/servicios' && disponibles.has('/servicios')
+const enlazarIndice = !Astro.props.indice && disponibles.has('/servicios')
 import { SERVICIOS_PORTADA, DETALLE_SERVICIOS, enlaceServicios, gruposServicios } from '../config/servicios-portada'
 import CategoryDetail from './CategoryDetail.astro'
 import SectionHeading from './SectionHeading.astro'
