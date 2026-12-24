@@ -110,5 +110,41 @@
     ],
     []
   ],
-  "actualizacion": "2026-12-24"
+  "actualizacion": "2026-12-24",
+  "parrafos": [
+    {
+      "h2": "Tipos de señales: evacuación, equipo y precaución",
+      "texto": "La NOM-003-SEGOB-2011 asigna un significado a cada color de seguridad: rojo para prohibición y equipo contra incendio, amarillo para precaución, verde para condición segura y primeros auxilios, y azul para obligación. Con esa clave se puede revisar un inmueble sin leer un solo texto.",
+      "fuentes": [
+        {
+          "fuente": "S",
+          "apartado": "6.2, Tabla 1"
+        }
+      ]
+    },
+    {
+      "h2": "Referencia normativa NOM-003-SEGOB-2011",
+      "texto": "Aplica a inmuebles, establecimientos y espacios de los sectores público, social y privado en los que deba implementarse un sistema de señalización de protección civil. La norma también advierte que debe evitarse el uso excesivo de señales: demasiadas juntas dejan de leerse.",
+      "fuentes": [
+        {
+          "fuente": "S",
+          "apartado": "2 y 6.1"
+        }
+      ]
+    },
+    {
+      "h2": "Señales fotoluminiscentes e iluminación de respaldo",
+      "texto": "En las señales fotoluminiscentes la norma permite el amarillo verdoso como color de contraste en lugar del blanco. Las luminarias, por su parte, deben permitir percibir el piso y sus desniveles en la ruta cuando falte la energía, según el numeral 7.15 de la NOM-002-STPS-2010.",
+      "fuentes": [
+        {
+          "fuente": "S",
+          "apartado": "6.2, nota"
+        },
+        {
+          "fuente": "T",
+          "apartado": "7.15 c)"
+        }
+      ]
+    }
+  ]
 }

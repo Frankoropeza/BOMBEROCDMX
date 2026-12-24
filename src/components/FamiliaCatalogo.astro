@@ -1,4 +1,5 @@
 ---
+import ParrafoEditorial from "./ParrafoEditorial.astro"
 import CategoryCard from './CategoryCard.astro'
 import normas from '../config/normas-catalogo.json'
 import { fichas as equipos, nombreFicha as nombre } from '../lib/rutas'
@@ -12,6 +13,8 @@ const familias = fichas.filter(p => p.ruta !== catalogo && p.ruta.lastIndexOf('/
 const hijos = (ruta: string) => fichas.filter(p => p.ruta.startsWith(ruta + '/'))
 const subfamilias = hijos(entrada.ruta)
 const ficha = entrada.preview?.familia
+const aplicacionEnFaq = entrada.preview?.faq?.some(([,a]) => a.includes(ficha?.aplicacion ?? ''))
+const cotizacionEnFaq = entrada.preview?.faq?.some(([,a]) => a.includes(ficha?.cotizacion ?? ''))
 const titulos = entrada.preview?.secciones ?? []
 ---
 {tarjetas && subfamilias.length > 0 && <section aria-label="Tipos de equipo"><h2>{entrada.preview?.modulos[0]}</h2>
@@ -26,18 +29,16 @@ const titulos = entrada.preview?.secciones ?? []
 {!tarjetas && ficha && <article class="lectura">
   {ficha.parrafos.map((parrafo, i) => <section>
     {(!indice || i > 0) && <h2>{titulos[i]}</h2>}{parrafo.map(p => <p>{p}</p>)}
-    {i === 0 && (entrada.preview?.faq?.some(([,a]) => a.includes(ficha.aplicacion))
-      ? <ul>{entrada.preview.enlaces.map(([ruta,texto]) => <li><a href={ruta}>{texto}</a></li>)}</ul>
-      : <p>{ficha.aplicacion}</p>)}
-
-    {i === 4 && <>
-      {!entrada.preview?.faq?.some(([,a]) => a.includes(ficha.cotizacion)) && <p>{ficha.cotizacion}</p>}
+    {i === 0 && !aplicacionEnFaq && <p>{ficha.aplicacion}</p>}
+    {i === 4 && !cotizacionEnFaq && <p>{ficha.cotizacion}</p>}
+    <ParrafoEditorial {entrada} h2={titulos[i]}/>
+    {i === 0 && aplicacionEnFaq && <ul>{entrada.preview?.enlaces.map(([ruta,texto]) => <li><a href={ruta}>{texto}</a></li>)}</ul>}
+    {i === 4 &&
       <ul>
         <li>Comprueba que la ficha técnica identifique el modelo cotizado. Contrasta la referencia del documento con la de cada pieza de la propuesta.</li>
         <li>Solicita las instrucciones de uso y cuidado correspondientes a la referencia que aparece en la propuesta.</li>
         <li>Pide al fabricante las condiciones de cobertura por escrito, las piezas incluidas y el procedimiento para solicitar atención.</li>
-      </ul>
-    </>}
+      </ul>}
   </section>)}
   <aside aria-label="Referencias oficiales"><p><strong>Referencias oficiales</strong></p>
     <ul>{ficha.normas.map(id => <li><a data-fuente href={normas[id].url}>{normas[id].titulo}</a></li>)}</ul>

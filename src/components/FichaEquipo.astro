@@ -5,7 +5,7 @@ import AsideConsulta from './AsideConsulta.astro'
 interface Props { ficha: typeof fichas[number]; servicio: string[] }
 const { ficha, servicio } = Astro.props
 const solucion = ficha.enlaces.find(([ruta]) => ruta === ficha.solucion)
-const titulos = ficha.secciones.map(t => t + " · " + ficha.tipo)
+const titulos = ficha.secciones.map((t, i) => i === ficha.secciones.length - 1 ? t : t + " · " + ficha.tipo)
 const [specs, aplicaciones, cotizacion, mantenimiento] = titulos
 ---
 <div class="con-lateral cuerpo-ficha">

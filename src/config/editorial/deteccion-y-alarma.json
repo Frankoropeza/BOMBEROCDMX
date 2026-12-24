@@ -111,5 +111,37 @@
     ],
     []
   ],
-  "actualizacion": "2026-12-24"
+  "actualizacion": "2026-12-24",
+  "parrafos": [
+    {
+      "h2": "Detectores de humo y detectores térmicos",
+      "texto": "Como regla general, la Guía de Referencia IV, orientativa, recomienda un detector de humo por cada 80 metros cuadrados de techo y no más de 9 metros entre centros. Los de calor más usados son de temperatura fija, y su selección pide un estudio técnico de altura y temperatura bajo techo.",
+      "fuentes": [
+        {
+          "fuente": "T",
+          "apartado": "Guía IV, IV.1.1 y IV.1.2"
+        }
+      ]
+    },
+    {
+      "h2": "Sistemas convencionales frente a direccionables",
+      "texto": "La Guía IV recomienda que el sistema tenga localización de la señal de alarma, supervisión automática y respaldo de baterías. En un inmueble pequeño una zona por nivel puede bastar para localizarla; en uno con muchos cuartos cerrados, saber el punto exacto ahorra tiempo de búsqueda.",
+      "fuentes": [
+        {
+          "fuente": "T",
+          "apartado": "Guía IV, IV.3"
+        }
+      ]
+    },
+    {
+      "h2": "Estaciones manuales, sirenas y paneles de control",
+      "texto": "El acceso a estos dispositivos no puede quedar obstruido por materiales u objetos, conforme al numeral 7.14 de la NOM-002-STPS-2010. Para probarlos, la Guía VI, orientativa, sugiere revisar las estaciones cada semana y accionarlas como máximo cada mes.",
+      "fuentes": [
+        {
+          "fuente": "T",
+          "apartado": "7.14 y Guía VI, Tabla VI.1"
+        }
+      ]
+    }
+  ]
 }

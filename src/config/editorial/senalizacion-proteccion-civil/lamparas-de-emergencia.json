@@ -102,5 +102,37 @@
       "nombre": "lamparas-de-emergencia"
     }
   },
-  "actualizacion": "2026-12-24"
+  "actualizacion": "2026-12-24",
+  "parrafos": [
+    {
+      "h2": "Para qué sirven las lámparas de emergencia en un inmueble",
+      "texto": "En centros de trabajo, el numeral 7.15 de la NOM-002-STPS-2010 pide que las rutas de evacuación dispongan de iluminación de emergencia que deje percibir el piso y cualquier cambio en su superficie. Ese es el criterio para juzgar una ubicación: que se vea dónde se pisa.",
+      "fuentes": [
+        {
+          "fuente": "T",
+          "apartado": "7.15 c)"
+        }
+      ]
+    },
+    {
+      "h2": "Zonas prioritarias: escaleras, pasillos y salidas",
+      "texto": "Haz el recorrido de noche o con el alumbrado apagado y marca los puntos donde dudas al caminar. Los descansos de escalera, los giros y los escalones aislados suelen aparecer primero en esa lista.",
+      "fuentes": []
+    },
+    {
+      "h2": "Complemento con la señalización fotoluminiscente",
+      "texto": "Los desniveles o escalones de pasillos y corredores que formen parte de la ruta también se señalizan, de acuerdo con el mismo numeral. Al colocar una luminaria cerca de un escalón, comprueba que la señal que lo advierte quede dentro de la zona iluminada.",
+      "fuentes": [
+        {
+          "fuente": "T",
+          "apartado": "7.15 g)"
+        }
+      ]
+    },
+    {
+      "h2": "Revisión periódica de funcionamiento y batería",
+      "texto": "Lleva un registro por luminaria con fecha, resultado y tiempo que permaneció encendida al cortar la energía. Cuando ese tiempo empieza a acortarse entre una prueba y otra, es momento de consultar por la batería.",
+      "fuentes": []
+    }
+  ]
 }

@@ -18,6 +18,7 @@ import Interior from '../components/Interior.astro'
 import SectionMenu from '../components/SectionMenu.astro'
 import { pliegue } from '../lib/pliegue'
 import AsideConsulta from '../components/AsideConsulta.astro'
+import ParrafoEditorial from "../components/ParrafoEditorial.astro"
 import CategoryCard from '../components/CategoryCard.astro'
 import Icono from '../components/Icono.astro'
 import FamiliaCatalogo from '../components/FamiliaCatalogo.astro'
@@ -137,6 +138,7 @@ if (ficha) {
         ? <ul class="reticula rejilla reticula--alcaldias">{bloque.texto.replace(/\.$/,'').split(/, | y /).map(a => <li class="tarjeta">{a}</li>)}</ul>
         : <p>{bloque.texto}</p>}
       {bloque.continuacion?.map(p => <p>{p}</p>)}
+      <ParrafoEditorial {entrada} h2={h2[i]}/>
       {bloque.cita && <p><a data-fuente href={bloque.cita.url}>{bloque.cita.titulo}</a></p>}
       {bloque.rutas && <ul class="reticula rejilla">{bloque.rutas.map(r => porRuta.get(r)).map(p =>
         p && <li class="tarjeta">{p.preview?.foto && indice && !p.ruta.startsWith(entrada.ruta + "/") ? <CategoryCard nivel="strong" card={{href:p.ruta,title:p.consulta,foto:p.preview.foto.direccion+'/'+p.preview.foto.nombre}}/> : <><Icono ruta={p.ruta}/><a href={p.ruta}>{p.consulta}</a></>}</li>
@@ -158,11 +160,11 @@ if (ficha) {
     {asociados.map(p => <li><a href={p.ruta}>{p.consulta}</a></li>)}
   </ul></section>}
   {entrada.ruta === '/extintores' && <article class="lectura">
-    <h2>{h2[0]}</h2><p>El tipo de agente y la clasificación de la etiqueta permiten distinguir las opciones del catálogo.</p>
-    <section><h2>{h2[1]}</h2><p>{agentes[0][1]}</p></section>
-    <section><h2>{h2[2]}</h2><strong>{agentes[1][0]}</strong><p>{agentes[1][1]}</p><strong>{agentes[3][0]}</strong><p>{agentes[3][1]}</p></section>
-    <section><h2>{h2[3]}</h2><p>{agentes[2][1]}</p></section>
-    <section><h2>{h2[4]}</h2><p>Consulta la ficha técnica del modelo y comprueba las clases de fuego indicadas en la etiqueta.</p></section>
+    <h2>{h2[0]}</h2><p>El tipo de agente y la clasificación de la etiqueta permiten distinguir las opciones del catálogo.</p><ParrafoEditorial {entrada} h2={h2[0]}/>
+    <section><h2>{h2[1]}</h2><p>{agentes[0][1]}</p><ParrafoEditorial {entrada} h2={h2[1]}/></section>
+    <section><h2>{h2[2]}</h2><strong>{agentes[1][0]}</strong><p>{agentes[1][1]}</p><strong>{agentes[3][0]}</strong><p>{agentes[3][1]}</p><ParrafoEditorial {entrada} h2={h2[2]}/></section>
+    <section><h2>{h2[3]}</h2><p>{agentes[2][1]}</p><ParrafoEditorial {entrada} h2={h2[3]}/></section>
+    <section><h2>{h2[4]}</h2><p>Consulta la ficha técnica del modelo y comprueba las clases de fuego indicadas en la etiqueta.</p><ParrafoEditorial {entrada} h2={h2[4]}/></section>
   </article>}
   {entrada.ruta === "/extintores" && <AmpliacionExtintores/>}
   {(entrada.ruta === norma || entrada.ruta === recarga) && <RequisitosNom guia={entrada.ruta === norma} titulos={h2}/>}

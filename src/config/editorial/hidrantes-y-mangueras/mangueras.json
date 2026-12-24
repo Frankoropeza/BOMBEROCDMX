@@ -101,5 +101,22 @@
       "nombre": "mangueras"
     }
   },
-  "actualizacion": "2026-12-24"
+  "actualizacion": "2026-12-24",
+  "parrafos": [
+    {
+      "h2": "Acople del extremo de alimentación",
+      "texto": "Revisa además el empaque del acople: si está reseco o falta, la unión puede gotear aunque la rosca sea la correcta. Inclúyelo en la solicitud como pieza aparte para que no se omita en la propuesta.",
+      "fuentes": []
+    },
+    {
+      "h2": "Selección del pitón",
+      "texto": "Define también quién lo usará. Un pitón regulable requiere que la brigada practique el cambio entre chorro y niebla; si el personal rota con frecuencia, súmalo al temario de la siguiente capacitación.",
+      "fuentes": []
+    },
+    {
+      "h2": "Espacio disponible en gabinete",
+      "texto": "Considera cómo se acomoda: plegada en un soporte ocupa un volumen distinto que enrollada. Después de usarla o probarla debe volver a su lugar seca y sin torceduras, y eso solo es viable si el gabinete no queda justo.",
+      "fuentes": []
+    }
+  ]
 }

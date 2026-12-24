@@ -101,5 +101,37 @@
       "nombre": "gabinetes"
     }
   },
-  "actualizacion": "2026-12-24"
+  "actualizacion": "2026-12-24",
+  "parrafos": [
+    {
+      "h2": "Para qué sirve un gabinete contra incendio",
+      "texto": "También evita que la manguera y el pitón se dispersen entre áreas: lo que está dentro pertenece a ese punto de la red. Numera cada gabinete en el plano y repite el número en la puerta para que el reporte de una revisión no deje dudas.",
+      "fuentes": []
+    },
+    {
+      "h2": "Gabinetes de sobreponer frente a empotrar",
+      "texto": "La elección suele depender del muro y del paso. En un pasillo angosto, el que sobresale reduce el espacio de circulación, y las rutas de evacuación deben quedar libres de obstáculos según el numeral 7.15 de la NOM-002-STPS-2010.",
+      "fuentes": [
+        {
+          "fuente": "T",
+          "apartado": "7.15 b)"
+        }
+      ]
+    },
+    {
+      "h2": "Puerta con cristal, puerta ciega y acabados",
+      "texto": "Cualquiera que sea la puerta, el rojo es el color que identifica el equipo contra incendio en la Tabla 1 de la NOM-003-SEGOB-2011, con blanco como contraste. Si el acabado del gabinete es de otro color, la señal junto a él cumple esa función de identificación.",
+      "fuentes": [
+        {
+          "fuente": "S",
+          "apartado": "6.2, Tablas 1 y 2"
+        }
+      ]
+    },
+    {
+      "h2": "Qué equipo aloja un gabinete para hidrante",
+      "texto": "Pide la medida interior útil y no solo la exterior. Entre una y otra están el soporte de la manguera, el volante de la válvula y el espacio que necesita la mano para abrirla sin retirar nada.",
+      "fuentes": []
+    }
+  ]
 }

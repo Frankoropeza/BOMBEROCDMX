@@ -1,0 +1,16 @@
+---
+import citas from '../config/pasajes-normativos.json'
+import type { Entrada } from '../lib/rutas'
+interface Props { entrada: Entrada; h2: string }
+const { entrada, h2 } = Astro.props
+const parrafos = entrada.parrafos?.filter(p => p.h2 === h2)
+const referencia = (apartado: string) => apartado
+  .replace(/^([0-9])/, 'Numeral $1')
+  .replace(/Guía ([IVX]+)/g, 'Guía de Referencia $1 (orientativa)')
+---
+{parrafos?.map(({ texto, fuentes }) => <>
+  <p data-solo-cuerpo="editorial">{texto}</p>
+  {fuentes.length > 0 && <p data-solo-cuerpo="editorial" class="referencias-parrafo">{fuentes.map(({ fuente, apartado }, i) => <>
+    {i > 0 && ' · '}<a data-fuente href={citas.fuentes[fuente].url}>{citas.fuentes[fuente].titulo} · {referencia(apartado)}</a>
+  </>)}</p>}
+</>)}

@@ -101,5 +101,37 @@
       "nombre": "respiracion-autonoma-scba"
     }
   },
-  "actualizacion": "2026-12-24"
+  "actualizacion": "2026-12-24",
+  "parrafos": [
+    {
+      "h2": "Qué es un equipo de respiración autónoma (SCBA)",
+      "texto": "Como el aire va en el cilindro, el tiempo de uso es limitado. Pide la duración nominal de cada modelo y pregunta cuántos cilindros de repuesto contempla la propuesta para sostener una intervención o una práctica completa.",
+      "fuentes": []
+    },
+    {
+      "h2": "Componentes: cilindro, arnés, regulador y máscara",
+      "texto": "Pregunta por la alarma de fin de uso, que avisa cuando el suministro está por agotarse; la Guía de Referencia III, orientativa, la menciona entre las características de estos equipos. Revisa también qué tallas de máscara se ofrecen, porque varias personas de la brigada pueden compartir el mismo equipo.",
+      "fuentes": [
+        {
+          "fuente": "T",
+          "apartado": "Guía III, III.5 a)"
+        }
+      ]
+    },
+    {
+      "h2": "Cuándo se utiliza un equipo SCBA en emergencias",
+      "texto": "La Guía de Referencia II, orientativa, pide vigilar que la brigada use respiración autónoma cuando intervenga en espacios cerrados, tanto en casos reales como en simulacros. Practicar con el equipo puesto forma parte de su uso, no es un extra.",
+      "fuentes": [
+        {
+          "fuente": "T",
+          "apartado": "Guía II, II.6 e)"
+        }
+      ]
+    },
+    {
+      "h2": "Referencia normativa NFPA 1981",
+      "texto": "Pide al proveedor que indique la edición de la norma con la que se fabricó el modelo y que ese dato aparezca en su ficha. Al ampliar un lote existente, compara las ediciones para no mezclar equipos con piezas que no se intercambian.",
+      "fuentes": []
+    }
+  ]
 }

@@ -101,5 +101,37 @@
       "nombre": "botiquines-y-camillas"
     }
   },
-  "actualizacion": "2026-12-24"
+  "actualizacion": "2026-12-24",
+  "parrafos": [
+    {
+      "h2": "Botiquines de primeros auxilios para centros de trabajo",
+      "texto": "Señaliza el punto donde queda. El verde es el color que la NOM-003-SEGOB-2011 reserva para condición segura y primeros auxilios, y una persona ajena al área debería poder encontrarlo sin preguntar.",
+      "fuentes": [
+        {
+          "fuente": "S",
+          "apartado": "6.2, Tabla 1"
+        }
+      ]
+    },
+    {
+      "h2": "Tipos de gabinete y maleta de trauma",
+      "texto": "Un inmueble de varios niveles puede combinar ambos: el fijo para el uso cotidiano y la maleta para la brigada. Si eliges solo uno, piensa en qué ocurre cuando la persona lesionada no puede llegar hasta el botiquín.",
+      "fuentes": []
+    },
+    {
+      "h2": "Camillas rígidas de rescate y accesorios de sujeción",
+      "texto": "Comprueba que las correas estén completas y que sus broches cierren. Practicar la sujeción con un voluntario durante un simulacro muestra pronto si falta un accesorio o si nadie recuerda cómo se ajusta.",
+      "fuentes": []
+    },
+    {
+      "h2": "Ubicación, acceso y control de caducidades",
+      "texto": "Después de cada uso, registra qué se consumió y repón esa pieza. La Guía de Referencia II, orientativa, incluye ese inventario entre las actividades de la brigada de primeros auxilios una vez controlada la emergencia.",
+      "fuentes": [
+        {
+          "fuente": "T",
+          "apartado": "Guía II, II.5 e)"
+        }
+      ]
+    }
+  ]
 }

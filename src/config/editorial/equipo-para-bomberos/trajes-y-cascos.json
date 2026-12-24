@@ -106,5 +106,32 @@
     [],
     []
   ],
-  "actualizacion": "2026-12-24"
+  "actualizacion": "2026-12-24",
+  "parrafos": [
+    {
+      "h2": "Cascos de bombero, viseras y protección de cabeza",
+      "texto": "La Guía de Referencia III, orientativa, incluye en el casco un material exterior dieléctrico y resistente a impactos, protección para cuello y orejas, y pantalla facial resistente al calor. Verifica cuáles vienen integrados y cuáles se piden aparte.",
+      "fuentes": [
+        {
+          "fuente": "T",
+          "apartado": "Guía III, III.2"
+        }
+      ]
+    },
+    {
+      "h2": "Guantes, botas y capucha como complemento del EPP",
+      "texto": "Para las botas, la Guía III considera protección contra calor, descargas eléctricas, impacto y penetraciones a través de la suela. Prueba el conjunto completo antes de cerrar tallas: la zona entre guante y manga, o entre bota y pantalón, es donde suele quedar piel expuesta.",
+      "fuentes": [
+        {
+          "fuente": "T",
+          "apartado": "Guía III, III.3"
+        }
+      ]
+    },
+    {
+      "h2": "Referencia normativa NFPA 1971",
+      "texto": "Distingue en la propuesta qué piezas declara el fabricante bajo esa referencia. Un traje puede tenerla y los guantes no, así que conviene pedir el dato por prenda y no por conjunto.",
+      "fuentes": []
+    }
+  ]
 }

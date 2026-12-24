@@ -104,5 +104,42 @@
     ],
     []
   ],
-  "actualizacion": "2026-12-24"
+  "actualizacion": "2026-12-24",
+  "parrafos": [
+    {
+      "h2": "Prioridades en planteles escolares: evacuación clara, pasillos libres y prevención",
+      "texto": "La Guía de Referencia II, orientativa, aconseja que los simulacros pongan énfasis en la evacuación ordenada más que en la velocidad. Con grupos de menores, eso se traduce en decidir de antemano quién encabeza la fila, quién la cierra y dónde se pasa lista.",
+      "fuentes": [
+        {
+          "fuente": "T",
+          "apartado": "Guía II, II.9 a)"
+        }
+      ]
+    },
+    {
+      "h2": "Señalización de rutas de evacuación y lámparas de emergencia en aulas y escaleras",
+      "texto": "Observa las señales también desde la altura de un alumno pequeño: un mueble o un periódico mural que no estorba a un adulto puede tapar el recorrido. Repite la revisión cuando cambie la distribución de los salones.",
+      "fuentes": []
+    },
+    {
+      "h2": "Extintores adecuados por zona: pasillos, laboratorios, cómputo y cocina escolar",
+      "texto": "Un laboratorio con alcohol o solventes corresponde a fuego clase B; un aula con papel y mobiliario, a clase A; la cocina con aceite, a clase K. Son las definiciones del numeral 4.11 de la NOM-002-STPS-2010 aplicadas a tu plantel.",
+      "fuentes": [
+        {
+          "fuente": "T",
+          "apartado": "4.11"
+        }
+      ]
+    },
+    {
+      "h2": "Botiquines de primeros auxilios y camillas de apoyo en enfermería",
+      "texto": "Decide qué pasa en las actividades fuera del aula: patio, cancha o salidas. Una maleta que acompañe al grupo cubre lo que el botiquín fijo de la enfermería no alcanza.",
+      "fuentes": []
+    },
+    {
+      "h2": "Capacitación de personal docente y administrativo en brigadas",
+      "texto": "Incluye a quienes cubren suplencias y a intendencia, que suelen conocer mejor las llaves, los tableros y las puertas que se mantienen cerradas. Su lugar en el plan debe quedar escrito igual que el del personal docente.",
+      "fuentes": []
+    }
+  ]
 }

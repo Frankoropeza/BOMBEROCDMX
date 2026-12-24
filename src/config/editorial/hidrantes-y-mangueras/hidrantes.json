@@ -108,5 +108,32 @@
       "red fija en CDMX"
     ],
     []
+  ],
+  "parrafos": [
+    {
+      "h2": "Identificación del hidrante de pared",
+      "texto": "Una revisión anual para comprobar que todos los hidrantes siguen accesibles es lo que propone la Guía de Referencia VI, orientativa. Un mueble o una remodelación pueden taparlos sin que nadie lo reporte, así que compara el plano con el recorrido real.",
+      "fuentes": [
+        {
+          "fuente": "T",
+          "apartado": "Guía VI, Tabla VI.1"
+        }
+      ]
+    },
+    {
+      "h2": "Ubicación de la conexión siamesa",
+      "texto": "La misma guía precisa que se conecta a la red y no a la cisterna o fuente de suministro. Anota en el plano la fachada donde se encuentra y verifica que no la cubran jardineras, anuncios o vehículos estacionados.",
+      "fuentes": [
+        {
+          "fuente": "T",
+          "apartado": "Guía V, V.1 h)"
+        }
+      ]
+    },
+    {
+      "h2": "Compatibilidad de la conexión existente",
+      "texto": "Fotografía la rosca con una regla al lado y copia cualquier marca grabada en el cuerpo de la válvula. Con esas dos referencias el proveedor puede confirmar la pieza antes de enviarla, en lugar de descubrirlo durante la instalación.",
+      "fuentes": []
+    }
   ]
 }

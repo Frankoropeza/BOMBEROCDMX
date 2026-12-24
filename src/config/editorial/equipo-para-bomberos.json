@@ -109,5 +109,47 @@
     [],
     []
   ],
-  "actualizacion": "2026-12-24"
+  "actualizacion": "2026-12-24",
+  "parrafos": [
+    {
+      "h2": "Componentes del equipo de protección personal (EPP)",
+      "texto": "Para brigadas que combaten incendios, la Guía de Referencia III, orientativa, enumera chaquetón y pantalón, casco, botas, guantes, monja, tirantes y equipo autónomo de respiración. Sirve como lista de verificación para detectar qué falta en una propuesta.",
+      "fuentes": [
+        {
+          "fuente": "T",
+          "apartado": "Guía III"
+        }
+      ]
+    },
+    {
+      "h2": "Trajes estructurales, cascos, guantes y botas",
+      "texto": "La Guía III describe el chaquetón y el pantalón por capas: textil exterior que no se funde, barrera de humedad y barrera térmica. Pide que la ficha del fabricante identifique cada una, porque dos conjuntos de aspecto similar pueden diferir en el interior.",
+      "fuentes": [
+        {
+          "fuente": "T",
+          "apartado": "Guía III, III.1"
+        }
+      ]
+    },
+    {
+      "h2": "Equipos de respiración autónoma (SCBA)",
+      "texto": "Como orientación, la Guía III menciona una duración mínima de 30 minutos, alarma de fin de uso y, de preferencia, presión positiva. Tres preguntas concretas para comparar modelos antes de hablar de accesorios.",
+      "fuentes": [
+        {
+          "fuente": "T",
+          "apartado": "Guía III, III.5"
+        }
+      ]
+    },
+    {
+      "h2": "Referencias normativas para EPP de bomberos",
+      "texto": "En un centro de trabajo, dotar de este equipo a la brigada es obligación del patrón según el numeral 5.9 de la NOM-002-STPS-2010, considerando las funciones y riesgos a que estará expuesta. Define primero esas funciones; la lista de compra sale de ahí.",
+      "fuentes": [
+        {
+          "fuente": "T",
+          "apartado": "5.9"
+        }
+      ]
+    }
+  ]
 }

@@ -12,7 +12,14 @@ const aplicacion: Partial<Record<keyof typeof citas.pasajes, string>> = {
   seguro: 'Cotejar el inmueble amparado con el que requiere el Programa Interno.',
   revalidacion: 'Precisar la fecha y el trámite al consultar a la Alcaldía o la SGIRPC.',
 }
-const pasajes = guia.pasajes.map(id => citas.pasajes[id])
+const pasajes = guia.pasajes.map(id => ({ ...citas.pasajes[id], id }))
+const grupos: (typeof pasajes)[] = []
+for (const p of pasajes) {
+  const grupo = grupos.at(-1)
+  const anterior = grupo?.[0]
+  if (grupo && anterior?.fuente === p.fuente && anterior.apartado === p.apartado && anterior.pagina === p.pagina) grupo.push(p)
+  else grupos.push([p])
+}
 const fuenteDe = (clave: string) => citas.fuentes[clave as keyof typeof citas.fuentes]
 const fuentes = [...new Set(pasajes.map(p => p.fuente))].map(fuenteDe)
 ---
@@ -21,13 +28,13 @@ const fuentes = [...new Set(pasajes.map(p => p.fuente))].map(fuenteDe)
 <table id="pasajes" class:list={[{ "con-aplicacion": incluirAplicacion }]}>
   <caption>Pasajes del texto consultado por tema</caption>
   <thead><tr><th scope="col">Referencia</th><th scope="col">Texto del documento</th>{incluirAplicacion && <th scope="col">Relación con el inmueble y su equipo</th>}</tr></thead>
-  <tbody>{pasajes.map((p, i) => <tr>
-    <th scope="row">{p.tema}</th>
-    <td>{p.apartado === 'Art. 10, fr. XII' && 'Para establecimientos que no requieren programa interno: '}{'«'}{p.texto}»
-      <p><a data-fuente href={fuenteDe(p.fuente).url}>{fuenteDe(p.fuente).titulo} · {p.apartado} · pág. {p.pagina}</a></p>
-    </td>
-    {incluirAplicacion && <td>{aplicacion[guia.pasajes[i]]}</td>}
-  </tr>)}</tbody>
+  <tbody>{grupos.map((grupo, i) => grupo.map((p, j) => <tr aria-describedby={grupo.length > 1 ? 'cita-pasaje-' + i : undefined}>
+      <th scope="row">{p.tema}</th>
+      <td>{p.apartado === 'Art. 10, fr. XII' && 'Para establecimientos que no requieren programa interno: '}{'«'}{p.texto}»
+        {j === grupo.length - 1 && <p id={grupo.length > 1 ? 'cita-pasaje-' + i : undefined}><a data-fuente href={fuenteDe(p.fuente).url}>{fuenteDe(p.fuente).titulo} · {p.apartado} · pág. {p.pagina}</a></p>}
+      </td>
+      {incluirAplicacion && <td>{aplicacion[p.id]}</td>}
+    </tr>))}</tbody>
 </table>
 </div>
 <section aria-label="Fuentes"><h3 id="fuentes">Fuentes</h3>

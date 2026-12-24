@@ -104,5 +104,37 @@
     ],
     []
   ],
-  "actualizacion": "2026-12-24"
+  "actualizacion": "2026-12-24",
+  "parrafos": [
+    {
+      "h2": "Riesgos térmicos en cocinas, freidoras, campanas y áreas de comensales",
+      "texto": "Si el local tiene un sistema fijo de supresión en la campana, la Guía de Referencia V, orientativa, recomienda que cubra ductos, campana y aparatos de cocina, y que cuente con activación manual y automática. Mover una freidora de lugar es motivo para volver a revisarlo.",
+      "fuentes": [
+        {
+          "fuente": "T",
+          "apartado": "Guía V, V.3 d) 1)"
+        }
+      ]
+    },
+    {
+      "h2": "Extintores clase K para aceites y grasas y PQS para áreas generales",
+      "texto": "En la tabla de selección de la Guía VII, orientativa, el polvo químico seco no aparece como aplicable a la clase K; el químico húmedo sí. Tener un extintor de polvo junto a la freidora, por lo tanto, no resuelve esa zona.",
+      "fuentes": [
+        {
+          "fuente": "T",
+          "apartado": "Guía VII, Tabla VII.1"
+        }
+      ]
+    },
+    {
+      "h2": "Botiquines y lámparas de emergencia en cocina y salón",
+      "texto": "Prueba las lámparas con el salón en penumbra, como durante el servicio, y no a mediodía. Las puertas de salida de emergencia deben abrir en el sentido del flujo y sin candados en horas laborales, conforme al numeral 7.16 de la NOM-002-STPS-2010.",
+      "fuentes": [
+        {
+          "fuente": "T",
+          "apartado": "7.16 c) y f)"
+        }
+      ]
+    }
+  ]
 }

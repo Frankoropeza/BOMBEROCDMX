@@ -23,6 +23,11 @@ export const pagina = z
   .object({
     ruta,
     consulta: texto,
+    parrafos: z.array(z.object({
+      h2: texto,
+      texto,
+      fuentes: z.array(z.object({ fuente: z.enum(["T", "S"]), apartado: texto }).strict()),
+    }).strict()).optional(),
     actualizacion: z.iso.date().optional(),
     publicacion: z.iso.date().optional(),
     preview: z.object({

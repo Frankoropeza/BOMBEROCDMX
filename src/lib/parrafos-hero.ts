@@ -4,7 +4,8 @@ import { parse } from 'node-html-parser';
 // Trasladar solo HTML ya renderizado por las plantillas locales. Conservar atributos, citas y fragmentos.
 export function distribuirParrafos(html: string, compacto = false) {
   const raiz = parse(html);
-  const disponibles = secciones(html);
+  // La ampliación al pie de un H2 no cambia qué texto previo se traslada al pliegue.
+  const disponibles = secciones(html, '[data-solo-cuerpo="editorial"]');
   const fragmentos: { inicio:number; fin:number; html:string }[] = [];
   for (const p of raiz.querySelectorAll('p')) {
     if (p.closest('aside, nav, table, figure, li, details, blockquote') || p.querySelector('time, img') || p.text.trim().split(/\s+/).length < 8) continue;

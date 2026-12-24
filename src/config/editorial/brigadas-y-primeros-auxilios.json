@@ -108,5 +108,37 @@
     [],
     []
   ],
-  "actualizacion": "2026-12-24"
+  "actualizacion": "2026-12-24",
+  "parrafos": [
+    {
+      "h2": "Brigada contra incendio, evacuación y primeros auxilios",
+      "texto": "La Guía de Referencia II, orientativa, menciona cuatro brigadas: evacuación, primeros auxilios, prevención y combate de incendios, y comunicación. Pueden ser multifuncionales, y por lo general cada una reúne de tres a siete integrantes; ese número ayuda a calcular chalecos, linternas y botiquines.",
+      "fuentes": [
+        {
+          "fuente": "T",
+          "apartado": "Guía II, II.1"
+        }
+      ]
+    },
+    {
+      "h2": "Botiquines y camillas para atención inicial",
+      "texto": "Mantener los botiquines actualizados, vigentes y en buen estado es una de las tareas que la Guía II atribuye a la brigada de primeros auxilios. Nombra a una persona responsable por turno: un botiquín de todos termina sin que nadie reponga lo que se usó.",
+      "fuentes": [
+        {
+          "fuente": "T",
+          "apartado": "Guía II, II.5 f)"
+        }
+      ]
+    },
+    {
+      "h2": "Referencia normativa NOM-002-STPS-2010",
+      "texto": "El plano o croquis del centro de trabajo debe mostrar, entre otros datos, dónde están los materiales para primeros auxilios y el equipo de protección de la brigada contra incendio. Es una forma sencilla de comprobar si el equipo comprado tiene un lugar asignado.",
+      "fuentes": [
+        {
+          "fuente": "T",
+          "apartado": "5.2 f) y g)"
+        }
+      ]
+    }
+  ]
 }

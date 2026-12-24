@@ -109,5 +109,37 @@
       "NOM-003 en CDMX"
     ],
     []
+  ],
+  "parrafos": [
+    {
+      "h2": "Flechas y cambios de dirección",
+      "texto": "La NOM-003-SEGOB-2011 permite omitir la flecha direccional cuando la señal está junto al elemento que indica. En los giros y cruces, en cambio, es la que evita que alguien siga de frente hacia un pasillo sin salida.",
+      "fuentes": [
+        {
+          "fuente": "S",
+          "apartado": "5.1, nota"
+        }
+      ]
+    },
+    {
+      "h2": "Distancia al observador",
+      "texto": "Hasta 5 metros, la superficie mínima de la señal es de 125 centímetros cuadrados; a partir de ahí crece con la distancia, según la fórmula de la NOM-003-SEGOB-2011. Una señal que funciona en un pasillo corto puede quedar chica al fondo de una nave.",
+      "fuentes": [
+        {
+          "fuente": "S",
+          "apartado": "6.5.1"
+        }
+      ]
+    },
+    {
+      "h2": "Ubicación de la señal",
+      "texto": "Las señales informativas se colocan donde se necesiten, de modo que el observador tenga tiempo de captar y comprender el mensaje. Colocarla antes del punto de decisión, y no sobre él, da ese margen.",
+      "fuentes": [
+        {
+          "fuente": "S",
+          "apartado": "6.4"
+        }
+      ]
+    }
   ]
 }

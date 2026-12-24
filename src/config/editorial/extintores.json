@@ -77,5 +77,47 @@
       "nombre": "extintores"
     }
   },
-  "actualizacion": "2026-12-24"
+  "actualizacion": "2026-12-24",
+  "parrafos": [
+    {
+      "h2": "Tipos de extintores según el agente extintor",
+      "texto": "La NOM-002-STPS-2010 también los separa por peso: portátiles, los de hasta 20 kilogramos que se cargan y operan a mano, y móviles, los que superan ese peso y van sobre ruedas. Con los dos datos, agente y peso, ya puedes ubicar un equipo dentro del catálogo.",
+      "fuentes": [
+        {
+          "fuente": "T",
+          "apartado": "4.9"
+        }
+      ]
+    },
+    {
+      "h2": "Polvo químico seco (PQS) para fuegos A, B y C",
+      "texto": "Existe también el polvo tipo BC, que la Tabla VII.1 de la Guía de Referencia VII, orientativa, no asocia con fuegos de sólidos. Por eso dos equipos del mismo color y tamaño pueden servir para cosas distintas: la diferencia está en la etiqueta.",
+      "fuentes": [
+        {
+          "fuente": "T",
+          "apartado": "Guía VII, Tabla VII.1"
+        }
+      ]
+    },
+    {
+      "h2": "Extintores clase K para cocinas y aceites",
+      "texto": "La norma define esta clase como la que se presenta en instalaciones de cocina con aceites y grasas vegetales o animales, y advierte que su comportamiento es distinto al de otros combustibles. En un local con freidoras, esa zona se cotiza aparte del comedor.",
+      "fuentes": [
+        {
+          "fuente": "T",
+          "apartado": "4.11 e)"
+        }
+      ]
+    },
+    {
+      "h2": "Qué revisar al comprar extintores nuevos en CDMX",
+      "texto": "Comprueba además que la etiqueta indique capacidad nominal en kilogramos o litros, instrucciones de operación con figuras y, cuando aplique, contraindicaciones de uso. Son datos que la NOM-002-STPS-2010 pide vigilar en la revisión mensual, así que conviene tenerlos legibles desde el primer día.",
+      "fuentes": [
+        {
+          "fuente": "T",
+          "apartado": "7.2 l)"
+        }
+      ]
+    }
+  ]
 }

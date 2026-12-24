@@ -102,5 +102,37 @@
       "nombre": "extintores-co2-clase-k"
     }
   },
-  "actualizacion": "2026-12-24"
+  "actualizacion": "2026-12-24",
+  "parrafos": [
+    {
+      "h2": "Bióxido de carbono (CO₂) para líquidos y equipo eléctrico",
+      "texto": "La Guía de Referencia VII, orientativa, describe su descarga como una nube de gas y nieve con alcance de 1 a 2.5 m, y señala que no debe usarse al aire libre ni con corrientes de aire. En espacios cerrados reducidos recomienda medidas de protección, porque el gas desplaza oxígeno.",
+      "fuentes": [
+        {
+          "fuente": "T",
+          "apartado": "Guía VII, VII.3.2 y VII.3.3"
+        }
+      ]
+    },
+    {
+      "h2": "Extintores clase K para aceites y grasas de cocina",
+      "texto": "La distancia máxima de recorrido hasta un extintor para esta clase es de 10 metros, tanto en riesgo ordinario como en alto, contando vueltas y rodeos. Mide desde la freidora o la plancha hasta el punto donde colgarás el equipo, no en línea recta sobre el plano.",
+      "fuentes": [
+        {
+          "fuente": "T",
+          "apartado": "7.17 d), Tabla 1"
+        }
+      ]
+    },
+    {
+      "h2": "Elementos físicos que distinguen cada equipo",
+      "texto": "Otra diferencia está en la revisión: el de CO₂ se controla por su capacidad nominal, es decir, por peso, mientras que el químico húmedo presurizado se lee en el manómetro. Quien haga el recorrido mensual necesita saber qué mirar en cada uno.",
+      "fuentes": [
+        {
+          "fuente": "T",
+          "apartado": "7.2 e) y f)"
+        }
+      ]
+    }
+  ]
 }

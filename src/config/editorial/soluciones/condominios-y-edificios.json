@@ -104,5 +104,42 @@
     ],
     []
   ],
-  "actualizacion": "2026-12-24"
+  "actualizacion": "2026-12-24",
+  "parrafos": [
+    {
+      "h2": "Áreas comunes críticas: estacionamientos, cubos de escaleras y cuartos de máquinas",
+      "texto": "Clasifica cada área por lo que contiene: vehículos en el estacionamiento, tableros en el cuarto de máquinas, muebles o cajas olvidadas en una escalera. Esa última es la más urgente de resolver, porque ahí no hace falta comprar equipo, sino despejar el paso.",
+      "fuentes": []
+    },
+    {
+      "h2": "Extintores portátiles y gabinetes o hidrantes en torres habitacionales",
+      "texto": "Como referencia tomada de los centros de trabajo, la NOM-002-STPS-2010 coloca el extintor a no más de 1.50 m, medidos del piso a su parte más alta. Es un criterio útil al revisar los que cuelgan en pasillos y sótanos.",
+      "fuentes": [
+        {
+          "fuente": "T",
+          "apartado": "7.17 f)"
+        }
+      ]
+    },
+    {
+      "h2": "Señalización de evacuación y lámparas de emergencia por nivel",
+      "texto": "Los elevadores no forman parte de una ruta de evacuación en la NOM-002-STPS-2010, que además pide en los centros de trabajo una señal que prohíba usarlos en caso de incendio. En una torre habitacional es un aviso que conviene ver en cada nivel.",
+      "fuentes": [
+        {
+          "fuente": "T",
+          "apartado": "7.9 y 7.15 f)"
+        }
+      ]
+    },
+    {
+      "h2": "Mantenimiento periódico y recarga de extintores para administración condominal",
+      "texto": "Pregunta qué equipo quedará en cada punto mientras el tuyo está en servicio. En centros de trabajo, el numeral 7.18 pide reemplazarlo en su misma ubicación por otro al menos del mismo tipo y capacidad.",
+      "fuentes": [
+        {
+          "fuente": "T",
+          "apartado": "7.18"
+        }
+      ]
+    }
+  ]
 }

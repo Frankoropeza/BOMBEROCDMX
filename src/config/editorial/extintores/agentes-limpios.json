@@ -109,5 +109,37 @@
     [],
     []
   ],
-  "actualizacion": "2026-12-24"
+  "actualizacion": "2026-12-24",
+  "parrafos": [
+    {
+      "h2": "Ventajas frente al polvo químico en áreas críticas",
+      "texto": "Según la tabla de selección de la Guía de Referencia VII, orientativa, los agentes limpios se asocian con fuegos A, B y C, las mismas clases que el polvo ABC. La comparación, entonces, no es de clases cubiertas, sino de lo que cuesta limpiar o reponer el equipo después de una descarga.",
+      "fuentes": [
+        {
+          "fuente": "T",
+          "apartado": "Guía VII, Tabla VII.1"
+        }
+      ]
+    },
+    {
+      "h2": "Inmuebles y salas donde se utilizan agentes limpios",
+      "texto": "Si en el inmueble quedan equipos antiguos de halón, tenlo presente: la misma guía recomienda no usarlos en simulacros y buscar su cambio por otro agente, por el daño que causan a la capa de ozono. Revisa el nombre del agente en la etiqueta antes de renovar.",
+      "fuentes": [
+        {
+          "fuente": "T",
+          "apartado": "Guía VII, VII.6"
+        }
+      ]
+    },
+    {
+      "h2": "Mantenimiento y revisión bajo la NOM-154-SCFI-2005",
+      "texto": "Para los agentes limpios, la Tabla VII.5 de la Guía VII propone un intervalo de prueba hidrostática de cinco años. Es una referencia orientativa; anota la fecha de la última prueba de cada cilindro para saber cuándo preguntar.",
+      "fuentes": [
+        {
+          "fuente": "T",
+          "apartado": "Guía VII, Tabla VII.5"
+        }
+      ]
+    }
+  ]
 }

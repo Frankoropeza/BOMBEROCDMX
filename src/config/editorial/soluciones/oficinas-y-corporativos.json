@@ -104,5 +104,52 @@
     [],
     []
   ],
-  "actualizacion": "2026-12-24"
+  "actualizacion": "2026-12-24",
+  "parrafos": [
+    {
+      "h2": "Riesgos frecuentes en oficinas, salas de juntas y cuartos de servidores",
+      "texto": "Fíjate en los contactos con multiplicadores y extensiones: la NOM-002-STPS-2010 menciona varias cargas en un solo tomacorriente entre los puntos a revisar en las instalaciones eléctricas. Suelen aparecer bajo los escritorios y en las cocinetas.",
+      "fuentes": [
+        {
+          "fuente": "T",
+          "apartado": "7.5.2"
+        }
+      ]
+    },
+    {
+      "h2": "Extintores adecuados para áreas administrativas y equipo electrónico",
+      "texto": "Con riesgo ordinario, el numeral 7.17 pide al menos un extintor por cada 300 metros cuadrados o fracción, sin exceder las distancias de recorrido. Una planta abierta y otra llena de privados pueden tener la misma superficie y necesitar distinta distribución.",
+      "fuentes": [
+        {
+          "fuente": "T",
+          "apartado": "7.17 b)"
+        }
+      ]
+    },
+    {
+      "h2": "Detección de humo, alarma y rutas de evacuación",
+      "texto": "El aire acondicionado influye: la Guía de Referencia IV, orientativa, explica que las corrientes diluyen el humo y reducen la superficie que cubre cada detector. Señala en el plano rejillas y difusores antes de pedir la propuesta.",
+      "fuentes": [
+        {
+          "fuente": "T",
+          "apartado": "Guía IV, IV.6"
+        }
+      ]
+    },
+    {
+      "h2": "Señalización, lámparas de emergencia y botiquines en pisos corporativos",
+      "texto": "El recorrido desde el punto más alejado del interior hasta la ruta de evacuación no debe pasar de 40 metros, o bien la evacuación a un lugar seguro debe lograrse en tres minutos como máximo. Mídelo otra vez después de mover mamparas o privados.",
+      "fuentes": [
+        {
+          "fuente": "T",
+          "apartado": "7.15 d)"
+        }
+      ]
+    },
+    {
+      "h2": "Marco normativo de referencia para centros de trabajo en CDMX",
+      "texto": "Separa por escrito lo que cubre el edificio y lo que corresponde a tu empresa: extintores de áreas comunes, alarma general, simulacros. Las omisiones suelen estar en la frontera entre ambos, no en lo que cada uno ya sabe que le toca.",
+      "fuentes": []
+    }
+  ]
 }

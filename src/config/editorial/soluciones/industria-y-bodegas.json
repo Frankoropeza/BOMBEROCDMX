@@ -104,5 +104,47 @@
     [],
     []
   ],
-  "actualizacion": "2026-12-24"
+  "actualizacion": "2026-12-24",
+  "parrafos": [
+    {
+      "h2": "Riesgos en almacenes, racks, muelles de carga y áreas de proceso",
+      "texto": "La clasificación del riesgo se hace para el centro de trabajo completo o por áreas, conforme al numeral 5.1 de la NOM-002-STPS-2010. Separar oficinas, proceso y almacén evita aplicar a toda la nave el criterio de su zona más delicada, o al revés.",
+      "fuentes": [
+        {
+          "fuente": "T",
+          "apartado": "5.1"
+        }
+      ]
+    },
+    {
+      "h2": "Hidrantes, gabinetes y extintores de mayor capacidad para naves",
+      "texto": "En riesgo alto y fuego clase B, la distancia máxima de 10 metros puede ampliarse a 15 si los extintores son móviles, según la Tabla 1 de la NOM-002-STPS-2010. Tenlo en cuenta al comparar varios portátiles contra una unidad sobre ruedas.",
+      "fuentes": [
+        {
+          "fuente": "T",
+          "apartado": "7.17 d), Tabla 1"
+        }
+      ]
+    },
+    {
+      "h2": "Detección temprana, alarma y señalización de pasillos logísticos",
+      "texto": "Donde la mercancía cambia de lugar todo el tiempo, la Guía de Referencia IV, orientativa, sugiere ubicar los detectores de humo de forma que no obliguen a mover lo estibado. En techos altos la separación entre ellos se reduce, y desde cierta altura plantea detección lineal.",
+      "fuentes": [
+        {
+          "fuente": "T",
+          "apartado": "Guía IV, IV.6 y Tabla IV.2"
+        }
+      ]
+    },
+    {
+      "h2": "Equipo de protección personal y capacitación de brigadas industriales",
+      "texto": "Los centros de trabajo con riesgo de incendio alto deben contar con brigadas contra incendio y hacer al menos dos simulacros al año; con riesgo ordinario, el mínimo es uno. Usa ese calendario para programar capacitación y revisión de equipo en la misma temporada.",
+      "fuentes": [
+        {
+          "fuente": "T",
+          "apartado": "5.6 y 5.7"
+        }
+      ]
+    }
+  ]
 }

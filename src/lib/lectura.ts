@@ -3,7 +3,7 @@ import { parse, type HTMLElement, type Node } from 'node-html-parser';
 export const palabras = (texto: string) => texto.match(/[\p{L}\p{N}_]+/gu)?.length ?? 0;
 const ocultos = 'script,style,svg,template,[hidden]';
 
-export function secciones(html: string) {
+export function secciones(html: string, excluirDelConteo?: string) {
   const raiz = parse(html);
   raiz.querySelectorAll(ocultos).forEach(n => n.remove());
   const titulos = raiz.querySelectorAll('h1,h2,h3,h4,h5,h6');
@@ -12,7 +12,7 @@ export function secciones(html: string) {
     const contenedor = h.closest('article,section,aside,nav,header');
     const fin = Math.min(titulos[i+1]?.range[0] ?? html.length, contenedor?.range[1] ?? html.length);
     const contenido = parse(html.slice(inicio,fin));
-    contenido.querySelectorAll(ocultos).forEach(n => n.remove());
+    contenido.querySelectorAll(excluirDelConteo ? ocultos + ',' + excluirDelConteo : ocultos).forEach(n => n.remove());
     return {nivel:h.tagName, titulo:h.text.trim(), inicio, fin, palabras:palabras(contenido.structuredText)};
   });
 }

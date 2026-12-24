@@ -107,5 +107,42 @@
     [],
     [],
     []
+  ],
+  "parrafos": [
+    {
+      "h2": "Qué es un extintor de polvo químico seco (PQS)",
+      "texto": "En la Guía de Referencia VII, orientativa, los equipos de polvo de 0.75 a 2.3 kg figuran con un alcance mínimo de 1.5 m, y los de 4.5 a 27.2 kg con 3 m. Es una razón práctica para no elegir solo por el espacio que ocupa el extintor en el muro.",
+      "fuentes": [
+        {
+          "fuente": "T",
+          "apartado": "Guía VII, Tabla VII.2"
+        }
+      ]
+    },
+    {
+      "h2": "Clases de fuego A, B y C indicadas en la etiqueta",
+      "texto": "Clase A es el fuego de sólidos que forman brasas, como papel o madera; clase B, el de líquidos y gases inflamables; clase C, el que involucra equipo eléctrico energizado. Un polvo marcado solo BC deja fuera la primera, la más común donde hay archivo, mobiliario o cartón.",
+      "fuentes": [
+        {
+          "fuente": "T",
+          "apartado": "4.11"
+        }
+      ]
+    },
+    {
+      "h2": "En qué inmuebles se utiliza el extintor PQS",
+      "texto": "Al recorrer el lugar, anota qué se guarda en cada zona y no solo el giro del inmueble. Una oficina con bodega de papelería y un taller con solventes pueden pedir el mismo agente, pero con distinta capacidad y ubicación.",
+      "fuentes": []
+    },
+    {
+      "h2": "Mantenimiento, manómetro y collarín NOM-154",
+      "texto": "En los equipos presurizados de forma permanente, la aguja del manómetro debe marcar la zona verde. La NOM-002-STPS-2010 incluye esa lectura en la revisión mensual, junto con el sello sin violar y el collarín en los extintores de polvo químico seco.",
+      "fuentes": [
+        {
+          "fuente": "T",
+          "apartado": "7.2 d), e) y m)"
+        }
+      ]
+    }
   ]
 }

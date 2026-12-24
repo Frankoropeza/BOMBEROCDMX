@@ -108,5 +108,37 @@
     [],
     []
   ],
-  "actualizacion": "2026-12-24"
+  "actualizacion": "2026-12-24",
+  "parrafos": [
+    {
+      "h2": "Mangueras contra incendio, acoples y boquillas",
+      "texto": "La Guía de Referencia VI, orientativa, propone revisar mangueras y boquillas cada mes, en busca de fugas o daño físico, y también contempla una prueba hidrostática periódica de la manguera. Pregunta al prestador qué intervalo aplica a tu modelo y pide que la fecha quede asociada a cada tramo.",
+      "fuentes": [
+        {
+          "fuente": "T",
+          "apartado": "Guía VI, Tabla VI.1"
+        }
+      ]
+    },
+    {
+      "h2": "Válvulas angulares y accesorios de red hidráulica",
+      "texto": "La Guía de Referencia V, orientativa, recomienda que las conexiones y accesorios de la red sean compatibles con el servicio de bomberos. Antes de sustituir una válvula, pregunta por el tipo de rosca: un accesorio nuevo que no acopla deja fuera de uso ese punto.",
+      "fuentes": [
+        {
+          "fuente": "T",
+          "apartado": "Guía V, V.1 i)"
+        }
+      ]
+    },
+    {
+      "h2": "Gabinetes de resguardo para hidrantes",
+      "texto": "Una revisión mensual de contenido, limpieza y accesibilidad es lo que sugiere la Guía VI para la caja de mangueras. Una lista pegada en el interior de la puerta, con lo que debe haber dentro, permite hacerla en pocos minutos.",
+      "fuentes": [
+        {
+          "fuente": "T",
+          "apartado": "Guía VI, Tabla VI.1"
+        }
+      ]
+    }
+  ]
 }
