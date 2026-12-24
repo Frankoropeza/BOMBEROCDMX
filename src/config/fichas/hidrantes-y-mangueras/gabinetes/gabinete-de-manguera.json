@@ -1,0 +1,125 @@
+{
+  "ruta": "/hidrantes-y-mangueras/gabinetes/gabinete-de-manguera",
+  "familiaPadre": "/hidrantes-y-mangueras/gabinetes",
+  "tipo": "Gabinete de Manguera",
+  "h1": "Gabinete de manguera contra incendio: ficha técnica de red hidráulica en CDMX",
+  "badges": [
+    "Tipo: Gabinete equipado para red hidráulica",
+    "Señalización (NOM-003): Rojo para equipo contra incendio",
+    "Uso: Edificios, estacionamientos, bodegas y naves"
+  ],
+  "secciones": [
+    "Especificaciones de referencia y datos del fabricante",
+    "Aplicaciones en inmuebles con red hidráulica en CDMX",
+    "Qué pedir al cotizar el conjunto completo",
+    "Señalización NOM-003 y revisión periódica",
+    "Equipos y servicios relacionados",
+    "Preguntas frecuentes sobre el gabinete de manguera"
+  ],
+  "enlaces": [
+    [
+      "/hidrantes-y-mangueras/gabinetes",
+      "gabinetes para manguera y extintor en CDMX"
+    ],
+    [
+      "/hidrantes-y-mangueras",
+      "redes hidráulicas, hidrantes y mangueras"
+    ],
+    [
+      "/soluciones/industria-y-bodegas",
+      "protección hidráulica para industria y bodegas"
+    ],
+    [
+      "/servicios/instalacion-de-sistemas",
+      "instalación y adecuación de sistemas contra incendio"
+    ]
+  ],
+  "modulos": [
+    "Gabinete de Manguera",
+    "Toma Hidrante",
+    "Bombero CDMX"
+  ],
+  "descripcion": "Conoce el gabinete de manguera con toma hidrante para red contra incendio: válvula, bastidor, señal roja NOM-003 y cotización en Bombero CDMX.",
+  "solucion": "/soluciones/industria-y-bodegas",
+  "servicio": "/servicios/instalacion-de-sistemas",
+  "claseDeFuego": null,
+  "usoPrevisto": "La toma existente y el espacio de apertura de la puerta determinan qué gabinete conviene cotizar.",
+  "specs": [
+    {
+      "nombre": "Color de seguridad para equipo contra incendio",
+      "valor": "Rojo para identificar equipo y dispositivos contra incendio.",
+      "fuente": {
+        "cuaderno": "BOMBEROCDMX · Fuentes normativas",
+        "documento": "NOM-003-SEGOB-2011 · Tabla 1",
+        "pagina": 18,
+        "url": "https://dof.gob.mx/nota_detalle.php?codigo=5226545&fecha=23/12/2011"
+      }
+    },
+    {
+      "nombre": "Revisión e inspección en el inmueble",
+      "valor": "Revisión periódica de accesibilidad, válvula, manguera y boquilla según el programa interno de mantenimiento y manual del fabricante.",
+      "fuente": "ficha del fabricante"
+    },
+    {
+      "nombre": "Dimensiones, diámetro de toma, longitud de manguera y presión de trabajo",
+      "valor": "Según ficha del fabricante y proyecto hidráulico del inmueble",
+      "fuente": "ficha del fabricante"
+    }
+  ],
+  "aplicaciones": [
+    "En un estacionamiento, documenta la posición de la tubería y el sentido de apertura del gabinete."
+  ],
+  "cotizacion": [
+    "Solicita el despiece del conjunto para distinguir los accesorios incluidos en la propuesta."
+  ],
+  "mantenimiento": "Registra las observaciones sobre puerta y válvula conforme al programa del inmueble y al manual.",
+  "normas": [
+    {
+      "id": "NOM-003-SEGOB-2011 · Tabla 1",
+      "texto": "Color de seguridad para equipo contra incendio.",
+      "url": "https://dof.gob.mx/nota_detalle.php?codigo=5226545&fecha=23/12/2011"
+    }
+  ],
+  "faq": [
+    [
+      "¿Qué componentes suele integrar un gabinete de manguera equipado?",
+      "Caja metálica con puerta, válvula angular de toma, bastidor o devanadera, manguera contra incendio con coples y boquilla o chiflón; confirma el listado exacto en la cotización."
+    ],
+    [
+      "¿Cómo sé qué diámetro de válvula y longitud de manguera requiere mi inmueble?",
+      "Deben corresponder al proyecto hidráulico y al diámetro de la tubería instalada en el edificio; solicita compatibilidad de rosca y presión en la ficha del fabricante."
+    ],
+    [
+      "¿Qué color de señalización aplica para ubicar un gabinete de manguera?",
+      "El color rojo conforme a la Tabla 1 de la NOM-003-SEGOB-2011 (pág. 18), que identifica equipos contra incendio."
+    ],
+    [
+      "¿Qué conviene revisar del gabinete antes de recibirlo en obra?",
+      "Dimensiones exteriores e interiores, calibre de lámina, tipo de montaje (sobrepuesto o empotrado), sentido de apertura de puerta y estado de empaques y coples."
+    ],
+    [
+      "¿Por qué es importante verificar el estado de la manguera plegada periódicamente?",
+      "Para detectar humedad, dobleces permanentes, obstrucciones en boquilla o corrosión en coples y válvula antes de una emergencia."
+    ],
+    [
+      "¿El gabinete de manguera puede instalarse sin red hidráulica presurizada?",
+      "No, requiere estar conectado a la red contra incendio del inmueble con suministro y presión definidos por el proyecto hidráulico."
+    ],
+    [
+      "¿Qué diferencia hay entre bastidor de pliegue y devanadera o carrete?",
+      "Cambia la forma en que se almacena y despliega la manguera y el espacio interior necesario; confirma cuál requiere el proyecto en la ficha del fabricante."
+    ],
+    [
+      "¿Qué datos compartir para cotizar gabinetes de manguera en CDMX?",
+      "Indica si requieres solo caja o conjunto equipado, diámetro de toma, longitud de manguera, montaje sobrepuesto o empotrado y cantidad de estaciones."
+    ]
+  ],
+  "imagen": {
+    "src": "catalogo/gabinete-de-manguera",
+    "alt": "Gabinete metálico rojo contra incendio con puerta de vidrio mostrando válvula angular de bronce, manguera blanca plegada en bastidor y boquilla metálica",
+    "origen": "ia",
+    "licencia": "render-propio"
+  },
+  "publicable": true,
+  "fuente": "DATOS-BOMBEROCDMX-F2-L6"
+}

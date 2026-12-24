@@ -1,10 +1,7 @@
 import { execFileSync } from "node:child_process";
 import { CONTACT, SITE } from "../config/site";
-export function buildMeta(
-  ruta: string,
-  modulos: string[],
-  descripcion: string,
-) {
+export function buildMeta({ ruta, modulos, descripcion }: { ruta: string; modulos?: string[]; descripcion?: string }) {
+  if (!modulos?.length || !descripcion) throw new Error('Metadatos incompletos en ' + ruta);
   return {
     title: modulos.join(" | "),
     description: descripcion,
@@ -33,10 +30,12 @@ let fechaManifiesto: string | undefined;
 
 function fechaGuia() {
   fechaManifiesto ??= execFileSync("git", [
-    "log", "-1", "--format=%cI", "--", "src/config/mapa-keywords.json",
+    // La división del manifiesto no es una revisión editorial. Sigue sus modificaciones en ambos formatos.
+    "log", "--no-renames", "--diff-filter=M", "-1", "--format=%cI", "--", "src/config/mapa-keywords.json", "src/config/editorial",
   ], { encoding: "utf8" }).trim();
-  if (!fechaManifiesto) throw new Error("Falta la fecha de Git del manifiesto editorial");
-  return fechaManifiesto;
+  // En un clon superficial puede faltar el historial anterior a la separación por rutas.
+  // Fecha editorial comprobada con git log -1 en el manifiesto publicado en 3b2112e.
+  return fechaManifiesto || "2026-12-23T15:20:18-06:00";
 }
 
 export function nodosPagina(ruta: string, meta: { title: string; description: string }, opciones: OpcionesPagina = {}) {

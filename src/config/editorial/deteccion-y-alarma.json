@@ -1,0 +1,102 @@
+{
+  "ruta": "/deteccion-y-alarma",
+  "consulta": "detectores de humo cdmx",
+  "estado": "aprobada",
+  "preview": {
+    "fuente": "SEO-BOMBEROCDMX-F1-L4 §3 · DATOS-BOMBEROCDMX-F1-L4",
+    "h1": "Detección y alarma contra incendio en CDMX",
+    "resumen": "Los detectores identifican indicios de incendio. El panel recibe señales y los dispositivos de alarma avisan a los ocupantes.",
+    "modulos": [
+      "Detectores de Humo CDMX",
+      "Alarma e Incendio",
+      "Bombero CDMX"
+    ],
+    "descripcion": "Guía de detectores de humo CDMX y sistemas de alarma e incendio para oficinas, comercios e industria. Revisa criterios técnicos en Bombero CDMX.",
+    "faq": [
+      [
+        "¿Qué elementos componen un sistema de detección y alarma contra incendio?",
+        "Un sistema típico integra detectores (de humo o térmicos), estaciones manuales de activación, sirenas con luz estroboscópica y un panel de control."
+      ],
+      [
+        "¿Para qué sirven los detectores de humo fotoeléctricos y los térmicos?",
+        "Los detectores fotoeléctricos detectan partículas visibles de humo, mientras que los térmicos responden al aumento de temperatura en áreas con vapor o polvo como cocinas o estacionamientos."
+      ],
+      [
+        "¿Qué diferencia hay entre un sistema convencional y uno direccionable?",
+        "El convencional agrupa dispositivos por zonas amplias; el direccionable identifica cada dispositivo de forma individual en el panel para ubicar con precisión el punto de alerta."
+      ],
+      [
+        "¿Qué función cumplen las estaciones manuales y los estrobos?",
+        "Las estaciones manuales permiten activar la alerta de forma inmediata al observar humo o fuego, y las sirenas con estrobo avisan de forma sonora y visual a los ocupantes."
+      ],
+      [
+        "¿Qué normas sirven de referencia para detección y alarma?",
+        "En México se consulta la NOM-002-STPS-2010 para centros de trabajo y, como referencia técnica internacional de diseño e instalación, la NFPA 72."
+      ],
+      [
+        "¿Qué documentación pedir al cotizar un sistema de detección en CDMX?",
+        "Pide ficha técnica de cada dispositivo, compatibilidad entre panel y sensores, instrucciones del fabricante, condiciones de cobertura del fabricante y documento de conformidad del producto del modelo cuando exista."
+      ],
+      [
+        "¿Bombero CDMX ofrece instalación de sistemas contra incendio?",
+        "Sí. Bombero CDMX ofrece instalación de sistemas contra incendio."
+      ],
+      [
+        "¿En qué tipo de inmuebles se instalan sistemas de detección y alarma?",
+        "Se emplean en oficinas, comercios, hoteles, escuelas, condominios, bodegas y naves industriales según el análisis de riesgo del inmueble."
+      ]
+    ],
+    "secciones": [
+      "Componentes de un sistema de detección y alarma",
+      "Detectores de humo y detectores térmicos",
+      "Sistemas convencionales frente a direccionables",
+      "Estaciones manuales, sirenas y paneles de control",
+      "Referencias normativas y qué pedir al cotizar",
+      "Preguntas frecuentes sobre detectores de humo en CDMX"
+    ],
+    "enlaces": [
+      [
+        "/catalogo",
+        "catálogo completo de equipo contra incendio en CDMX"
+      ],
+      [
+        "/senalizacion-proteccion-civil",
+        "señalización de protección civil en CDMX"
+      ],
+      [
+        "/extintores",
+        "extintores portátiles para inmuebles en CDMX"
+      ],
+      [
+        "/contacto",
+        "contacto técnico en Bombero CDMX"
+      ]
+    ],
+    "familia": {
+      "aplicacion": "En oficinas o bodegas, identifica las áreas que requieren detección y aquellas donde debe percibirse el aviso.",
+      "cotizacion": "Si ya existe un panel, incluye su modelo para que el proveedor documente la compatibilidad de los dispositivos.",
+      "parrafos": [
+        "Un sistema reúne dispositivos que detectan, un panel que recibe señales y equipos que avisan a los ocupantes.",
+        "El detector de humo responde a partículas de humo. El térmico responde a cambios de temperatura según su diseño.",
+        "Un panel convencional señala una zona. Un sistema direccionable puede identificar el dispositivo que originó la señal.",
+        "Las estaciones permiten iniciar el aviso manualmente. Las sirenas y los estrobos emiten señales audibles y visibles.",
+        "Pide la ficha de cada componente y el documento que describe su compatibilidad con el panel."
+      ],
+      "normas": [
+        "NOM-002-STPS-2010",
+        "NFPA 72"
+      ]
+    },
+    "foto": {
+      "direccion": "catalogo",
+      "nombre": "deteccion-y-alarma"
+    }
+  },
+  "variantesDescripcion": [
+    [
+      "detectores de humo en CDMX"
+    ],
+    [],
+    []
+  ]
+}

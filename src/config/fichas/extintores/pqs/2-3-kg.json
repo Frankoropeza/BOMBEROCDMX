@@ -1,0 +1,165 @@
+{
+  "ruta": "/extintores/pqs/2-3-kg",
+  "familiaPadre": "/extintores/pqs",
+  "tipo": "Extintor PQS 2.3 kg",
+  "h1": "Extintor PQS 2.3 kg: ficha técnica Tipo I compacto en CDMX",
+  "badges": [
+    "Tipo: Portátil PQS Tipo I",
+    "Clases (Guía VII.1 orientativa): A, B, C (ABC) o B, C (BC)",
+    "Uso: Espacios reducidos, casetas y unidades compactas"
+  ],
+  "secciones": [
+    "Especificaciones de referencia Tipo I y fuentes",
+    "Aplicaciones en espacios reducidos en CDMX",
+    "Qué pedir al cotizar y al fabricante",
+    "Colocación, mantenimiento y prueba hidrostática",
+    "Equipos y servicios relacionados",
+    "Preguntas frecuentes sobre el extintor PQS 2.3 kg"
+  ],
+  "enlaces": [
+    [
+      "/extintores/pqs",
+      "catálogo de extintores PQS en CDMX"
+    ],
+    [
+      "/extintores/pqs/4-5-kg",
+      "extintor PQS de 4.5 kg para áreas generales"
+    ],
+    [
+      "/servicios/recarga-y-mantenimiento-de-extintores",
+      "recarga y mantenimiento de extintores NOM-154"
+    ],
+    [
+      "/soluciones/oficinas-y-corporativos",
+      "equipo contra incendio para oficinas y casetas"
+    ]
+  ],
+  "modulos": [
+    "Extintor PQS 2.3 kg",
+    "Tipo I Compacto",
+    "Bombero CDMX"
+  ],
+  "descripcion": "Consulta el extintor PQS 2.3 kg tipo I compacto: alcance y descarga orientativos de la Guía VII NOM-002 y qué pedir al cotizar en Bombero CDMX.",
+  "solucion": "/soluciones/oficinas-y-corporativos",
+  "servicio": "/servicios/recarga-y-mantenimiento-de-extintores",
+  "claseDeFuego": "Clases (Guía VII.1 orientativa): A, B, C (ABC) o B, C (BC)",
+  "usoPrevisto": "Compara el espacio disponible en la caseta con la altura del conjunto y su soporte antes de elegir la versión compacta.",
+  "specs": [
+    {
+      "nombre": "Referencia NOM-002 Guía VII (orientativa)",
+      "valor": "Tipo I · 0.75 a 2.3 kg · alcance mínimo 1.5 m · descarga 8 a 10 s · sin longitud mínima de manguera indicada",
+      "fuente": {
+        "cuaderno": "BOMBEROCDMX · Fuentes normativas",
+        "documento": "NOM-002-STPS-2010 · Tabla VII.2",
+        "pagina": 49,
+        "url": "https://dof.gob.mx/normasOficiales/4228/stps/stps.htm"
+      }
+    },
+    {
+      "nombre": "Clases de fuego por formulación",
+      "valor": "Polvo ABC para A, B y C. Polvo BC para B y C.",
+      "fuente": {
+        "cuaderno": "BOMBEROCDMX · Fuentes normativas",
+        "documento": "NOM-002-STPS-2010 · Tabla VII.1",
+        "pagina": 49,
+        "url": "https://dof.gob.mx/normasOficiales/4228/stps/stps.htm"
+      }
+    },
+    {
+      "nombre": "Altura máxima de colocación en centros de trabajo",
+      "valor": "1.50 m desde el piso hasta la parte más alta del extintor.",
+      "fuente": {
+        "cuaderno": "BOMBEROCDMX · Fuentes normativas",
+        "documento": "NOM-002-STPS-2010 · 7.17 f)",
+        "pagina": 10,
+        "url": "https://dof.gob.mx/normasOficiales/4228/stps/stps.htm"
+      }
+    },
+    {
+      "nombre": "Mantenimiento en centros de trabajo",
+      "valor": "Por lo menos una vez al año y como resultado de las revisiones mensuales, con reemplazo temporal del mismo tipo y capacidad.",
+      "fuente": {
+        "cuaderno": "BOMBEROCDMX · Fuentes normativas",
+        "documento": "NOM-002-STPS-2010 · 7.18",
+        "pagina": 10,
+        "url": "https://dof.gob.mx/normasOficiales/4228/stps/stps.htm"
+      }
+    },
+    {
+      "nombre": "Peso total cargado, dimensiones y soporte",
+      "valor": "Según ficha del fabricante",
+      "fuente": "ficha del fabricante"
+    }
+  ],
+  "aplicaciones": [
+    "Para un puesto de vigilancia, anota dónde abre la puerta y desde qué lado se alcanza el soporte."
+  ],
+  "cotizacion": [
+    "Solicita las dimensiones exteriores con boquilla instalada y la masa del conjunto cargado."
+  ],
+  "mantenimiento": "Identifica el soporte y el cilindro en la orden de servicio para que regresen al punto registrado.",
+  "normas": [
+    {
+      "id": "NOM-002-STPS-2010 · Tabla VII.2",
+      "texto": "Referencia orientativa. Referencia NOM-002 Guía VII (orientativa).",
+      "url": "https://dof.gob.mx/normasOficiales/4228/stps/stps.htm"
+    },
+    {
+      "id": "NOM-002-STPS-2010 · Tabla VII.1",
+      "texto": "Referencia orientativa. Clases de fuego por formulación.",
+      "url": "https://dof.gob.mx/normasOficiales/4228/stps/stps.htm"
+    },
+    {
+      "id": "NOM-002-STPS-2010 · 7.17 f)",
+      "texto": "Altura máxima de colocación en centros de trabajo.",
+      "url": "https://dof.gob.mx/normasOficiales/4228/stps/stps.htm"
+    },
+    {
+      "id": "NOM-002-STPS-2010 · 7.18",
+      "texto": "Mantenimiento en centros de trabajo.",
+      "url": "https://dof.gob.mx/normasOficiales/4228/stps/stps.htm"
+    }
+  ],
+  "faq": [
+    [
+      "¿Qué alcance y descarga señala la NOM-002 para un extintor PQS de 2.3 kg?",
+      "La Tabla VII.2 de la Guía de Referencia VII (pág. 49, orientativa) ubica al rango Tipo I de 0.75 a 2.3 kg con alcance mínimo de 1.5 m y descarga de 8 a 10 segundos."
+    ],
+    [
+      "¿Por qué un PQS de 2.3 kg suele traer boquilla directa en lugar de manguera larga?",
+      "Porque en el renglón Tipo I de 0.75 a 2.3 kg la Tabla VII.2 (orientativa) no fija una longitud mínima de manguera, a diferencia de las unidades de 4.5 kg en adelante."
+    ],
+    [
+      "¿Qué clases de fuego cubre el PQS de 2.3 kg?",
+      "Según la Tabla VII.1 (orientativa, pág. 49), la formulación ABC cubre clases A, B y C y la BC cubre B y C; confirma siempre la etiqueta del modelo."
+    ],
+    [
+      "¿Cuándo conviene preferir 4.5 kg en vez de 2.3 kg dentro de un local?",
+      "Cuando el análisis del inmueble requiere mayor alcance mínimo de referencia (3.0 m frente a 1.5 m en la Tabla VII.2 orientativa) y mayor tiempo de descarga."
+    ],
+    [
+      "¿A qué altura máxima se fija un extintor compacto en centro de trabajo?",
+      "El numeral 7.17 f) de la NOM-002-STPS-2010 (pág. 10) establece un máximo de 1.50 m desde el piso hasta la parte más alta del extintor."
+    ],
+    [
+      "¿Requiere mantenimiento anual igual que los formatos más grandes?",
+      "Sí, el numeral 7.18 de la NOM-002 (pág. 10) prevé mantenimiento por lo menos una vez al año y reemplazo temporal en la misma ubicación."
+    ],
+    [
+      "¿Qué documentación del polvo conviene pedir al fabricante?",
+      "La Guía de Referencia VIII (VIII.2, pág. 53, orientativa) señala que los documentos del producto deben incluir ingrediente activo, fórmula química y porcentaje."
+    ],
+    [
+      "¿Qué datos preparar para cotizar extintores PQS de 2.3 kg en CDMX?",
+      "Indica cantidad de piezas, si se requieren soportes para muro o abrazadera y el tipo de área donde se ubicarán."
+    ]
+  ],
+  "imagen": {
+    "src": "catalogo/extintor-pqs-2-3-kg",
+    "alt": "Extintor portátil compacto de polvo químico seco 2.3 kg Tipo I rojo con boquilla directa negra y manómetro en zona verde sobre fondo neutro",
+    "origen": "ia",
+    "licencia": "render-propio"
+  },
+  "publicable": true,
+  "fuente": "DATOS-BOMBEROCDMX-F2-L6"
+}

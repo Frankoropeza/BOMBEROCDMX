@@ -1,4 +1,6 @@
 export const PIE = {
+  presentacion: "Bombero CDMX reúne equipo contra incendio, equipo para bomberos y servicios técnicos para inmuebles, comercios y brigadas en la Ciudad de México.",
+  contacto: { text: "Contacto de Bombero CDMX", href: "/contacto" },
   eyebrow: "Contacto y cotización",
   title: "Cotizaciones de equipo y servicios con Bombero CDMX",
   desc: "Ordena el uso de tu inmueble, las áreas y los equipos requeridos en la Ciudad de México para solicitar una propuesta técnica comparable.",

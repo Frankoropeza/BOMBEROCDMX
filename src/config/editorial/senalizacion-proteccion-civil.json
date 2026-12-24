@@ -1,0 +1,103 @@
+{
+  "ruta": "/senalizacion-proteccion-civil",
+  "consulta": "señalizacion proteccion civil cdmx",
+  "estado": "aprobada",
+  "preview": {
+    "fuente": "SEO-BOMBEROCDMX-F1-L4 §3 · DATOS-BOMBEROCDMX-F1-L4",
+    "h1": "Señalización de protección civil en CDMX",
+    "resumen": "Las señales identifican rutas, salidas y ubicaciones de equipo. Las lámparas de emergencia iluminan el recorrido.",
+    "modulos": [
+      "Señalización Protección Civil",
+      "CDMX NOM-003",
+      "Bombero CDMX"
+    ],
+    "descripcion": "Orientación de señalización protección civil en CDMX NOM-003 para rutas de evacuación, salidas de emergencia y equipos en inmuebles con Bombero CDMX.",
+    "faq": [
+      [
+        "¿Cuál es la función de la señalización de protección civil en un inmueble?",
+        "Orienta a ocupantes y visitantes para ubicar salidas de emergencia, rutas de evacuación, puntos de reunión, equipos contra incendio y zonas de riesgo."
+      ],
+      [
+        "¿Qué norma oficial mexicana sirve de referencia para estas señales?",
+        "La NOM-003-SEGOB-2011 establece los colores, formas geométricas y símbolos para señales y avisos de protección civil en México."
+      ],
+      [
+        "¿Qué familias de señales suelen colocarse en oficinas y comercios?",
+        "Se utilizan señales informativas de emergencia (rutas, salidas y puntos de reunión), señales de equipo contra incendio, señales de precaución, obligación y prohibición."
+      ],
+      [
+        "¿Por qué se emplean materiales fotoluminiscentes en rutas de evacuación?",
+        "El acabado fotoluminiscente permite que el pictograma siga visible en condiciones de baja iluminación o corte eléctrico durante una evacuación."
+      ],
+      [
+        "¿La señalización sustituye a las lámparas de emergencia?",
+        "No; ambas se complementan para mantener visibles los recorridos, escaleras y salidas cuando falla la iluminación normal."
+      ],
+      [
+        "¿Qué inmuebles en CDMX utilizan señalización de protección civil?",
+        "Oficinas, restaurantes, comercios, condominios, escuelas, clínicas, bodegas y centros de trabajo en general."
+      ],
+      [
+        "¿Qué documentación conviene pedir al cotizar señalética?",
+        "Solicita la ficha del sustrato y el acabado, las instrucciones de instalación y la descripción del pictograma."
+      ],
+      [
+        "¿Dónde consultar equipos que complementan la señalización?",
+        "En el catálogo de equipo contra incendio de Bombero CDMX puedes consultar lámparas de emergencia, extintores y equipo para brigadas."
+      ]
+    ],
+    "secciones": [
+      "Para qué sirve la señalización de protección civil",
+      "Tipos de señales: evacuación, equipo y precaución",
+      "Referencia normativa NOM-003-SEGOB-2011",
+      "Señales fotoluminiscentes e iluminación de respaldo",
+      "Qué revisar al cotizar señalética en CDMX",
+      "Preguntas frecuentes sobre señalización de protección civil"
+    ],
+    "enlaces": [
+      [
+        "/senalizacion-proteccion-civil/lamparas-de-emergencia",
+        "lámparas de emergencia para rutas de evacuación"
+      ],
+      [
+        "/extintores",
+        "extintores en CDMX para inmuebles"
+      ],
+      [
+        "/brigadas-y-primeros-auxilios",
+        "equipo para brigadas y primeros auxilios en CDMX"
+      ],
+      [
+        "/contacto",
+        "contacto de Bombero CDMX"
+      ]
+    ],
+    "familia": {
+      "aplicacion": "En oficinas y comercios, ubica los cambios de dirección y las salidas que deben poder reconocerse.",
+      "cotizacion": "Distingue las señales de las luminarias e indica el lugar previsto para cada pieza.",
+      "parrafos": [
+        "Las señales ayudan a ubicar salidas, puntos de reunión y equipos desde las áreas de circulación.",
+        "Una señal de evacuación indica el recorrido o la salida. Otras señalan el equipo contra incendio o advierten de un riesgo.",
+        "El texto del DOF se refiere a los colores, las formas y los símbolos de las señales y avisos para protección civil.",
+        "La señal fotoluminiscente identifica el recorrido y la lámpara aporta luz cuando se interrumpe el alumbrado.",
+        "Especifica el pictograma, el material y el lugar donde se colocará cada señal."
+      ],
+      "normas": [
+        "NOM-003-SEGOB-2011"
+      ]
+    },
+    "foto": {
+      "direccion": "catalogo",
+      "nombre": "senalizacion-proteccion-civil"
+    }
+  },
+  "variantesDescripcion": [
+    [
+      "señalización de protección civil"
+    ],
+    [
+      "CDMX y referencia NOM-003"
+    ],
+    []
+  ]
+}

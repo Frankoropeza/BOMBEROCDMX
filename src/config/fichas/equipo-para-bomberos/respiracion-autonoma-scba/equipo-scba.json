@@ -1,0 +1,114 @@
+{
+  "ruta": "/equipo-para-bomberos/respiracion-autonoma-scba/equipo-scba",
+  "familiaPadre": "/equipo-para-bomberos/respiracion-autonoma-scba",
+  "tipo": "Equipo SCBA",
+  "h1": "Equipo SCBA de respiración autónoma: ficha técnica de aire comprimido en CDMX",
+  "badges": [
+    "Tipo: Equipo autónomo de aire comprimido (SCBA)",
+    "Norma de referencia: NFPA 1981 (confirmar en ficha del fabricante)",
+    "Uso: Brigadas industriales, espacios confinados y bomberos"
+  ],
+  "secciones": [
+    "Componentes principales y referencias del fabricante",
+    "Aplicaciones en brigadas y operaciones críticas",
+    "Qué pedir al fabricante al cotizar un SCBA",
+    "Pruebas, recarga de aire y mantenimiento",
+    "Equipos y servicios relacionados",
+    "Preguntas frecuentes sobre el equipo SCBA"
+  ],
+  "enlaces": [
+    [
+      "/equipo-para-bomberos/respiracion-autonoma-scba",
+      "equipos de respiración autónoma SCBA"
+    ],
+    [
+      "/equipo-para-bomberos/trajes-y-cascos/casco-estructural",
+      "casco estructural para bomberos"
+    ],
+    [
+      "/soluciones/industria-y-bodegas",
+      "protección respiratoria para brigadas de industria y bodegas"
+    ],
+    [
+      "/servicios/mantenimiento-scba",
+      "servicio de mantenimiento para equipos SCBA"
+    ]
+  ],
+  "modulos": [
+    "Equipo SCBA",
+    "Aire Comprimido",
+    "Bombero CDMX"
+  ],
+  "descripcion": "Revisa el equipo SCBA de aire comprimido para bomberos y brigadas: referencia NFPA 1981, arnés, cilindro y ficha del fabricante en Bombero CDMX.",
+  "solucion": "/soluciones/industria-y-bodegas",
+  "servicio": "/servicios/mantenimiento-scba",
+  "claseDeFuego": null,
+  "usoPrevisto": "Para comparar conjuntos de respiración autónoma conviene identificar por separado cilindro, máscara y arnés.",
+  "specs": [
+    {
+      "nombre": "Norma de referencia sectorial",
+      "valor": "Según ficha del fabricante",
+      "fuente": "ficha del fabricante"
+    },
+    {
+      "nombre": "Presión de trabajo, duración nominal y material del cilindro",
+      "valor": "Según ficha del fabricante",
+      "fuente": "ficha del fabricante"
+    },
+    {
+      "nombre": "Máscara facial, regulador, arnés y alarmas integradas",
+      "valor": "Según ficha del fabricante",
+      "fuente": "ficha del fabricante"
+    }
+  ],
+  "aplicaciones": [
+    "Para una brigada industrial, documenta qué estación de llenado y qué tallas de máscara se consideran."
+  ],
+  "cotizacion": [
+    "Pide el listado de piezas autorizadas para el conjunto, junto con el manual en español."
+  ],
+  "mantenimiento": "Usa los registros individuales de cilindro y arnés para localizar sus instrucciones de inspección.",
+  "normas": [],
+  "faq": [
+    [
+      "¿Qué componentes integran un equipo de respiración autónoma SCBA?",
+      "Arnés dorsal, cilindro de aire comprimido, reductor y mangueras de presión, manómetro, regulador de demanda y máscara facial completa, según configuración del fabricante."
+    ],
+    [
+      "¿Cómo verifico la documentación NFPA 1981 y la vida útil del cilindro?",
+      "Consultando directamente la ficha técnica del fabricante y el marcado de fabricación y prueba hidrostática impreso en el cilindro."
+    ],
+    [
+      "¿De qué depende la duración real de aire de un cilindro SCBA?",
+      "De la capacidad y presión del cilindro declaradas por el fabricante y del ritmo respiratorio y esfuerzo físico del usuario durante la operación."
+    ],
+    [
+      "¿Qué debo confirmar sobre tallas de máscara antes de comprar un SCBA?",
+      "Que el fabricante ofrezca tallas acordes al personal y realizar pruebas de ajuste (fit test) para verificar el sello facial."
+    ],
+    [
+      "¿Qué mantenimiento requiere un equipo SCBA después de usarse?",
+      "Limpieza y desinfección de la máscara, inspección de arnés, válvula y regulador, recarga con aire respirable grado aplicable y pruebas funcionales según manual del fabricante."
+    ],
+    [
+      "¿Por qué conviene capacitar al personal antes de operar un SCBA?",
+      "El entrenamiento práctico previo en colocación, lectura de presión, alarmas y procedimientos de salida ayuda a operar el equipo con seguridad conforme al manual del fabricante."
+    ],
+    [
+      "¿Pueden intercambiarse cilindros o máscaras entre distintos fabricantes?",
+      "No debe asumirse compatibilidad cruzada; confirma siempre con el fabricante las piezas y conexiones autorizadas para el conjunto."
+    ],
+    [
+      "¿Qué datos reunir para cotizar equipos SCBA en CDMX?",
+      "Indica cantidad de conjuntos completos, si necesitas cilindros de repuesto, presión de trabajo requerida por tu estación de llenado y tallas de máscara."
+    ]
+  ],
+  "imagen": {
+    "src": "catalogo/equipo-scba",
+    "alt": "Equipo de respiración autónoma SCBA completo con arnés dorsal negro, cilindro compuesto amarillo sin etiquetas, manómetro analógico y máscara panorámica",
+    "origen": "ia",
+    "licencia": "render-propio"
+  },
+  "publicable": true,
+  "fuente": "DATOS-BOMBEROCDMX-F2-L6"
+}

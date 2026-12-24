@@ -1,0 +1,134 @@
+{
+  "ruta": "/senalizacion-proteccion-civil/lamparas-de-emergencia/lampara-led-dos-faros",
+  "familiaPadre": "/senalizacion-proteccion-civil/lamparas-de-emergencia",
+  "tipo": "Lámpara de emergencia LED de dos faros",
+  "claseDeFuego": null,
+  "usoPrevisto": "Para escaleras y pasillos comunes, administración puede cotizar una luminaria de emergencia de dos faros con los datos del recorrido que necesita iluminar.",
+  "specs": [
+    {
+      "nombre": "Uso previsto en la ruta de evacuación",
+      "valor": "Iluminación del piso ante la interrupción de la energía eléctrica.",
+      "fuente": {
+        "cuaderno": "BOMBEROCDMX · Fuentes normativas",
+        "documento": "NOM-002-STPS-2010 · 7.15 c)",
+        "pagina": 9,
+        "url": "https://dof.gob.mx/normasOficiales/4228/stps/stps.htm"
+      }
+    },
+    {
+      "nombre": "Señalización que acompaña la ruta",
+      "valor": "Verde para condición segura. La señal fotoluminiscente puede llevar contraste amarillo verdoso.",
+      "fuente": {
+        "cuaderno": "BOMBEROCDMX · Fuentes normativas",
+        "documento": "NOM-003-SEGOB-2011 · tablas de colores de seguridad y contraste",
+        "pagina": 18,
+        "url": "https://dof.gob.mx/nota_detalle.php?codigo=5226545&fecha=23/12/2011"
+      }
+    },
+    {
+      "nombre": "Autonomía, alimentación y distribución luminosa",
+      "valor": "Según ficha del fabricante",
+      "fuente": "ficha del fabricante"
+    }
+  ],
+  "aplicaciones": [
+    "En un condominio, señala en el plano los descansos y cambios de dirección. Indica dónde se interrumpe la iluminación ordinaria."
+  ],
+  "cotizacion": [
+    "Pide al fabricante la autonomía declarada, la distribución de luz y las condiciones en que obtuvo esos datos."
+  ],
+  "mantenimiento": "Archiva las instrucciones de prueba de encendido y el procedimiento de sustitución de la batería del modelo instalado.",
+  "normas": [
+    {
+      "id": "NOM-002-STPS-2010",
+      "texto": "Numeral 7.15 c) · iluminación de las rutas de evacuación en centros de trabajo.",
+      "url": "https://dof.gob.mx/normasOficiales/4228/stps/stps.htm"
+    },
+    {
+      "id": "NOM-003-SEGOB-2011",
+      "texto": "Señalización de protección civil · colores y señales de condición segura, tabla 1.",
+      "url": "https://dof.gob.mx/nota_detalle.php?codigo=5226545&fecha=23/12/2011"
+    }
+  ],
+  "faq": [
+    [
+      "¿Qué ventaja operativa ofrece una lámpara de emergencia LED con dos faros orientables?",
+      "Permite dirigir cada cabezal hacia direcciones distintas de un pasillo, descanso de escalera o salida desde un solo punto de instalación."
+    ],
+    [
+      "¿Dónde verifico la autonomía en minutos y los lúmenes de una lámpara LED?",
+      "Directamente en la ficha técnica del fabricante del modelo cotizado, ya que esos valores dependen de la batería y del módulo LED específicos."
+    ],
+    [
+      "¿Una lámpara de emergencia sustituye la señalización de la NOM-003-SEGOB-2011?",
+      "No, la lámpara ilumina el recorrido ante un corte eléctrico y complementa a las señales homologadas de rutas y salidas previstas en la NOM-003-SEGOB-2011."
+    ],
+    [
+      "¿Qué zonas del inmueble conviene priorizar al ubicar lámparas de dos faros?",
+      "Pasillos interiores sin luz natural, cubos de escaleras, cambios de dirección, salidas de emergencia y sótanos de estacionamiento."
+    ],
+    [
+      "¿Qué debo pedir al fabricante antes de comprar lámparas de emergencia?",
+      "Ficha técnica con voltaje de alimentación, tipo y autonomía de batería, flujo luminoso, botón de prueba, montaje y grado de protección si va en área húmeda."
+    ],
+    [
+      "¿Cómo se verifica que una lámpara de emergencia sigue operativa?",
+      "Mediante pruebas periódicas de encendido en modo batería siguiendo las instrucciones de prueba y mantenimiento del fabricante."
+    ],
+    [
+      "¿Pueden combinarse con señales fotoluminiscentes en escaleras?",
+      "Sí, la NOM-003-SEGOB-2011 permite contraste amarillo verdoso en señales fotoluminiscentes y la lámpara aporta iluminación física al recorrido."
+    ],
+    [
+      "¿Qué datos necesito para cotizar lámparas LED de dos faros en CDMX?",
+      "Número de niveles, cantidad de tramos de pasillo o escalera, voltaje disponible en el punto de montaje y si requieres señalización junto con las luminarias."
+    ]
+  ],
+  "imagen": {
+    "src": "catalogo/lampara-led-dos-faros",
+    "alt": "Lámpara de emergencia LED blanca de dos faros superiores orientables montada sobre muro neutro claro sin logotipos ni textos visibles",
+    "origen": "ia",
+    "licencia": "render-propio"
+  },
+  "solucion": "/soluciones/escuelas-y-guarderias",
+  "servicio": "/servicios/instalacion-de-sistemas",
+  "modulos": [
+    "Lámpara LED Dos Faros",
+    "Alumbrado Emergencia",
+    "Bombero CDMX"
+  ],
+  "descripcion": "Consulta la lámpara LED dos faros para alumbrado emergencia en pasillos y escaleras: relación con NOM-003-SEGOB y datos al cotizar en Bombero CDMX.",
+  "publicable": true,
+  "h1": "Lámpara de emergencia LED dos faros: ficha técnica para evacuación en CDMX",
+  "badges": [
+    "Tipo: Luminaria autónoma LED doble cabezal",
+    "Función: Iluminación de respaldo en rutas de evacuación",
+    "Uso: Pasillos, escaleras, salidas y sótanos"
+  ],
+  "secciones": [
+    "Especificaciones de referencia y datos del fabricante",
+    "Aplicaciones por inmueble en CDMX",
+    "Qué pedir al fabricante y revisar antes de instalar",
+    "Relación con la señalización NOM-003-SEGOB-2011",
+    "Equipos y servicios relacionados",
+    "Preguntas frecuentes sobre la lámpara LED dos faros"
+  ],
+  "enlaces": [
+    [
+      "/senalizacion-proteccion-civil/lamparas-de-emergencia",
+      "catálogo de lámparas de emergencia en CDMX"
+    ],
+    [
+      "/normativa-cdmx/nom-003-segob",
+      "guía de la NOM-003-SEGOB-2011 sobre señales"
+    ],
+    [
+      "/soluciones/escuelas-y-guarderias",
+      "evacuación e iluminación para escuelas y guarderías"
+    ],
+    [
+      "/servicios/instalacion-de-sistemas",
+      "servicio de instalación de sistemas en CDMX"
+    ]
+  ]
+}

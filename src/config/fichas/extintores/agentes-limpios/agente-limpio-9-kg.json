@@ -1,0 +1,165 @@
+{
+  "ruta": "/extintores/agentes-limpios/agente-limpio-9-kg",
+  "familiaPadre": "/extintores/agentes-limpios",
+  "tipo": "Agente Limpio 9 kg",
+  "h1": "Extintor de agente limpio 9 kg: ficha técnica de mayor capacidad en CDMX",
+  "badges": [
+    "Tipo: Portátil agente limpio mayor capacidad",
+    "Clases (Guía VII.1 orientativa): A, B y C",
+    "Uso: Centros de datos, telecomunicaciones y laboratorios"
+  ],
+  "secciones": [
+    "Especificaciones de referencia y ficha del fabricante",
+    "Aplicaciones en cuartos críticos de CDMX",
+    "Qué pedir al fabricante sobre formulación y peso",
+    "Colocación, mantenimiento e intervalo hidrostático",
+    "Equipos y servicios relacionados",
+    "Preguntas frecuentes sobre el agente limpio 9 kg"
+  ],
+  "enlaces": [
+    [
+      "/extintores/agentes-limpios",
+      "catálogo de extintores de agentes limpios"
+    ],
+    [
+      "/extintores/agentes-limpios/agente-limpio-4-5-kg",
+      "extintor de agente limpio de 4.5 kg"
+    ],
+    [
+      "/soluciones/oficinas-y-corporativos",
+      "protección para oficinas y centros de cómputo"
+    ],
+    [
+      "/servicios/recarga-y-mantenimiento-de-extintores",
+      "servicio de recarga y mantenimiento de extintores"
+    ]
+  ],
+  "modulos": [
+    "Agente Limpio 9 kg",
+    "Mayor Capacidad",
+    "Bombero CDMX"
+  ],
+  "descripcion": "Revisa el agente limpio 9 kg de mayor capacidad para cuartos de servidores y equipos sensibles: clases A, B y C y datos NOM-002 en Bombero CDMX.",
+  "solucion": "/soluciones/oficinas-y-corporativos",
+  "servicio": "/servicios/recarga-y-mantenimiento-de-extintores",
+  "claseDeFuego": "Clases (Guía VII.1 orientativa): A, B y C",
+  "usoPrevisto": "La denominación del agente y la etiqueta del cilindro permiten comparar opciones para una sala de servidores.",
+  "specs": [
+    {
+      "nombre": "Referencia NOM-002 Guía VII (orientativa)",
+      "valor": "A, B y C (nota: halón restringido)",
+      "fuente": {
+        "cuaderno": "BOMBEROCDMX · Fuentes normativas",
+        "documento": "NOM-002-STPS-2010 · Tabla VII.1",
+        "pagina": 49,
+        "url": "https://dof.gob.mx/normasOficiales/4228/stps/stps.htm"
+      }
+    },
+    {
+      "nombre": "Altura máxima de colocación en centros de trabajo",
+      "valor": "1.50 m desde el piso hasta la parte más alta del extintor.",
+      "fuente": {
+        "cuaderno": "BOMBEROCDMX · Fuentes normativas",
+        "documento": "NOM-002-STPS-2010 · 7.17 f)",
+        "pagina": 10,
+        "url": "https://dof.gob.mx/normasOficiales/4228/stps/stps.htm"
+      }
+    },
+    {
+      "nombre": "Intervalo orientativo de prueba hidrostática",
+      "valor": "5 años (agentes limpios)",
+      "fuente": {
+        "cuaderno": "BOMBEROCDMX · Fuentes normativas",
+        "documento": "NOM-002-STPS-2010 · Tabla VII.5",
+        "pagina": 51,
+        "url": "https://dof.gob.mx/normasOficiales/4228/stps/stps.htm"
+      }
+    },
+    {
+      "nombre": "Mantenimiento en centros de trabajo",
+      "valor": "Por lo menos una vez al año y como resultado de revisiones mensuales, con reemplazo temporal.",
+      "fuente": {
+        "cuaderno": "BOMBEROCDMX · Fuentes normativas",
+        "documento": "NOM-002-STPS-2010 · 7.18",
+        "pagina": 10,
+        "url": "https://dof.gob.mx/normasOficiales/4228/stps/stps.htm"
+      }
+    },
+    {
+      "nombre": "Capacidad nominal, agente exacto, alcance y peso cargado",
+      "valor": "Según ficha del fabricante",
+      "fuente": "ficha del fabricante"
+    }
+  ],
+  "aplicaciones": [
+    "Para cada sala técnica identifica el equipo sensible y solicita la documentación del agente propuesto."
+  ],
+  "cotizacion": [
+    "Solicita por separado el contenido neto, la masa del cilindro lleno y las medidas del soporte."
+  ],
+  "mantenimiento": "Conserva el registro de servicio junto a la identificación del agente para cotejarlo al recibir el cilindro.",
+  "normas": [
+    {
+      "id": "NOM-002-STPS-2010 · Tabla VII.1",
+      "texto": "Referencia orientativa. Referencia NOM-002 Guía VII (orientativa).",
+      "url": "https://dof.gob.mx/normasOficiales/4228/stps/stps.htm"
+    },
+    {
+      "id": "NOM-002-STPS-2010 · 7.17 f)",
+      "texto": "Altura máxima de colocación en centros de trabajo.",
+      "url": "https://dof.gob.mx/normasOficiales/4228/stps/stps.htm"
+    },
+    {
+      "id": "NOM-002-STPS-2010 · Tabla VII.5",
+      "texto": "Referencia orientativa. Intervalo orientativo de prueba hidrostática.",
+      "url": "https://dof.gob.mx/normasOficiales/4228/stps/stps.htm"
+    },
+    {
+      "id": "NOM-002-STPS-2010 · 7.18",
+      "texto": "Mantenimiento en centros de trabajo.",
+      "url": "https://dof.gob.mx/normasOficiales/4228/stps/stps.htm"
+    }
+  ],
+  "faq": [
+    [
+      "¿Qué clases de fuego señala la NOM-002 para un extintor de agente limpio de 9 kg?",
+      "La Tabla VII.1 (pág. 49, orientativa) indica clases A, B y C, con nota expresa sobre la restricción del halón; confirma siempre la formulación en la etiqueta del modelo."
+    ],
+    [
+      "¿Cuándo suele evaluarse un agente limpio de 9 kg frente al formato de 4.5 kg?",
+      "En salas de servidores amplias, centros de monitoreo o laboratorios donde se busca mayor cantidad de agente sin residuo sólido que en la unidad de 4.5 kg."
+    ],
+    [
+      "¿Qué información química debe entregar el fabricante junto con el equipo?",
+      "Conforme a la Guía VIII.2 de la NOM-002 (pág. 53, orientativa), los documentos del producto deben señalar nombre del ingrediente activo, fórmula química y porcentaje."
+    ],
+    [
+      "¿Dónde consulto el alcance y tiempo de descarga de un agente limpio de 9 kg?",
+      "En la ficha técnica del fabricante del modelo ofertado, pues la Tabla VII.2 de la NOM-002 es exclusiva para polvo químico seco."
+    ],
+    [
+      "¿Qué intervalo orientativo marca la Guía VII para prueba hidrostática de agentes limpios?",
+      "La Tabla VII.5 de la NOM-002 (pág. 51, orientativa y no obligatoria) señala 5 años."
+    ],
+    [
+      "¿Qué revisar sobre el soporte mural antes de instalar un cilindro de 9 kg?",
+      "Verifica el peso total cargado en la ficha del fabricante y respeta la altura máxima de 1.50 m desde el piso hasta la parte superior del extintor."
+    ],
+    [
+      "¿Qué debe ocurrir cuando la unidad sale a mantenimiento anual?",
+      "El numeral 7.18 de la NOM-002 (pág. 10) establece sustituirlo temporalmente en la misma ubicación por otro equipo de al menos el mismo tipo y capacidad."
+    ],
+    [
+      "¿Qué datos ayudan a cotizar extintores de agente limpio de 9 kg en CDMX?",
+      "Describe el tipo de sala técnica, superficie, cantidad de equipos, ventilación del recinto y si necesitas soporte o gabinete."
+    ]
+  ],
+  "imagen": {
+    "src": "catalogo/extintor-agente-limpio-9-kg",
+    "alt": "Extintor portátil de agente limpio de 9 kg en cilindro metálico cepillado con franja roja, manómetro en zona verde y manguera con boquilla negra",
+    "origen": "ia",
+    "licencia": "render-propio"
+  },
+  "publicable": true,
+  "fuente": "DATOS-BOMBEROCDMX-F2-L6"
+}

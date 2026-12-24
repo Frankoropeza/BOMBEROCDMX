@@ -1,0 +1,102 @@
+{
+  "ruta": "/equipo-para-bomberos",
+  "consulta": "equipo para bomberos cdmx",
+  "estado": "aprobada",
+  "preview": {
+    "fuente": "SEO-BOMBEROCDMX-F1-L4 §3 · DATOS-BOMBEROCDMX-F1-L4",
+    "h1": "Equipo para bomberos en CDMX: protección personal y respiración autónoma",
+    "resumen": "Esta familia reúne los trajes estructurales, cascos y equipos de respiración autónoma para bomberos.",
+    "modulos": [
+      "Equipo para Bomberos CDMX",
+      "EPP y Protección",
+      "Bombero CDMX"
+    ],
+    "descripcion": "Conoce el equipo para bomberos CDMX: EPP y protección estructural, trajes, cascos y respiración autónoma para brigadas e inmuebles en Bombero CDMX.",
+    "faq": [
+      [
+        "¿Qué piezas integran el equipo de protección personal para bomberos?",
+        "Incluye chaquetón y pantalón estructural, casco con visera, monja o capucha térmica, guantes, botas y, cuando la operación lo exige, equipo de respiración autónoma (SCBA)."
+      ],
+      [
+        "¿Quién utiliza equipo para bomberos en la Ciudad de México?",
+        "Cuerpos de respuesta, brigadas industriales de alto riesgo, personal de protección civil y equipos internos de emergencia según su nivel de intervención."
+      ],
+      [
+        "¿Qué diferencia existe entre equipo para brigada básica y EPP estructural?",
+        "La brigada básica usa identificación y protección ligera para evacuación o conatos, mientras el EPP estructural está diseñado para exposición térmica y combate directo."
+      ],
+      [
+        "¿Qué regulan las normas NFPA 1971 y NFPA 1981?",
+        "NFPA 1971 aborda requisitos para ensembles de combate estructural y NFPA 1981 establece criterios para equipos de respiración autónoma de circuito abierto."
+      ],
+      [
+        "¿Cómo verificar la documentación de un equipo para bomberos antes de comprar?",
+        "Coteja la referencia del equipo con la que aparece en su ficha técnica, el manual de cuidado y las condiciones de cobertura del fabricante. Si el modelo tiene un documento de conformidad, revisa también la referencia que aparece en él."
+      ],
+      [
+        "¿El mantenimiento de equipos SCBA forma parte de los servicios de Bombero CDMX?",
+        "Sí, el mantenimiento SCBA y la asesoría técnica forman parte de los servicios que se pueden consultar en Bombero CDMX."
+      ],
+      [
+        "¿Cómo se organiza el equipo de una brigada industrial en el catálogo?",
+        "Puedes consultar por separado trajes y cascos, equipos de respiración autónoma y material de primeros auxilios."
+      ],
+      [
+        "¿Cómo elegir entre distintos tipos de traje o casco?",
+        "La selección depende del tipo de operación (estructural, aproximación o soporte) y del análisis de riesgo del centro de trabajo."
+      ]
+    ],
+    "secciones": [
+      "Componentes del equipo de protección personal (EPP)",
+      "Trajes estructurales, cascos, guantes y botas",
+      "Equipos de respiración autónoma (SCBA)",
+      "Referencias normativas para EPP de bomberos",
+      "Qué documentación solicitar al cotizar EPP",
+      "Preguntas frecuentes sobre equipo para bomberos en CDMX"
+    ],
+    "enlaces": [
+      [
+        "/equipo-para-bomberos/trajes-y-cascos",
+        "trajes estructurales y cascos de bombero"
+      ],
+      [
+        "/equipo-para-bomberos/respiracion-autonoma-scba",
+        "equipos de respiración autónoma SCBA en CDMX"
+      ],
+      [
+        "/brigadas-y-primeros-auxilios",
+        "equipo para brigadas contra incendio en CDMX"
+      ],
+      [
+        "/contacto",
+        "contacto de Bombero CDMX para consultas técnicas"
+      ]
+    ],
+    "familia": {
+      "aplicacion": "Al equipar una estación, distingue las prendas personales de los conjuntos respiratorios.",
+      "cotizacion": "Indica las prendas, tallas y equipos respiratorios que deseas comparar.",
+      "parrafos": [
+        "El EPP reúne prendas y accesorios que se seleccionan para la tarea del bombero.",
+        "Al comparar un conjunto, identifica el chaquetón, el pantalón, el casco y las piezas que se cotizan por separado.",
+        "El equipo respiratorio reúne cilindro, arnés, regulador y máscara. Revisa qué piezas forman el conjunto propuesto.",
+        "Las referencias distinguen los conjuntos de protección estructural de los equipos de respiración autónoma.",
+        "Pide las fichas de las prendas y de los accesorios junto con la guía de tallas."
+      ],
+      "normas": [
+        "NFPA 1971",
+        "NFPA 1981"
+      ]
+    },
+    "foto": {
+      "direccion": "catalogo",
+      "nombre": "equipo-para-bomberos"
+    }
+  },
+  "variantesDescripcion": [
+    [
+      "equipo para bomberos en CDMX"
+    ],
+    [],
+    []
+  ]
+}

@@ -1,0 +1,94 @@
+{
+  "ruta": "/catalogo",
+  "consulta": "mapa del sitio / catálogo general",
+  "estado": "aprobada",
+  "preview": {
+    "fuente": "SEO-BOMBEROCDMX-F1-L4 §3 · DATOS-BOMBEROCDMX-F1-L4",
+    "h1": "Catálogo de equipo contra incendio en CDMX",
+    "resumen": "El catálogo organiza el equipo por función, desde la detección de humo hasta el traslado de personas.",
+    "modulos": [
+      "Catálogo Contra Incendio",
+      "Familias de Equipo",
+      "Bombero CDMX"
+    ],
+    "descripcion": "Explora el catálogo contra incendio con familias de equipo para inmuebles, bomberos y brigadas en la Ciudad de México. Consulta Bombero CDMX.",
+    "faq": [
+      [
+        "¿Qué familias reúne el catálogo de Bombero CDMX?",
+        "Reúne extintores portátiles, equipo para bomberos, detección y alarma, señalización de protección civil, hidrantes y mangueras, y equipo para brigadas y primeros auxilios."
+      ],
+      [
+        "¿Para qué tipo de inmuebles está pensado este catálogo?",
+        "Está orientado a oficinas, comercios, restaurantes, condominios, escuelas, bodegas y centros de trabajo en la Ciudad de México."
+      ],
+      [
+        "¿Cómo se distingue el equipo de prevención del equipo de intervención?",
+        "El equipo de prevención y primera respuesta atiende conatos y evacuación en inmuebles, mientras que el equipo de intervención protege a bomberos y brigadas en tareas de combate y rescate."
+      ],
+      [
+        "¿Qué documentos conviene pedir al cotizar cualquier equipo del catálogo?",
+        "Solicita la ficha técnica del fabricante, las instrucciones de operación y mantenimiento, las condiciones de cobertura del fabricante y, cuando exista para ese modelo, la constancia de conformidad del producto."
+      ],
+      [
+        "¿Qué datos ayudan a comparar modelos?",
+        "El uso previsto, el área de instalación y la referencia de cada modelo te ayudan a comparar sus fichas técnicas."
+      ],
+      [
+        "¿A qué se refiere la norma para centros de trabajo?",
+        "La NOM-002-STPS-2010 trata de la prevención y protección contra incendios en los centros de trabajo."
+      ],
+      [
+        "¿El catálogo incluye también servicios de mantenimiento e instalación?",
+        "Sí, en Bombero CDMX puedes consultar servicios de recarga y mantenimiento de extintores, prueba hidrostática, instalación de sistemas, mantenimiento SCBA y capacitación."
+      ],
+      [
+        "¿Cómo organizo la lista de equipos si mi inmueble tiene varias áreas?",
+        "Agrupa los equipos por área y anota junto a cada uno su familia y el uso previsto."
+      ]
+    ],
+    "secciones": [
+      "Familias de equipo para inmuebles en CDMX",
+      "Extintores portátiles y agentes de extinción",
+      "Equipo para bomberos y protección estructural",
+      "Detección, señalización e hidrantes",
+      "Equipo para brigadas y primeros auxilios",
+      "Preguntas frecuentes sobre el catálogo contra incendio"
+    ],
+    "enlaces": [
+      [
+        "/extintores",
+        "catálogo de extintores en CDMX"
+      ],
+      [
+        "/equipo-para-bomberos",
+        "equipo de protección personal para bomberos en CDMX"
+      ],
+      [
+        "/deteccion-y-alarma",
+        "detectores de humo y alarma contra incendio"
+      ],
+      [
+        "/hidrantes-y-mangueras",
+        "hidrantes, mangueras y gabinetes contra incendio"
+      ]
+    ],
+    "familia": {
+      "aplicacion": "Distingue el equipo destinado al inmueble del que llevará una brigada o un bombero.",
+      "cotizacion": "Separa los equipos por área y función para identificar cada modelo en la propuesta.",
+      "parrafos": [
+        "Elige la familia según la función del equipo y el espacio del inmueble.",
+        "La etiqueta del extintor indica el agente y las clases de fuego del modelo.",
+        "Los trajes y cascos protegen al personal. Los equipos de respiración autónoma forman una subfamilia propia.",
+        "La detección identifica indicios de incendio, las señales orientan la evacuación y los hidrantes conectan las mangueras a la red de agua.",
+        "Los chalecos identifican a los brigadistas. Los botiquines reúnen insumos y las camillas sirven para el traslado."
+      ],
+      "normas": [
+        "NOM-002-STPS-2010"
+      ]
+    },
+    "foto": {
+      "direccion": "catalogo",
+      "nombre": "catalogo"
+    }
+  }
+}

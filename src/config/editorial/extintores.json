@@ -1,0 +1,80 @@
+{
+  "ruta": "/extintores",
+  "consulta": "extintores cdmx",
+  "estado": "aprobada",
+  "preview": {
+    "fuente": "NW d59f0b6991cd13d8 · DATOS-BOMBEROCDMX-F1-L3",
+    "h1": "Extintores en CDMX: tipos de agente y selección por uso",
+    "resumen": "El agente y las clases de fuego indicadas en la etiqueta orientan la elección del equipo.",
+    "modulos": [
+      "Extintores en CDMX",
+      "PQS, CO2 y Clase K",
+      "Bombero CDMX"
+    ],
+    "descripcion": "Guía y catálogo de extintores en CDMX en agentes PQS, CO2 y Clase K, además de agentes limpios para inmuebles. Consulta opciones en Bombero CDMX.",
+    "faq": [
+      [
+        "¿Cuáles son los principales tipos de extintores por agente?",
+        "El catálogo distingue polvo químico seco (PQS), dióxido de carbono (CO₂), agentes para fuegos clase K y agentes limpios. La etiqueta indica las clases de fuego del modelo."
+      ],
+      [
+        "¿Para qué clase de fuego sirve un extintor de polvo químico seco (PQS)?",
+        "El PQS multipropósito se emplea generalmente para fuegos clase A (sólidos comunes como papel o madera), clase B (líquidos inflamables) y clase C (equipo eléctrico energizado)."
+      ],
+      [
+        "¿Qué debo revisar antes de elegir CO₂ o un agente limpio para equipo eléctrico energizado?",
+        "Comprueba que la etiqueta del extintor indique clase C y que la ficha del modelo incluya la aplicación prevista."
+      ],
+      [
+        "¿Para qué fuegos de cocina se identifica un extintor clase K?",
+        "La clase K corresponde a aceites y grasas de cocina. Busca la marca K en la etiqueta del equipo."
+      ],
+      [
+        "¿Dónde se identifican las clases de fuego de un extintor?",
+        "En la etiqueta del modelo. La indicación ABC, por ejemplo, corresponde a sólidos combustibles, líquidos inflamables y equipo eléctrico energizado."
+      ],
+      [
+        "¿Qué regula la NOM-154-SCFI-2005?",
+        "Su numeral 1 establece requisitos del servicio de mantenimiento y recarga de extintores portátiles. Para seleccionar un equipo nuevo, consulta la ficha técnica del modelo."
+      ],
+      [
+        "¿Qué significa PQS en un extintor?",
+        "PQS significa polvo químico seco. La formulación y la clasificación indicada en el equipo determinan a qué clases de fuego corresponde."
+      ],
+      [
+        "¿Qué servicio se puede consultar para extintores en CDMX?",
+        "Bombero CDMX incluye la recarga y el mantenimiento de extintores entre sus servicios en la Ciudad de México."
+      ]
+    ],
+    "secciones": [
+      "Tipos de extintores según el agente extintor",
+      "Polvo químico seco (PQS) para fuegos A, B y C",
+      "Bióxido de carbono (CO₂) y agentes limpios para equipo eléctrico",
+      "Extintores clase K para cocinas y aceites",
+      "Qué revisar al comprar extintores nuevos en CDMX",
+      "Preguntas frecuentes sobre extintores en CDMX"
+    ],
+    "enlaces": [
+      [
+        "/",
+        "catálogo general de equipo contra incendio en CDMX"
+      ],
+      [
+        "/servicios/recarga-y-mantenimiento-de-extintores",
+        "servicio de recarga y mantenimiento de extintores en CDMX"
+      ],
+      [
+        "/normativa-cdmx/nom-154-scfi",
+        "requisitos de la NOM-154-SCFI-2005 para el servicio de extintores"
+      ],
+      [
+        "/contacto",
+        "solicitud de asesoría técnica en Bombero CDMX"
+      ]
+    ],
+    "foto": {
+      "direccion": "catalogo",
+      "nombre": "extintores"
+    }
+  }
+}

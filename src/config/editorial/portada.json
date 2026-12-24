@@ -1,0 +1,76 @@
+{
+  "ruta": "/",
+  "consulta": "Equipo contra incendio en CDMX",
+  "estado": "aprobada",
+  "preview": {
+    "fuente": "DATOS-BOMBEROCDMX-F1-L2 · servicios confirmados por Frank",
+    "h1": "Equipo contra incendio y para bomberos en CDMX",
+    "resumen": "Equipo para bomberos y brigadas, detección, señalización y servicios para inmuebles en la Ciudad de México.",
+    "modulos": [
+      "Equipo Contra Incendio",
+      "Bomberos y Servicios",
+      "Bombero CDMX"
+    ],
+    "descripcion": "Bombero CDMX reúne equipo contra incendio, equipo para bomberos y servicios técnicos para inmuebles, comercios y brigadas en la Ciudad de México.",
+    "faq": [
+      [
+        "¿Qué alcance geográfico atiende Bombero CDMX?",
+        "Atendemos exclusivamente proyectos, inmuebles y solicitudes dentro de la Ciudad de México."
+      ],
+      [
+        "¿Qué familias de equipo contra incendio cubre el catálogo?",
+        "El catálogo reúne extintores portátiles, equipo para bomberos, detección y alarma, señalización de protección civil, hidrantes y mangueras, y equipo para brigadas y primeros auxilios."
+      ],
+      [
+        "¿Qué servicios contra incendio ofrece Bombero CDMX?",
+        "Ofrecemos asesoría técnica, recarga y mantenimiento de extintores, prueba hidrostática, instalación de sistemas, mantenimiento de equipos SCBA, capacitación NFPA, capacitación de brigadas, apoyo con programa interno de protección civil, documentación para licitaciones y servicio post-venta."
+      ],
+      [
+        "¿Qué equipo se puede consultar para un inmueble en CDMX?",
+        "El catálogo incluye extintores, detección y alarma, señalización de protección civil y equipo para brigadas."
+      ],
+      [
+        "¿Qué diferencia hay entre equipo contra incendio para inmueble y equipo para bomberos?",
+        "El equipo para inmuebles cubre prevención y primera respuesta (extintores, detectores, señalización), mientras que el equipo para bomberos incluye trajes estructurales, cascos y equipos de respiración autónoma (SCBA) para intervención especializada."
+      ],
+      [
+        "¿Qué documentos debo pedir al cotizar equipo contra incendio?",
+        "Pide la ficha técnica y las instrucciones de uso del modelo. Para la recarga de extintores, consulta los requisitos de documentación del servicio."
+      ],
+      [
+        "¿Qué servicios se relacionan con los equipos de respiración autónoma?",
+        "El mantenimiento de equipos de respiración autónoma (SCBA) forma parte de los servicios para bomberos en la Ciudad de México."
+      ],
+      [
+        "¿Qué datos conviene preparar para solicitar asesoría sobre un inmueble?",
+        "Describe el tipo de inmueble en la Ciudad de México, el área que necesitas atender y el equipo o servicio sobre el que tienes dudas."
+      ]
+    ],
+    "secciones": [
+      "Familias de equipo contra incendio disponibles en CDMX",
+      "Extintores, detección y señalización para inmuebles",
+      "Equipo de protección personal para bomberos y brigadas",
+      "Servicios contra incendio en la Ciudad de México",
+      "Documentación y normas aplicables antes de comprar",
+      "Preguntas frecuentes sobre equipo contra incendio en CDMX"
+    ],
+    "enlaces": [
+      [
+        "/extintores",
+        "catálogo de extintores en CDMX"
+      ],
+      [
+        "/servicios/recarga-y-mantenimiento-de-extintores",
+        "servicio de recarga y mantenimiento de extintores en CDMX"
+      ],
+      [
+        "/normativa-cdmx/nom-154-scfi",
+        "guía de la norma NOM-154-SCFI-2005 para extintores"
+      ],
+      [
+        "/contacto",
+        "contacto y preparación de consultas de Bombero CDMX"
+      ]
+    ]
+  }
+}

@@ -1,0 +1,165 @@
+{
+  "ruta": "/extintores/pqs/12-kg",
+  "familiaPadre": "/extintores/pqs",
+  "tipo": "Extintor PQS 12 kg",
+  "h1": "Extintor PQS 12 kg: ficha técnica portátil de gran carga en CDMX",
+  "badges": [
+    "Tipo: Portátil PQS gran carga (Tipo I/II)",
+    "Clases (Guía VII.1 orientativa): A, B, C o B, C",
+    "Uso: Bodegas, patios techados y áreas amplias"
+  ],
+  "secciones": [
+    "Parámetros de referencia y fuentes",
+    "Aplicaciones en bodegas y naves de CDMX",
+    "Qué confirmar en la ficha del fabricante",
+    "Peso, colocación y servicio NOM-154",
+    "Comparativa con 9 kg y móvil 50 kg",
+    "Preguntas frecuentes sobre el extintor PQS 12 kg"
+  ],
+  "enlaces": [
+    [
+      "/extintores/pqs",
+      "extintores de polvo químico seco PQS"
+    ],
+    [
+      "/extintores/pqs/9-kg",
+      "extintor PQS de 9 kg"
+    ],
+    [
+      "/soluciones/industria-y-bodegas",
+      "protección contra incendio para industria y bodegas"
+    ],
+    [
+      "/servicios/recarga-y-mantenimiento-de-extintores",
+      "recarga y mantenimiento de extintores NOM-154"
+    ]
+  ],
+  "modulos": [
+    "Extintor PQS 12 kg",
+    "Portátil Gran Carga",
+    "Bombero CDMX"
+  ],
+  "descripcion": "Revisa el extintor PQS 12 kg portátil gran carga: criterios de la Guía VII NOM-002, colocación a 1.50 m y mantenimiento NOM-154 en Bombero CDMX.",
+  "solucion": "/soluciones/industria-y-bodegas",
+  "servicio": "/servicios/recarga-y-mantenimiento-de-extintores",
+  "claseDeFuego": "Clases (Guía VII.1 orientativa): A, B, C o B, C",
+  "usoPrevisto": "En una bodega, la capacidad de polvo y el peso total del equipo son dos datos distintos para elegir el soporte.",
+  "specs": [
+    {
+      "nombre": "Referencia NOM-002 Guía VII (orientativa)",
+      "valor": "Tipo I/II · 4.5 hasta 27.2 kg · alcance mínimo 3.0 m · descarga 8 a 25 s · manguera mínima 40/50 cm",
+      "fuente": {
+        "cuaderno": "BOMBEROCDMX · Fuentes normativas",
+        "documento": "NOM-002-STPS-2010 · Tabla VII.2",
+        "pagina": 49,
+        "url": "https://dof.gob.mx/normasOficiales/4228/stps/stps.htm"
+      }
+    },
+    {
+      "nombre": "Clases de fuego por formulación",
+      "valor": "Polvo ABC para A, B y C. Polvo BC para B y C.",
+      "fuente": {
+        "cuaderno": "BOMBEROCDMX · Fuentes normativas",
+        "documento": "NOM-002-STPS-2010 · Tabla VII.1",
+        "pagina": 49,
+        "url": "https://dof.gob.mx/normasOficiales/4228/stps/stps.htm"
+      }
+    },
+    {
+      "nombre": "Límite orientativo para formato móvil",
+      "valor": "Los extintores de más de 20 kg deben ser móviles (sobre ruedas); el formato de 12 kg permanece portátil.",
+      "fuente": {
+        "cuaderno": "BOMBEROCDMX · Fuentes normativas",
+        "documento": "NOM-002-STPS-2010 · Nota Tabla VII.2",
+        "pagina": 49,
+        "url": "https://dof.gob.mx/normasOficiales/4228/stps/stps.htm"
+      }
+    },
+    {
+      "nombre": "Altura máxima de colocación y mantenimiento",
+      "valor": "Máximo 1.50 m del piso a la parte más alta; mantenimiento al menos anual con reemplazo temporal.",
+      "fuente": {
+        "cuaderno": "BOMBEROCDMX · Fuentes normativas",
+        "documento": "NOM-002-STPS-2010 · 7.17 f) y 7.18",
+        "pagina": 10,
+        "url": "https://dof.gob.mx/normasOficiales/4228/stps/stps.htm"
+      }
+    },
+    {
+      "nombre": "Peso total cargado y dimensiones del cilindro",
+      "valor": "Según ficha del fabricante",
+      "fuente": "ficha del fabricante"
+    }
+  ],
+  "aplicaciones": [
+    "En el andén verifica la ubicación de las columnas y el paso libre entre tarimas hasta el equipo."
+  ],
+  "cotizacion": [
+    "Pide el plano de fijación y la masa en servicio del cilindro antes de especificar el anclaje."
+  ],
+  "mantenimiento": "Registra el equipo sustituto y comprueba el número de identificación cuando el cilindro vuelva al andén.",
+  "normas": [
+    {
+      "id": "NOM-002-STPS-2010 · Tabla VII.2",
+      "texto": "Referencia orientativa. Referencia NOM-002 Guía VII (orientativa).",
+      "url": "https://dof.gob.mx/normasOficiales/4228/stps/stps.htm"
+    },
+    {
+      "id": "NOM-002-STPS-2010 · Tabla VII.1",
+      "texto": "Referencia orientativa. Clases de fuego por formulación.",
+      "url": "https://dof.gob.mx/normasOficiales/4228/stps/stps.htm"
+    },
+    {
+      "id": "NOM-002-STPS-2010 · Nota Tabla VII.2",
+      "texto": "Referencia orientativa. Límite orientativo para formato móvil.",
+      "url": "https://dof.gob.mx/normasOficiales/4228/stps/stps.htm"
+    },
+    {
+      "id": "NOM-002-STPS-2010 · 7.17 f) y 7.18",
+      "texto": "Altura máxima de colocación y mantenimiento.",
+      "url": "https://dof.gob.mx/normasOficiales/4228/stps/stps.htm"
+    }
+  ],
+  "faq": [
+    [
+      "¿En qué rango de la NOM-002 entra un extintor PQS de 12 kg?",
+      "Entra en el renglón Tipo I/II de 4.5 hasta 27.2 kg de la Tabla VII.2 (pág. 49, orientativa), con alcance mínimo de 3.0 m, descarga de 8 a 25 s y manguera de 40/50 cm."
+    ],
+    [
+      "¿Un extintor PQS de 12 kg necesita carro con ruedas?",
+      "No, la nota de la Tabla VII.2 (pág. 49, orientativa) señala ruedas para extintores de más de 20 kg; el de 12 kg sigue siendo portátil, aunque conviene revisar su peso total cargado."
+    ],
+    [
+      "¿Qué ventaja busca quien evalúa 12 kg frente a 6 o 9 kg?",
+      "Concentrar mayor masa de agente extintor en una sola unidad portátil para naves, talleres o andenes, verificando siempre que el personal pueda manipularlo con seguridad."
+    ],
+    [
+      "¿Qué debe revisarse en el muro o columna donde se cuelga un cilindro de 12 kg?",
+      "El peso bruto cargado en la ficha del fabricante, el tipo de anclaje del soporte y que la parte superior del equipo no rebase 1.50 m desde el piso (numeral 7.17 f)."
+    ],
+    [
+      "¿Qué distancia máxima de recorrido aplica en una bodega con PQS de 12 kg?",
+      "La Tabla 1 del numeral 7.17 d) (pág. 10) establece 23 m para clases A, C y D, y para clase B fija 15 m en riesgo ordinario y 10 m en riesgo alto."
+    ],
+    [
+      "¿Cada cuánto corresponde la prueba hidrostática orientativa del cilindro?",
+      "La Tabla VII.5 de la NOM-002 (pág. 51, orientativa) señala 5 años para presión contenida con costuras de soldadura y 12 años para cartucho exterior."
+    ],
+    [
+      "¿Aplica collarín de verificación al dar mantenimiento a un PQS de 12 kg?",
+      "Sí, cuando se trata de polvo químico seco de presión contenida con manómetro, conforme al numeral 7.2 de la NOM-154-SCFI-2005."
+    ],
+    [
+      "¿Qué datos facilitan cotizar extintores PQS de 12 kg en CDMX?",
+      "Comparte cantidad de unidades, tipo de muro o base requerida, grado de riesgo del inmueble y si se acompaña de señalización NOM-003."
+    ]
+  ],
+  "imagen": {
+    "src": "catalogo/extintor-pqs-12-kg",
+    "alt": "Extintor portátil de polvo químico seco de 12 kg rojo de gran capacidad con cinturón sujetador, manómetro en verde y manguera con boquilla negra",
+    "origen": "ia",
+    "licencia": "render-propio"
+  },
+  "publicable": true,
+  "fuente": "DATOS-BOMBEROCDMX-F2-L6"
+}

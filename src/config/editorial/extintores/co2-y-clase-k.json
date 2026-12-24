@@ -1,0 +1,95 @@
+{
+  "ruta": "/extintores/co2-y-clase-k",
+  "consulta": "extintores co2 cdmx",
+  "estado": "aprobada",
+  "preview": {
+    "fuente": "SEO-BOMBEROCDMX-F1-L4 §3 · DATOS-BOMBEROCDMX-F1-L4",
+    "h1": "Extintores de CO₂ y clase K en CDMX",
+    "resumen": "CO₂ identifica al dióxido de carbono, un agente extintor. Clase K identifica fuegos de aceites y grasas de cocina.",
+    "modulos": [
+      "Extintores CO2 y Clase K",
+      "Cocinas y Riesgo",
+      "Bombero CDMX"
+    ],
+    "descripcion": "Distingue los extintores CO2 y Clase K para cocinas y riesgo eléctrico en inmuebles de la Ciudad de México. Revisa criterios en Bombero CDMX.",
+    "faq": [
+      [
+        "¿Qué diferencia principal hay entre un extintor de CO₂ y uno clase K?",
+        "El CO₂ usa bióxido de carbono para fuegos de líquidos inflamables y equipo eléctrico sin dejar residuo sólido; el clase K usa agente húmedo formulado para aceites y grasas de cocina."
+      ],
+      [
+        "¿Por qué el extintor de CO₂ no lleva manómetro y sí corneta difusora?",
+        "El CO₂ se almacena licuado a alta presión, por lo que su carga se verifica por peso y se descarga mediante una corneta difusora diseñada para controlar el flujo frío del gas."
+      ],
+      [
+        "¿Dónde se utilizan los extintores de bióxido de carbono (CO₂)?",
+        "En áreas con tableros eléctricos, cuartos de máquinas, laboratorios y zonas con equipo electrónico donde se busca evitar residuos de polvo."
+      ],
+      [
+        "¿En qué espacios se emplean los extintores clase K?",
+        "En cocinas de restaurantes, comedores industriales, hoteles y negocios de alimentos que operan freidoras, planchas o aceites y grasas calientes."
+      ],
+      [
+        "¿Se puede sustituir un extintor clase K por uno de polvo químico seco en una cocina?",
+        "No es recomendable para fuegos de aceites y grasas de cocina; cada agente está formulado para un tipo de combustible distinto, conforme a la clasificación indicada en la etiqueta."
+      ],
+      [
+        "¿Qué referencia trata del mantenimiento de estos equipos?",
+        "La referencia es la NOM-154-SCFI-2005, publicada en el Diario Oficial de la Federación. Trata del servicio de mantenimiento y recarga de extintores portátiles."
+      ],
+      [
+        "¿Qué documentación conviene pedir al cotizar CO₂ o clase K?",
+        "Pide la ficha técnica del fabricante, la clasificación de fuego del modelo, las instrucciones de uso, las condiciones de cobertura del fabricante y el documento de conformidad del producto cuando exista."
+      ],
+      [
+        "¿Dónde consulto los cuidados que requiere mi modelo de extintor?",
+        "En el manual de mantenimiento y cuidado del fabricante para ese modelo."
+      ]
+    ],
+    "secciones": [
+      "Diferencia entre extintor de CO₂ y extintor clase K",
+      "Bióxido de carbono (CO₂) para líquidos y equipo eléctrico",
+      "Extintores clase K para aceites y grasas de cocina",
+      "Elementos físicos que distinguen cada equipo",
+      "Qué pedir al cotizar CO₂ y clase K en CDMX",
+      "Preguntas frecuentes sobre extintores CO₂ y clase K"
+    ],
+    "enlaces": [
+      [
+        "/extintores",
+        "tipos de extintores disponibles en CDMX"
+      ],
+      [
+        "/extintores/pqs",
+        "extintores PQS de polvo químico seco"
+      ],
+      [
+        "/extintores/agentes-limpios",
+        "extintores de agentes limpios para equipo electrónico"
+      ],
+      [
+        "/servicios/recarga-y-mantenimiento-de-extintores",
+        "servicio de recarga y mantenimiento de extintores en CDMX"
+      ]
+    ],
+    "familia": {
+      "aplicacion": "Al describir un restaurante, distingue el área de cocción de los espacios con equipo eléctrico.",
+      "cotizacion": "Solicita el agente y las clases de fuego indicadas para cada modelo propuesto.",
+      "parrafos": [
+        "CO₂ identifica el agente. La clase K identifica el tipo de fuego asociado a aceites y grasas de cocina.",
+        "En un modelo de dióxido de carbono revisa las clases indicadas en la etiqueta y las aplicaciones de su ficha técnica.",
+        "En restaurantes y comedores, identifica los equipos de cocción que utilizan grasas o aceites antes de comparar modelos.",
+        "El extintor de CO₂ se reconoce por su corneta difusora. En ambos equipos confirma el agente y la clasificación en la etiqueta.",
+        "Describe por separado los riesgos del área de cocina y del área con equipo eléctrico."
+      ],
+      "normas": [
+        "NFPA 10",
+        "NOM-154-SCFI-2005"
+      ]
+    },
+    "foto": {
+      "direccion": "catalogo",
+      "nombre": "extintores-co2-clase-k"
+    }
+  }
+}

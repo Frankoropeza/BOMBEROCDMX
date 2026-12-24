@@ -1,0 +1,125 @@
+{
+  "ruta": "/brigadas-y-primeros-auxilios/botiquines-y-camillas/botiquin-de-brigada",
+  "familiaPadre": "/brigadas-y-primeros-auxilios/botiquines-y-camillas",
+  "tipo": "Botiquín de Brigada",
+  "h1": "Botiquín de brigada de primeros auxilios: ficha técnica para inmuebles en CDMX",
+  "badges": [
+    "Tipo: Botiquín portátil o mural para brigada",
+    "Señalización (NOM-003): Verde para condición segura / primeros auxilios",
+    "Uso: Oficinas, escuelas, comercios y plantas"
+  ],
+  "secciones": [
+    "Especificaciones de referencia y datos del fabricante",
+    "Aplicaciones por tipo de inmueble en CDMX",
+    "Qué pedir al cotizar el contenido y estuche",
+    "Señalización verde NOM-003 y control de vigencia",
+    "Equipos y servicios relacionados",
+    "Preguntas frecuentes sobre el botiquín de brigada"
+  ],
+  "enlaces": [
+    [
+      "/brigadas-y-primeros-auxilios/botiquines-y-camillas",
+      "botiquines y camillas para brigadas"
+    ],
+    [
+      "/brigadas-y-primeros-auxilios/botiquines-y-camillas/camilla-rigida",
+      "camilla rígida de traslado"
+    ],
+    [
+      "/soluciones/escuelas-y-guarderias",
+      "equipamiento de brigadas para escuelas y guarderías"
+    ],
+    [
+      "/servicios/capacitacion-de-brigadas",
+      "capacitación de brigadas de emergencia"
+    ]
+  ],
+  "modulos": [
+    "Botiquín de Brigada",
+    "Atención Inicial",
+    "Bombero CDMX"
+  ],
+  "descripcion": "Revisa el botiquín de brigada para atención inicial en centros de trabajo en CDMX: criterios de contenido, resguardo y cotización en Bombero CDMX.",
+  "solucion": "/soluciones/escuelas-y-guarderias",
+  "servicio": "/servicios/capacitacion-de-brigadas",
+  "claseDeFuego": null,
+  "usoPrevisto": "El inventario de insumos permite comparar estuches y preparar la reposición para cada turno.",
+  "specs": [
+    {
+      "nombre": "Color de seguridad para primeros auxilios",
+      "valor": "Verde para condición segura (rutas, zonas de seguridad y primeros auxilios).",
+      "fuente": {
+        "cuaderno": "BOMBEROCDMX · Fuentes normativas",
+        "documento": "NOM-003-SEGOB-2011 · Tabla 1",
+        "pagina": 18,
+        "url": "https://dof.gob.mx/nota_detalle.php?codigo=5226545&fecha=23/12/2011"
+      }
+    },
+    {
+      "nombre": "Ubicación y control de insumos en el inmueble",
+      "valor": "Según criterio del responsable de seguridad y ficha del fabricante.",
+      "fuente": "ficha del fabricante"
+    },
+    {
+      "nombre": "Lista de insumos, dimensiones del estuche y sellado",
+      "valor": "Según ficha del fabricante y listado definido por el responsable de seguridad",
+      "fuente": "ficha del fabricante"
+    }
+  ],
+  "aplicaciones": [
+    "Distingue el puesto fijo de atención de los recorridos que requieren llevar el botiquín."
+  ],
+  "cotizacion": [
+    "Pide la lista de empaque con la presentación de cada insumo y el tipo de cierre."
+  ],
+  "mantenimiento": "Asigna a una persona la revisión de existencias y el registro de reposiciones.",
+  "normas": [
+    {
+      "id": "NOM-003-SEGOB-2011 · Tabla 1",
+      "texto": "Color de seguridad para primeros auxilios.",
+      "url": "https://dof.gob.mx/nota_detalle.php?codigo=5226545&fecha=23/12/2011"
+    }
+  ],
+  "faq": [
+    [
+      "¿Qué diferencia a un botiquín de brigada de uno doméstico?",
+      "Su estuche está pensado para traslado rápido o fijación visible en centros de trabajo y su contenido se define según la población y riesgos del inmueble."
+    ],
+    [
+      "¿Qué color identifica la ubicación de primeros auxilios según la NOM-003?",
+      "La Tabla 1 de la NOM-003-SEGOB-2011 (pág. 18) asigna el color verde a las señales de condición segura y auxilio."
+    ],
+    [
+      "¿Dónde verifico la lista exacta de materiales que incluye un botiquín?",
+      "En la ficha técnica y lista de empaque del fabricante o proveedor antes de comprar, revisando fechas de caducidad de cada insumo estéril."
+    ],
+    [
+      "¿Conviene elegir estuche rígido mural o mochila portátil para la brigada?",
+      "Depende de si el botiquín permanecerá fijo en un punto de atención o si la brigada debe desplazarse por varios pisos o patios; evalúa ambos formatos."
+    ],
+    [
+      "¿Qué revisión periódica requiere un botiquín en un centro de trabajo?",
+      "Revisar integridad del sello o cierre, reponer insumos utilizados y sustituir cualquier material próximo a vencer en la bitácora del responsable."
+    ],
+    [
+      "¿Debe cerrarse con candado un botiquín de primeros auxilios?",
+      "No conviene bloquear el acceso inmediato en emergencia; suele emplearse broche de apertura rápida o sello testigo fácil de romper."
+    ],
+    [
+      "¿Quién debe definir cuántos botiquines requiere un inmueble en CDMX?",
+      "El responsable de seguridad o el Programa Interno de Protección Civil del inmueble según niveles, turnos y distribución de personal."
+    ],
+    [
+      "¿Qué datos preparar para cotizar botiquines de brigada en CDMX?",
+      "Indica cantidad de unidades, tipo de estuche (mural rígido o portátil), número aproximado de ocupantes y si requieres señalización verde NOM-003."
+    ]
+  ],
+  "imagen": {
+    "src": "catalogo/botiquin-de-brigada",
+    "alt": "Botiquín rígido rojo y blanco para brigada de primeros auxilios abierto con gasas estériles, vendas elásticas, tijeras de trauma y guantes de nitrilo",
+    "origen": "ia",
+    "licencia": "render-propio"
+  },
+  "publicable": true,
+  "fuente": "DATOS-BOMBEROCDMX-F2-L6"
+}

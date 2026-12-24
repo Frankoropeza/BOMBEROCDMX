@@ -1,0 +1,119 @@
+{
+  "ruta": "/normativa-cdmx",
+  "consulta": "normativa contra incendios cdmx",
+  "estado": "aprobada",
+  "preview": {
+    "fuente": "DATOS-BOMBEROCDMX-F1-L6",
+    "h1": "Normativa contra incendios en Ciudad de México: leyes locales y NOMs",
+    "resumen": "Elige una guía según la pregunta que necesitas resolver: programa interno, brigadas, señales o mantenimiento de extintores.",
+    "modulos": [
+      "Normativa Incendios CDMX",
+      "Leyes y NOMs",
+      "Bombero CDMX"
+    ],
+    "descripcion": "Consulta la normativa incendios CDMX: guías técnicas de leyes y NOMs federales y locales con enlaces oficiales y citas verificadas en Bombero CDMX.",
+    "secciones": [
+      "Leyes locales aplicables en la Ciudad de México",
+      "Normas Oficiales Mexicanas (NOM) en materia de incendios y señalización",
+      "Cómo usar estas guías antes de cotizar equipo o servicio",
+      "Documentos y fuentes oficiales para verificar reformas vigentes",
+      "Relación entre normativa, catálogo de equipo y servicios técnicos",
+      "Preguntas frecuentes sobre normativa contra incendios en CDMX"
+    ],
+    "enlaces": [
+      [
+        "/normativa-cdmx/ley-proteccion-civil-cdmx",
+        "guía de la Ley de Gestión Integral de Riesgos y Protección Civil de la CDMX"
+      ],
+      [
+        "/normativa-cdmx/establecimientos-mercantiles-cdmx",
+        "guía de la Ley de Establecimientos Mercantiles para la CDMX"
+      ],
+      [
+        "/normativa-cdmx/nom-002-stps",
+        "guía de la NOM-002-STPS-2010 sobre prevención en centros de trabajo"
+      ],
+      [
+        "/normativa-cdmx/nom-003-segob",
+        "guía de la NOM-003-SEGOB-2011 sobre señales y avisos de protección civil"
+      ]
+    ],
+    "faq": [
+      [
+        "¿Qué leyes locales de la CDMX se consultan en esta biblioteca?",
+        "Se consultan la Ley de Gestión Integral de Riesgos y Protección Civil de la CDMX y la Ley de Establecimientos Mercantiles para la CDMX, con enlaces a los PDFs de la Consejería Jurídica."
+      ],
+      [
+        "¿Qué Normas Oficiales Mexicanas federales cubre esta sección?",
+        "Cubre la NOM-002-STPS-2010 para prevención contra incendios en centros de trabajo, la NOM-003-SEGOB-2011 sobre señales y avisos, y la NOM-154-SCFI-2005 para mantenimiento y recarga de extintores."
+      ],
+      [
+        "¿Estas guías sustituyen la asesoría jurídica o una consulta ante la Alcaldía?",
+        "No sustituyen la consulta oficial ante la Alcaldía, la SGIRPC ni el criterio de un especialista legal; son guías técnicas de referencia basadas en textos oficiales públicos."
+      ],
+      [
+        "¿Cómo verifico si una ley de la CDMX tuvo reformas recientes?",
+        "Revisa la fecha de última reforma indicada en la guía y compárala con la versión publicada por la Consejería Jurídica de la CDMX."
+      ],
+      [
+        "¿Qué norma revisa la señalización de evacuación y equipo contra incendio?",
+        "La NOM-003-SEGOB-2011 es la referencia sobre señales y avisos de protección civil. El numeral 2 precisa en qué espacios aplica."
+      ],
+      [
+        "¿Qué norma revisa las brigadas y capacitación en centros de trabajo?",
+        "La NOM-002-STPS-2010 aborda la prevención contra incendios en centros de trabajo, incluidos los numerales 9.1 sobre brigadas y 11.1 sobre capacitación."
+      ],
+      [
+        "¿Dónde consulto los requisitos de mantenimiento y recarga de extintores?",
+        "En la guía dedicada a la NOM-154-SCFI-2005 dentro de esta misma sección, con enlace directo a su publicación en el Diario Oficial de la Federación."
+      ],
+      [
+        "¿Qué relación tienen estas guías con el catálogo y los servicios del sitio?",
+        "Cada guía vincula el marco normativo citado con las familias de equipo y los servicios de apoyo disponibles para orientar la solicitud técnica."
+      ]
+    ],
+    "foto": {
+      "direccion": "catalogo",
+      "nombre": "normativa-cdmx"
+    },
+    "bloques": [
+      {
+        "texto": "Para ubicar el programa interno, distingue el uso del inmueble, el giro y el aforo. Las guías de leyes locales identifican el supuesto y la versión de cada artículo.",
+        "rutas": [
+          "/normativa-cdmx/ley-proteccion-civil-cdmx",
+          "/normativa-cdmx/establecimientos-mercantiles-cdmx"
+        ]
+      },
+      {
+        "texto": "El tema determina la guía: brigadas y capacitación en la NOM-002, señales y avisos en la NOM-003 o servicio a extintores en la NOM-154.",
+        "rutas": [
+          "/normativa-cdmx/nom-002-stps",
+          "/normativa-cdmx/nom-003-segob",
+          "/normativa-cdmx/nom-154-scfi"
+        ]
+      },
+      {
+        "texto": "Anota qué área ocupa el equipo, qué servicio deseas consultar y qué pregunta necesitas resolver antes de pedir una cotización."
+      },
+      {
+        "texto": "Revisa la fecha del documento citado. Si vas a iniciar un trámite, confirma con la autoridad si existe una reforma posterior."
+      },
+      {
+        "texto": "Con el inventario del inmueble puedes consultar familias de equipo o solicitar un servicio para las unidades que identificaste.",
+        "rutas": [
+          "/catalogo",
+          "/servicios"
+        ]
+      }
+    ]
+  },
+  "variantesDescripcion": [
+    [
+      "normativa contra incendios en CDMX"
+    ],
+    [
+      "leyes locales y NOMs federales"
+    ],
+    []
+  ]
+}

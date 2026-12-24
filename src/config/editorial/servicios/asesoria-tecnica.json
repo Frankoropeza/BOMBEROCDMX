@@ -1,0 +1,114 @@
+{
+  "ruta": "/servicios/asesoria-tecnica",
+  "consulta": "asesoria tecnica",
+  "estado": "aprobada",
+  "preview": {
+    "fuente": "SEO-BOMBEROCDMX-F1-L5 · DATOS-BOMBEROCDMX-F1-L5",
+    "h1": "Asesoría técnica contra incendio en CDMX",
+    "resumen": "BOMBERO CDMX ofrece asesoría técnica en la Ciudad de México.",
+    "modulos": [
+      "Asesoría Técnica Incendio",
+      "Inmuebles CDMX",
+      "Bombero CDMX"
+    ],
+    "descripcion": "Servicio de asesoría técnica incendio para inmuebles CDMX: orientación en selección de equipo y revisión de necesidades técnicas en Bombero CDMX.",
+    "secciones": [
+      "En qué consiste la asesoría técnica contra incendio",
+      "Para qué inmuebles y organizaciones está pensada",
+      "Relación entre asesoría y selección de catálogo",
+      "Qué información preparar para la revisión inicial",
+      "Qué entregables conviene acordar al cerrar la asesoría",
+      "Preguntas frecuentes sobre asesoría técnica contra incendio"
+    ],
+    "faq": [
+      [
+        "¿Bombero CDMX ofrece servicio de asesoría técnica en CDMX?",
+        "Sí; Bombero CDMX ofrece asesoría técnica para inmuebles, empresas y brigadas en la Ciudad de México."
+      ],
+      [
+        "¿Para qué sirve una asesoría técnica antes de comprar equipo?",
+        "Sirve para identificar qué familias de equipo corresponden al giro, a las áreas de riesgo y al uso real del inmueble antes de cotizar."
+      ],
+      [
+        "¿Para qué inmuebles puede ser útil la asesoría técnica?",
+        "Puede ser útil para oficinas, escuelas, comercios y otros inmuebles que planean adquirir o actualizar equipo."
+      ],
+      [
+        "¿Qué datos del inmueble conviene tener a la mano?",
+        "Reúne el giro o uso de cada área, la distribución general del espacio y el listado del equipo con el que ya cuentas."
+      ],
+      [
+        "¿Qué familias del catálogo puedo consultar antes de la asesoría?",
+        "Puedes consultar extintores, detección, señalización, hidrantes y equipo para brigadas y bomberos."
+      ],
+      [
+        "¿Qué conviene pedir al terminar una sesión de asesoría técnica?",
+        "Pide un resumen por escrito de las familias sugeridas, las referencias técnicas a revisar y los pasos recomendados."
+      ],
+      [
+        "¿Dónde reviso los trámites de protección civil que correspondan a mi inmueble?",
+        "Revisa los requisitos en el portal oficial de la autoridad competente."
+      ],
+      [
+        "¿Qué normas federales sirven de marco general para centros de trabajo?",
+        "La NOM-002-STPS-2010 publicada en el DOF establece condiciones generales de prevención y protección contra incendios en centros de trabajo."
+      ]
+    ],
+    "enlaces": [
+      [
+        "/servicios",
+        "servicios contra incendio en CDMX"
+      ],
+      [
+        "/catalogo",
+        "catálogo de familias de equipo contra incendio"
+      ],
+      [
+        "/extintores",
+        "guía de extintores en CDMX"
+      ],
+      [
+        "/contacto",
+        "contacto de Bombero CDMX"
+      ]
+    ],
+    "servicio": {
+      "alcance": "La asesoría ayuda a comparar opciones de equipo para las áreas de un inmueble.",
+      "preparacion": "Describe el uso de cada área y el equipo disponible.",
+      "documento": "Pide la relación de opciones revisadas y los criterios para compararlas.",
+      "familias": [
+        [
+          "/extintores",
+          "Extintores en CDMX: tipos de agente y selección por uso"
+        ],
+        [
+          "/deteccion-y-alarma",
+          "Detección y alarma contra incendio en CDMX"
+        ]
+      ],
+      "parrafos": [
+        "La asesoría ayuda a comparar opciones de equipo para las áreas de un inmueble.",
+        "La asesoría puede ayudar a responsables de oficinas, escuelas y comercios a plantear sus necesidades de equipo.",
+        "Compara las familias del catálogo según el uso de cada área. Identifica los modelos sobre los que necesitas orientación.",
+        "Describe el uso de cada área y el equipo disponible.",
+        "Pide la relación de opciones revisadas y los criterios para compararlas."
+      ],
+      "referencias": [
+        "NOM-002-STPS-2010"
+      ]
+    },
+    "foto": {
+      "direccion": "catalogo",
+      "nombre": "asesoria-tecnica"
+    }
+  },
+  "variantesDescripcion": [
+    [
+      "asesoría técnica contra incendio"
+    ],
+    [
+      "inmuebles en CDMX"
+    ],
+    []
+  ]
+}

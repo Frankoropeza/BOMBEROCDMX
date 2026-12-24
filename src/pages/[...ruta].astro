@@ -1,8 +1,9 @@
 ---
+import { agentes } from '../config/interiores'
 import ArticuloGuia from "../components/ArticuloGuia.astro"
 import IndiceGuias from "../components/IndiceGuias.astro"
 import FichaEquipo from '../components/FichaEquipo.astro'
-import { fichas, nombreFicha, publicables } from '../lib/rutas'
+import { disponibles, fichas, nombreFicha, paginas, porRuta } from '../lib/rutas'
 import fuentes from '../config/normas-catalogo.json'
 import FormularioCotizacion from '../components/FormularioCotizacion.astro'
 import { SITE } from '../config/site'
@@ -20,21 +21,19 @@ import GuiaNormativa from "../components/GuiaNormativa.astro"
 import RequisitosNom from '../components/RequisitosNom.astro'
 
 export function getStaticPaths() {
-  return publicables().filter(p => p.ruta !== '/').map(entrada => ({params:{ruta:entrada.ruta.slice(1) || undefined}, props:{entrada}}))
+  return paginas.filter(p => p.ruta !== '/').map(entrada => ({params:{ruta:entrada.ruta.slice(1) || undefined}, props:{entrada}}))
 }
 const { entrada } = Astro.props
 const ampliaciones = import.meta.glob<Pick<import('astro').MarkdownInstance<Record<string, unknown>>, 'Content' | 'getHeadings'>>('../components/ampliaciones/*.md', { eager: true })
 const claveAmpliacion = entrada.ruta.slice(1).replaceAll('/', '--')
 const documento = ampliaciones[`../components/ampliaciones/${claveAmpliacion}.md`]
 const Ampliacion = documento?.Content
-const meta = buildMeta(entrada.ruta, entrada.modulos!, entrada.descripcion!)
+const meta = buildMeta(entrada)
 const ficha = fichas.find(f => f.ruta === entrada.ruta)
 
 const recarga = '/servicios/recarga-y-mantenimiento-de-extintores'
 const norma = '/normativa-cdmx/nom-154-scfi'
-const paginas = publicables()
 const fichaCatalogo = entrada.preview?.familia || entrada.ruta === '/extintores'
-const disponibles = new Set(paginas.map(e => e.ruta))
 const h2 = entrada.preview?.secciones ?? []
 const relacionados = (entrada.preview?.enlaces ?? []).filter(([ruta]) => disponibles.has(ruta))
 const cotizar = entrada.ruta === '/cotizar'
@@ -47,18 +46,28 @@ const asociados = fichaCatalogo ? paginas.filter(p => p.ruta.startsWith('/servic
   [...(p.preview?.enlaces ?? []), ...(p.preview?.servicio?.familias ?? [])].some(([r]) => r === entrada.ruta) && !relacionados.some(([r]) => r === p.ruta)) : []
 const guia = entrada.ruta.startsWith('/normativa-cdmx/')
 const destino = (prefijo: string) => relacionados.find(([ruta]) => ruta.startsWith(prefijo))
-const secundario = ficha ? [ficha.servicio, paginas.find(p => p.ruta === ficha.servicio)!.consulta] : guia ? destino('/servicios/') ?? ['/catalogo','Catálogo de equipo']
-  : esServicio ? destino('/normativa-cdmx/') ?? ['/normativa-cdmx','Normativa CDMX']
-  : destino('/servicios/') ?? (asociados[0] ? [asociados[0].ruta, asociados[0].consulta]
-  : entrada.ruta === '/catalogo' ? ['/servicios','Servicios contra incendio'] : ['/catalogo','Catálogo de equipo'])
+const paginaServicio = ficha && porRuta.get(ficha.servicio)
+if (ficha && !paginaServicio) throw new Error('Servicio ausente para ' + entrada.ruta)
+function enlaceSecundario() {
+  if (paginaServicio) return [paginaServicio.ruta, paginaServicio.consulta]
+  const catalogo = ['/catalogo', 'Catálogo de equipo']
+  if (guia) return destino('/servicios/') ?? catalogo
+  if (esServicio) return destino('/normativa-cdmx/') ?? ['/normativa-cdmx', 'Normativa CDMX']
+  const servicioRelacionado = destino('/servicios/')
+  if (servicioRelacionado) return servicioRelacionado
+  const [primero] = asociados
+  if (primero) return [primero.ruta, primero.consulta]
+  return entrada.ruta === '/catalogo' ? ['/servicios', 'Servicios contra incendio'] : catalogo
+}
+const secundario = enlaceSecundario()
 const pasos = ['paso-1-inmueble','paso-2-area','paso-3-equipo','paso-4-cantidades','paso-5-documentos']
 const migas: { ruta: string; nombre: string }[] = []
 migas.push({ ruta: '/', nombre: SITE.nombreSocial })
 if ((fichaCatalogo || ficha) && entrada.ruta !== '/catalogo' && disponibles.has('/catalogo'))
   migas.push({ ruta: '/catalogo', nombre: 'Catálogo de equipo' })
-const superior = paginas.find(p => p.ruta !== '/' && p.ruta === entrada.ruta.slice(0, entrada.ruta.lastIndexOf('/')))
+const superior = porRuta.get(entrada.ruta.slice(0, entrada.ruta.lastIndexOf('/')))
 if (ficha && superior && superior.ruta.split('/').length > 2) {
-  const familia = paginas.find(p => p.ruta === '/' + superior.ruta.split('/')[1])
+  const familia = porRuta.get('/' + superior.ruta.split('/')[1])
   if (familia) migas.push({ ruta: familia.ruta, nombre: nombreFicha(familia) })
 }
 if (superior) {
@@ -74,7 +83,8 @@ const nodos = nodosPagina(entrada.ruta, meta, { migas, lista, coleccion, encabez
 const social = fotoSocial(entrada)
 if (ficha) {
   const productId = meta.canonical + '#product'
-  const web = nodos.find(n => n['@id'] === meta.canonical + '#webpage')!
+  const web = nodos.find(n => n['@id'] === meta.canonical + '#webpage')
+  if (!web) throw new Error('Falta el nodo WebPage de ' + entrada.ruta)
   web.mainEntity = { '@id': productId }
   nodos.push({
     '@type': 'Product', '@id': productId, name: ficha.tipo, description: ficha.usoPrevisto,
@@ -86,14 +96,9 @@ if (ficha) {
   })
 }
 const hijas = fichas.filter(f => f.familiaPadre === entrada.ruta && disponibles.has(f.ruta))
-const agentes = [
-  ['Polvo químico seco (PQS)', 'La clasificación depende de la formulación. Un equipo marcado ABC contempla sólidos combustibles, líquidos inflamables y equipo eléctrico energizado.'],
-  ['Dióxido de carbono (CO₂)', 'Se usa en equipos clasificados para fuegos B y C. Comprueba las clases indicadas en la etiqueta.'],
-  ['Clase K', 'Corresponde a incendios de aceites y grasas de cocina. Busca la identificación K en el extintor.'],
-  ['Agentes limpios', 'La aplicación depende del agente y del modelo. Revisa las clases de fuego indicadas en la etiqueta.'],
-]
+
 ---
-<BaseLayout {entrada} {migas}>
+<BaseLayout {entrada} {meta} {migas}>
 <div class="wrap interior">
   <CabeceraInterior {entrada} {guia} {secundario} badges={ficha?.badges}/>
   <div class:list={[{'con-lateral': guia || esServicio}]}>
@@ -114,7 +119,7 @@ const agentes = [
         ? <ul class="rejilla">{bloque.texto.replace(/\.$/,'').split(/, | y /).map(a => <li class="tarjeta">{a}</li>)}</ul>
         : <p>{bloque.texto}</p>}
       {bloque.cita && <p><a data-fuente href={bloque.cita.url}>{bloque.cita.titulo}</a></p>}
-      {bloque.rutas && <ul class="rejilla">{bloque.rutas.map(r => paginas.find(p => p.ruta === r)).map(p =>
+      {bloque.rutas && <ul class="rejilla">{bloque.rutas.map(r => porRuta.get(r)).map(p =>
         p && <li class="tarjeta"><Icono ruta={p.ruta}/><a href={p.ruta}>{p.consulta}</a></li>
       )}</ul>}
       {i === 0 && entrada.preview?.guia && <GuiaNormativa guia={entrada.preview.guia} incluirAplicacion={entrada.ruta === "/normativa-cdmx/ley-proteccion-civil-cdmx"}/>}

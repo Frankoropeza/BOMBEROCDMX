@@ -1,0 +1,107 @@
+{
+  "ruta": "/soluciones/restaurantes-y-cocinas",
+  "consulta": "extintores y proteccion civil para restaurantes cdmx",
+  "estado": "aprobada",
+  "preview": {
+    "fuente": "DATOS-BOMBEROCDMX-F1-L6",
+    "h1": "Equipo contra incendio para restaurantes y cocinas comerciales en CDMX",
+    "resumen": "Separa la cocina del comedor al preparar una consulta de equipo contra incendio. Describe los aparatos de cocción y transcribe la etiqueta de cada extintor.",
+    "modulos": [
+      "Extintores Restaurantes",
+      "Cocinas en CDMX",
+      "Bombero CDMX"
+    ],
+    "descripcion": "Orientación de extintores restaurantes y cocinas en CDMX: clase K, polvo químico seco, señalización de emergencia y servicios técnicos en Bombero CDMX.",
+    "secciones": [
+      "Riesgos térmicos en cocinas, freidoras, campanas y áreas de comensales",
+      "Extintores clase K para aceites y grasas y PQS para áreas generales",
+      "Señalización visible, 911 y rutas de evacuación en locales comerciales",
+      "Botiquines y lámparas de emergencia en cocina y salón",
+      "Referencias normativas locales para establecimientos mercantiles",
+      "Preguntas frecuentes sobre protección contra incendio en restaurantes"
+    ],
+    "enlaces": [
+      [
+        "/extintores/co2-y-clase-k",
+        "extintores clase K para cocinas comerciales y freidoras"
+      ],
+      [
+        "/extintores/pqs",
+        "extintores de polvo químico seco para áreas de servicio y comensales"
+      ],
+      [
+        "/normativa-cdmx/establecimientos-mercantiles-cdmx",
+        "guía de la Ley de Establecimientos Mercantiles de la CDMX"
+      ],
+      [
+        "/servicios/recarga-y-mantenimiento-de-extintores",
+        "servicio de recarga y mantenimiento de extintores en CDMX"
+      ]
+    ],
+    "faq": [
+      [
+        "¿Por qué se evalúa un extintor clase K en cocinas de restaurantes?",
+        "La clase K corresponde a fuegos de aceites y grasas de cocina. Identifica el agente y las clases de fuego que indica la etiqueta del modelo."
+      ],
+      [
+        "¿Un extintor clase K sustituye al extintor de polvo químico seco en el resto del local?",
+        "No, el clase K se orienta a la zona de cocción, mientras que en almacenes, barra o áreas de comensales suelen evaluarse extintores PQS o CO2 según los materiales presentes."
+      ],
+      [
+        "¿Qué pide la Ley de Establecimientos Mercantiles si el local no requiere Programa Interno?",
+        "El artículo 10 fracción XII señala exhibir el número de emergencia 911 y colocar en un lugar visible la señalización de acciones ante emergencias, al menos para sismos e incendios."
+      ],
+      [
+        "¿Cuándo exige la Ley de Establecimientos Mercantiles Programa Interno previo al permiso?",
+        "El artículo 8 fracción VI lo indica para establecimientos con giro de impacto zonal que tengan un aforo superior a cien personas, previo a la Solicitud de Permiso al Sistema."
+      ],
+      [
+        "¿Qué señalización conviene instalar en un restaurante?",
+        "Conviene revisar la señalización de rutas, salidas y extintores. Para establecimientos que no requieren Programa Interno, consulta también el artículo 10, fracción XII, sobre el 911 y las acciones ante emergencias."
+      ],
+      [
+        "¿Qué información preparo para consultar el mantenimiento de extintores de cocina?",
+        "Prepara la identificación de cada extintor, su ubicación y la fecha indicada en su última etiqueta de servicio."
+      ],
+      [
+        "¿Qué otros equipos de apoyo suelen considerarse en restaurantes?",
+        "Lámparas de emergencia en pasillos y salidas, detectores adecuados a las áreas fuera de vapor directo y botiquines de primeros auxilios."
+      ],
+      [
+        "¿Qué datos necesito para cotizar equipamiento para un restaurante en CDMX?",
+        "El tipo de cocina (freidoras, planchas, hornos), superficie del salón, aforo estimado y número de salidas disponibles."
+      ]
+    ],
+    "foto": {
+      "direccion": "catalogo",
+      "nombre": "restaurantes-y-cocinas"
+    },
+    "bloques": [
+      {
+        "texto": "Separa las freidoras, planchas y hornos de las áreas de servicio y comedor. Indica al prestador qué aparatos se usan en cada zona."
+      },
+      {
+        "texto": "Anota si la etiqueta del extintor de cocina indica clase K. Para el resto del local, compara la clasificación del modelo con los materiales presentes."
+      },
+      {
+        "texto": "Revisa qué avisos puede ver el personal desde la cocina y cuáles ve el público desde el salón. Consulta la fracción XII del artículo 10 para el supuesto de un local que no requiere Programa Interno."
+      },
+      {
+        "texto": "Registra la ubicación de los botiquines y las lámparas por área. Distingue las salidas de cocina de los recorridos que usan los comensales."
+      },
+      {
+        "texto": "El giro y el aforo ayudan a identificar el supuesto del artículo 8, fracción VI. Ten a la mano esos datos y los antecedentes del programa al consultar a la autoridad.",
+        "rutas": [
+          "/servicios/asesoria-tecnica"
+        ]
+      }
+    ]
+  },
+  "variantesDescripcion": [
+    [
+      "extintores para restaurantes"
+    ],
+    [],
+    []
+  ]
+}

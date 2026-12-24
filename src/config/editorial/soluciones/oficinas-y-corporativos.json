@@ -1,0 +1,105 @@
+{
+  "ruta": "/soluciones/oficinas-y-corporativos",
+  "consulta": "extintores para oficinas cdmx",
+  "estado": "aprobada",
+  "preview": {
+    "fuente": "DATOS-BOMBEROCDMX-F1-L6",
+    "h1": "Equipo contra incendio para oficinas y corporativos en CDMX",
+    "resumen": "Identifica qué equipos administra el edificio y cuáles corresponden a los espacios de la oficina. Usa esa división al solicitar una revisión.",
+    "modulos": [
+      "Equipo para Oficinas",
+      "Espacios Laborales",
+      "Bombero CDMX"
+    ],
+    "descripcion": "Orientación de equipo para oficinas y espacios laborales en CDMX: extintores, detección, señalización y capacitación de brigadas en Bombero CDMX.",
+    "secciones": [
+      "Riesgos frecuentes en oficinas, salas de juntas y cuartos de servidores",
+      "Extintores adecuados para áreas administrativas y equipo electrónico",
+      "Detección de humo, alarma y rutas de evacuación",
+      "Señalización, lámparas de emergencia y botiquines en pisos corporativos",
+      "Marco normativo de referencia para centros de trabajo en CDMX",
+      "Preguntas frecuentes sobre protección contra incendio en oficinas"
+    ],
+    "enlaces": [
+      [
+        "/extintores/co2-y-clase-k",
+        "extintores de CO2 para equipo eléctrico y cuartos de servidores"
+      ],
+      [
+        "/deteccion-y-alarma",
+        "equipos de detección de humo y alarma para oficinas"
+      ],
+      [
+        "/servicios/capacitacion-de-brigadas",
+        "capacitación de brigadas contra incendio para personal de oficina"
+      ],
+      [
+        "/normativa-cdmx/nom-002-stps",
+        "guía de la NOM-002-STPS-2010 para centros de trabajo"
+      ]
+    ],
+    "faq": [
+      [
+        "¿Qué tipo de extintor suele evaluarse para áreas con equipo de cómputo y servidores?",
+        "El CO₂ es una opción para evaluar. Revisa las clases de fuego de la etiqueta del modelo y describe el equipo eléctrico y los materiales presentes en el cuarto."
+      ],
+      [
+        "¿Qué señalización conviene revisar en un piso de oficinas?",
+        "Conviene revisar rutas de evacuación, salidas de emergencia, ubicación de extintores y punto de reunión tomando como referencia la NOM-003-SEGOB-2011."
+      ],
+      [
+        "¿Por qué se considera la detección de humo en oficinas con plafón y cableado?",
+        "La detección de humo ayuda a advertir la presencia de humo en esas áreas. Identifica los espacios y equipos existentes antes de consultar la instalación."
+      ],
+      [
+        "¿Qué norma laboral se consulta para brigadas y capacitación en oficinas?",
+        "La NOM-002-STPS-2010 aborda el número de integrantes de la brigada en el numeral 9.1 y la capacitación según los riesgos del área o puesto en el 11.1."
+      ],
+      [
+        "¿Cuándo conviene incorporar lámparas de emergencia en pasillos corporativos?",
+        "Conviene evaluarlas en pasillos, escaleras y salidas que perderían iluminación ante un corte eléctrico."
+      ],
+      [
+        "¿Qué servicios puedo consultar para los extintores de una oficina?",
+        "Puedes consultar mantenimiento, recarga y prueba hidrostática. Identifica cada cilindro y reúne sus antecedentes antes de solicitar el servicio."
+      ],
+      [
+        "¿Qué insumos de primeros auxilios suelen acompañarse en espacios laborales?",
+        "Suelen integrarse botiquines de primeros auxilios y equipo básico de atención y traslado según la ocupación del inmueble."
+      ],
+      [
+        "¿Qué información conviene enviar para cotizar equipo para una oficina en CDMX?",
+        "Metros cuadrados por piso, número de colaboradores, existencia de cuarto de servidores y relación del equipo instalado actualmente."
+      ]
+    ],
+    "foto": {
+      "direccion": "catalogo",
+      "nombre": "oficinas-y-corporativos"
+    },
+    "bloques": [
+      {
+        "texto": "Distingue recepción, salas de juntas y áreas de trabajo. Ubica los equipos eléctricos y anota por separado las condiciones del cuarto de servidores."
+      },
+      {
+        "texto": "Transcribe la etiqueta de cada extintor antes de comparar modelos. En áreas con equipo electrónico, pregunta por el CO₂ y las clases de fuego indicadas."
+      },
+      {
+        "texto": "Anota el piso y el área de cada detector o alarma, y marca los recorridos que conectan oficinas con salidas comunes.",
+        "rutas": [
+          "/servicios/instalacion-de-sistemas"
+        ]
+      },
+      {
+        "texto": "Distingue la señalización que administra el edificio de la que está dentro de la oficina. Incluye en el inventario las lámparas y los botiquines de cada piso."
+      },
+      {
+        "texto": "Para preparar la capacitación del personal, consulta los numerales 9.1 y 11.1 de la NOM-002-STPS-2010. Pregunta a la administración qué instalaciones atiende."
+      }
+    ]
+  },
+  "variantesDescripcion": [
+    [],
+    [],
+    []
+  ]
+}

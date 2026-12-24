@@ -1,0 +1,165 @@
+{
+  "ruta": "/hidrantes-y-mangueras/hidrantes/hidrante-de-pared",
+  "familiaPadre": "/hidrantes-y-mangueras/hidrantes",
+  "tipo": "Hidrante de pared contra incendio",
+  "h1": "Hidrante de pared contra incendio: ficha técnica de válvula angular en CDMX",
+  "fuente": "DATOS-BOMBEROCDMX-F2-L8",
+  "badges": [
+    "Tipo: Válvula angular de toma para red hidráulica",
+    "Referencia (Guía V orientativa): Presión mínima 7 kg/cm² en red",
+    "Uso: Edificios, estacionamientos, bodegas y naves"
+  ],
+  "secciones": [
+    "Especificaciones de referencia y datos del fabricante",
+    "Aplicaciones en redes hidráulicas de CDMX",
+    "Qué pedir al fabricante sobre rosca, diámetro y presión",
+    "Acceso libre, señalización roja y revisión",
+    "Equipos y servicios relacionados",
+    "Preguntas frecuentes sobre el hidrante de pared"
+  ],
+  "enlaces": [
+    [
+      "/hidrantes-y-mangueras/hidrantes",
+      "catálogo de hidrantes y siamesas en CDMX"
+    ],
+    [
+      "/hidrantes-y-mangueras/mangueras/manguera-contra-incendio-38-mm",
+      "manguera contra incendio de 38 mm"
+    ],
+    [
+      "/soluciones/industria-y-bodegas",
+      "redes hidráulicas para industria y bodegas"
+    ],
+    [
+      "/servicios/instalacion-de-sistemas",
+      "instalación de redes contra incendio en CDMX"
+    ]
+  ],
+  "modulos": [
+    "Hidrante de Pared",
+    "Válvula Angular",
+    "Bombero CDMX"
+  ],
+  "descripcion": "Conoce el hidrante de pared con válvula angular para redes hidráulicas: referencia orientativa Guía V NOM-002 y señal NOM-003 en Bombero CDMX.",
+  "solucion": "/soluciones/industria-y-bodegas",
+  "servicio": "/servicios/instalacion-de-sistemas",
+  "claseDeFuego": null,
+  "usoPrevisto": "El hidrante de pared ofrece un punto de conexión de manguera para inmuebles con red hidráulica contra incendio.",
+  "specs": [
+    {
+      "nombre": "Referencia orientativa de presión en red hidráulica",
+      "valor": "Presión mínima de 7 kg/cm² en toda la red (recomendación orientativa de sistema fijo).",
+      "fuente": {
+        "cuaderno": "BOMBEROCDMX · Fuentes normativas",
+        "documento": "NOM-002-STPS-2010 · Guía V, V.1 j) (orientativa)",
+        "pagina": 45,
+        "url": "https://dof.gob.mx/normasOficiales/4228/stps/stps.htm"
+      }
+    },
+    {
+      "nombre": "Acceso libre sin obstrucciones",
+      "valor": "Prohibir y evitar almacenar materiales u objetos que obstruyan el acceso al equipo contra incendio.",
+      "fuente": {
+        "cuaderno": "BOMBEROCDMX · Fuentes normativas",
+        "documento": "NOM-002-STPS-2010 · 7.14",
+        "pagina": 9,
+        "url": "https://dof.gob.mx/normasOficiales/4228/stps/stps.htm"
+      }
+    },
+    {
+      "nombre": "Señalización del hidrante",
+      "valor": "La Guía II orientativa incluye los hidrantes entre los equipos cuya señalización conviene mantener en buen estado.",
+      "fuente": {
+        "cuaderno": "BOMBEROCDMX · Fuentes normativas",
+        "documento": "NOM-002-STPS-2010 · Guía II.4 a) orientativa",
+        "pagina": 35,
+        "url": "https://dof.gob.mx/normasOficiales/4228/stps/stps.htm"
+      }
+    },
+    {
+      "nombre": "Señalización de hidrantes y color rojo",
+      "valor": "El rojo identifica equipo contra incendio.",
+      "fuente": {
+        "cuaderno": "BOMBEROCDMX · Fuentes normativas",
+        "documento": "NOM-003-SEGOB-2011 · Tabla 1",
+        "pagina": 18,
+        "url": "https://dof.gob.mx/nota_detalle.php?codigo=5226545&fecha=23/12/2011"
+      }
+    },
+    {
+      "nombre": "Diámetro nominal, tipo de rosca, material y presión de trabajo del modelo",
+      "valor": "Según ficha del fabricante",
+      "fuente": "ficha del fabricante"
+    }
+  ],
+  "aplicaciones": [
+    "En una bodega, documenta la estación de manguera y la conexión de la válvula que se pretende sustituir."
+  ],
+  "cotizacion": [
+    "Diámetro de la toma, tipo de rosca, presión de trabajo del proyecto, cantidad de estaciones y si se requiere gabinete o manguera."
+  ],
+  "mantenimiento": "Registra indicios de fuga o daño en la conexión y solicita la revisión de la válvula por personal responsable de la red.",
+  "normas": [
+    {
+      "id": "NOM-002-STPS-2010 · Guía V, V.1 j) (orientativa)",
+      "texto": "Referencia orientativa de presión en red hidráulica",
+      "url": "https://dof.gob.mx/normasOficiales/4228/stps/stps.htm"
+    },
+    {
+      "id": "NOM-002-STPS-2010 · 7.14",
+      "texto": "Acceso libre sin obstrucciones",
+      "url": "https://dof.gob.mx/normasOficiales/4228/stps/stps.htm"
+    },
+    {
+      "id": "NOM-002-STPS-2010 · Guía II.4 a) orientativa",
+      "texto": "Señalización del hidrante",
+      "url": "https://dof.gob.mx/normasOficiales/4228/stps/stps.htm"
+    },
+    {
+      "id": "NOM-003-SEGOB-2011 · Tabla 1",
+      "texto": "Señalización de hidrantes y color rojo",
+      "url": "https://dof.gob.mx/nota_detalle.php?codigo=5226545&fecha=23/12/2011"
+    }
+  ],
+  "faq": [
+    [
+      "¿Qué función cumple un hidrante de pared en la red contra incendio?",
+      "Es la válvula de toma conectada a la tubería presurizada que permite acoplar la manguera y abrir el suministro de agua ante un conato o incendio."
+    ],
+    [
+      "¿Qué presión mínima menciona la Guía V de la NOM-002 para redes hidráulicas?",
+      "Como recomendación orientativa (no obligatoria), el apartado V.1 j) (pág. 45) señala una presión mínima de 7 kg/cm² en toda la red."
+    ],
+    [
+      "¿Qué debo verificar sobre el tipo de rosca antes de comprar un hidrante de pared?",
+      "Confirma en la ficha del fabricante el diámetro de entrada y salida y el estándar de rosca para que acople con la tubería y los coples de tus mangueras."
+    ],
+    [
+      "¿Qué establece el numeral 7.14 de la NOM-002 respecto al espacio frente al hidrante?",
+      "Prohíbe almacenar materiales o colocar objetos que obstruyan o interfieran el acceso al equipo contra incendio (pág. 9)."
+    ],
+    [
+      "¿Con qué color debe señalizarse la ubicación de un hidrante?",
+      "Con color rojo conforme a la Tabla 1 de la NOM-003-SEGOB-2011 (pág. 18); la Guía II.4 a) (pág. 35, orientativa) también incluye los hidrantes en la señalización a mantener en buen estado."
+    ],
+    [
+      "¿Un hidrante de pared siempre va dentro de un gabinete metálico?",
+      "Puede instalarse dentro de gabinete con manguera o expuesto en patios y cuartos técnicos según el proyecto hidráulico del inmueble."
+    ],
+    [
+      "¿Qué conviene revisar físicamente en la válvula angular durante inspecciones?",
+      "Ausencia de fugas, giro libre del volante, integridad de la rosca de salida y presencia de tapa protectora."
+    ],
+    [
+      "¿Qué datos reunir para cotizar hidrantes de pared en CDMX?",
+      "Diámetro de la toma, tipo de rosca, presión de trabajo del proyecto, cantidad de estaciones y si se requiere gabinete o manguera."
+    ]
+  ],
+  "imagen": {
+    "src": "catalogo/hidrante-de-pared",
+    "alt": "Hidrante de pared tipo válvula angular en bronce fundido con volante superior rojo y salida roscada con tapa protectora de latón y cadena",
+    "origen": "ia",
+    "licencia": "render-propio"
+  },
+  "publicable": true
+}

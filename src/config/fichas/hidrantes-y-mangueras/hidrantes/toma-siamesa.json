@@ -1,0 +1,165 @@
+{
+  "ruta": "/hidrantes-y-mangueras/hidrantes/toma-siamesa",
+  "familiaPadre": "/hidrantes-y-mangueras/hidrantes",
+  "tipo": "Toma siamesa contra incendio",
+  "h1": "Toma siamesa contra incendio: ficha técnica de conexión de bomberos en CDMX",
+  "fuente": "DATOS-BOMBEROCDMX-F2-L8",
+  "badges": [
+    "Tipo: Conexión en Y de inyección a red fija",
+    "Referencia (Guía V orientativa): Accesible, visible y conectada a la red",
+    "Uso: Fachadas de edificios, plazas, hospitales y naves"
+  ],
+  "secciones": [
+    "Especificaciones de referencia y datos del fabricante",
+    "Aplicaciones en inmuebles con red fija en CDMX",
+    "Qué pedir al fabricante sobre entradas, roscas y tapas",
+    "Accesibilidad en fachada y señalización NOM-003",
+    "Equipos y servicios relacionados",
+    "Preguntas frecuentes sobre la toma siamesa"
+  ],
+  "enlaces": [
+    [
+      "/hidrantes-y-mangueras/hidrantes",
+      "hidrantes y tomas siamesas en CDMX"
+    ],
+    [
+      "/hidrantes-y-mangueras/hidrantes/hidrante-de-pared",
+      "hidrante de pared con válvula angular"
+    ],
+    [
+      "/soluciones/condominios-y-edificios",
+      "red hidráulica para condominios y torres"
+    ],
+    [
+      "/servicios/instalacion-de-sistemas",
+      "instalación de tomas siamesas y redes fijas"
+    ]
+  ],
+  "modulos": [
+    "Toma Siamesa",
+    "Conexión de Bomberos",
+    "Bombero CDMX"
+  ],
+  "descripcion": "Revisa la toma siamesa de conexión de bomberos a la red hidráulica: accesibilidad orientativa Guía V NOM-002 y datos de rosca en Bombero CDMX.",
+  "solucion": "/soluciones/condominios-y-edificios",
+  "servicio": "/servicios/instalacion-de-sistemas",
+  "claseDeFuego": null,
+  "usoPrevisto": "La toma siamesa ofrece al servicio de bomberos un punto de alimentación exterior para la red contra incendio del inmueble.",
+  "specs": [
+    {
+      "nombre": "Ubicación y conexión orientativa",
+      "valor": "Conexión siamesa accesible y visible para el servicio de bomberos, conectada a la red hidráulica y no a la cisterna.",
+      "fuente": {
+        "cuaderno": "BOMBEROCDMX · Fuentes normativas",
+        "documento": "NOM-002-STPS-2010 · Guía V, V.1 h) (orientativa)",
+        "pagina": 45,
+        "url": "https://dof.gob.mx/normasOficiales/4228/stps/stps.htm"
+      }
+    },
+    {
+      "nombre": "Abastecimiento y presión de referencia de red",
+      "valor": "V.1 j) recomienda 7 kg/cm² en la red en operación. V.1 d) propone al menos dos horas a 946 l/min o definir el abastecimiento según el riesgo, el área, cinco litros por metro cuadrado y un almacenamiento mínimo de 20 m³.",
+      "fuente": {
+        "cuaderno": "BOMBEROCDMX · Fuentes normativas",
+        "documento": "NOM-002-STPS-2010 · Guía V, V.1 d) y j) (orientativa)",
+        "pagina": 45,
+        "url": "https://dof.gob.mx/normasOficiales/4228/stps/stps.htm"
+      }
+    },
+    {
+      "nombre": "Color de seguridad",
+      "valor": "El rojo identifica equipo contra incendio.",
+      "fuente": {
+        "cuaderno": "BOMBEROCDMX · Fuentes normativas",
+        "documento": "NOM-003-SEGOB-2011 · Tabla 1",
+        "pagina": 18,
+        "url": "https://dof.gob.mx/nota_detalle.php?codigo=5226545&fecha=23/12/2011"
+      }
+    },
+    {
+      "nombre": "Acceso libre y señalización roja",
+      "valor": "Mantener el acceso libre de objetos que obstruyan la toma.",
+      "fuente": {
+        "cuaderno": "BOMBEROCDMX · Fuentes normativas",
+        "documento": "NOM-002-STPS-2010 · 7.14",
+        "pagina": 9,
+        "url": "https://dof.gob.mx/normasOficiales/4228/stps/stps.htm"
+      }
+    },
+    {
+      "nombre": "Diámetro de bocas, tipo de rosca, válvula check y acabado",
+      "valor": "Según ficha del fabricante",
+      "fuente": "ficha del fabricante"
+    }
+  ],
+  "aplicaciones": [
+    "En un edificio con acceso vehicular, registra el punto de fachada previsto y el trayecto libre hasta las bocas de conexión."
+  ],
+  "cotizacion": [
+    "Diámetro de la tubería de red, configuración de fachada (recta o empotrada), tipo de rosca requerido y si necesitas placa o señalización NOM-003."
+  ],
+  "mantenimiento": "Documenta el estado de las tapas y cualquier obstáculo observado frente a la conexión exterior.",
+  "normas": [
+    {
+      "id": "NOM-002-STPS-2010 · Guía V, V.1 h) (orientativa)",
+      "texto": "Ubicación y conexión orientativa",
+      "url": "https://dof.gob.mx/normasOficiales/4228/stps/stps.htm"
+    },
+    {
+      "id": "NOM-002-STPS-2010 · Guía V, V.1 d) y j) (orientativa)",
+      "texto": "Abastecimiento y presión de referencia de red",
+      "url": "https://dof.gob.mx/normasOficiales/4228/stps/stps.htm"
+    },
+    {
+      "id": "NOM-003-SEGOB-2011 · Tabla 1",
+      "texto": "Color de seguridad",
+      "url": "https://dof.gob.mx/nota_detalle.php?codigo=5226545&fecha=23/12/2011"
+    },
+    {
+      "id": "NOM-002-STPS-2010 · 7.14",
+      "texto": "Acceso libre y señalización roja",
+      "url": "https://dof.gob.mx/normasOficiales/4228/stps/stps.htm"
+    }
+  ],
+  "faq": [
+    [
+      "¿Para qué sirve una toma siamesa en la fachada de un inmueble?",
+      "Permite a los cuerpos de bomberos inyectar agua a presión directamente a la red contra incendio del edificio desde el exterior."
+    ],
+    [
+      "¿Dónde debe conectarse la toma siamesa según la Guía V de la NOM-002?",
+      "El apartado V.1 h) (pág. 45, orientativo) recomienda que esté conectada directamente a la red hidráulica y no a la cisterna, y que sea accesible y visible para bomberos."
+    ],
+    [
+      "¿Por qué lleva tapas protectoras en las dos bocas de entrada?",
+      "Para impedir que basura, polvo u objetos dañen las roscas o entren a la válvula check de la tubería."
+    ],
+    [
+      "¿Qué señala la NOM-002 numeral 7.14 respecto a los obstáculos frente a la toma?",
+      "Prohíbe colocar objetos o materiales que obstruyan el acceso al equipo contra incendio (pág. 9), lo que incluye estacionar vehículos o rejas bloqueando la fachada."
+    ],
+    [
+      "¿Qué debo confirmar en la ficha del fabricante antes de comprar una toma siamesa?",
+      "Diámetro de las entradas y de la salida trasera, estándar de rosca giratoria, presencia de válvulas check internas y montaje recto o a 90 grados."
+    ],
+    [
+      "¿Con qué color debe identificarse la señalización de una toma siamesa?",
+      "Con color rojo conforme a la Tabla 1 de la NOM-003-SEGOB-2011 (pág. 18), que identifica equipo contra incendio."
+    ],
+    [
+      "¿Qué referencias de cisterna y caudal trae la Guía V.1 de la NOM-002?",
+      "V.1 j) recomienda 7 kg/cm² en la red en operación. V.1 d) propone al menos dos horas a 946 l/min o definir el abastecimiento según el riesgo, el área, cinco litros por metro cuadrado y un almacenamiento mínimo de 20 m³."
+    ],
+    [
+      "¿Qué datos reunir para cotizar una toma siamesa en CDMX?",
+      "Diámetro de la tubería de red, configuración de fachada (recta o empotrada), tipo de rosca requerido y si necesitas placa o señalización NOM-003."
+    ]
+  ],
+  "imagen": {
+    "src": "catalogo/toma-siamesa",
+    "alt": "Toma siamesa contra incendio de bronce en forma de Y con dos bocas roscadas, tapas metálicas protectoras con cadenas y salida inferior única",
+    "origen": "ia",
+    "licencia": "render-propio"
+  },
+  "publicable": true
+}

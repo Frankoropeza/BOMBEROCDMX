@@ -12,15 +12,14 @@ import Breadcrumbs from '../components/Breadcrumbs.astro'
 import Header from '../components/Header.astro'
 import HeadSitio from '../components/HeadSitio.astro'
 import BarraContacto from '../components/BarraContacto.astro'
-import { publicables } from '../lib/rutas'
+import { disponibles, type Entrada } from '../lib/rutas'
 import { fotoSocial, rutaSocial } from '../lib/foto-social'
-import { buildMeta } from '../lib/seo'
-interface Props { entrada: ReturnType<typeof publicables>[number]; migas?: { ruta:string; nombre:string }[] }
-const { entrada, migas } = Astro.props
+import type { buildMeta } from '../lib/seo'
+interface Props { meta: ReturnType<typeof buildMeta>; entrada: Entrada; migas?: { ruta:string; nombre:string }[] }
+const { entrada, migas, meta } = Astro.props
 const portada = entrada.ruta === '/'
 const cotizar = entrada.ruta === '/cotizar'
 const articulo = entrada.ruta.startsWith('/normativa-cdmx/') || entrada.ruta.startsWith('/guias/')
-const meta = buildMeta(entrada.ruta, entrada.modulos!, entrada.descripcion!)
 const social = fotoSocial(entrada)
 const fotoPrioritaria = !portada && social && await getImage({
   ...variantesFoto(imagen(social.direccion, social.nombre).src, true), format: 'avif',
@@ -36,7 +35,7 @@ const fotoPrioritaria = !portada && social && await getImage({
   <link rel="canonical" href={meta.canonical}/>
 </head><body id="inicio" class:list={[{portada}]}>
 <TopBar/>
-<Header publicadas={new Set(publicables().map(p => p.ruta))} actual={entrada.ruta}/>
+<Header publicadas={disponibles} actual={entrada.ruta}/>
 {migas && <Breadcrumbs {migas}/>}
 <main>
 <slot/>

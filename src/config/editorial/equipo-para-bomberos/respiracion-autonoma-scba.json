@@ -1,0 +1,94 @@
+{
+  "ruta": "/equipo-para-bomberos/respiracion-autonoma-scba",
+  "consulta": "equipos de respiracion autonoma scba cdmx",
+  "estado": "aprobada",
+  "preview": {
+    "fuente": "SEO-BOMBEROCDMX-F1-L4 §3 · DATOS-BOMBEROCDMX-F1-L4",
+    "h1": "Equipos de respiración autónoma (SCBA) en CDMX",
+    "resumen": "El equipo de respiración autónoma suministra aire al usuario desde un cilindro que forma parte del conjunto.",
+    "modulos": [
+      "Equipos SCBA en CDMX",
+      "Respiración Autónoma",
+      "Bombero CDMX"
+    ],
+    "descripcion": "Guía sobre equipos SCBA en CDMX de respiración autónoma con cilindro, arnés y máscara facial para brigadas y bomberos locales en Bombero CDMX.",
+    "faq": [
+      [
+        "¿Qué significa SCBA y para qué sirve?",
+        "Significa equipo de respiración autónoma (Self-Contained Breathing Apparatus) y suministra aire respirable independiente del ambiente en atmósferas con humo denso o deficiencia de oxígeno."
+      ],
+      [
+        "¿Cuáles son las partes principales de un equipo SCBA?",
+        "Se integra por un cilindro de aire comprimido con válvula, arnés ergonómico, regulador de presión, manómetro o indicador y máscara facial panorámica."
+      ],
+      [
+        "¿Quiénes utilizan equipos SCBA en la Ciudad de México?",
+        "Cuerpos de bomberos, brigadas industriales de respuesta a emergencias y personal entrenado para ingresar a zonas con humo o gases peligrosos."
+      ],
+      [
+        "¿Qué regula la norma NFPA 1981?",
+        "Establece criterios técnicos de referencia para equipos de respiración autónoma de circuito abierto destinados a servicios de emergencia."
+      ],
+      [
+        "¿Un equipo SCBA requiere capacitación previa para operarlo?",
+        "Sí; su colocación, verificación de sellado facial y operación segura exigen entrenamiento práctico específico antes de usarlo en campo."
+      ],
+      [
+        "¿Bombero CDMX contempla el servicio de mantenimiento SCBA?",
+        "Sí, el mantenimiento SCBA y la asesoría técnica forman parte de los servicios contemplados por Bombero CDMX."
+      ],
+      [
+        "¿Qué documentación solicitar al cotizar un equipo SCBA?",
+        "Solicita la ficha técnica del fabricante, configuración de cilindro y máscara, manual de inspección, condiciones de cobertura del fabricante y documento de conformidad del producto del modelo cuando exista."
+      ],
+      [
+        "¿Dónde se consultan los cuidados de cilindros y accesorios?",
+        "En el manual de inspección y cuidado del fabricante correspondiente al modelo de cilindro y sus accesorios."
+      ]
+    ],
+    "secciones": [
+      "Qué es un equipo de respiración autónoma (SCBA)",
+      "Componentes: cilindro, arnés, regulador y máscara",
+      "Cuándo se utiliza un equipo SCBA en emergencias",
+      "Referencia normativa NFPA 1981",
+      "Mantenimiento SCBA y qué pedir al cotizar",
+      "Preguntas frecuentes sobre equipos SCBA en CDMX"
+    ],
+    "enlaces": [
+      [
+        "/equipo-para-bomberos",
+        "equipo de protección personal para bomberos en CDMX"
+      ],
+      [
+        "/equipo-para-bomberos/trajes-y-cascos",
+        "trajes estructurales y cascos de bombero"
+      ],
+      [
+        "/catalogo",
+        "catálogo de equipo contra incendio en CDMX"
+      ],
+      [
+        "/contacto",
+        "contacto de Bombero CDMX"
+      ]
+    ],
+    "familia": {
+      "aplicacion": "Si una brigada industrial ya cuenta con equipos respiratorios, identifica sus modelos y componentes.",
+      "cotizacion": "Pide el desglose de mascarilla, cilindro y arnés y las combinaciones previstas por el fabricante.",
+      "parrafos": [
+        "Un SCBA suministra aire respirable desde un cilindro que lleva el usuario.",
+        "El arnés sostiene el cilindro y el regulador suministra aire a la máscara.",
+        "El equipo está destinado a personal entrenado que interviene en atmósferas peligrosas.",
+        "La referencia trata de equipos respiratorios autónomos de circuito abierto para servicios de emergencia.",
+        "Solicita el manual de inspección y las referencias del cilindro, la máscara y el regulador."
+      ],
+      "normas": [
+        "NFPA 1981"
+      ]
+    },
+    "foto": {
+      "direccion": "catalogo",
+      "nombre": "respiracion-autonoma-scba"
+    }
+  }
+}

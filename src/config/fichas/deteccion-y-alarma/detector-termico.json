@@ -1,0 +1,120 @@
+{
+  "ruta": "/deteccion-y-alarma/detector-termico",
+  "familiaPadre": "/deteccion-y-alarma",
+  "tipo": "Detector térmico de calor",
+  "h1": "Detector térmico de calor: ficha técnica para cocinas y bodegas en CDMX",
+  "fuente": "DATOS-BOMBEROCDMX-F2-L8",
+  "badges": [
+    "Tipo: Detector puntual de temperatura",
+    "Referencia: acceso al equipo (NOM-002, 7.14)",
+    "Uso: Cocinas, cuartos de máquinas, estacionamientos y bodegas con polvo"
+  ],
+  "secciones": [
+    "Especificaciones de referencia y datos del fabricante",
+    "Aplicaciones donde se evalúa detección térmica",
+    "Qué pedir al fabricante sobre temperatura de disparo",
+    "Acceso libre, espaciamiento y pruebas",
+    "Equipos y servicios relacionados",
+    "Preguntas frecuentes sobre el detector térmico"
+  ],
+  "enlaces": [
+    [
+      "/deteccion-y-alarma",
+      "catálogo de detección y alarma contra incendio"
+    ],
+    [
+      "/deteccion-y-alarma/panel-de-alarma-convencional",
+      "panel de alarma convencional por zonas"
+    ],
+    [
+      "/soluciones/restaurantes-y-cocinas",
+      "protección contra incendio para restaurantes y cocinas"
+    ],
+    [
+      "/servicios/instalacion-de-sistemas",
+      "instalación de sistemas de detección en CDMX"
+    ]
+  ],
+  "modulos": [
+    "Detector Térmico",
+    "Alarma por Calor",
+    "Bombero CDMX"
+  ],
+  "descripcion": "Consulta el detector térmico de alarma por calor para cocinas y bodegas, con criterios para comparar base, panel y datos del modelo en Bombero CDMX.",
+  "solucion": "/soluciones/restaurantes-y-cocinas",
+  "servicio": "/servicios/instalacion-de-sistemas",
+  "claseDeFuego": null,
+  "usoPrevisto": "El detector térmico se cotiza para cocinas y cuartos de máquinas donde el proyecto contemple detección por temperatura.",
+  "specs": [
+    {
+      "nombre": "Acceso sin obstrucciones",
+      "valor": "Evitar objetos o materiales que obstruyan los dispositivos de alarma.",
+      "fuente": {
+        "cuaderno": "BOMBEROCDMX · Fuentes normativas",
+        "documento": "NOM-002-STPS-2010 · 7.14",
+        "pagina": 9,
+        "url": "https://dof.gob.mx/normasOficiales/4228/stps/stps.htm"
+      }
+    },
+    {
+      "nombre": "Temperatura fija o termovelocimétrica, voltaje y base compatible",
+      "valor": "Según ficha del fabricante",
+      "fuente": "ficha del fabricante"
+    }
+  ],
+  "aplicaciones": [
+    "En una cocina con extracción mecánica, registra las condiciones habituales de temperatura y vapor para que el proyectista evalúe el principio de detección."
+  ],
+  "cotizacion": [
+    "Temperatura ambiente habitual del recinto, altura de plafón, presencia de vapor o polvo, modelo del panel y número de zonas."
+  ],
+  "mantenimiento": "Anota el área y la referencia del sensor para que el técnico consulte el método de prueba indicado para ese modelo.",
+  "normas": [
+    {
+      "id": "NOM-002-STPS-2010 · 7.14",
+      "texto": "Acceso sin obstrucciones",
+      "url": "https://dof.gob.mx/normasOficiales/4228/stps/stps.htm"
+    }
+  ],
+  "faq": [
+    [
+      "¿En qué áreas suele evaluarse un detector térmico en lugar de uno de humo?",
+      "En cocinas, cuartos de calderas, estacionamientos o talleres donde vapor, humo normal de operación o polvo pueden provocar falsas alarmas en detectores de humo."
+    ],
+    [
+      "¿Qué diferencia hay entre un detector de temperatura fija y uno termovelocimétrico?",
+      "El de temperatura fija se activa al alcanzar un umbral definido y el termovelocimétrico responde también a incrementos rápidos de temperatura; confirma el umbral exacto en la ficha del fabricante."
+    ],
+    [
+      "¿La tabla de ventilación fija la cobertura del sensor térmico?",
+      "La Tabla IV.3 de la Guía IV orientativa estudia la dilución del humo. Para el sensor térmico, solicita la cobertura y las condiciones de montaje según ficha del fabricante."
+    ],
+    [
+      "¿Puede conectarse cualquier detector térmico a un panel de alarma ya instalado?",
+      "No, debes confirmar en la ficha del fabricante la compatibilidad de voltaje, protocolo y base con el panel existente."
+    ],
+    [
+      "¿Por qué conviene revisar la altura del techo antes de calcular cuántos detectores pedir?",
+      "La altura y las condiciones del techo forman parte de los datos de proyecto que deben contrastarse con las instrucciones del fabricante del detector térmico."
+    ],
+    [
+      "¿Qué establece el numeral 7.14 de la NOM-002 respecto al entorno del dispositivo?",
+      "Prohíbe almacenar materiales o colocar objetos que obstruyan o interfieran con el acceso a los dispositivos de alarma (pág. 9)."
+    ],
+    [
+      "¿Cómo se prueba un detector térmico durante el mantenimiento preventivo?",
+      "Siguiendo el procedimiento de prueba funcional indicado por el fabricante del modelo para no dañar el elemento sensor."
+    ],
+    [
+      "¿Qué datos compartir para cotizar detectores térmicos en CDMX?",
+      "Temperatura ambiente habitual del recinto, altura de plafón, presencia de vapor o polvo, modelo del panel y número de zonas."
+    ]
+  ],
+  "imagen": {
+    "src": "catalogo/detector-termico",
+    "alt": "Detector térmico de calor blanco mate con jaula protectora abierta en la base mostrando el elemento sensor metálico central sobre fondo neutro",
+    "origen": "ia",
+    "licencia": "render-propio"
+  },
+  "publicable": true
+}

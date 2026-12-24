@@ -1,0 +1,135 @@
+{
+  "ruta": "/deteccion-y-alarma/estacion-manual-de-alarma",
+  "familiaPadre": "/deteccion-y-alarma",
+  "tipo": "Estación manual de alarma contra incendio",
+  "h1": "Estación manual de alarma contra incendio: ficha técnica en CDMX",
+  "fuente": "DATOS-BOMBEROCDMX-F2-L8",
+  "badges": [
+    "Tipo: Dispositivo manual de activación de alarma",
+    "Normativa: Acceso libre (NOM-002 7.14) y color rojo (NOM-003 Tabla 1)",
+    "Uso: Accesos, pasillos y salidas de evacuación"
+  ],
+  "secciones": [
+    "Especificaciones de referencia y datos del fabricante",
+    "Aplicaciones por inmueble en CDMX",
+    "Qué pedir al fabricante sobre acción simple o doble",
+    "Acceso libre NOM-002 7.14 y señalización roja",
+    "Equipos y servicios relacionados",
+    "Preguntas frecuentes sobre la estación manual de alarma"
+  ],
+  "enlaces": [
+    [
+      "/deteccion-y-alarma",
+      "sistemas de detección y alarma contra incendio"
+    ],
+    [
+      "/deteccion-y-alarma/sirena-con-estrobo",
+      "sirena con estrobo para alerta audiovisual"
+    ],
+    [
+      "/soluciones/oficinas-y-corporativos",
+      "sistemas de alarma para oficinas y corporativos"
+    ],
+    [
+      "/servicios/instalacion-de-sistemas",
+      "servicio de instalación de alarmas contra incendio"
+    ]
+  ],
+  "modulos": [
+    "Estación Manual",
+    "Disparo de Alarma",
+    "Bombero CDMX"
+  ],
+  "descripcion": "Conoce la estación manual de disparo de alarma contra incendio: acceso libre sin obstrucciones NOM-002 7.14 y señal roja NOM-003 en Bombero CDMX.",
+  "solucion": "/soluciones/oficinas-y-corporativos",
+  "servicio": "/servicios/instalacion-de-sistemas",
+  "claseDeFuego": null,
+  "usoPrevisto": "La estación manual permite a los ocupantes de un inmueble avisar de un incendio mediante el sistema de alarma instalado.",
+  "specs": [
+    {
+      "nombre": "Acceso libre y sin obstrucciones",
+      "valor": "Prohibir y evitar almacenar materiales o colocar objetos que obstruyan el acceso a los dispositivos de alarma o activación manual.",
+      "fuente": {
+        "cuaderno": "BOMBEROCDMX · Fuentes normativas",
+        "documento": "NOM-002-STPS-2010 · 7.14",
+        "pagina": 9,
+        "url": "https://dof.gob.mx/normasOficiales/4228/stps/stps.htm"
+      }
+    },
+    {
+      "nombre": "Color de seguridad para equipo contra incendio",
+      "valor": "Rojo identifica equipo y dispositivos contra incendio.",
+      "fuente": {
+        "cuaderno": "BOMBEROCDMX · Fuentes normativas",
+        "documento": "NOM-003-SEGOB-2011 · Tabla 1",
+        "pagina": 18,
+        "url": "https://dof.gob.mx/nota_detalle.php?codigo=5226545&fecha=23/12/2011"
+      }
+    },
+    {
+      "nombre": "Tipo de acción (simple o doble), compatibilidad con panel, montaje y cubierta",
+      "valor": "Según ficha del fabricante",
+      "fuente": "ficha del fabricante"
+    }
+  ],
+  "aplicaciones": [
+    "En el vestíbulo de una oficina, comprueba si la puerta abierta o un mueble nuevo estorban el acceso al pulsador."
+  ],
+  "cotizacion": [
+    "Modelo del panel existente (convencional o direccionable), cantidad de salidas o niveles, montaje sobrepuesto o empotrado y si requiere tapa protectora."
+  ],
+  "mantenimiento": "Durante el recorrido verifica el acceso al pulsador y conserva las instrucciones de restablecimiento del mecanismo.",
+  "normas": [
+    {
+      "id": "NOM-002-STPS-2010 · 7.14",
+      "texto": "Acceso libre y sin obstrucciones",
+      "url": "https://dof.gob.mx/normasOficiales/4228/stps/stps.htm"
+    },
+    {
+      "id": "NOM-003-SEGOB-2011 · Tabla 1",
+      "texto": "Color de seguridad para equipo contra incendio",
+      "url": "https://dof.gob.mx/nota_detalle.php?codigo=5226545&fecha=23/12/2011"
+    }
+  ],
+  "faq": [
+    [
+      "¿Para qué sirve una estación manual dentro de un sistema de alarma?",
+      "Permite que cualquier ocupante active manualmente la alerta de incendio al detectar una emergencia antes de que respondan los sensores automáticos."
+    ],
+    [
+      "¿Qué exige el numeral 7.14 de la NOM-002 respecto a las estaciones manuales?",
+      "Prohíbe y ordena evitar que se almacenen materiales o coloquen objetos que obstruyan o interfieran el acceso a dispositivos de alarma o activación manual (pág. 9)."
+    ],
+    [
+      "¿Qué color de seguridad identifica estos dispositivos según la NOM-003?",
+      "La Tabla 1 de la NOM-003-SEGOB-2011 (pág. 18) asigna el color rojo para identificar equipo contra incendio."
+    ],
+    [
+      "¿Qué diferencia hay entre una estación de acción simple y una de doble acción?",
+      "La de acción simple se activa en un movimiento, mientras la de doble acción requiere dos pasos (por ejemplo, levantar y jalar) para reducir disparos accidentales; confirma el mecanismo en la ficha del fabricante."
+    ],
+    [
+      "¿Dónde suelen colocarse las estaciones manuales en un edificio?",
+      "En puntos visibles y despejados junto a accesos y salidas de evacuación, de acuerdo con el proyecto de detección del inmueble."
+    ],
+    [
+      "¿Funciona una estación manual de forma independiente sin panel de alarma?",
+      "Requiere conectarse al circuito o panel de alarma compatible con su diseño eléctrico; confírmalo en la ficha del fabricante."
+    ],
+    [
+      "¿Qué conviene revisar en inspecciones periódicas de la estación manual?",
+      "Que permanezca visible, libre de mobiliario o cajas frente a ella (7.14), íntegra físicamente y con llave o herramienta de restablecimiento localizada."
+    ],
+    [
+      "¿Qué datos preparar para cotizar estaciones manuales en CDMX?",
+      "Modelo del panel existente (convencional o direccionable), cantidad de salidas o niveles, montaje sobrepuesto o empotrado y si requiere tapa protectora."
+    ]
+  ],
+  "imagen": {
+    "src": "catalogo/estacion-manual-alarma",
+    "alt": "Estación manual de alarma contra incendio cuadrada roja brillante con palanca central blanca en T sobre fondo neutro sin textos ni logotipos",
+    "origen": "ia",
+    "licencia": "render-propio"
+  },
+  "publicable": true
+}

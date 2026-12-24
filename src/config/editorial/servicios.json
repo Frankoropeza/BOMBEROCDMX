@@ -1,0 +1,108 @@
+{
+  "ruta": "/servicios",
+  "consulta": "servicios contra incendio cdmx",
+  "estado": "aprobada",
+  "preview": {
+    "fuente": "SEO-BOMBEROCDMX-F1-L5 · DATOS-BOMBEROCDMX-F1-L5",
+    "h1": "Servicios contra incendio en CDMX",
+    "resumen": "El índice reúne los servicios disponibles para inmuebles y brigadas.",
+    "modulos": [
+      "Servicios Contra Incendio",
+      "Atención en CDMX",
+      "Bombero CDMX"
+    ],
+    "descripcion": "Conoce los servicios contra incendio con atención en CDMX: recarga, mantenimiento, instalación, capacitación y asesoría técnica con Bombero CDMX.",
+    "secciones": [
+      "Servicios técnicos disponibles en la Ciudad de México",
+      "Mantenimiento de extintores, pruebas y equipos SCBA",
+      "Instalación de sistemas y asesoría para inmuebles",
+      "Capacitación operativa y apoyo en protección civil",
+      "Qué preparar antes de solicitar un servicio",
+      "Preguntas frecuentes sobre servicios contra incendio en CDMX"
+    ],
+    "faq": [
+      [
+        "¿Qué servicios contra incendio ofrece Bombero CDMX?",
+        "Bombero CDMX ofrece asesoría técnica, recarga y mantenimiento de extintores, prueba hidrostática, instalación de sistemas, mantenimiento SCBA, capacitación NFPA, capacitación de brigadas, apoyo en programa interno de protección civil, documentación para licitaciones y servicio post-venta."
+      ],
+      [
+        "¿En qué territorio presta servicios Bombero CDMX?",
+        "Todos los servicios se enfocan exclusivamente en inmuebles y organizaciones de la Ciudad de México."
+      ],
+      [
+        "¿Para qué organizaciones pueden ser útiles estos servicios?",
+        "Pueden ser útiles para oficinas, comercios, escuelas, condominios y brigadas de la Ciudad de México."
+      ],
+      [
+        "¿Cómo se relacionan los servicios con el catálogo de equipo?",
+        "Cada servicio complementa una familia del catálogo, desde la selección e instalación hasta el mantenimiento y la preparación del personal."
+      ],
+      [
+        "¿Qué información conviene reunir antes de solicitar un servicio?",
+        "Conviene indicar el tipo de inmueble, el equipo instalado o requerido, la cantidad aproximada y el objetivo técnico de la solicitud."
+      ],
+      [
+        "¿Qué documentos conviene pedir al concluir un servicio técnico?",
+        "Pide la orden o reporte escrito del trabajo realizado, las fichas o manuales entregados y las recomendaciones de seguimiento."
+      ],
+      [
+        "¿Qué servicios puedo consultar para un mismo proyecto?",
+        "Puedes consultar asesoría técnica, instalación, capacitación y seguimiento post-venta e indicar cuáles necesitas."
+      ],
+      [
+        "¿Cómo preparo una solicitud de servicio?",
+        "Identifica la tarea, las áreas del inmueble y la cantidad de equipos involucrados."
+      ]
+    ],
+    "enlaces": [
+      [
+        "/servicios/recarga-y-mantenimiento-de-extintores",
+        "servicio de recarga y mantenimiento de extintores en CDMX"
+      ],
+      [
+        "/servicios/instalacion-de-sistemas",
+        "instalación de sistemas contra incendio en CDMX"
+      ],
+      [
+        "/catalogo",
+        "catálogo de equipo contra incendio en CDMX"
+      ],
+      [
+        "/contacto",
+        "contacto y preparación de consultas de Bombero CDMX"
+      ]
+    ],
+    "servicio": {
+      "alcance": "El índice reúne los servicios disponibles para inmuebles y brigadas.",
+      "preparacion": "Identifica el inmueble, el equipo o el grupo que requiere atención.",
+      "documento": "Pide por escrito el alcance del servicio y los documentos que corresponden a tu solicitud.",
+      "familias": [
+        [
+          "/extintores",
+          "Extintores en CDMX: tipos de agente y selección por uso"
+        ],
+        [
+          "/deteccion-y-alarma",
+          "Detección y alarma contra incendio en CDMX"
+        ]
+      ],
+      "parrafos": [
+        "El índice reúne los servicios disponibles para inmuebles y brigadas.",
+        "Para extintores, distingue la recarga y el mantenimiento de la prueba hidrostática. Para un equipo de respiración autónoma, consulta mantenimiento SCBA.",
+        "Si estás definiendo qué equipo requiere un inmueble, comienza por asesoría técnica. Si ya cuentas con un proyecto, consulta instalación de sistemas.",
+        "La capacitación de brigadas se dirige al personal del inmueble. También puedes consultar capacitación NFPA y apoyo para el programa interno.",
+        "Anota el tipo de inmueble, el equipo existente y el objetivo de tu solicitud."
+      ],
+      "referencias": []
+    },
+    "foto": {
+      "direccion": "catalogo",
+      "nombre": "servicios"
+    }
+  },
+  "variantesDescripcion": [
+    [],
+    [],
+    []
+  ]
+}

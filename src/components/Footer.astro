@@ -6,8 +6,8 @@ import Marca from './Marca.astro'
   <section class="footer__cta"><div><p class="kicker">{PIE.eyebrow}</p><p class="titulo-pie">{PIE.title}</p><p>{PIE.desc}</p></div>
     <div class="acciones">{PIE.ctas.map((c,i) => <a class:list={['btn',i?'secundario':'primario']} href={c.href}>{c.text}</a>)}</div>
   </section>
-  <div class="footer-columns"><div><Marca/><p>Bombero CDMX reúne equipo contra incendio, equipo para bomberos y servicios técnicos para inmuebles, comercios y brigadas en la Ciudad de México.</p>
-    <p>{HERO_PORTADA.badge}</p><a href="/cotizar">Guía de cotización en CDMX</a> · <a href="/contacto">Contacto de Bombero CDMX</a></div>
+  <div class="footer-columns"><div><Marca/><p>{PIE.presentacion}</p>
+    <p>{HERO_PORTADA.badge}</p><a href={PIE.ctas[0].href}>{PIE.ctas[0].text}</a> · <a href={PIE.contacto.href}>{PIE.contacto.text}</a></div>
     {PIE.columnas.map(col => <div><strong>{col.title}</strong><ul>{col.links.map(l => <li><a href={l.href}>{l.text}</a></li>)}</ul></div>)}
   </div>
   {SOCIAL.length > 0 && <nav aria-label="Redes sociales">{SOCIAL.map(r => <a href={r.href}>{r.nombre}</a>)}</nav>}
@@ -19,8 +19,6 @@ import Marca from './Marca.astro'
 footer { background: var(--c-bg); color: var(--c-ink) }
 .footer__cta { display: flex; flex-wrap: wrap; gap: 1rem; align-items: center; padding: var(--space-fluid-24-72); background: var(--c-dark); color: var(--c-on-dark) }
 .titulo-pie { font-family: var(--font-display); font-weight: 700; margin-inline-end: auto; font-size: var(--text-fluid-22-30) }
-footer .wrap > div + div { padding-block: var(--space-fluid-24-36) }
-footer .wrap > p { border-top: 1px solid var(--border); padding-top: 1rem }
 footer :global(a:focus-visible) { outline: var(--focus-ring) }
 .footer__cta :global(a:focus-visible) { outline: var(--focus-ring-dark) }
 </style>

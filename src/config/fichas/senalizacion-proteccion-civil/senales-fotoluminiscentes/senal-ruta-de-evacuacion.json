@@ -1,0 +1,150 @@
+{
+  "ruta": "/senalizacion-proteccion-civil/senales-fotoluminiscentes/senal-ruta-de-evacuacion",
+  "familiaPadre": "/senalizacion-proteccion-civil/senales-fotoluminiscentes",
+  "tipo": "Señal fotoluminiscente de ruta de evacuación",
+  "h1": "Señal fotoluminiscente de ruta de evacuación: ficha técnica NOM-003 en CDMX",
+  "fuente": "DATOS-BOMBEROCDMX-F2-L8",
+  "badges": [
+    "Tipo: Señal informativa de condición segura",
+    "Normativa: Verde + amarillo verdoso fotoluminiscente (NOM-003 Tabla 1 y 6.5)",
+    "Uso: Pasillos, escaleras y salidas en inmuebles de CDMX"
+  ],
+  "secciones": [
+    "Especificaciones citadas de la NOM-003 y datos del fabricante",
+    "Aplicaciones en rutas de evacuación de CDMX",
+    "Qué pedir al fabricante sobre sustrato, tamaño y fijación",
+    "Tamaño por distancia de observación y visibilidad",
+    "Equipos y servicios relacionados",
+    "Preguntas frecuentes sobre la señal de ruta de evacuación"
+  ],
+  "enlaces": [
+    [
+      "/senalizacion-proteccion-civil/senales-fotoluminiscentes",
+      "catálogo de señales fotoluminiscentes NOM-003"
+    ],
+    [
+      "/senalizacion-proteccion-civil/lamparas-de-emergencia/lampara-led-dos-faros",
+      "lámpara de emergencia LED de dos faros"
+    ],
+    [
+      "/soluciones/oficinas-y-corporativos",
+      "señalización de evacuación para oficinas en CDMX"
+    ],
+    [
+      "/servicios/instalacion-de-sistemas",
+      "instalación de señalización de protección civil"
+    ]
+  ],
+  "modulos": [
+    "Señal Ruta Evacuación",
+    "Fotoluminiscente",
+    "Bombero CDMX"
+  ],
+  "descripcion": "Revisa la señal ruta evacuación en material fotoluminiscente: verde NOM-003, 125 cm² a 5 m y fórmula de tamaño por distancia en Bombero CDMX.",
+  "solucion": "/soluciones/oficinas-y-corporativos",
+  "servicio": "/servicios/instalacion-de-sistemas",
+  "claseDeFuego": null,
+  "usoPrevisto": "La señal fotoluminiscente de ruta indica la dirección de evacuación. Se cotiza por punto de lectura para responsables de señalización de inmuebles.",
+  "specs": [
+    {
+      "nombre": "Color de seguridad y contraste fotoluminiscente",
+      "valor": "Verde para condición segura; en señales fotoluminiscentes se permite contraste amarillo verdoso en lugar de blanco.",
+      "fuente": {
+        "cuaderno": "BOMBEROCDMX · Fuentes normativas",
+        "documento": "NOM-003-SEGOB-2011 · Tablas 1 y 2 y nota",
+        "pagina": 18,
+        "url": "https://dof.gob.mx/nota_detalle.php?codigo=5226545&fecha=23/12/2011"
+      }
+    },
+    {
+      "nombre": "Superficie mínima por distancia de observación (L)",
+      "valor": "Hasta 5 m: mínimo 125 cm²; para L > 5 m: S ≥ L²/2000 (10 m → 500 cm²; 15 m → 1 125 cm²; 20 m → 2 000 cm²).",
+      "fuente": {
+        "cuaderno": "BOMBEROCDMX · Fuentes normativas",
+        "documento": "NOM-003-SEGOB-2011 · 6.5 y Tabla 4",
+        "pagina": 20,
+        "url": "https://dof.gob.mx/nota_detalle.php?codigo=5226545&fecha=23/12/2011"
+      }
+    },
+    {
+      "nombre": "Obligación de señalizar rutas en centros de trabajo",
+      "valor": "Rutas de evacuación señalizadas en lugares visibles conforme a NOM-026 / NOM-003 o las que las sustituyan.",
+      "fuente": {
+        "cuaderno": "BOMBEROCDMX · Fuentes normativas",
+        "documento": "NOM-002-STPS-2010 · 7.15 a)",
+        "pagina": 9,
+        "url": "https://dof.gob.mx/normasOficiales/4228/stps/stps.htm"
+      }
+    },
+    {
+      "nombre": "Material base (estireno, PVC, aluminio), espesor, fotoluminiscencia y adhesivo",
+      "valor": "Según ficha del fabricante",
+      "fuente": "ficha del fabricante"
+    }
+  ],
+  "aplicaciones": [
+    "En un pasillo de oficinas con dos giros, registra desde dónde se ve cada flecha y qué salida señala."
+  ],
+  "cotizacion": [
+    "Cantidad por sentido de flecha, distancia máxima de lectura por pasillo o nave, tipo de muro y si requieres señales complementarias de salida o extintor."
+  ],
+  "mantenimiento": "Recorre el pasillo desde ambos accesos después de un cambio de mobiliario y comprueba si la placa sigue siendo legible.",
+  "normas": [
+    {
+      "id": "NOM-003-SEGOB-2011 · Tablas 1 y 2 y nota",
+      "texto": "Color de seguridad y contraste fotoluminiscente",
+      "url": "https://dof.gob.mx/nota_detalle.php?codigo=5226545&fecha=23/12/2011"
+    },
+    {
+      "id": "NOM-003-SEGOB-2011 · 6.5 y Tabla 4",
+      "texto": "Superficie mínima por distancia de observación (L)",
+      "url": "https://dof.gob.mx/nota_detalle.php?codigo=5226545&fecha=23/12/2011"
+    },
+    {
+      "id": "NOM-002-STPS-2010 · 7.15 a)",
+      "texto": "Obligación de señalizar rutas en centros de trabajo",
+      "url": "https://dof.gob.mx/normasOficiales/4228/stps/stps.htm"
+    }
+  ],
+  "faq": [
+    [
+      "¿Qué color de seguridad y contraste establece la NOM-003 para rutas de evacuación?",
+      "Fondo verde (condición segura) con contraste blanco, permitiendo amarillo verdoso como contraste en señales fotoluminiscentes (Tablas 1 y 2 y nota, pág. 18)."
+    ],
+    [
+      "¿Qué tamaño mínimo debe tener una señal de ruta a 5 m o 10 m de distancia?",
+      "La NOM-003 (6.5 y Tabla 4, págs. 20–21) fija al menos 125 cm² hasta 5 m y 500 cm² a 10 m aplicando S ≥ L²/2000."
+    ],
+    [
+      "¿Qué distingue a la señal fotoluminiscente de una lámpara?",
+      "La señal indica la dirección del recorrido mediante un símbolo y una flecha. Solicita por separado los datos del alumbrado previsto en el proyecto."
+    ],
+    [
+      "¿Qué señala la NOM-002 numeral 7.15 a) sobre señalizar rutas de evacuación?",
+      "Que las rutas deben estar señalizadas en lugares visibles conforme a la NOM-026-STPS-2008 o la NOM-003-SEGOB-2002, o las que las sustituyan (hoy NOM-003-SEGOB-2011)."
+    ],
+    [
+      "¿Qué debo pedir al fabricante sobre el sustrato y montaje de la señal?",
+      "Tipo de placa (estireno, PVC rígido o aluminio), espesor, método de fijación (adhesivo o perforaciones) y recomendaciones de exposición a luz para carga fotoluminiscente."
+    ],
+    [
+      "¿Debo especificar el sentido de la flecha al ordenar señales de ruta?",
+      "Sí, cada punto del plano requiere indicar si la flecha apunta a izquierda, derecha, adelante o bajada de escalera para no confundir el flujo."
+    ],
+    [
+      "¿Dónde evitar colocar una señal de ruta de evacuación?",
+      "Detrás de hojas de puertas abiertas, estantería alta, anuncios comerciales o columnas que rompan la línea de vista."
+    ],
+    [
+      "¿Qué datos preparar para cotizar señales fotoluminiscentes de ruta en CDMX?",
+      "Cantidad por sentido de flecha, distancia máxima de lectura por pasillo o nave, tipo de muro y si requieres señales complementarias de salida o extintor."
+    ]
+  ],
+  "imagen": {
+    "src": "catalogo/senal-ruta-de-evacuacion",
+    "alt": "Señal rígida rectangular verde con pictograma fotoluminiscente amarillo verdoso de persona corriendo hacia puerta y flecha direccional sin letras",
+    "origen": "ia",
+    "licencia": "render-propio"
+  },
+  "publicable": true
+}

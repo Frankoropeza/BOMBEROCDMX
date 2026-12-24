@@ -1,0 +1,169 @@
+{
+  "ruta": "/extintores/pqs/6-kg",
+  "familiaPadre": "/extintores/pqs",
+  "tipo": "Extintor PQS de 6 kg",
+  "claseDeFuego": "ABC o BC, según formulación",
+  "usoPrevisto": "Para cotizar equipos portátiles de polvo químico seco en un plantel, el responsable de compras puede organizar la solicitud por edificio y por nivel.",
+  "specs": [
+    {
+      "nombre": "Referencia NOM-002 Guía VII (orientativa)",
+      "valor": "Tipo I/II · 4.5 a 27.2 kg · alcance mínimo 3.0 m · descarga 8 a 25 s · manguera mínima 40/50 cm.",
+      "fuente": {
+        "cuaderno": "BOMBEROCDMX · Fuentes normativas",
+        "documento": "NOM-002-STPS-2010 · Tabla VII.2",
+        "pagina": 49,
+        "url": "https://dof.gob.mx/normasOficiales/4228/stps/stps.htm"
+      }
+    },
+    {
+      "nombre": "Clases de fuego por formulación",
+      "valor": "Polvo ABC para A, B y C. Polvo BC para B y C.",
+      "fuente": {
+        "cuaderno": "BOMBEROCDMX · Fuentes normativas",
+        "documento": "NOM-002-STPS-2010 · Tabla VII.1",
+        "pagina": 49,
+        "url": "https://dof.gob.mx/normasOficiales/4228/stps/stps.htm"
+      }
+    },
+    {
+      "nombre": "Altura máxima de colocación en centros de trabajo",
+      "valor": "1.50 m desde el piso hasta la parte más alta del extintor.",
+      "fuente": {
+        "cuaderno": "BOMBEROCDMX · Fuentes normativas",
+        "documento": "NOM-002-STPS-2010 · 7.17 f)",
+        "pagina": 10,
+        "url": "https://dof.gob.mx/normasOficiales/4228/stps/stps.htm"
+      }
+    },
+    {
+      "nombre": "Mantenimiento en centros de trabajo",
+      "valor": "Por lo menos una vez al año y como resultado de las revisiones mensuales. Sustitución temporal en la misma ubicación por un equipo de al menos el mismo tipo y capacidad.",
+      "fuente": {
+        "cuaderno": "BOMBEROCDMX · Fuentes normativas",
+        "documento": "NOM-002-STPS-2010 · 7.18",
+        "pagina": 10,
+        "url": "https://dof.gob.mx/normasOficiales/4228/stps/stps.htm"
+      }
+    },
+    {
+      "nombre": "Dotación base por grado de riesgo",
+      "valor": "Al menos un extintor por cada 300 m² o fracción en riesgo ordinario y por cada 200 m² o fracción en riesgo alto. Véase la condición especial del inciso e) para sistemas automáticos de supresión.",
+      "fuente": {
+        "cuaderno": "BOMBEROCDMX · Fuentes normativas",
+        "documento": "NOM-002-STPS-2010 · 7.17 b), c) y e)",
+        "pagina": 10,
+        "url": "https://dof.gob.mx/normasOficiales/4228/stps/stps.htm"
+      }
+    },
+    {
+      "nombre": "Capacidad nominal y prestaciones del modelo",
+      "valor": "Según ficha del fabricante",
+      "fuente": "ficha del fabricante"
+    }
+  ],
+  "aplicaciones": [
+    "En aulas y corredores, ubica en el croquis los equipos existentes antes de pedir su reposición. Identifica los soportes que se pretenda conservar."
+  ],
+  "cotizacion": [
+    "Solicita la denominación del polvo y la clasificación de la etiqueta junto con la capacidad nominal ofrecida."
+  ],
+  "mantenimiento": "Relaciona cada equipo con su edificio y nivel en la orden de servicio para facilitar la devolución al punto correcto.",
+  "normas": [
+    {
+      "id": "NOM-002-STPS-2010",
+      "texto": "Guía de referencia VII · selección y características de los extintores. Documento informativo de aplicación orientativa.",
+      "url": "https://dof.gob.mx/normasOficiales/4228/stps/stps.htm"
+    },
+    {
+      "id": "NOM-154-SCFI-2005",
+      "texto": "Servicio de mantenimiento y recarga de extintores.",
+      "url": "https://dof.gob.mx/normasOficiales/791/NOM-154-SCFI-2005/NOM-154-SCFI-2005.htm"
+    },
+    {
+      "id": "NOM-002 · Guía VIII.2, pág. 53",
+      "texto": "Identificación del ingrediente activo, fórmula y porcentaje en los documentos que amparan el producto. Guía orientativa.",
+      "url": "https://dof.gob.mx/normasOficiales/4228/stps/stps.htm"
+    }
+  ],
+  "faq": [
+    [
+      "¿En qué se diferencia la referencia normativa del PQS de 6 kg frente al de 4.5 kg?",
+      "Ambos se ubican en el mismo renglón orientativo de 4.5 a 27.2 kg de la Tabla VII.2 de la NOM-002 (alcance mínimo 3.0 m, descarga 8–25 s), la masa nominal de polvo distingue las dos variantes y el fabricante debe indicar el peso total."
+    ],
+    [
+      "¿Cuántos metros cuadrados cubre un extintor PQS de 6 kg según la NOM-002?",
+      "El numeral 7.17 b) y c) (pág. 10) establece al menos un extintor por cada 300 m² o fracción en riesgo ordinario y por cada 200 m² o fracción en riesgo alto."
+    ],
+    [
+      "¿Qué distancia máxima de recorrido aplica para fuegos clase A y B?",
+      "La Tabla 1 del numeral 7.17 d) (pág. 10) fija 23 m para clases A, C y D, y para clase B fija 15 m en riesgo ordinario y 10 m en riesgo alto."
+    ],
+    [
+      "¿Cómo verifico el peso total y las dimensiones de un modelo de 6 kg?",
+      "Deben solicitarse directamente en la ficha técnica del fabricante, ya que varían según el diseño del cilindro, válvula y soporte."
+    ],
+    [
+      "¿Qué debo comprobar en la etiqueta después de un mantenimiento anual?",
+      "Conforme a la NOM-154-SCFI-2005 numeral 7.1, verifica datos del prestador, agente, contenido neto, clase de fuego, mes y año del servicio y número de dictamen."
+    ],
+    [
+      "¿Un PQS de 6 kg sustituye al extintor clase K en una cocina comercial?",
+      "No, la Tabla VII.1 (orientativa) asigna químico húmedo a fuegos clase K (aceites y grasas de cocina), mientras PQS atiende áreas generales del inmueble."
+    ],
+    [
+      "¿Se puede alojar un PQS de 6 kg dentro de un gabinete metálico?",
+      "Sí, siempre confirmando las dimensiones internas del gabinete contra la ficha del cilindro y respetando la altura máxima de 1.50 m hasta la parte superior del extintor."
+    ],
+    [
+      "¿Qué datos facilitan cotizar un lote de extintores PQS de 6 kg?",
+      "Comparte número de piezas, distribución por nivel o área, si incluye señalización NOM-003 y si son equipos nuevos o reemplazos."
+    ]
+  ],
+  "imagen": {
+    "src": "catalogo/extintor-pqs-6-kg",
+    "alt": "Extintor portátil de polvo químico seco 6 kg con cilindro rojo esbelto, cinturón sujetador, manómetro y manguera con boquilla sobre fondo neutro",
+    "origen": "ia",
+    "licencia": "render-propio"
+  },
+  "solucion": "/soluciones/condominios-y-edificios",
+  "servicio": "/servicios/recarga-y-mantenimiento-de-extintores",
+  "modulos": [
+    "Extintor PQS 6 kg",
+    "Polvo Químico Portátil",
+    "Bombero CDMX"
+  ],
+  "descripcion": "Revisa el extintor PQS 6 kg de polvo químico portátil: criterios de selección, distancias NOM-002 y qué pedir al cotizar en CDMX con Bombero CDMX.",
+  "publicable": true,
+  "h1": "Extintor PQS 6 kg: ficha técnica portátil y criterios de uso en CDMX",
+  "badges": [
+    "Tipo: Portátil PQS",
+    "Clases (Guía VII.1 orientativa): A, B, C o B, C",
+    "Uso: Comercios, pasillos y condominios"
+  ],
+  "secciones": [
+    "Especificaciones de referencia y fuentes",
+    "Aplicaciones por inmueble en CDMX",
+    "Qué solicitar al fabricante antes de comprar",
+    "Distancias NOM-002 y servicio NOM-154",
+    "Otras capacidades y servicios relacionados",
+    "Preguntas frecuentes sobre el extintor PQS 6 kg"
+  ],
+  "enlaces": [
+    [
+      "/extintores/pqs",
+      "catálogo de extintores PQS en CDMX"
+    ],
+    [
+      "/soluciones/condominios-y-edificios",
+      "extintores para condominios y áreas comunes"
+    ],
+    [
+      "/extintores/pqs/4-5-kg",
+      "extintor PQS 4.5 kg"
+    ],
+    [
+      "/normativa-cdmx/nom-154-scfi",
+      "guía de mantenimiento y etiqueta NOM-154-SCFI"
+    ]
+  ]
+}

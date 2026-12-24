@@ -1,0 +1,169 @@
+{
+  "ruta": "/extintores/co2-y-clase-k/co2-4-5-kg",
+  "familiaPadre": "/extintores/co2-y-clase-k",
+  "tipo": "Extintor de CO₂ · variante 4.5 kg",
+  "claseDeFuego": "B y C",
+  "usoPrevisto": "Quien equipa un cuarto de instalaciones puede solicitar un extintor de bióxido de carbono y cotejar la variante solicitada con la placa del fabricante.",
+  "specs": [
+    {
+      "nombre": "Referencia NOM-002 Guía VII (orientativa)",
+      "valor": "B y C",
+      "fuente": {
+        "cuaderno": "BOMBEROCDMX · Fuentes normativas",
+        "documento": "NOM-002-STPS-2010 · Tabla VII.1",
+        "pagina": 49,
+        "url": "https://dof.gob.mx/normasOficiales/4228/stps/stps.htm"
+      }
+    },
+    {
+      "nombre": "Altura máxima de colocación en centros de trabajo",
+      "valor": "1.50 m desde el piso hasta la parte más alta del extintor.",
+      "fuente": {
+        "cuaderno": "BOMBEROCDMX · Fuentes normativas",
+        "documento": "NOM-002-STPS-2010 · 7.17 f)",
+        "pagina": 10,
+        "url": "https://dof.gob.mx/normasOficiales/4228/stps/stps.htm"
+      }
+    },
+    {
+      "nombre": "Intervalo orientativo de prueba hidrostática",
+      "valor": "5 años",
+      "fuente": {
+        "cuaderno": "BOMBEROCDMX · Fuentes normativas",
+        "documento": "NOM-002-STPS-2010 · Tabla VII.5 (orientativa)",
+        "pagina": 51,
+        "url": "https://dof.gob.mx/normasOficiales/4228/stps/stps.htm"
+      }
+    },
+    {
+      "nombre": "Distancia máxima de recorrido en el centro de trabajo",
+      "valor": "Clase C: 23 m. Clase B con equipo portátil: 15 m en riesgo ordinario y 10 m en riesgo alto.",
+      "fuente": {
+        "cuaderno": "BOMBEROCDMX · Fuentes normativas",
+        "documento": "NOM-002-STPS-2010 · 7.17 d), Tabla 1",
+        "pagina": 10,
+        "url": "https://dof.gob.mx/normasOficiales/4228/stps/stps.htm"
+      }
+    },
+    {
+      "nombre": "Mantenimiento en centros de trabajo",
+      "valor": "Por lo menos una vez al año y como resultado de las revisiones mensuales. Sustitución temporal en la misma ubicación por un equipo de al menos el mismo tipo y capacidad.",
+      "fuente": {
+        "cuaderno": "BOMBEROCDMX · Fuentes normativas",
+        "documento": "NOM-002-STPS-2010 · 7.18",
+        "pagina": 10,
+        "url": "https://dof.gob.mx/normasOficiales/4228/stps/stps.htm"
+      }
+    },
+    {
+      "nombre": "Capacidad nominal y prestaciones del modelo",
+      "valor": "Según ficha del fabricante",
+      "fuente": "ficha del fabricante"
+    }
+  ],
+  "aplicaciones": [
+    "Para un cuarto eléctrico de oficinas, describe los equipos presentes y entrega al responsable técnico el croquis del recinto."
+  ],
+  "cotizacion": [
+    "Pide la identificación de la corneta y la masa de agente declarada para la referencia ofrecida."
+  ],
+  "mantenimiento": "En la orden de mantenimiento anota la referencia del cilindro y conserva el comprobante asociado a ese equipo.",
+  "normas": [
+    {
+      "id": "NOM-002-STPS-2010",
+      "texto": "Guía de referencia VII · selección y características de los extintores. Documento informativo de aplicación orientativa.",
+      "url": "https://dof.gob.mx/normasOficiales/4228/stps/stps.htm"
+    },
+    {
+      "id": "NOM-154-SCFI-2005",
+      "texto": "Servicio de mantenimiento y recarga de extintores.",
+      "url": "https://dof.gob.mx/normasOficiales/791/NOM-154-SCFI-2005/NOM-154-SCFI-2005.htm"
+    },
+    {
+      "id": "NOM-002 · Guía VIII.2, pág. 53",
+      "texto": "Identificación del ingrediente activo, fórmula y porcentaje en los documentos que amparan el producto. Guía orientativa.",
+      "url": "https://dof.gob.mx/normasOficiales/4228/stps/stps.htm"
+    }
+  ],
+  "faq": [
+    [
+      "¿Para qué clases de fuego señala la NOM-002 el bióxido de carbono (CO₂)?",
+      "La Tabla VII.1 de la Guía VII (pág. 49, orientativa) indica clases B (líquidos inflamables) y C (equipo eléctrico energizado); confirma siempre la etiqueta del modelo."
+    ],
+    [
+      "¿Por qué un extintor de CO₂ de 4.5 kg no tiene manómetro?",
+      "Porque el dióxido de carbono se almacena licuado a alta presión y su verificación de carga se realiza por peso, no por manómetro de presión contenida."
+    ],
+    [
+      "¿Por qué lleva bocina o corneta difusora y empuñadura aislada?",
+      "La corneta dirige la descarga del gas y la empuñadura ayuda a sujetar la manguera durante la expansión fría del CO₂; revisa las instrucciones del fabricante."
+    ],
+    [
+      "¿Qué distancia máxima de recorrido aplica para equipo eléctrico clase C?",
+      "La Tabla 1 del numeral 7.17 d) de la NOM-002 (pág. 10) establece 23 m tanto en riesgo ordinario como en riesgo alto."
+    ],
+    [
+      "¿Aplica el collarín de la NOM-154 en un extintor de CO₂ de 4.5 kg?",
+      "No, el numeral 7.2 de la NOM-154-SCFI-2005 acota el collarín a extintores de polvo químico seco de presión contenida con manómetro."
+    ],
+    [
+      "¿Cada cuánto marca la Guía VII la prueba hidrostática para cilindros de CO₂?",
+      "La Tabla VII.5 (pág. 51, orientativa y no obligatoria) indica 5 años para bióxido de carbono."
+    ],
+    [
+      "¿Dónde encuentro el alcance y tiempo de descarga exactos del CO₂ de 4.5 kg?",
+      "En la ficha técnica del fabricante del modelo cotizado, ya que la Tabla VII.2 de la NOM-002 corresponde específicamente a PQS."
+    ],
+    [
+      "¿Qué datos preparar para cotizar extintores CO₂ de 4.5 kg en CDMX?",
+      "Indica cantidad, ubicación (tableros, cuartos de cómputo o laboratorios) y si requieres soporte de pared o gabinete."
+    ]
+  ],
+  "imagen": {
+    "src": "catalogo/extintor-co2-4-5-kg",
+    "alt": "Extintor portátil de bióxido de carbono CO2 de 4.5 kg en cilindro rojo sin manómetro con válvula de latón y bocina cónica negra sobre fondo neutro",
+    "origen": "ia",
+    "licencia": "render-propio"
+  },
+  "solucion": "/soluciones/oficinas-y-corporativos",
+  "servicio": "/servicios/recarga-y-mantenimiento-de-extintores",
+  "modulos": [
+    "Extintor CO2 4.5 kg",
+    "Riesgo Eléctrico B C",
+    "Bombero CDMX"
+  ],
+  "descripcion": "Consulta el extintor CO2 4.5 kg para riesgo eléctrico B C: criterios de selección sin residuo sólido, distancias NOM-002 y mantenimiento. Bombero CDMX.",
+  "publicable": true,
+  "h1": "Extintor CO2 4.5 kg: ficha técnica para riesgo eléctrico en CDMX",
+  "badges": [
+    "Tipo: Portátil bióxido de carbono (CO₂)",
+    "Clases (Guía VII.1 orientativa): B y C",
+    "Uso: Tableros eléctricos, oficinas y laboratorios"
+  ],
+  "secciones": [
+    "Especificaciones de referencia y datos del fabricante",
+    "Aplicaciones por inmueble en CDMX",
+    "Qué pedir al cotizar y revisar físicamente",
+    "Colocación, mantenimiento y prueba hidrostática",
+    "Equipos y servicios relacionados",
+    "Preguntas frecuentes sobre el extintor CO2 4.5 kg"
+  ],
+  "enlaces": [
+    [
+      "/extintores/co2-y-clase-k",
+      "extintores de CO2 y clase K en CDMX"
+    ],
+    [
+      "/soluciones/oficinas-y-corporativos",
+      "equipo contra incendio para oficinas y servidores"
+    ],
+    [
+      "/servicios/prueba-hidrostatica",
+      "prueba hidrostática para cilindros de CO2"
+    ],
+    [
+      "/normativa-cdmx/nom-154-scfi",
+      "guía de mantenimiento y etiqueta NOM-154-SCFI"
+    ]
+  ]
+}

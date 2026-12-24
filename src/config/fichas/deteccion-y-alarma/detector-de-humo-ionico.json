@@ -1,0 +1,150 @@
+{
+  "ruta": "/deteccion-y-alarma/detector-de-humo-ionico",
+  "familiaPadre": "/deteccion-y-alarma",
+  "tipo": "Detector de humo iónico",
+  "h1": "Detector de humo iónico: ficha técnica y compatibilidad en CDMX",
+  "fuente": "DATOS-BOMBEROCDMX-F2-L8",
+  "badges": [
+    "Tipo: Detector puntual de humo",
+    "Referencia (Guía IV orientativa): Espaciamiento por altura y cambios de aire",
+    "Uso: Áreas cerradas según análisis de detección"
+  ],
+  "secciones": [
+    "Especificaciones de referencia y datos del fabricante",
+    "Aplicaciones por inmueble en CDMX",
+    "Qué pedir al fabricante y validar con el panel",
+    "Acceso libre, espaciamiento y mantenimiento",
+    "Equipos y servicios relacionados",
+    "Preguntas frecuentes sobre el detector de humo iónico"
+  ],
+  "enlaces": [
+    [
+      "/deteccion-y-alarma",
+      "sistemas de detección y alarma contra incendio"
+    ],
+    [
+      "/deteccion-y-alarma/detector-de-humo-fotoelectrico",
+      "detector de humo fotoeléctrico"
+    ],
+    [
+      "/soluciones/oficinas-y-corporativos",
+      "detección de humo para oficinas y corporativos"
+    ],
+    [
+      "/servicios/instalacion-de-sistemas",
+      "instalación de sistemas de detección en CDMX"
+    ]
+  ],
+  "modulos": [
+    "Detector de Humo Iónico",
+    "Sensor Óptico",
+    "Bombero CDMX"
+  ],
+  "descripcion": "Revisa el detector de humo iónico frente al sensor óptico: espaciamiento orientativo Guía IV NOM-002 y compatibilidad de panel en Bombero CDMX.",
+  "solucion": "/soluciones/oficinas-y-corporativos",
+  "servicio": "/servicios/instalacion-de-sistemas",
+  "claseDeFuego": null,
+  "usoPrevisto": "Responsables de oficinas pueden cotizar detectores iónicos para un proyecto de detección de humo con panel y bases identificados.",
+  "specs": [
+    {
+      "nombre": "Espaciamiento orientativo según altura del techo",
+      "valor": "0–3.00 m: 100 %; 3.01–3.66 m: 91 %; a partir de 9.15 m: detección lineal.",
+      "fuente": {
+        "cuaderno": "BOMBEROCDMX · Fuentes normativas",
+        "documento": "NOM-002-STPS-2010 · Guía IV Tabla IV.2 (orientativa)",
+        "pagina": 43,
+        "url": "https://dof.gob.mx/normasOficiales/4228/stps/stps.htm"
+      }
+    },
+    {
+      "nombre": "Cobertura orientativa por cambios de aire/hora",
+      "valor": "La tabla orientativa indica 11.60 m² con 60 cambios/h y 83.17 m² con 7.5 cambios/h.",
+      "fuente": {
+        "cuaderno": "BOMBEROCDMX · Fuentes normativas",
+        "documento": "NOM-002-STPS-2010 · Guía IV Tabla IV.3 (orientativa)",
+        "pagina": 44,
+        "url": "https://dof.gob.mx/normasOficiales/4228/stps/stps.htm"
+      }
+    },
+    {
+      "nombre": "Acceso sin obstrucciones",
+      "valor": "Evitar objetos o materiales que interfieran con los dispositivos de alarma.",
+      "fuente": {
+        "cuaderno": "BOMBEROCDMX · Fuentes normativas",
+        "documento": "NOM-002-STPS-2010 · 7.14",
+        "pagina": 9,
+        "url": "https://dof.gob.mx/normasOficiales/4228/stps/stps.htm"
+      }
+    },
+    {
+      "nombre": "Sensibilidad, alimentación, base compatible y disposición final",
+      "valor": "Según ficha del fabricante",
+      "fuente": "ficha del fabricante"
+    }
+  ],
+  "aplicaciones": [
+    "En una remodelación de oficinas, identifica si se conservarán las bases existentes antes de pedir detectores para el nuevo plafón."
+  ],
+  "cotizacion": [
+    "Superficie, altura de techo, ventilación o aire acondicionado, modelo del panel actual y cantidad estimada de puntos."
+  ],
+  "mantenimiento": "Registra el modelo exacto de la base y consulta el procedimiento del fabricante para pruebas y retiro del detector.",
+  "normas": [
+    {
+      "id": "NOM-002-STPS-2010 · Guía IV Tabla IV.2 (orientativa)",
+      "texto": "Espaciamiento orientativo según altura del techo",
+      "url": "https://dof.gob.mx/normasOficiales/4228/stps/stps.htm"
+    },
+    {
+      "id": "NOM-002-STPS-2010 · Guía IV Tabla IV.3 (orientativa)",
+      "texto": "Cobertura orientativa por cambios de aire/hora",
+      "url": "https://dof.gob.mx/normasOficiales/4228/stps/stps.htm"
+    },
+    {
+      "id": "NOM-002-STPS-2010 · 7.14",
+      "texto": "Acceso sin obstrucciones",
+      "url": "https://dof.gob.mx/normasOficiales/4228/stps/stps.htm"
+    }
+  ],
+  "faq": [
+    [
+      "¿Qué evalúa la Guía IV de la NOM-002 al distribuir detectores de humo?",
+      "Como referencia orientativa (no obligatoria), la Tabla IV.2 (págs. 42–43) ajusta el espaciamiento según la altura del techo y la Tabla IV.3 (pág. 44) según los cambios de aire por hora."
+    ],
+    [
+      "¿Cómo influye la altura del techo en la separación de detectores según la Tabla IV.2?",
+      "Para alturas de 0 a 3.00 m aplica 100 % del espaciamiento recomendado, de 3.01 a 3.66 m baja a 91 % y desde 9.15 m en adelante la guía orientativa remite a detección lineal."
+    ],
+    [
+      "¿Cómo cambia la superficie orientativa cubierta con la ventilación del cuarto?",
+      "La Tabla IV.3 (orientativa, pág. 44) reduce la cobertura de 83.17 m² con 7.5 cambios de aire/h hasta 11.60 m² cuando hay 60 cambios de aire/h."
+    ],
+    [
+      "¿Qué debo confirmar antes de reemplazar un detector en un panel existente?",
+      "Verifica en la ficha del fabricante la compatibilidad eléctrica y de base con el modelo exacto del panel instalado (convencional o direccionable)."
+    ],
+    [
+      "¿En qué se diferencia elegir entre humo iónico y fotoeléctrico?",
+      "Cambia el principio de detección ante distintos tipos de combustión y las condiciones de manejo y disposición que indique el fabricante; compáralos contra el riesgo real del área."
+    ],
+    [
+      "¿Qué señala el numeral 7.14 de la NOM-002 sobre los dispositivos de alarma?",
+      "Prohíbe almacenar materiales o colocar objetos que obstruyan o interfieran con el acceso a los dispositivos de alarma o equipo contra incendio (pág. 9)."
+    ],
+    [
+      "¿Dónde verifico voltaje, sensibilidad y mantenimiento del modelo?",
+      "En la ficha técnica y manual del fabricante del detector cotizado."
+    ],
+    [
+      "¿Qué datos reunir para cotizar detectores de humo en CDMX?",
+      "Superficie, altura de techo, ventilación o aire acondicionado, modelo del panel actual y cantidad estimada de puntos."
+    ]
+  ],
+  "imagen": {
+    "src": "catalogo/detector-humo-ionico",
+    "alt": "Detector de humo redondo blanco mate con base de perfil bajo, rejillas concéntricas perimetrales y pequeño indicador LED rojo sobre fondo neutro",
+    "origen": "ia",
+    "licencia": "render-propio"
+  },
+  "publicable": true
+}

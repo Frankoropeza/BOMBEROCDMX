@@ -1,0 +1,107 @@
+{
+  "ruta": "/soluciones/condominios-y-edificios",
+  "consulta": "extintores y proteccion civil para condominios cdmx",
+  "estado": "aprobada",
+  "preview": {
+    "fuente": "DATOS-BOMBEROCDMX-F1-L6",
+    "h1": "Equipo contra incendio para condominios y edificios habitacionales en CDMX",
+    "resumen": "Organiza el inventario de áreas comunes por torre y nivel. Indica qué equipos comparte todo el conjunto y cuáles pertenecen a una sola sección.",
+    "modulos": [
+      "Seguridad Condominios CDMX",
+      "Áreas Comunes",
+      "Bombero CDMX"
+    ],
+    "descripcion": "Orientación de seguridad condominios CDMX y áreas comunes: extintores, hidrantes, señalización y referencia del artículo 58 GIRPC en Bombero CDMX.",
+    "secciones": [
+      "Áreas comunes críticas: estacionamientos, cubos de escaleras y cuartos de máquinas",
+      "Extintores portátiles y gabinetes o hidrantes en torres habitacionales",
+      "Señalización de evacuación y lámparas de emergencia por nivel",
+      "Referencia al artículo 58 fracción I de la Ley de Protección Civil CDMX",
+      "Mantenimiento periódico y recarga de extintores para administración condominal",
+      "Preguntas frecuentes sobre protección contra incendio en condominios"
+    ],
+    "enlaces": [
+      [
+        "/hidrantes-y-mangueras",
+        "hidrantes y gabinetes contra incendio para áreas comunes"
+      ],
+      [
+        "/senalizacion-proteccion-civil",
+        "señalización de evacuación para torres y estacionamientos"
+      ],
+      [
+        "/normativa-cdmx/ley-proteccion-civil-cdmx",
+        "guía de la Ley de Protección Civil CDMX (artículo 58 fracción I)"
+      ],
+      [
+        "/servicios/programa-interno-proteccion-civil",
+        "acompañamiento para Programa Interno de Protección Civil"
+      ]
+    ],
+    "faq": [
+      [
+        "¿Qué dice el artículo 58 fracción I de la LGIRPC sobre condominios en CDMX?",
+        "En el texto consultado (reforma 28/04/2023), incluye a las unidades habitacionales y conjuntos condominales por parte de propietarios, poseedores o administradores, con vigencia de 5 años."
+      ],
+      [
+        "¿Qué equipos suelen instalarse en estacionamientos y áreas comunes de un condominio?",
+        "Suelen evaluarse extintores de polvo químico seco, gabinetes con manguera cuando existe red hidráulica, señalización de evacuación y lámparas de emergencia."
+      ],
+      [
+        "¿Qué conviene revisar en los gabinetes e hidrantes existentes de un edificio?",
+        "Conviene verificar el estado de la puerta, cristal, manguera, boquilla, válvulas y señalización, y programar revisión técnica si se detectan fugas o desgaste."
+      ],
+      [
+        "¿Qué equipo se considera en cuartos de bombas, subestaciones o elevadores?",
+        "Suele evaluarse extintor de CO2 para riesgo eléctrico en cuartos técnicos, además de señalización y libre acceso a los tableros."
+      ],
+      [
+        "¿Qué dice el artículo 62 de la LGIRPC respecto a la póliza de seguro?",
+        "Señala que los obligados a contar con un Programa Interno deben contratar una Póliza de Seguro de Responsabilidad Civil no cancelable (texto consultado 28/04/2023)."
+      ],
+      [
+        "¿Cómo preparo la recarga de los extintores de las áreas comunes?",
+        "Entrega al prestador el inventario por torre y nivel, y pregunta cómo se atenderá cada área durante el servicio."
+      ],
+      [
+        "¿Conviene capacitar al personal de vigilancia o administración del condominio?",
+        "Sí, la capacitación básica en uso de extintores y evacuación ayuda a coordinar una respuesta ordenada ante una emergencia."
+      ],
+      [
+        "¿Qué información ayuda a cotizar equipamiento para un condominio en CDMX?",
+        "Número de torres y niveles, cantidad de sótanos de estacionamiento, presencia de red de hidrantes y conteo actual de extintores."
+      ]
+    ],
+    "foto": {
+      "direccion": "catalogo",
+      "nombre": "condominios-y-edificios"
+    },
+    "bloques": [
+      {
+        "texto": "Organiza el recorrido por torre y nivel. Distingue estacionamientos, escaleras y cuartos de máquinas de las unidades privativas."
+      },
+      {
+        "texto": "Registra la ubicación de los extintores y de cada gabinete de la red existente. Usa una referencia que permita encontrarlo en la torre correcta."
+      },
+      {
+        "texto": "Anota desde qué acceso se ve cada señal y a qué recorrido corresponde. Localiza también las lámparas de los pasillos compartidos."
+      },
+      {
+        "texto": "La fracción I del artículo 58, en la versión del 28/04/2023, menciona cinco años para las unidades habitacionales y conjuntos condominales. Lleva el plano de áreas comunes a la consulta de la administración."
+      },
+      {
+        "texto": "Para solicitar mantenimiento o recarga, identifica los extintores por torre y nivel, conserva sus etiquetas de servicio y pregunta cómo se programará la atención.",
+        "rutas": [
+          "/servicios/recarga-y-mantenimiento-de-extintores"
+        ]
+      }
+    ]
+  },
+  "variantesDescripcion": [
+    [
+      "seguridad contra incendio en condominios CDMX"
+    ],
+    [],
+    []
+  ]
+}

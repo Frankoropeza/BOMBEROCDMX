@@ -1,0 +1,129 @@
+{
+  "ruta": "/deteccion-y-alarma/detector-de-humo-fotoelectrico",
+  "familiaPadre": "/deteccion-y-alarma",
+  "tipo": "Detector de humo fotoeléctrico",
+  "claseDeFuego": null,
+  "usoPrevisto": "Para ampliar la detección de humo en oficinas, el instalador puede cotizar un detector fotoeléctrico identificando primero el sistema que recibirá la señal.",
+  "specs": [
+    {
+      "nombre": "Clasificación orientativa",
+      "valor": "Detector de humo",
+      "fuente": {
+        "cuaderno": "BOMBEROCDMX · Fuentes normativas",
+        "documento": "NOM-002-STPS-2010 · Guía IV.1 (orientativa)",
+        "pagina": 38,
+        "url": "https://dof.gob.mx/normasOficiales/4228/stps/stps.htm"
+      }
+    },
+    {
+      "nombre": "Elementos para estudiar la ubicación",
+      "valor": "Distribución del espacio y caminos del humo.",
+      "fuente": {
+        "cuaderno": "BOMBEROCDMX · Fuentes normativas",
+        "documento": "NOM-002-STPS-2010 · Guía de referencia IV",
+        "pagina": 41,
+        "url": "https://dof.gob.mx/normasOficiales/4228/stps/stps.htm"
+      }
+    },
+    {
+      "nombre": "Sensibilidad, alimentación y base compatible",
+      "valor": "Según ficha del fabricante",
+      "fuente": "ficha del fabricante"
+    }
+  ],
+  "aplicaciones": [
+    "En una remodelación, documenta la ubicación de las divisiones y el plafón junto con la referencia del panel existente."
+  ],
+  "cotizacion": [
+    "Pide la lista de paneles y bases compatibles, la sensibilidad declarada y las condiciones de uso del detector."
+  ],
+  "mantenimiento": "Anota en la bitácora el punto atendido y el resultado de la prueba funcional que indique el fabricante para ese modelo.",
+  "normas": [
+    {
+      "id": "NOM-002-STPS-2010",
+      "texto": "Guía de referencia IV · detección de incendio.",
+      "url": "https://dof.gob.mx/normasOficiales/4228/stps/stps.htm"
+    }
+  ],
+  "faq": [
+    [
+      "¿Cómo clasifica la NOM-002-STPS-2010 a los detectores de humo?",
+      "La Guía de Referencia IV (apartado IV.1, pág. 38, orientativa y no obligatoria) los incluye dentro de los detectores de incendio junto con los de calor, gases de combustión, flama y otros."
+    ],
+    [
+      "¿Qué diferencia funcional tiene un detector de humo fotoeléctrico frente a uno térmico?",
+      "El fotoeléctrico responde a partículas visibles de humo en la cámara óptica, mientras el térmico responde a cambios de temperatura según el diseño del fabricante."
+    ],
+    [
+      "¿Sirve cualquier detector fotoeléctrico para un panel de alarma ya instalado?",
+      "No, antes de comprar debes confirmar el modelo exacto del panel existente y comprobar en la ficha del fabricante si requiere dispositivo convencional o direccionable compatible."
+    ],
+    [
+      "¿Por qué conviene evitar colocar un detector fotoeléctrico directo sobre vapor o polvo denso?",
+      "Porque vapores de cocina o polvo en suspensión pueden provocar falsas alarmas; describe esas condiciones en el levantamiento para evaluar la tecnología adecuada."
+    ],
+    [
+      "¿Dónde verifico la sensibilidad y el área de cobertura de un detector?",
+      "En la ficha técnica y manual de instalación del fabricante del modelo, contrastados con la altura de plafón y ventilación del inmueble."
+    ],
+    [
+      "¿Qué elementos complementan al detector en un sistema completo?",
+      "El panel de control, bases de montaje, estaciones manuales de disparo y dispositivos de notificación audible y visible (sirenas y estrobos)."
+    ],
+    [
+      "¿Qué debo preguntar sobre el mantenimiento de detectores fotoeléctricos?",
+      "Pregunta cómo se realiza la limpieza de cámara, la prueba funcional con el panel y el registro individual de cada dispositivo revisado."
+    ],
+    [
+      "¿Qué datos reunir para cotizar detectores fotoeléctricos en CDMX?",
+      "Superficie y altura de plafón, plano de áreas cerradas, presencia de polvo o vapor, modelo de panel si ya existe uno y cantidad estimada de puntos."
+    ]
+  ],
+  "imagen": {
+    "src": "catalogo/detector-humo-fotoelectrico",
+    "alt": "Detector de humo fotoeléctrico circular blanco mate visto desde abajo con rejilla perimetral de entrada de humo y pequeño indicador LED",
+    "origen": "ia",
+    "licencia": "render-propio"
+  },
+  "solucion": "/soluciones/oficinas-y-corporativos",
+  "servicio": "/servicios/instalacion-de-sistemas",
+  "modulos": [
+    "Detector Fotoeléctrico",
+    "Detección de Humo",
+    "Bombero CDMX"
+  ],
+  "descripcion": "Revisa el detector fotoeléctrico para detección de humo: clasificación orientativa Guía IV NOM-002, compatibilidad de panel y datos en Bombero CDMX.",
+  "publicable": true,
+  "h1": "Detector de humo fotoeléctrico: ficha técnica y compatibilidad en CDMX",
+  "badges": [
+    "Tipo: Detector óptico de partículas de humo",
+    "Clasificación (Guía IV.1 orientativa): Detector de humo",
+    "Uso: Oficinas, pasillos, bodegas y áreas cerradas"
+  ],
+  "secciones": [
+    "Especificaciones de referencia y datos del fabricante",
+    "Aplicaciones por inmueble en CDMX",
+    "Qué pedir al fabricante y validar con el panel",
+    "Ubicación en plafón y mantenimiento preventivo",
+    "Equipos y servicios relacionados",
+    "Preguntas frecuentes sobre el detector de humo fotoeléctrico"
+  ],
+  "enlaces": [
+    [
+      "/deteccion-y-alarma",
+      "sistemas de detección y alarma contra incendio"
+    ],
+    [
+      "/soluciones/oficinas-y-corporativos",
+      "detección de humo para oficinas y corporativos"
+    ],
+    [
+      "/servicios/instalacion-de-sistemas",
+      "instalación de sistemas de detección en CDMX"
+    ],
+    [
+      "/normativa-cdmx/nom-002-stps",
+      "guía de la NOM-002-STPS-2010 y Guía IV"
+    ]
+  ]
+}

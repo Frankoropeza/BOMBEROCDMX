@@ -1,0 +1,159 @@
+{
+  "ruta": "/extintores/co2-y-clase-k/clase-k-6-l",
+  "familiaPadre": "/extintores/co2-y-clase-k",
+  "tipo": "Extintor de químico húmedo · variante 6 L",
+  "claseDeFuego": "A, B y K",
+  "usoPrevisto": "Para una cocina comercial se puede cotizar un extintor de químico húmedo a partir de los equipos de cocción y del agente descrito por el fabricante.",
+  "specs": [
+    {
+      "nombre": "Referencia NOM-002 Guía VII (orientativa)",
+      "valor": "A, B y K",
+      "fuente": {
+        "cuaderno": "BOMBEROCDMX · Fuentes normativas",
+        "documento": "NOM-002-STPS-2010 · Tabla VII.1",
+        "pagina": 49,
+        "url": "https://dof.gob.mx/normasOficiales/4228/stps/stps.htm"
+      }
+    },
+    {
+      "nombre": "Altura máxima de colocación en centros de trabajo",
+      "valor": "1.50 m desde el piso hasta la parte más alta del extintor.",
+      "fuente": {
+        "cuaderno": "BOMBEROCDMX · Fuentes normativas",
+        "documento": "NOM-002-STPS-2010 · 7.17 f)",
+        "pagina": 10,
+        "url": "https://dof.gob.mx/normasOficiales/4228/stps/stps.htm"
+      }
+    },
+    {
+      "nombre": "Distancia máxima de recorrido en el centro de trabajo",
+      "valor": "Clase K: 10 m en riesgo ordinario y alto.",
+      "fuente": {
+        "cuaderno": "BOMBEROCDMX · Fuentes normativas",
+        "documento": "NOM-002-STPS-2010 · 7.17 d), Tabla 1",
+        "pagina": 10,
+        "url": "https://dof.gob.mx/normasOficiales/4228/stps/stps.htm"
+      }
+    },
+    {
+      "nombre": "Mantenimiento en centros de trabajo",
+      "valor": "Por lo menos una vez al año y como resultado de las revisiones mensuales. Sustitución temporal en la misma ubicación por un equipo de al menos el mismo tipo y capacidad.",
+      "fuente": {
+        "cuaderno": "BOMBEROCDMX · Fuentes normativas",
+        "documento": "NOM-002-STPS-2010 · 7.18",
+        "pagina": 10,
+        "url": "https://dof.gob.mx/normasOficiales/4228/stps/stps.htm"
+      }
+    },
+    {
+      "nombre": "Capacidad nominal y prestaciones del modelo",
+      "valor": "Según ficha del fabricante",
+      "fuente": "ficha del fabricante"
+    }
+  ],
+  "aplicaciones": [
+    "En un restaurante, enumera las freidoras y entrega un croquis que distinga la línea caliente de la zona de lavado."
+  ],
+  "cotizacion": [
+    "Pide la etiqueta con la clase K y el volumen nominal de agente que corresponde a la referencia ofertada."
+  ],
+  "mantenimiento": "Conserva el nombre del agente y la identificación del equipo para que el prestador documente la recarga correspondiente.",
+  "normas": [
+    {
+      "id": "NOM-002-STPS-2010",
+      "texto": "Guía de referencia VII · selección y características de los extintores. Documento informativo de aplicación orientativa.",
+      "url": "https://dof.gob.mx/normasOficiales/4228/stps/stps.htm"
+    },
+    {
+      "id": "NOM-154-SCFI-2005",
+      "texto": "Servicio de mantenimiento y recarga de extintores.",
+      "url": "https://dof.gob.mx/normasOficiales/791/NOM-154-SCFI-2005/NOM-154-SCFI-2005.htm"
+    },
+    {
+      "id": "NOM-002 · Guía VIII.2, pág. 53",
+      "texto": "Identificación del ingrediente activo, fórmula y porcentaje en los documentos que amparan el producto. Guía orientativa.",
+      "url": "https://dof.gob.mx/normasOficiales/4228/stps/stps.htm"
+    }
+  ],
+  "faq": [
+    [
+      "¿Qué agente indica la NOM-002 para fuegos clase K en cocinas?",
+      "La Tabla VII.1 de la Guía VII (pág. 49, orientativa) asocia el agente químico húmedo con fuegos clase K (aceites y grasas de cocina), además de A y B según el modelo."
+    ],
+    [
+      "¿Cuál es la distancia máxima de recorrido permitida hasta un extintor clase K?",
+      "La Tabla 1 del numeral 7.17 d) de la NOM-002 (pág. 10) fija un máximo de 10 m tanto en riesgo ordinario como en riesgo alto."
+    ],
+    [
+      "¿Qué parte de la cocina conviene describir?",
+      "Identifica los equipos de cocción y su distribución, en particular el área de freidoras."
+    ],
+    [
+      "¿El extintor clase K de 6 L sustituye al PQS en el área de comensales?",
+      "No, la unidad clase K atiende la zona de cocción, mientras que en almacenes, barra o comedor se evalúan otros agentes según los combustibles presentes."
+    ],
+    [
+      "¿Qué documentos del fabricante conviene solicitar para un clase K de 6 L?",
+      "Ficha técnica del modelo, instrucciones de uso y los documentos que amparan el producto con ingrediente activo, fórmula química y porcentaje (Guía VIII.2, pág. 53)."
+    ],
+    [
+      "¿Cada cuánto requiere mantenimiento en una cocina de centro de trabajo?",
+      "Al menos una vez por año conforme al numeral 7.18 de la NOM-002, manteniendo un equipo sustituto del mismo tipo y capacidad mientras dura el servicio."
+    ],
+    [
+      "¿Dónde verifico el intervalo de prueba hidrostática para un extintor clase K?",
+      "En la ficha técnica del fabricante y el marcado del recipiente, pues la Tabla VII.5 de la NOM-002 no incluye una fila específica para químico húmedo clase K."
+    ],
+    [
+      "¿Qué datos enviar para cotizar un extintor clase K de 6 L en CDMX?",
+      "Indica cantidad de unidades, tipo de equipos de cocción (freidoras, planchas), ubicación del soporte y si requieres señalización NOM-003."
+    ]
+  ],
+  "imagen": {
+    "src": "catalogo/extintor-clase-k-6-l",
+    "alt": "Extintor portátil Clase K de 6 litros en cilindro de acero inoxidable cepillado con manómetro y lanza metálica fina para cocina comercial",
+    "origen": "ia",
+    "licencia": "render-propio"
+  },
+  "solucion": "/soluciones/restaurantes-y-cocinas",
+  "servicio": "/servicios/recarga-y-mantenimiento-de-extintores",
+  "modulos": [
+    "Extintor Clase K 6 L",
+    "Químico Húmedo CDMX",
+    "Bombero CDMX"
+  ],
+  "descripcion": "Conoce el extintor Clase K 6 L de químico húmedo CDMX para cocinas comerciales y freidoras: distancia máxima 10 m NOM-002 y revisión en Bombero CDMX.",
+  "publicable": true,
+  "h1": "Extintor Clase K 6 L: ficha técnica para cocinas comerciales en CDMX",
+  "badges": [
+    "Tipo: Portátil químico húmedo (acero inoxidable)",
+    "Clases (Guía VII.1 orientativa): A, B, K",
+    "Uso: Cocinas comerciales, freidoras y comedores"
+  ],
+  "secciones": [
+    "Especificaciones citadas y datos del fabricante",
+    "Aplicaciones en restaurantes, comedores y escuelas",
+    "Qué pedir al fabricante y revisar en la etiqueta",
+    "Distancia máxima de 10 m, colocación y mantenimiento",
+    "Equipos y normativa relacionados",
+    "Preguntas frecuentes sobre el extintor Clase K 6 L"
+  ],
+  "enlaces": [
+    [
+      "/soluciones/restaurantes-y-cocinas",
+      "extintores para restaurantes y cocinas en CDMX"
+    ],
+    [
+      "/extintores/co2-y-clase-k",
+      "catálogo de extintores CO2 y clase K"
+    ],
+    [
+      "/normativa-cdmx/establecimientos-mercantiles-cdmx",
+      "guía de la Ley de Establecimientos Mercantiles CDMX"
+    ],
+    [
+      "/servicios/recarga-y-mantenimiento-de-extintores",
+      "recarga y mantenimiento de extintores NOM-154"
+    ]
+  ]
+}

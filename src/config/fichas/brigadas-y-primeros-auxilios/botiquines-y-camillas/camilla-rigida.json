@@ -1,0 +1,125 @@
+{
+  "ruta": "/brigadas-y-primeros-auxilios/botiquines-y-camillas/camilla-rigida",
+  "familiaPadre": "/brigadas-y-primeros-auxilios/botiquines-y-camillas",
+  "tipo": "Camilla Rígida",
+  "h1": "Camilla rígida para brigada: ficha técnica de traslado en emergencias CDMX",
+  "badges": [
+    "Tipo: Tabla espinal rígida con correas",
+    "Señalización (NOM-003): Verde para equipo de auxilio",
+    "Uso: Brigadas de emergencia, escuelas, corporativos y naves"
+  ],
+  "secciones": [
+    "Especificaciones de referencia y datos del fabricante",
+    "Aplicaciones por inmueble y brigadas en CDMX",
+    "Qué pedir al fabricante sobre carga y accesorios",
+    "Almacenamiento, inspección y capacitación",
+    "Equipos y servicios relacionados",
+    "Preguntas frecuentes sobre la camilla rígida"
+  ],
+  "enlaces": [
+    [
+      "/brigadas-y-primeros-auxilios/botiquines-y-camillas",
+      "catálogo de botiquines y camillas en CDMX"
+    ],
+    [
+      "/brigadas-y-primeros-auxilios/botiquines-y-camillas/botiquin-de-brigada",
+      "botiquín de brigada de primeros auxilios"
+    ],
+    [
+      "/soluciones/condominios-y-edificios",
+      "equipo de brigada para condominios y torres"
+    ],
+    [
+      "/servicios/capacitacion-de-brigadas",
+      "capacitación práctica de brigadas"
+    ]
+  ],
+  "modulos": [
+    "Camilla Rígida",
+    "Traslado de Brigada",
+    "Bombero CDMX"
+  ],
+  "descripcion": "Consulta la camilla rígida para traslado de brigada en emergencias: correas de sujeción, compatibilidad y datos del fabricante en Bombero CDMX.",
+  "solucion": "/soluciones/condominios-y-edificios",
+  "servicio": "/servicios/capacitacion-de-brigadas",
+  "claseDeFuego": null,
+  "usoPrevisto": "La ficha del tablero y sus accesorios permite comprobar qué conjunto recibirá la brigada.",
+  "specs": [
+    {
+      "nombre": "Color de señalización del puesto de auxilio",
+      "valor": "Verde para condición segura y equipo de auxilio.",
+      "fuente": {
+        "cuaderno": "BOMBEROCDMX · Fuentes normativas",
+        "documento": "NOM-003-SEGOB-2011 · Tabla 1",
+        "pagina": 18,
+        "url": "https://dof.gob.mx/nota_detalle.php?codigo=5226545&fecha=23/12/2011"
+      }
+    },
+    {
+      "nombre": "Uso y práctica del personal que opera la camilla",
+      "valor": "Según criterio del responsable de seguridad y manual del fabricante.",
+      "fuente": "ficha del fabricante"
+    },
+    {
+      "nombre": "Capacidad de carga, dimensiones, material, correas e inmovilizador",
+      "valor": "Según ficha del fabricante",
+      "fuente": "ficha del fabricante"
+    }
+  ],
+  "aplicaciones": [
+    "Revisa el espacio de resguardo disponible antes de elegir entre soporte mural y gabinete."
+  ],
+  "cotizacion": [
+    "Solicita el peso propio, las medidas y la relación de correas incluidas en la entrega."
+  ],
+  "mantenimiento": "Identifica el manual del modelo antes de definir el procedimiento de limpieza del tablero.",
+  "normas": [
+    {
+      "id": "NOM-003-SEGOB-2011 · Tabla 1",
+      "texto": "Color de señalización del puesto de auxilio.",
+      "url": "https://dof.gob.mx/nota_detalle.php?codigo=5226545&fecha=23/12/2011"
+    }
+  ],
+  "faq": [
+    [
+      "¿Para qué se utiliza una camilla rígida en la brigada de un inmueble?",
+      "Sirve como superficie firme de inmovilización y traslado coordinado de una persona lesionada hacia zona segura o punto de entrega a servicios médicos."
+    ],
+    [
+      "¿Dónde verifico la capacidad máxima de carga y peso propio de la camilla?",
+      "En la ficha técnica del fabricante del modelo cotizado, donde también constan el largo, ancho y espesor del tablero."
+    ],
+    [
+      "¿Qué accesorios conviene confirmar al cotizar una camilla rígida?",
+      "Si incluye juego de correas de sujeción (o araña) y compatibilidad con inmovilizador craneal y soporte mural de resguardo."
+    ],
+    [
+      "¿Qué conviene revisar físicamente en la camilla durante inspecciones periódicas?",
+      "Integridad del tablero sin fisuras, estado de las aberturas de agarre, costuras y hebillas de las correas, y limpieza de la superficie."
+    ],
+    [
+      "¿Por qué es importante el entrenamiento de brigadistas antes de usarla?",
+      "Porque el levantamiento y sujeción incorrectos pueden agravar lesiones; su manejo forma parte de la práctica de la brigada del inmueble."
+    ],
+    [
+      "¿Dónde conviene resguardar una camilla rígida dentro de un edificio?",
+      "En un punto accesible, protegido del sol directo y señalizado, cerca de rutas de circulación amplias y del botiquín de brigada."
+    ],
+    [
+      "¿Todas las camillas rígidas son translúcidas a rayos X o flotantes?",
+      "No, esas propiedades dependen del material y diseño del fabricante; solicítalas explícitamente en la ficha técnica si tu operación las requiere."
+    ],
+    [
+      "¿Qué datos enviar para cotizar camillas rígidas en CDMX?",
+      "Indica cantidad de unidades, si requieres correas tipo araña, inmovilizador craneal o soporte mural y el giro del inmueble."
+    ]
+  ],
+  "imagen": {
+    "src": "catalogo/camilla-rigida",
+    "alt": "Camilla rígida tipo tabla espinal de polietileno naranja con aberturas perimetrales de agarre y tres correas negras con hebillas sobre fondo neutro",
+    "origen": "ia",
+    "licencia": "render-propio"
+  },
+  "publicable": true,
+  "fuente": "DATOS-BOMBEROCDMX-F2-L6"
+}

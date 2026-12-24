@@ -15,17 +15,17 @@ import CTABanner from '../components/CTABanner.astro'
 import BaseLayout from '../layouts/BaseLayout.astro'
 import { HERO_PORTADA, GUIAS_PORTADA, NAV } from '../config/site'
 import { FAMILIAS_PORTADA } from '../config/catalogo'
-import { publicables } from '../lib/rutas'
+import { porRuta } from '../lib/rutas'
 import { buildMeta, nodosPagina } from '../lib/seo'
-const paginas = publicables()
-const entrada = paginas.find(p => p.ruta === '/')!
-const meta = buildMeta(entrada.ruta, entrada.modulos!, entrada.descripcion!)
-const h2 = entrada.preview!.secciones
+const entrada = porRuta.get('/')
+if (!entrada?.preview) throw new Error('Portada sin configuración editorial')
+const meta = buildMeta(entrada)
+const h2 = entrada.preview.secciones
 const menu = NAV.map(({href,text,sub}) => ({href,text,sub}))
 const lista = FAMILIAS_PORTADA.map(f => ({ruta:f.href, nombre:f.title}))
 const nodos = nodosPagina('/', meta, {lista, encabezado:entrada.consulta})
 ---
-<BaseLayout {entrada}>
+<BaseLayout {entrada} {meta}>
   <Hero title={HERO_PORTADA.title} ctas={HERO_PORTADA.ctas} badge={HERO_PORTADA.badge} accent={HERO_PORTADA.accent} subtitle={HERO_PORTADA.subtitle} descRight={HERO_PORTADA.descRight}/>
   <SectionMenu items={menu}/>
   <CatalogoFichas/>

@@ -1,0 +1,115 @@
+{
+  "ruta": "/normativa-cdmx/ley-proteccion-civil-cdmx",
+  "consulta": "ley de gestion integral de riesgos y proteccion civil cdmx",
+  "estado": "aprobada",
+  "preview": {
+    "fuente": "DATOS-BOMBEROCDMX-F1-L6",
+    "h1": "Ley de Gestión Integral de Riesgos y Protección Civil de la CDMX",
+    "resumen": "El artículo 58 distingue el uso del inmueble. Localiza su fracción antes de comparar la vigencia con la revalidación prevista en la ley mercantil.",
+    "modulos": [
+      "Ley Protección Civil CDMX",
+      "Artículos 58 y 62",
+      "Bombero CDMX"
+    ],
+    "descripcion": "Guía de la Ley Protección Civil CDMX: artículos 58 y 62 sobre Programa Interno, vigencias y póliza de seguro explicados en detalle por Bombero CDMX.",
+    "secciones": [
+      "Versión consultada y alcance de esta guía en la CDMX",
+      "Artículo 58: inmuebles que implementan Programa Interno y vigencias",
+      "Artículo 62: póliza de seguro de responsabilidad civil no cancelable",
+      "Diferencia de plazos con la Ley de Establecimientos Mercantiles",
+      "Relación con el equipo contra incendio y los servicios de apoyo",
+      "Preguntas frecuentes sobre la Ley de Protección Civil en CDMX"
+    ],
+    "enlaces": [
+      [
+        "/servicios/programa-interno-proteccion-civil",
+        "servicio de acompañamiento para Programa Interno de Protección Civil"
+      ],
+      [
+        "/normativa-cdmx/establecimientos-mercantiles-cdmx",
+        "guía de la Ley de Establecimientos Mercantiles de la CDMX"
+      ],
+      [
+        "/soluciones/condominios-y-edificios",
+        "soluciones contra incendio para condominios y edificios en CDMX"
+      ],
+      [
+        "/catalogo",
+        "catálogo de equipo contra incendio para inmuebles en CDMX"
+      ]
+    ],
+    "faq": [
+      [
+        "¿Qué versión de la Ley de Protección Civil de la CDMX cita esta guía?",
+        "Esta guía cita el texto consultado en la Consejería Jurídica de la CDMX con última reforma del 28 de abril de 2023, e invita a revisar reformas posteriores ante la autoridad."
+      ],
+      [
+        "¿Los condominios y unidades habitacionales están en el artículo 58?",
+        "Sí, la fracción I del artículo 58 incluye a las unidades habitacionales y conjuntos condominales por parte de propietarios, poseedores o administradores, con vigencia de 5 años en el texto consultado."
+      ],
+      [
+        "¿Cómo determina la ley si un establecimiento mercantil requiere Programa Interno?",
+        "La fracción IV del artículo 58 señala a los establecimientos mercantiles de mediano y alto riesgo conforme al resultado que arroje el cuestionario clasificatorio de nivel de riesgo."
+      ],
+      [
+        "¿Qué vigencia señala el artículo 58 para establecimientos industriales?",
+        "La fracción IV BIS del artículo 58 indica una vigencia de 2 años para establecimientos industriales de mediano y alto riesgo en el texto consultado."
+      ],
+      [
+        "¿Qué vigencia señala el artículo 58 para inmuebles de servicio público?",
+        "La fracción II del artículo 58 establece una vigencia de 3 años para inmuebles de servicio público en la versión consultada."
+      ],
+      [
+        "¿Qué exige el artículo 62 respecto al seguro del inmueble?",
+        "El artículo 62 establece que los obligados a contar con un Programa Interno deberán contratar una Póliza de Seguro de Responsabilidad Civil no cancelable."
+      ],
+      [
+        "¿Qué plazos mencionan las dos leyes para el Programa Interno?",
+        "El artículo 58 de la LGIRPC menciona vigencias de 5, 3 y 2 años según la fracción, y el artículo 10, fracción XI, de la ley mercantil menciona revalidación cada dos años. Confirma ante la Alcaldía o la SGIRPC qué plazo corresponde a tu inmueble."
+      ],
+      [
+        "¿En qué apoya Bombero CDMX respecto al Programa Interno?",
+        "Apoyamos en la identificación de equipamiento contra incendio, señalización y servicios de mantenimiento o capacitación vinculados al inmueble, sin sustituir el registro oficial ante la autoridad."
+      ]
+    ],
+    "guia": {
+      "pasajes": [
+        "habitacional",
+        "publico",
+        "mercantil",
+        "industrial",
+        "seguro",
+        "revalidacion"
+      ],
+      "corto": "Identifica primero la fracción del artículo 58 que describe el inmueble y lee su vigencia en esa versión de la ley."
+    },
+    "foto": {
+      "direccion": "catalogo",
+      "nombre": "ley-proteccion-civil-cdmx"
+    },
+    "bloques": [
+      {
+        "texto": "Esta guía utiliza la versión de la Consejería Jurídica con última reforma del 28/04/2023. Identifica el uso del inmueble antes de consultar su fracción."
+      },
+      {
+        "texto": "Las fracciones I, II, IV y IV BIS distinguen unidades habitacionales y conjuntos condominales, inmuebles de servicio público y establecimientos mercantiles o industriales. La tabla reproduce cada supuesto."
+      },
+      {
+        "texto": "El artículo 62 señala una póliza de seguro de responsabilidad civil no cancelable para quienes estén obligados a contar con Programa Interno."
+      },
+      {
+        "texto": "La ley mercantil habla de revalidación cada dos años. La ley de gestión de riesgos indica vigencias de cinco, tres o dos años según el supuesto. Confirma con tu Alcaldía o con la SGIRPC qué disposición y versión corresponden a tu inmueble."
+      },
+      {
+        "texto": "Lleva la descripción del uso del inmueble y las versiones de los artículos a tu consulta. Para el equipo, distingue qué unidades pertenecen a cada área."
+      }
+    ]
+  },
+  "variantesDescripcion": [
+    [
+      "Ley de Protección Civil en CDMX"
+    ],
+    [],
+    []
+  ]
+}

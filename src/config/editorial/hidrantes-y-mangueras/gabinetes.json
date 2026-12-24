@@ -1,0 +1,94 @@
+{
+  "ruta": "/hidrantes-y-mangueras/gabinetes",
+  "consulta": "gabinetes y accesorios para extintores cdmx",
+  "estado": "aprobada",
+  "preview": {
+    "fuente": "SEO-BOMBEROCDMX-F1-L4 §3 · DATOS-BOMBEROCDMX-F1-L4",
+    "h1": "Gabinetes contra incendio para hidrantes en CDMX",
+    "resumen": "El gabinete aloja la manguera y los accesorios del punto de conexión para mantenerlos juntos e identificables.",
+    "modulos": [
+      "Gabinetes Contra Incendio",
+      "Hidrante en Muro",
+      "Bombero CDMX"
+    ],
+    "descripcion": "Conoce los gabinetes contra incendio para hidrante en muro: sobreponer o empotrar con espacio para manguera y válvula en CDMX con Bombero CDMX.",
+    "faq": [
+      [
+        "¿Qué función cumple un gabinete contra incendio en un edificio?",
+        "Resguarda la manguera, válvula y accesorios contra polvo, golpes y manipulación indebida, manteniéndolos visibles y listos para uso en emergencia."
+      ],
+      [
+        "¿Qué diferencia hay entre un gabinete de sobreponer y uno de empotrar?",
+        "El de sobreponer se fija directamente sobre el muro terminado; el de empotrar se aloja dentro de un nicho constructivo para sobresalir menos en el pasillo."
+      ],
+      [
+        "¿Qué ventaja ofrece la puerta con cristal o acrílico transparente?",
+        "Permite inspeccionar visualmente desde fuera que la manguera, la válvula y el chiflón estén completos y en buen estado sin abrir el gabinete."
+      ],
+      [
+        "¿Un gabinete puede alojar únicamente manguera o también extintor?",
+        "Existen modelos diseñados solo para manguera y válvula, y gabinetes combinados con compartimento adicional para extintor portátil."
+      ],
+      [
+        "¿En qué tipo de inmuebles se instalan gabinetes para hidrantes?",
+        "En edificios corporativos, condominios, centros comerciales, escuelas, hoteles, estacionamientos y bodegas con red hidráulica contra incendio."
+      ],
+      [
+        "¿Qué datos revisar al cotizar gabinetes contra incendio en CDMX?",
+        "Verifica el tipo de montaje (sobreponer o empotrar), dimensiones del equipo que alojará, tipo de puerta, material y ficha técnica del fabricante."
+      ],
+      [
+        "¿Qué datos del inmueble conviene aportar al cotizar el gabinete?",
+        "Describe el punto de conexión, el espacio disponible, el sentido de apertura y el equipo que se guardará."
+      ],
+      [
+        "¿Se puede consultar el gabinete junto con la manguera y la válvula?",
+        "Sí, en el catálogo de hidrantes y mangueras de Bombero CDMX puedes revisar ambos componentes para integrarlos en tu consulta."
+      ]
+    ],
+    "secciones": [
+      "Para qué sirve un gabinete contra incendio",
+      "Gabinetes de sobreponer frente a empotrar",
+      "Puerta con cristal, puerta ciega y acabados",
+      "Qué equipo aloja un gabinete para hidrante",
+      "Qué revisar al cotizar gabinetes en CDMX",
+      "Preguntas frecuentes sobre gabinetes contra incendio"
+    ],
+    "enlaces": [
+      [
+        "/hidrantes-y-mangueras",
+        "hidrantes, mangueras y válvulas contra incendio en CDMX"
+      ],
+      [
+        "/extintores",
+        "extintores portátiles en CDMX"
+      ],
+      [
+        "/senalizacion-proteccion-civil",
+        "señalización de protección civil para equipos contra incendio"
+      ],
+      [
+        "/contacto",
+        "contacto de Bombero CDMX"
+      ]
+    ],
+    "familia": {
+      "aplicacion": "En un inmueble con hidrantes, registra la ubicación y el espacio destinado al gabinete.",
+      "cotizacion": "Indica qué piezas debe alojar y pide las dimensiones de montaje en la ficha del fabricante.",
+      "parrafos": [
+        "El gabinete resguarda los componentes de la estación junto al punto de conexión.",
+        "El de sobreponer se fija sobre el muro. El de empotrar ocupa un nicho previsto en el edificio.",
+        "La puerta transparente permite identificar el equipo desde el pasillo. Revisa material, acabado y sentido de apertura.",
+        "La distribución interior depende de la manguera, la válvula y los accesorios que alojará.",
+        "Indica el tipo de montaje y compara las dimensiones útiles del gabinete con las del conjunto."
+      ],
+      "normas": [
+        "NOM-002-STPS-2010"
+      ]
+    },
+    "foto": {
+      "direccion": "catalogo",
+      "nombre": "gabinetes"
+    }
+  }
+}

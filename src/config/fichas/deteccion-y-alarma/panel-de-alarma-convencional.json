@@ -1,0 +1,135 @@
+{
+  "ruta": "/deteccion-y-alarma/panel-de-alarma-convencional",
+  "familiaPadre": "/deteccion-y-alarma",
+  "tipo": "Panel de alarma convencional contra incendio",
+  "h1": "Panel de alarma convencional contra incendio: ficha técnica por zonas en CDMX",
+  "fuente": "DATOS-BOMBEROCDMX-F2-L8",
+  "badges": [
+    "Tipo: Central de control de alarma por zonas",
+    "Normativa: Acceso libre (NOM-002 7.14) y señalización roja (NOM-003)",
+    "Uso: Comercios, escuelas, oficinas y condominios medianos"
+  ],
+  "secciones": [
+    "Especificaciones de referencia y datos del fabricante",
+    "Aplicaciones por tipo de inmueble en CDMX",
+    "Qué pedir al fabricante sobre zonas, baterías y compatibilidad",
+    "Ubicación despejada y bitácora de pruebas",
+    "Equipos y servicios relacionados",
+    "Preguntas frecuentes sobre el panel de alarma convencional"
+  ],
+  "enlaces": [
+    [
+      "/deteccion-y-alarma",
+      "sistemas de detección y alarma contra incendio"
+    ],
+    [
+      "/deteccion-y-alarma/estacion-manual-de-alarma",
+      "estación manual de disparo de alarma"
+    ],
+    [
+      "/soluciones/condominios-y-edificios",
+      "detección y alarma para condominios y edificios"
+    ],
+    [
+      "/servicios/instalacion-de-sistemas",
+      "instalación de paneles de alarma en CDMX"
+    ]
+  ],
+  "modulos": [
+    "Panel Convencional",
+    "Central de Alarma",
+    "Bombero CDMX"
+  ],
+  "descripcion": "Consulta el panel convencional como central de alarma por zonas: acceso libre NOM-002 7.14, respaldo eléctrico y ficha técnica en Bombero CDMX.",
+  "solucion": "/soluciones/condominios-y-edificios",
+  "servicio": "/servicios/instalacion-de-sistemas",
+  "claseDeFuego": null,
+  "usoPrevisto": "Un panel convencional identifica por zona las señales de alarma. Se cotiza para inmuebles cuya administración necesita distinguir pisos o áreas.",
+  "specs": [
+    {
+      "nombre": "Acceso libre y despejado",
+      "valor": "Prohibir y evitar almacenar materiales u objetos que obstruyan el acceso al equipo contra incendio o dispositivos de alarma.",
+      "fuente": {
+        "cuaderno": "BOMBEROCDMX · Fuentes normativas",
+        "documento": "NOM-002-STPS-2010 · 7.14",
+        "pagina": 9,
+        "url": "https://dof.gob.mx/normasOficiales/4228/stps/stps.htm"
+      }
+    },
+    {
+      "nombre": "Color de identificación del equipo",
+      "valor": "Rojo identifica equipo contra incendio.",
+      "fuente": {
+        "cuaderno": "BOMBEROCDMX · Fuentes normativas",
+        "documento": "NOM-003-SEGOB-2011 · Tabla 1",
+        "pagina": 18,
+        "url": "https://dof.gob.mx/nota_detalle.php?codigo=5226545&fecha=23/12/2011"
+      }
+    },
+    {
+      "nombre": "Número de zonas, circuitos NAC, baterías de respaldo y compatibilidad",
+      "valor": "Según ficha del fabricante",
+      "fuente": "ficha del fabricante"
+    }
+  ],
+  "aplicaciones": [
+    "Para un condominio, describe qué áreas necesita reconocer el personal desde el tablero cuando llegue un aviso."
+  ],
+  "cotizacion": [
+    "Número de pisos o áreas a separar por zona, cantidad aproximada de detectores, estaciones manuales y sirenas, y si sustituye un tablero existente."
+  ],
+  "mantenimiento": "Mantén al día la correspondencia entre circuitos, etiquetas del tablero y áreas del plano.",
+  "normas": [
+    {
+      "id": "NOM-002-STPS-2010 · 7.14",
+      "texto": "Acceso libre y despejado",
+      "url": "https://dof.gob.mx/normasOficiales/4228/stps/stps.htm"
+    },
+    {
+      "id": "NOM-003-SEGOB-2011 · Tabla 1",
+      "texto": "Color de identificación del equipo",
+      "url": "https://dof.gob.mx/nota_detalle.php?codigo=5226545&fecha=23/12/2011"
+    }
+  ],
+  "faq": [
+    [
+      "¿Cómo funciona un panel de alarma convencional por zonas?",
+      "Agrupa detectores y estaciones manuales en circuitos llamados zonas, indicando en el tablero en qué zona se produjo la alarma o una falla."
+    ],
+    [
+      "¿Cuándo suele evaluarse un panel convencional frente a uno direccionable?",
+      "En inmuebles pequeños o medianos donde basta identificar el área o nivel por zona; cuando se requiere ubicar el punto exacto de cada sensor se evalúa un sistema direccionable."
+    ],
+    [
+      "¿Qué exige la NOM-002 numeral 7.14 sobre la ubicación del panel?",
+      "Que no se almacenen materiales ni se coloquen objetos que obstruyan o interfieran el acceso inmediato al equipo de alarma (pág. 9)."
+    ],
+    [
+      "¿Qué debo confirmar en la ficha del fabricante sobre el respaldo eléctrico?",
+      "El voltaje y capacidad de las baterías requeridas y la autonomía declarada en reposo y alarma para el modelo cotizado."
+    ],
+    [
+      "¿Puedo conectar detectores de cualquier marca a un panel convencional?",
+      "Solo los dispositivos listados como compatibles en la documentación técnica del fabricante del panel."
+    ],
+    [
+      "¿Dónde conviene instalar el panel de control dentro de un edificio?",
+      "En un punto accesible, visible y supervisado —como recepción o caseta de vigilancia— donde el personal escuche y lea de inmediato los indicadores."
+    ],
+    [
+      "¿Qué información debe quedar documentada junto al panel tras instalarlo?",
+      "Un plano o tabla de zonas que indique exactamente qué áreas cubre cada circuito, además del manual de operación y las llaves del gabinete."
+    ],
+    [
+      "¿Qué datos enviar para cotizar un panel convencional en CDMX?",
+      "Número de pisos o áreas a separar por zona, cantidad aproximada de detectores, estaciones manuales y sirenas, y si sustituye un tablero existente."
+    ]
+  ],
+  "imagen": {
+    "src": "catalogo/panel-alarma-convencional",
+    "alt": "Panel de control de alarma contra incendio metálico rojo de pared con puerta cerrada, cerradura de llave y mirilla con indicadores luminosos",
+    "origen": "ia",
+    "licencia": "render-propio"
+  },
+  "publicable": true
+}

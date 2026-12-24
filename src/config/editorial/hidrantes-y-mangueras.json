@@ -1,0 +1,101 @@
+{
+  "ruta": "/hidrantes-y-mangueras",
+  "consulta": "hidrantes y mangueras contra incendio cdmx",
+  "estado": "aprobada",
+  "preview": {
+    "fuente": "SEO-BOMBEROCDMX-F1-L4 §3 · DATOS-BOMBEROCDMX-F1-L4",
+    "h1": "Hidrantes y mangueras contra incendio en CDMX",
+    "resumen": "Los hidrantes ofrecen puntos de conexión a la red contra incendio. Las mangueras conducen el agua desde esa conexión.",
+    "modulos": [
+      "Hidrantes y Mangueras CDMX",
+      "Red Hidráulica",
+      "Bombero CDMX"
+    ],
+    "descripcion": "Consulta hidrantes y mangueras CDMX para la red hidráulica contra incendio: válvulas, boquillas, acoples y gabinetes técnicos en Bombero CDMX.",
+    "faq": [
+      [
+        "¿Para qué sirve una estación de hidrante con manguera en un inmueble?",
+        "Permite suministrar agua desde la red contra incendio del edificio para apoyar el control de un incendio por brigadas capacitadas o bomberos."
+      ],
+      [
+        "¿Qué piezas principales integran el equipo de hidrante y manguera?",
+        "Incluye manguera contra incendio con acoples, boquilla o chiflón regulable, válvula angular y, por lo general, un gabinete metálico para proteger el conjunto."
+      ],
+      [
+        "¿Qué inmuebles en CDMX suelen contar con red de hidrantes?",
+        "Edificios corporativos, condominios de gran altura, plazas comerciales, hospitales, bodegas y naves industriales conforme a su diseño de protección contra incendios."
+      ],
+      [
+        "¿Qué diferencia hay entre la manguera y la boquilla o chiflón?",
+        "La manguera conduce el agua desde la válvula de la red hasta el punto de aplicación; la boquilla o chiflón controla la salida en chorro directo o niebla según el diseño del modelo."
+      ],
+      [
+        "¿Por qué es importante verificar la compatibilidad de roscas y acoples?",
+        "Los acoples de la manguera, la válvula y la boquilla deben coincidir en diámetro y tipo de cuerda para evitar fugas o imposibilidad de conexión durante una emergencia."
+      ],
+      [
+        "¿Qué documentación pedir al cotizar mangueras y válvulas?",
+        "Solicita la ficha técnica del fabricante, materiales del acople y recubrimiento, instrucciones de cuidado, condiciones de cobertura del fabricante y documento de conformidad del producto del modelo cuando exista."
+      ],
+      [
+        "¿Dónde se resguardan normalmente las mangueras de hidrante?",
+        "En gabinetes metálicos de sobreponer o empotrar que las protegen del polvo, golpes y deterioro sin impedir su acceso rápido."
+      ],
+      [
+        "¿Qué tema aborda la norma para centros de trabajo?",
+        "La NOM-002-STPS-2010 se refiere a las condiciones de seguridad para la prevención y protección contra incendios en centros de trabajo."
+      ]
+    ],
+    "secciones": [
+      "Componentes de una estación de hidrante y manguera",
+      "Mangueras contra incendio, acoples y boquillas",
+      "Válvulas angulares y accesorios de red hidráulica",
+      "Gabinetes de resguardo para hidrantes",
+      "Qué revisar al cotizar equipo hidráulico en CDMX",
+      "Preguntas frecuentes sobre hidrantes y mangueras"
+    ],
+    "enlaces": [
+      [
+        "/hidrantes-y-mangueras/gabinetes",
+        "gabinetes contra incendio para hidrante en muro"
+      ],
+      [
+        "/catalogo",
+        "catálogo general de equipo contra incendio en CDMX"
+      ],
+      [
+        "/equipo-para-bomberos",
+        "equipo de protección personal para bomberos en CDMX"
+      ],
+      [
+        "/contacto",
+        "contacto de Bombero CDMX"
+      ]
+    ],
+    "familia": {
+      "aplicacion": "Para una bodega o un edificio con red de agua contra incendio, identifica el punto de conexión existente.",
+      "cotizacion": "Describe las conexiones, la manguera y sus accesorios para pedir una propuesta compatible.",
+      "parrafos": [
+        "La estación reúne el punto de conexión, una válvula y la manguera con sus accesorios.",
+        "La manguera conduce el agua. Los acoples unen las piezas y la boquilla dirige la salida.",
+        "La válvula angular conecta la manguera a la red. Identifica las conexiones existentes antes de comparar accesorios.",
+        "El gabinete reúne la manguera y sus accesorios junto al punto de conexión.",
+        "Pide la ficha de la manguera, las conexiones y la boquilla para comparar el conjunto."
+      ],
+      "normas": [
+        "NOM-002-STPS-2010"
+      ]
+    },
+    "foto": {
+      "direccion": "catalogo",
+      "nombre": "hidrantes-y-mangueras"
+    }
+  },
+  "variantesDescripcion": [
+    [
+      "hidrantes y mangueras en CDMX"
+    ],
+    [],
+    []
+  ]
+}

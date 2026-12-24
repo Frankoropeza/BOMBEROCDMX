@@ -1,0 +1,159 @@
+{
+  "ruta": "/extintores/pqs/9-kg",
+  "familiaPadre": "/extintores/pqs",
+  "tipo": "Extintor PQS de 9 kg",
+  "claseDeFuego": "ABC o BC, según formulación",
+  "usoPrevisto": "La ficha permite a compras de una bodega comparar propuestas de extintores portátiles con la misma capacidad nominal de polvo.",
+  "specs": [
+    {
+      "nombre": "Referencia NOM-002 Guía VII (orientativa)",
+      "valor": "Tipo I/II · 4.5 a 27.2 kg · alcance mínimo 3.0 m · descarga 8 a 25 s · manguera mínima 40/50 cm.",
+      "fuente": {
+        "cuaderno": "BOMBEROCDMX · Fuentes normativas",
+        "documento": "NOM-002-STPS-2010 · Tabla VII.2",
+        "pagina": 49,
+        "url": "https://dof.gob.mx/normasOficiales/4228/stps/stps.htm"
+      }
+    },
+    {
+      "nombre": "Clases de fuego por formulación",
+      "valor": "Polvo ABC para A, B y C. Polvo BC para B y C.",
+      "fuente": {
+        "cuaderno": "BOMBEROCDMX · Fuentes normativas",
+        "documento": "NOM-002-STPS-2010 · Tabla VII.1",
+        "pagina": 49,
+        "url": "https://dof.gob.mx/normasOficiales/4228/stps/stps.htm"
+      }
+    },
+    {
+      "nombre": "Altura máxima de colocación en centros de trabajo",
+      "valor": "1.50 m desde el piso hasta la parte más alta del extintor.",
+      "fuente": {
+        "cuaderno": "BOMBEROCDMX · Fuentes normativas",
+        "documento": "NOM-002-STPS-2010 · 7.17 f)",
+        "pagina": 10,
+        "url": "https://dof.gob.mx/normasOficiales/4228/stps/stps.htm"
+      }
+    },
+    {
+      "nombre": "Mantenimiento en centros de trabajo",
+      "valor": "Por lo menos una vez al año y como resultado de las revisiones mensuales. Sustitución temporal en la misma ubicación por un equipo de al menos el mismo tipo y capacidad.",
+      "fuente": {
+        "cuaderno": "BOMBEROCDMX · Fuentes normativas",
+        "documento": "NOM-002-STPS-2010 · 7.18",
+        "pagina": 10,
+        "url": "https://dof.gob.mx/normasOficiales/4228/stps/stps.htm"
+      }
+    },
+    {
+      "nombre": "Capacidad nominal y prestaciones del modelo",
+      "valor": "Según ficha del fabricante",
+      "fuente": "ficha del fabricante"
+    }
+  ],
+  "aplicaciones": [
+    "En almacenes, indica si el punto propuesto se encuentra junto a un andén, un pasillo de racks o un recinto separado."
+  ],
+  "cotizacion": [
+    "Pide la longitud efectiva de la manguera y la referencia de la boquilla incluidas en el conjunto."
+  ],
+  "mantenimiento": "Al recibir el equipo del servicio, coteja su identificación con la orden y registra qué componentes se sustituyeron.",
+  "normas": [
+    {
+      "id": "NOM-002-STPS-2010",
+      "texto": "Guía de referencia VII · selección y características de los extintores. Documento informativo de aplicación orientativa.",
+      "url": "https://dof.gob.mx/normasOficiales/4228/stps/stps.htm"
+    },
+    {
+      "id": "NOM-154-SCFI-2005",
+      "texto": "Servicio de mantenimiento y recarga de extintores.",
+      "url": "https://dof.gob.mx/normasOficiales/791/NOM-154-SCFI-2005/NOM-154-SCFI-2005.htm"
+    },
+    {
+      "id": "NOM-002 · Guía VIII.2, pág. 53",
+      "texto": "Identificación del ingrediente activo, fórmula y porcentaje en los documentos que amparan el producto. Guía orientativa.",
+      "url": "https://dof.gob.mx/normasOficiales/4228/stps/stps.htm"
+    }
+  ],
+  "faq": [
+    [
+      "¿Cuándo conviene evaluar un PQS de 9 kg en lugar de uno de 4.5 o 6 kg?",
+      "Suele evaluarse en bodegas, estacionamientos o talleres donde se busca mayor cantidad de agente portátil en un cilindro portátil. Comprueba el peso cargado del modelo antes de seleccionarlo."
+    ],
+    [
+      "¿Un extintor de 9 kg requiere carro con ruedas según la NOM-002?",
+      "No, la Tabla VII.2 (pág. 49, orientativa) indica que los extintores de más de 20 kg deben ser móviles sobre ruedas; el de 9 kg sigue siendo portátil."
+    ],
+    [
+      "¿Qué longitud de manguera y alcance señala la Guía VII para el formato de 9 kg?",
+      "Al estar en el rango de 4.5 a 27.2 kg de la Tabla VII.2 (orientativa), la referencia es alcance mínimo de 3.0 m, descarga de 8 a 25 s y manguera de 40 o 50 cm."
+    ],
+    [
+      "¿Qué conviene revisar sobre el soporte de muro para un cilindro de 9 kg?",
+      "Verifica en la ficha del fabricante el peso total cargado del equipo para asegurar fijación adecuada en el muro o columna sin rebasar 1.50 m de altura máxima."
+    ],
+    [
+      "¿Qué distancia máxima de recorrido aplica en riesgo alto con un PQS de 9 kg?",
+      "Conforme a la Tabla 1 de la NOM-002 (pág. 10), 23 m para clases A, C y D, y 10 m para clase B en equipos portátiles de riesgo alto."
+    ],
+    [
+      "¿Qué pasa con la protección del almacén cuando los PQS de 9 kg salen a recarga?",
+      "El numeral 7.18 de la NOM-002 prevé su reemplazo en la misma ubicación por otros equipos de al menos el mismo tipo y capacidad durante el servicio."
+    ],
+    [
+      "¿Qué información química del polvo debe respaldar el proveedor?",
+      "La Guía VIII.2 (pág. 53) indica que la documentación del producto debe detallar el nombre del ingrediente activo, fórmula química y porcentaje de agente extintor."
+    ],
+    [
+      "¿Qué datos incluir al cotizar extintores PQS de 9 kg para una bodega?",
+      "Indica superficie de la nave, grado de riesgo si está clasificado, cantidad de unidades y si requieres soportes, gabinetes o señalización roja NOM-003."
+    ]
+  ],
+  "imagen": {
+    "src": "catalogo/extintor-pqs-9-kg",
+    "alt": "Extintor portátil de polvo químico seco 9 kg de mayor diámetro en acero rojo liso con manómetro, válvula y manguera negra sobre fondo neutro",
+    "origen": "ia",
+    "licencia": "render-propio"
+  },
+  "solucion": "/soluciones/industria-y-bodegas",
+  "servicio": "/servicios/recarga-y-mantenimiento-de-extintores",
+  "modulos": [
+    "Extintor PQS 9 kg",
+    "Mayor Capacidad CDMX",
+    "Bombero CDMX"
+  ],
+  "descripcion": "Conoce el extintor PQS 9 kg de mayor capacidad CDMX: especificaciones citadas de la Guía VII NOM-002, colocación y mantenimiento en Bombero CDMX.",
+  "publicable": true,
+  "h1": "Extintor PQS 9 kg: ficha técnica de mayor capacidad portátil en CDMX",
+  "badges": [
+    "Tipo: Portátil PQS alta capacidad",
+    "Clases (Guía VII.1 orientativa): A, B, C o B, C",
+    "Uso: Bodegas, estacionamientos y talleres"
+  ],
+  "secciones": [
+    "Parámetros de referencia y fuentes",
+    "Inmuebles donde suele evaluarse el formato de 9 kg",
+    "Qué confirmar en la ficha del fabricante",
+    "Ergonomía de colocación y mantenimiento anual",
+    "Comparativa con 6 kg y móvil 50 kg",
+    "Preguntas frecuentes sobre el extintor PQS 9 kg"
+  ],
+  "enlaces": [
+    [
+      "/extintores/pqs",
+      "familia de extintores PQS en CDMX"
+    ],
+    [
+      "/soluciones/industria-y-bodegas",
+      "extintores para industria y bodegas en CDMX"
+    ],
+    [
+      "/extintores/pqs/movil-50-kg",
+      "extintor móvil PQS 50 kg"
+    ],
+    [
+      "/servicios/prueba-hidrostatica",
+      "servicio de prueba hidrostática de cilindros"
+    ]
+  ]
+}

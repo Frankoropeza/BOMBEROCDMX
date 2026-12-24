@@ -1,0 +1,114 @@
+{
+  "ruta": "/normativa-cdmx/nom-002-stps",
+  "consulta": "nom 002 stps 2010 resumen y cumplimiento",
+  "estado": "aprobada",
+  "preview": {
+    "fuente": "DATOS-BOMBEROCDMX-F1-L6",
+    "h1": "NOM-002-STPS-2010: prevención y protección contra incendios en centros de trabajo",
+    "resumen": "Al preparar la capacitación de un centro de trabajo, separa dos preguntas: cómo se integra la brigada y qué riesgos enfrenta el personal en su área.",
+    "modulos": [
+      "NOM-002-STPS-2010",
+      "Prevención en Trabajo",
+      "Bombero CDMX"
+    ],
+    "descripcion": "Guía de la NOM-002-STPS-2010 sobre prevención en trabajo contra incendios: brigadas 9.1, capacitación 11.1 y equipo en centros laborales. Bombero CDMX.",
+    "secciones": [
+      "Qué regula la NOM-002-STPS-2010 en los centros de trabajo",
+      "Numeral 9.1: integración de brigadas contra incendio",
+      "Numeral 11.1: capacitación para prevenir incendios según el riesgo",
+      "Cómo se relaciona la norma con el equipo contra incendio del inmueble",
+      "Relación con la NOM-154-SCFI-2005 y la NOM-003-SEGOB-2011",
+      "Preguntas frecuentes sobre la NOM-002-STPS-2010"
+    ],
+    "enlaces": [
+      [
+        "/servicios/capacitacion-de-brigadas",
+        "servicio de capacitación de brigadas contra incendio en CDMX"
+      ],
+      [
+        "/extintores",
+        "catálogo de extintores para centros de trabajo"
+      ],
+      [
+        "/deteccion-y-alarma",
+        "equipos de detección y alarma contra incendio"
+      ],
+      [
+        "/normativa-cdmx/nom-154-scfi",
+        "guía de la NOM-154-SCFI-2005 sobre mantenimiento de extintores"
+      ]
+    ],
+    "faq": [
+      [
+        "¿Dónde se puede consultar el texto oficial de la NOM-002-STPS-2010?",
+        "El texto completo se consulta en el Diario Oficial de la Federación del 9 de diciembre de 2010 mediante el enlace oficial incluido en esta guía."
+      ],
+      [
+        "¿Qué establece el numeral 9.1 de la NOM-002-STPS-2010?",
+        "El numeral 9.1 aborda cómo determinar el número de integrantes de la brigada del centro de trabajo."
+      ],
+      [
+        "¿Qué indica el numeral 11.1 sobre la capacitación del personal?",
+        "El numeral 11.1 indica que los trabajadores deben ser capacitados para prevenir incendios conforme a los riesgos que puedan presentarse en sus áreas o puestos de trabajo."
+      ],
+      [
+        "¿Qué guía local puedo consultar junto con la NOM-002-STPS-2010?",
+        "La guía de la Ley de Gestión Integral de Riesgos y Protección Civil de la CDMX identifica los inmuebles a los que se refiere su artículo 58."
+      ],
+      [
+        "¿Dónde puedo leer sobre el servicio de mantenimiento y recarga de extintores?",
+        "La guía de la NOM-154-SCFI-2005 reúne las referencias para consultar ese servicio."
+      ],
+      [
+        "¿Qué equipo del catálogo suele evaluarse junto con esta norma?",
+        "Suelen evaluarse extintores adecuados a la clase de fuego, sistemas de detección y alarma, hidrantes o gabinetes y señalización de seguridad."
+      ],
+      [
+        "¿Qué servicios de Bombero CDMX se relacionan con un centro de trabajo?",
+        "Se relacionan la asesoría técnica, la capacitación de brigadas, la instalación de sistemas y el mantenimiento o recarga de extintores."
+      ],
+      [
+        "¿Qué información conviene reunir antes de solicitar asesoría para un centro de trabajo?",
+        "Conviene reunir el giro de operación, superficie aproximada, número de personas, inventario actual de equipo contra incendio y áreas con materiales combustibles."
+      ]
+    ],
+    "guia": {
+      "pasajes": [
+        "brigada",
+        "capacitacion"
+      ],
+      "corto": "El numeral 9.1 se ocupa de la integración de la brigada. El 11.1 se refiere a la capacitación del personal según los riesgos de incendio de su área o puesto."
+    },
+    "foto": {
+      "direccion": "catalogo",
+      "nombre": "nom-002-stps"
+    },
+    "bloques": [
+      {
+        "texto": "Esta guía del texto publicado el 09/12/2010 se concentra en dos preguntas del centro de trabajo: cuántas personas integran la brigada y qué riesgos considerar para la capacitación."
+      },
+      {
+        "texto": "El apartado 9.1 se refiere a cómo determinar el número de integrantes de la brigada. Lleva a la consulta la relación de personas por área y turno."
+      },
+      {
+        "texto": "El apartado 11.1 relaciona la capacitación para prevenir incendios con los riesgos de las áreas o puestos de trabajo."
+      },
+      {
+        "texto": "Prepara el inventario de extintores y de sistemas de detección y alarma. Identifica los equipos sobre los que el personal necesita orientación."
+      },
+      {
+        "texto": "Para preparar preguntas sobre etiquetas de mantenimiento, consulta la guía de la NOM-154. Para interpretar las señales y avisos de protección civil, consulta la guía de la NOM-003.",
+        "rutas": [
+          "/normativa-cdmx/nom-003-segob"
+        ]
+      }
+    ]
+  },
+  "variantesDescripcion": [
+    [],
+    [
+      "prevención contra incendios en centros de trabajo"
+    ],
+    []
+  ]
+}

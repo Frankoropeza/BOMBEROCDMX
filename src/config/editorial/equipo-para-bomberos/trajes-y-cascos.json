@@ -1,0 +1,101 @@
+{
+  "ruta": "/equipo-para-bomberos/trajes-y-cascos",
+  "consulta": "trajes estructurales y cascos de bombero cdmx",
+  "estado": "aprobada",
+  "preview": {
+    "fuente": "SEO-BOMBEROCDMX-F1-L4 §3 · DATOS-BOMBEROCDMX-F1-L4",
+    "h1": "Trajes y cascos para bomberos en CDMX",
+    "resumen": "El traje estructural y el casco son piezas de protección personal para bomberos.",
+    "modulos": [
+      "Trajes y Cascos Bombero",
+      "EPP Estructural",
+      "Bombero CDMX"
+    ],
+    "descripcion": "Revisa trajes y cascos bombero de EPP estructural: chaquetón, pantalón, visera, guantes y botas de intervención en Ciudad de México con Bombero CDMX.",
+    "faq": [
+      [
+        "¿Qué prendas forman un traje estructural para bombero?",
+        "Se compone de chaquetón y pantalón con capas diseñadas para protección térmica, barrera contra humedad y bandas reflejantes de visibilidad."
+      ],
+      [
+        "¿Qué elementos protege un casco estructural de bombero?",
+        "Protege la cabeza frente a impactos, calor y salpicaduras, e incorpora suspensión interna, barbiquejo y visera o protector facial según el modelo."
+      ],
+      [
+        "¿Qué piezas complementan el traje y el casco para formar un ensemble completo?",
+        "Se complementan con monja o capucha térmica, guantes estructurales y botas específicas para combate de incendios."
+      ],
+      [
+        "¿A qué se refiere la norma NFPA 1971?",
+        "Es la norma de referencia internacional que define requisitos de diseño y desempeño para ensembles de protección en combate de incendios estructurales y de aproximación."
+      ],
+      [
+        "¿Qué debo solicitar al cotizar trajes y cascos para un cuerpo o brigada?",
+        "Pide la ficha técnica del fabricante, materiales de cada capa, tabla de tallas, manual de limpieza y cuidado, condiciones de cobertura del fabricante y el documento de conformidad del producto del modelo cuando exista."
+      ],
+      [
+        "¿Sirve el mismo traje para incendios estructurales y para brigada de oficina?",
+        "No; una brigada de oficina suele requerir chaleco y equipo básico de evacuación o conatos, mientras el traje estructural es para intervención directa."
+      ],
+      [
+        "¿Cómo compruebo si un casco y una máscara de respiración autónoma son compatibles?",
+        "Consulta las fichas de ambos modelos y verifica que el fabricante indique compatibilidad entre la visera, el arnés de la máscara y el borde del casco."
+      ],
+      [
+        "¿Qué información ayuda a comparar tallas y configuraciones?",
+        "Pide la tabla de tallas del fabricante y el desglose de prendas y accesorios incluidos."
+      ]
+    ],
+    "secciones": [
+      "Composición del traje estructural de bombero",
+      "Cascos de bombero, viseras y protección de cabeza",
+      "Guantes, botas y capucha como complemento del EPP",
+      "Referencia normativa NFPA 1971",
+      "Qué documentación pedir al cotizar trajes y cascos",
+      "Preguntas frecuentes sobre trajes y cascos de bombero"
+    ],
+    "enlaces": [
+      [
+        "/equipo-para-bomberos",
+        "equipo para bomberos en CDMX"
+      ],
+      [
+        "/equipo-para-bomberos/respiracion-autonoma-scba",
+        "equipos de respiración autónoma SCBA"
+      ],
+      [
+        "/brigadas-y-primeros-auxilios",
+        "equipo para brigadas contra incendio"
+      ],
+      [
+        "/contacto",
+        "contacto para consultas técnicas en Bombero CDMX"
+      ]
+    ],
+    "familia": {
+      "aplicacion": "Al equipar al personal de una estación, registra las tallas y las prendas que se usarán en conjunto.",
+      "cotizacion": "Solicita la guía de tallas y el detalle de las piezas incluidas en cada conjunto.",
+      "parrafos": [
+        "El conjunto estructural incluye chaquetón y pantalón. La ficha del modelo identifica las capas y sus materiales.",
+        "Compara el sistema de ajuste del casco y las opciones de visera o protector facial.",
+        "Revisa las tallas de guantes, botas y capucha y cómo se combinan con las otras prendas.",
+        "La referencia describe conjuntos de protección para combate de incendios estructurales y de aproximación.",
+        "Solicita materiales, tallas e instrucciones de limpieza y cuidado de las prendas."
+      ],
+      "normas": [
+        "NFPA 1971"
+      ]
+    },
+    "foto": {
+      "direccion": "catalogo",
+      "nombre": "trajes-y-cascos"
+    }
+  },
+  "variantesDescripcion": [
+    [
+      "trajes y cascos de bombero"
+    ],
+    [],
+    []
+  ]
+}

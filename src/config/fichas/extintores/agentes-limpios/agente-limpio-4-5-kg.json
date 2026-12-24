@@ -1,0 +1,159 @@
+{
+  "ruta": "/extintores/agentes-limpios/agente-limpio-4-5-kg",
+  "familiaPadre": "/extintores/agentes-limpios",
+  "tipo": "Extintor de agente limpio · variante 4.5 kg",
+  "claseDeFuego": "A, B y C",
+  "usoPrevisto": "En salas de equipos, el responsable del inmueble puede solicitar un extintor de agente limpio identificando desde la cotización la sustancia ofrecida.",
+  "specs": [
+    {
+      "nombre": "Referencia NOM-002 Guía VII (orientativa)",
+      "valor": "A, B y C",
+      "fuente": {
+        "cuaderno": "BOMBEROCDMX · Fuentes normativas",
+        "documento": "NOM-002-STPS-2010 · Tabla VII.1",
+        "pagina": 49,
+        "url": "https://dof.gob.mx/normasOficiales/4228/stps/stps.htm"
+      }
+    },
+    {
+      "nombre": "Altura máxima de colocación en centros de trabajo",
+      "valor": "1.50 m desde el piso hasta la parte más alta del extintor.",
+      "fuente": {
+        "cuaderno": "BOMBEROCDMX · Fuentes normativas",
+        "documento": "NOM-002-STPS-2010 · 7.17 f)",
+        "pagina": 10,
+        "url": "https://dof.gob.mx/normasOficiales/4228/stps/stps.htm"
+      }
+    },
+    {
+      "nombre": "Intervalo orientativo de prueba hidrostática",
+      "valor": "5 años",
+      "fuente": {
+        "cuaderno": "BOMBEROCDMX · Fuentes normativas",
+        "documento": "NOM-002-STPS-2010 · Tabla VII.5 (orientativa)",
+        "pagina": 51,
+        "url": "https://dof.gob.mx/normasOficiales/4228/stps/stps.htm"
+      }
+    },
+    {
+      "nombre": "Mantenimiento en centros de trabajo",
+      "valor": "Por lo menos una vez al año y como resultado de las revisiones mensuales. Sustitución temporal en la misma ubicación por un equipo de al menos el mismo tipo y capacidad.",
+      "fuente": {
+        "cuaderno": "BOMBEROCDMX · Fuentes normativas",
+        "documento": "NOM-002-STPS-2010 · 7.18",
+        "pagina": 10,
+        "url": "https://dof.gob.mx/normasOficiales/4228/stps/stps.htm"
+      }
+    },
+    {
+      "nombre": "Capacidad nominal y prestaciones del modelo",
+      "valor": "Según ficha del fabricante",
+      "fuente": "ficha del fabricante"
+    }
+  ],
+  "aplicaciones": [
+    "En una sala de servidores, adjunta el inventario de equipos y las condiciones del recinto para la revisión del responsable técnico."
+  ],
+  "cotizacion": [
+    "Solicita por escrito el ingrediente activo, su fórmula y su porcentaje en la carga propuesta."
+  ],
+  "mantenimiento": "Entrega al prestador la identificación del agente antes de acordar la recarga. Guarda el registro con la documentación de la unidad.",
+  "normas": [
+    {
+      "id": "NOM-002-STPS-2010",
+      "texto": "Guía de referencia VII · selección y características de los extintores. Documento informativo de aplicación orientativa.",
+      "url": "https://dof.gob.mx/normasOficiales/4228/stps/stps.htm"
+    },
+    {
+      "id": "NOM-154-SCFI-2005",
+      "texto": "Servicio de mantenimiento y recarga de extintores.",
+      "url": "https://dof.gob.mx/normasOficiales/791/NOM-154-SCFI-2005/NOM-154-SCFI-2005.htm"
+    },
+    {
+      "id": "NOM-002 · Guía VIII.2, pág. 53",
+      "texto": "Identificación del ingrediente activo, fórmula y porcentaje en los documentos que amparan el producto. Guía orientativa.",
+      "url": "https://dof.gob.mx/normasOficiales/4228/stps/stps.htm"
+    }
+  ],
+  "faq": [
+    [
+      "¿Qué clases de fuego señala la NOM-002 para extintores de agentes limpios?",
+      "La Tabla VII.1 (pág. 49, orientativa) indica clases A, B y C, con nota expresa de que el halón está restringido; confirma siempre la etiqueta y formulación del modelo."
+    ],
+    [
+      "¿Por qué se evalúa un agente limpio de 4.5 kg en cuartos de servidores?",
+      "Porque busca atender conatos cerca de equipo electrónico sensible sin depositar polvo sólido abrasivo como el PQS; confirma las aplicaciones en la ficha del fabricante."
+    ],
+    [
+      "¿Qué información química debe entregar el fabricante de un agente limpio?",
+      "Conforme a la Guía VIII.2 de la NOM-002 (pág. 53), la documentación del producto debe indicar el nombre del ingrediente activo, su fórmula química y el porcentaje de agente."
+    ],
+    [
+      "¿Cada cuánto marca la Guía VII la prueba hidrostática para agentes limpios?",
+      "La Tabla VII.5 (pág. 51, orientativa y no obligatoria) indica 5 años para extintores de agentes limpios."
+    ],
+    [
+      "¿Qué diferencia práctica hay entre agente limpio 4.5 kg y CO₂ 4.5 kg?",
+      "Según la Tabla VII.1 (orientativa), los agentes limpios abarcan clases A, B y C mientras el CO₂ abarca B y C; compara además el peso bruto y condiciones del cuarto en cada ficha técnica."
+    ],
+    [
+      "¿Cada cuánto requiere mantenimiento un extintor de agente limpio?",
+      "Al menos una vez por año en centros de trabajo (NOM-002 numeral 7.18), con sustituto temporal de al menos el mismo tipo y capacidad durante el servicio."
+    ],
+    [
+      "¿A qué altura máxima se instala el cilindro de 4.5 kg?",
+      "A una altura no mayor de 1.50 m del piso a la parte más alta del extintor (NOM-002 numeral 7.17 f)."
+    ],
+    [
+      "¿Qué datos conviene preparar para cotizar agentes limpios de 4.5 kg en CDMX?",
+      "Describe el tipo de sala (servidores, laboratorio, archivo), número de equipos, ventilación del espacio y si necesitas gabinete o soporte."
+    ]
+  ],
+  "imagen": {
+    "src": "catalogo/extintor-agente-limpio-4-5-kg",
+    "alt": "Extintor portátil de agente limpio de 4.5 kg en cilindro metálico gris plata con franja roja, manómetro en zona verde y manguera con boquilla negra",
+    "origen": "ia",
+    "licencia": "render-propio"
+  },
+  "solucion": "/soluciones/oficinas-y-corporativos",
+  "servicio": "/servicios/recarga-y-mantenimiento-de-extintores",
+  "modulos": [
+    "Agente Limpio 4.5 kg",
+    "Extintor Sin Residuo",
+    "Bombero CDMX"
+  ],
+  "descripcion": "Ficha del agente limpio 4.5 kg, extintor sin residuo para salas de cómputo y equipo electrónico: qué pedir al fabricante y NOM-002 en Bombero CDMX.",
+  "publicable": true,
+  "h1": "Extintor de agente limpio 4.5 kg: ficha técnica sin residuo en CDMX",
+  "badges": [
+    "Tipo: Portátil agente limpio",
+    "Clases (Guía VII.1 orientativa): A, B, C",
+    "Uso: Salas de cómputo, telecomunicaciones y equipo sensible"
+  ],
+  "secciones": [
+    "Especificaciones de referencia y ficha del fabricante",
+    "Aplicaciones en oficinas, laboratorios y archivos",
+    "Qué pedir al fabricante sobre el agente y documentación",
+    "Colocación, mantenimiento e intervalo hidrostático",
+    "Comparativa con CO2 y PQS",
+    "Preguntas frecuentes sobre el agente limpio 4.5 kg"
+  ],
+  "enlaces": [
+    [
+      "/extintores/agentes-limpios",
+      "catálogo de extintores de agentes limpios"
+    ],
+    [
+      "/soluciones/oficinas-y-corporativos",
+      "protección para oficinas y cuartos de servidores"
+    ],
+    [
+      "/extintores/co2-y-clase-k/co2-4-5-kg",
+      "extintor CO2 4.5 kg"
+    ],
+    [
+      "/normativa-cdmx/nom-002-stps",
+      "guía técnica de la NOM-002-STPS-2010"
+    ]
+  ]
+}

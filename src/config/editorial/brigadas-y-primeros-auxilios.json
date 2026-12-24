@@ -1,0 +1,101 @@
+{
+  "ruta": "/brigadas-y-primeros-auxilios",
+  "consulta": "equipo para brigadas contra incendio cdmx",
+  "estado": "aprobada",
+  "preview": {
+    "fuente": "SEO-BOMBEROCDMX-F1-L4 §3 · DATOS-BOMBEROCDMX-F1-L4",
+    "h1": "Equipo para brigadas y primeros auxilios en CDMX",
+    "resumen": "Los botiquines reúnen insumos para la atención inicial. Las camillas sirven para el traslado de personas.",
+    "modulos": [
+      "Equipo para Brigadas CDMX",
+      "Primeros Auxilios",
+      "Bombero CDMX"
+    ],
+    "descripcion": "Reúne equipo para brigadas CDMX y primeros auxilios: chalecos, botiquines y camillas para centros de trabajo, escuelas y edificios en Bombero CDMX.",
+    "faq": [
+      [
+        "¿Qué incluye el equipamiento habitual de una brigada de emergencia?",
+        "Suele incluir chalecos de identificación con reflejantes, equipo de protección personal acorde a la tarea, botiquín de primeros auxilios, camilla rígida y herramientas básicas de apoyo."
+      ],
+      [
+        "¿Por qué se usan chalecos reflejantes en las brigadas internas?",
+        "Permiten identificar con rapidez a los responsables de evacuación, primeros auxilios y combate de conatos durante un simulacro o una emergencia real."
+      ],
+      [
+        "¿Qué referencia se cita para los centros de trabajo?",
+        "La referencia es la NOM-002-STPS-2010, publicada en el Diario Oficial de la Federación. Trata de la prevención y protección contra incendios en centros de trabajo."
+      ],
+      [
+        "¿En qué inmuebles se utiliza equipo para brigadas internas?",
+        "En oficinas, escuelas, comercios y plantas industriales que cuentan con brigadas internas."
+      ],
+      [
+        "¿Qué diferencia hay entre el equipo de brigada y el equipo estructural de bomberos?",
+        "El equipo de una brigada interna se elige para sus tareas de evacuación, primeros auxilios o atención de conatos, mientras que el equipo estructural protege al bombero durante la intervención en incendios estructurales."
+      ],
+      [
+        "¿Qué conviene revisar al cotizar equipo para brigadas en CDMX?",
+        "Revisa la ficha técnica de cada artículo, tallas disponibles, contenido del botiquín, condiciones de cobertura del fabricante e instrucciones de resguardo."
+      ],
+      [
+        "¿Bombero CDMX ofrece también capacitación de brigadas?",
+        "Sí, la capacitación de brigadas y la asesoría técnica forman parte de los servicios contemplados por Bombero CDMX."
+      ],
+      [
+        "¿Cómo complementar el equipo de brigadas en el inmueble?",
+        "Se complementa con extintores adecuados al riesgo, señalización de protección civil, lámparas de emergencia y rutas de evacuación despejadas."
+      ]
+    ],
+    "secciones": [
+      "Identificación y equipo básico para brigadas internas",
+      "Brigada contra incendio, evacuación y primeros auxilios",
+      "Botiquines y camillas para atención inicial",
+      "Referencia normativa NOM-002-STPS-2010",
+      "Qué pedir al cotizar equipamiento de brigadas",
+      "Preguntas frecuentes sobre equipo para brigadas en CDMX"
+    ],
+    "enlaces": [
+      [
+        "/brigadas-y-primeros-auxilios/botiquines-y-camillas",
+        "botiquines y camillas para brigadas en CDMX"
+      ],
+      [
+        "/senalizacion-proteccion-civil",
+        "señalización de protección civil para evacuación"
+      ],
+      [
+        "/extintores",
+        "extintores portátiles para centros de trabajo en CDMX"
+      ],
+      [
+        "/contacto",
+        "contacto para consultas sobre brigadas en Bombero CDMX"
+      ]
+    ],
+    "familia": {
+      "aplicacion": "En un centro de trabajo, identifica el puesto de primeros auxilios y el espacio de resguardo del equipo.",
+      "cotizacion": "Pide el desglose del botiquín y los accesorios incluidos con la camilla.",
+      "parrafos": [
+        "Los chalecos permiten reconocer al personal de la brigada. El resto del equipo depende de la función asignada.",
+        "Identifica por separado los artículos para evacuación, atención inicial y respuesta contra incendio.",
+        "El botiquín reúne material de curación y la camilla forma parte del equipo de traslado.",
+        "La referencia del DOF aborda la prevención y la protección contra incendios en centros de trabajo.",
+        "Describe las funciones de la brigada y pide el contenido de cada conjunto por escrito."
+      ],
+      "normas": [
+        "NOM-002-STPS-2010"
+      ]
+    },
+    "foto": {
+      "direccion": "catalogo",
+      "nombre": "brigadas-y-primeros-auxilios"
+    }
+  },
+  "variantesDescripcion": [
+    [
+      "equipo para brigadas en CDMX"
+    ],
+    [],
+    []
+  ]
+}

@@ -1,0 +1,107 @@
+{
+  "ruta": "/soluciones/industria-y-bodegas",
+  "consulta": "equipo contra incendio para industria y bodegas cdmx",
+  "estado": "aprobada",
+  "preview": {
+    "fuente": "DATOS-BOMBEROCDMX-F1-L6",
+    "h1": "Protección contra incendio para industria, naves y bodegas en CDMX",
+    "resumen": "Distingue las zonas de almacenamiento, producción y carga. Un inventario por nave ayuda a plantear consultas de equipo distintas para cada operación.",
+    "modulos": [
+      "Protección Industria CDMX",
+      "Naves y Bodegas",
+      "Bombero CDMX"
+    ],
+    "descripcion": "Orientación de protección industria CDMX para naves y bodegas: hidrantes, gabinetes, detección temprana y brigadas contra incendio en Bombero CDMX.",
+    "secciones": [
+      "Riesgos en almacenes, racks, muelles de carga y áreas de proceso",
+      "Hidrantes, gabinetes y extintores de mayor capacidad para naves",
+      "Detección temprana, alarma y señalización de pasillos logísticos",
+      "Equipo de protección personal y capacitación de brigadas industriales",
+      "Referencias normativas: LGIRPC artículo 58 fracción IV BIS y NOM-002-STPS",
+      "Preguntas frecuentes sobre protección contra incendio en industria y bodegas"
+    ],
+    "enlaces": [
+      [
+        "/hidrantes-y-mangueras",
+        "hidrantes, mangueras y gabinetes para naves industriales"
+      ],
+      [
+        "/equipo-para-bomberos",
+        "equipo de protección personal para brigadas contra incendio"
+      ],
+      [
+        "/servicios/instalacion-de-sistemas",
+        "instalación de sistemas contra incendio en CDMX"
+      ],
+      [
+        "/normativa-cdmx/nom-002-stps",
+        "guía de la NOM-002-STPS-2010 sobre brigadas y capacitación"
+      ]
+    ],
+    "faq": [
+      [
+        "¿Qué vigencia señala el artículo 58 fracción IV BIS de la LGIRPC para establecimientos industriales?",
+        "En el texto consultado (reforma 28/04/2023), establece una vigencia de 2 años para el Programa Interno de establecimientos industriales de mediano y alto riesgo."
+      ],
+      [
+        "¿Qué aborda el numeral 9.1 de la NOM-002-STPS-2010 sobre brigadas?",
+        "Aborda cómo determinar el número de integrantes de la brigada del centro de trabajo."
+      ],
+      [
+        "¿Qué familias de equipo suelen combinarse en una bodega o nave logística?",
+        "Suelen combinarse extintores portátiles o móviles según la carga combustible, gabinetes e hidrantes, detección y alarma, señalización de rutas y botiquines."
+      ],
+      [
+        "¿Cuándo conviene evaluar equipo de protección personal para brigadistas?",
+        "Cuando el centro de trabajo cuenta con brigada contra incendio que requiere indumentaria, cascos, guantes o equipo de respiración acordes a su nivel de intervención."
+      ],
+      [
+        "¿Qué servicios técnicos son frecuentes en plantas y almacenes?",
+        "Instalación de sistemas, mantenimiento y recarga de extintores, prueba hidrostática, mantenimiento de equipos SCBA y capacitación de brigadas."
+      ],
+      [
+        "¿Por qué es clave mantener despejados los pasillos frente a gabinetes y extintores?",
+        "Porque la obstrucción por tarimas o mercancía retrasa el acceso inmediato al equipo en los primeros minutos de un conato de incendio."
+      ],
+      [
+        "¿Pueden solicitar documentación técnica para procesos de compra o licitación?",
+        "Sí, ofrecemos apoyo en documentación técnica para licitaciones y especificaciones de equipo conforme a los requerimientos del proyecto."
+      ],
+      [
+        "¿Qué datos técnicos agilizan una cotización para industria o bodega en CDMX?",
+        "Tipo de mercancía o proceso, altura de almacenamiento, superficie de la nave, disponibilidad de red hidráulica y clasificación de riesgo si ya se cuenta con ella."
+      ]
+    ],
+    "foto": {
+      "direccion": "catalogo",
+      "nombre": "industria-y-bodegas"
+    },
+    "bloques": [
+      {
+        "texto": "Separa el inventario por nave, andén y zona de almacenamiento. Describe qué materiales se manejan y qué áreas cambiaron de uso."
+      },
+      {
+        "texto": "Marca en el plano los hidrantes y gabinetes existentes. Al comparar extintores, copia el agente y la identificación de cada unidad y pregunta por la capacidad adecuada a esa área."
+      },
+      {
+        "texto": "Ubica los sistemas de detección y alarma por nave. Registra desde qué pasillo se leen los avisos y dónde las tarimas dificultan el acceso al equipo."
+      },
+      {
+        "texto": "Para consultar la capacitación, describe las funciones de la brigada, los turnos y el equipo de protección que tiene el personal."
+      },
+      {
+        "texto": "La fracción IV BIS del artículo 58 se refiere a establecimientos industriales de mediano y alto riesgo según el cuestionario clasificatorio. Para los temas de brigadas y capacitación, consulta también la NOM-002.",
+        "rutas": [
+          "/normativa-cdmx/ley-proteccion-civil-cdmx"
+        ]
+      }
+    ]
+  },
+  "variantesDescripcion": [
+    [
+      "protección contra incendio para industria en CDMX"
+    ],
+    [],
+    []
+  ]
+}

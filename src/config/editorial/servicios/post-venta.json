@@ -1,0 +1,110 @@
+{
+  "ruta": "/servicios/post-venta",
+  "consulta": "post venta",
+  "estado": "aprobada",
+  "preview": {
+    "fuente": "SEO-BOMBEROCDMX-F1-L5 · DATOS-BOMBEROCDMX-F1-L5",
+    "h1": "Servicio post-venta para equipo contra incendio en CDMX",
+    "resumen": "BOMBERO CDMX ofrece post-venta en la Ciudad de México.",
+    "modulos": [
+      "Servicio Post-Venta CDMX",
+      "Soporte de Equipo",
+      "Bombero CDMX"
+    ],
+    "descripcion": "Servicio post-venta CDMX con soporte de equipo contra incendio. Qué documentos reunir y cómo identificar el modelo en una consulta con Bombero CDMX.",
+    "secciones": [
+      "Qué incluye el servicio post-venta de Bombero CDMX",
+      "Seguimiento técnico para inmuebles y brigadas",
+      "Orientación sobre mantenimiento, refacciones y recarga",
+      "Qué información tener lista al solicitar soporte",
+      "Relación con los manuales y cobertura del fabricante",
+      "Preguntas frecuentes sobre el servicio post-venta en CDMX"
+    ],
+    "faq": [
+      [
+        "¿Bombero CDMX ofrece servicio post-venta en la Ciudad de México?",
+        "Sí; Bombero CDMX ofrece acompañamiento y soporte post-venta para equipo contra incendio en la Ciudad de México."
+      ],
+      [
+        "¿Qué información puedo incluir en una consulta post-venta?",
+        "Describe la duda de operación, mantenimiento o accesorios e identifica el modelo que aparece en el manual."
+      ],
+      [
+        "¿Quiénes pueden apoyarse en el servicio post-venta?",
+        "Administradores de edificios, encargados de seguridad e higiene, restaurantes, oficinas, industrias y brigadas que operan equipo contra incendio."
+      ],
+      [
+        "¿Qué datos conviene reunir antes de pedir soporte post-venta?",
+        "Ten a la mano la referencia del equipo, la familia a la que pertenece, la fecha aproximada de adquisición y una descripción clara de la consulta."
+      ],
+      [
+        "¿Dónde consulto la recarga de extintores o el mantenimiento SCBA?",
+        "Cada servicio cuenta con una ficha propia en el índice de servicios de Bombero CDMX."
+      ],
+      [
+        "¿Qué documentos conviene conservar después de comprar un equipo?",
+        "Conserva la factura o comprobante de compra, la ficha técnica, el manual de cuidado y las condiciones de cobertura escritas del fabricante."
+      ],
+      [
+        "¿Dónde reviso las indicaciones de cuidado preventivo del equipo?",
+        "Consulta el manual de cuidado del fabricante correspondiente al modelo adquirido."
+      ],
+      [
+        "¿Qué datos identifican una consulta de post-venta?",
+        "El modelo, la partida y el documento de compra permiten identificar el equipo de la consulta."
+      ]
+    ],
+    "enlaces": [
+      [
+        "/servicios",
+        "servicios contra incendio en CDMX"
+      ],
+      [
+        "/servicios/recarga-y-mantenimiento-de-extintores",
+        "recarga y mantenimiento de extintores en CDMX"
+      ],
+      [
+        "/servicios/mantenimiento-scba",
+        "mantenimiento de equipos SCBA en CDMX"
+      ],
+      [
+        "/contacto",
+        "contacto de Bombero CDMX"
+      ]
+    ],
+    "servicio": {
+      "alcance": "El seguimiento posterior a la compra permite plantear dudas sobre un equipo identificado.",
+      "preparacion": "Reúne el modelo, el comprobante de compra y una descripción de la consulta.",
+      "documento": "Solicita una respuesta escrita que identifique el modelo y la consulta atendida.",
+      "familias": [
+        [
+          "/hidrantes-y-mangueras",
+          "Hidrantes y mangueras contra incendio en CDMX"
+        ],
+        [
+          "/extintores",
+          "Extintores en CDMX: tipos de agente y selección por uso"
+        ]
+      ],
+      "parrafos": [
+        "El seguimiento posterior a la compra permite plantear dudas sobre un equipo identificado.",
+        "Describe quién utiliza el equipo y qué duda necesita resolver el responsable del inmueble o la brigada.",
+        "Indica si tu consulta se refiere al cuidado del equipo, a una pieza identificada en el manual o al servicio de recarga.",
+        "Reúne el modelo, el comprobante de compra y una descripción de la consulta.",
+        "Conserva las condiciones escritas de cobertura junto con el comprobante de compra y el manual del modelo."
+      ],
+      "referencias": []
+    },
+    "foto": {
+      "direccion": "catalogo",
+      "nombre": "post-venta"
+    }
+  },
+  "variantesDescripcion": [
+    [
+      "servicio post-venta en CDMX"
+    ],
+    [],
+    []
+  ]
+}

@@ -1,0 +1,114 @@
+{
+  "ruta": "/equipo-para-bomberos/trajes-y-cascos/casco-estructural",
+  "familiaPadre": "/equipo-para-bomberos/trajes-y-cascos",
+  "tipo": "Casco Estructural",
+  "h1": "Casco estructural para bomberos: ficha técnica de protección de cabeza en CDMX",
+  "badges": [
+    "Tipo: Casco estructural de combate de incendios",
+    "Norma de referencia: NFPA 1971 (confirmar en ficha del fabricante)",
+    "Uso: Brigadas industriales y cuerpos de bomberos"
+  ],
+  "secciones": [
+    "Componentes y referencias del fabricante",
+    "Aplicaciones en brigadas y combate estructural",
+    "Qué pedir al fabricante antes de comprar",
+    "Inspección, limpieza y resguardo",
+    "Equipos y servicios relacionados",
+    "Preguntas frecuentes sobre el casco estructural"
+  ],
+  "enlaces": [
+    [
+      "/equipo-para-bomberos/trajes-y-cascos",
+      "trajes estructurales y cascos para bomberos"
+    ],
+    [
+      "/equipo-para-bomberos/respiracion-autonoma-scba/equipo-scba",
+      "equipo de respiración autónoma SCBA"
+    ],
+    [
+      "/soluciones/industria-y-bodegas",
+      "equipamiento de brigadas para industria y bodegas"
+    ],
+    [
+      "/servicios/capacitacion-nfpa",
+      "capacitación técnica con referencia NFPA"
+    ]
+  ],
+  "modulos": [
+    "Casco Estructural",
+    "Protección Cabeza",
+    "Bombero CDMX"
+  ],
+  "descripcion": "Conoce el casco estructural de protección cabeza para bomberos: referencia NFPA 1971, componentes y qué confirmar con el fabricante en Bombero CDMX.",
+  "solucion": "/soluciones/industria-y-bodegas",
+  "servicio": "/servicios/capacitacion-nfpa",
+  "claseDeFuego": null,
+  "usoPrevisto": "El ajuste del casco y su compatibilidad con la máscara se revisan con la documentación del conjunto.",
+  "specs": [
+    {
+      "nombre": "Norma de referencia sectorial",
+      "valor": "Según ficha del fabricante",
+      "fuente": "ficha del fabricante"
+    },
+    {
+      "nombre": "Material del casco, sistema de suspensión, visor y protector de nuca",
+      "valor": "Según ficha del fabricante",
+      "fuente": "ficha del fabricante"
+    },
+    {
+      "nombre": "Peso, tallas ajustables y compatibilidad con máscara SCBA",
+      "valor": "Según ficha del fabricante",
+      "fuente": "ficha del fabricante"
+    }
+  ],
+  "aplicaciones": [
+    "Compara el ajuste del visor con la protección facial utilizada por la brigada industrial."
+  ],
+  "cotizacion": [
+    "Indica tallas y solicita la lista de refacciones compatibles con la suspensión."
+  ],
+  "mantenimiento": "Conserva las instrucciones del fabricante para decidir cuándo retirar de servicio una carcasa dañada.",
+  "normas": [],
+  "faq": [
+    [
+      "¿Qué protege un casco estructural de bombero?",
+      "Protege la cabeza, rostro y nuca frente a impactos, calor radiante y salpicaduras durante labores de combate estructural según el diseño declarado por el fabricante."
+    ],
+    [
+      "¿Cómo verifico la documentación de referencia NFPA 1971 de un casco?",
+      "Solicitando directamente la ficha técnica y la documentación del fabricante correspondiente al modelo y lote cotizado."
+    ],
+    [
+      "¿Qué componentes conviene revisar en la ficha técnica antes de comprar?",
+      "Material de la carcasa, tipo de visor o goggles integrados, protector de orejas y nuca, ajuste de suspensión y refacciones disponibles."
+    ],
+    [
+      "¿Debe comprobarse compatibilidad del casco con la máscara de un equipo SCBA?",
+      "Sí, antes de adquirir lotes conviene confirmar que el barboquejo y el visor permitan el sello correcto de la máscara facial del SCBA en uso."
+    ],
+    [
+      "¿Qué revisión física conviene hacer después de cada práctica o intervención?",
+      "Revisar la carcasa en busca de grietas, deformaciones por calor, estado del arnés interno, barboquejo y transparencia del visor."
+    ],
+    [
+      "¿Un casco industrial de obra sustituye a un casco estructural de bombero?",
+      "No, los cascos de obra no están diseñados para exposición térmica ni combate de incendios estructurales; selecciona EPP específico según el riesgo."
+    ],
+    [
+      "¿Se pueden reemplazar piezas como el visor o el protector de nuca?",
+      "Depende del diseño del fabricante; pregunta por la disponibilidad de refacciones y el procedimiento de mantenimiento autorizado."
+    ],
+    [
+      "¿Qué datos compartir para cotizar cascos estructurales en CDMX?",
+      "Indica cantidad de piezas, color requerido por rol o brigada, tipo de visor o goggles y si requieres compatibilidad con un equipo SCBA existente."
+    ]
+  ],
+  "imagen": {
+    "src": "catalogo/casco-estructural",
+    "alt": "Casco estructural amarillo mate para bombero con visera transparente abatible, barboquejo y cubrenuca negro sin escudo frontal sobre fondo neutro",
+    "origen": "ia",
+    "licencia": "render-propio"
+  },
+  "publicable": true,
+  "fuente": "DATOS-BOMBEROCDMX-F2-L6"
+}

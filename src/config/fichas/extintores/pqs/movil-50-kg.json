@@ -1,0 +1,169 @@
+{
+  "ruta": "/extintores/pqs/movil-50-kg",
+  "familiaPadre": "/extintores/pqs",
+  "tipo": "Extintor móvil PQS de 50 kg",
+  "claseDeFuego": "ABC o BC, según formulación",
+  "usoPrevisto": "Para una nave industrial, la cotización de un extintor móvil de polvo incluye tanto el agente como el carro que soporta el recipiente.",
+  "specs": [
+    {
+      "nombre": "Referencia NOM-002 Guía VII (orientativa)",
+      "valor": "Tipo II · 34 a 250 kg · alcance mínimo 3.0 m · descarga 30 a 60 s · manguera mínima 300/500 cm.",
+      "fuente": {
+        "cuaderno": "BOMBEROCDMX · Fuentes normativas",
+        "documento": "NOM-002-STPS-2010 · Tabla VII.2",
+        "pagina": 49,
+        "url": "https://dof.gob.mx/normasOficiales/4228/stps/stps.htm"
+      }
+    },
+    {
+      "nombre": "Clases de fuego por formulación",
+      "valor": "Polvo ABC para A, B y C. Polvo BC para B y C.",
+      "fuente": {
+        "cuaderno": "BOMBEROCDMX · Fuentes normativas",
+        "documento": "NOM-002-STPS-2010 · Tabla VII.1",
+        "pagina": 49,
+        "url": "https://dof.gob.mx/normasOficiales/4228/stps/stps.htm"
+      }
+    },
+    {
+      "nombre": "Referencia complementaria · fila de 500 kg",
+      "valor": "Tipo II · 500 kg · alcance mínimo 3.0 m · descarga 60 s · longitud mínima de manguera sin valor indicado.",
+      "fuente": {
+        "cuaderno": "BOMBEROCDMX · Fuentes normativas",
+        "documento": "NOM-002-STPS-2010 · Tabla VII.2",
+        "pagina": 49,
+        "url": "https://dof.gob.mx/normasOficiales/4228/stps/stps.htm"
+      }
+    },
+    {
+      "nombre": "Distancia máxima de recorrido en el centro de trabajo",
+      "valor": "Clase B de riesgo alto con equipo móvil: hasta 15 m.",
+      "fuente": {
+        "cuaderno": "BOMBEROCDMX · Fuentes normativas",
+        "documento": "NOM-002-STPS-2010 · 7.17 d), Tabla 1",
+        "pagina": 10,
+        "url": "https://dof.gob.mx/normasOficiales/4228/stps/stps.htm"
+      }
+    },
+    {
+      "nombre": "Mantenimiento en centros de trabajo",
+      "valor": "Por lo menos una vez al año y como resultado de las revisiones mensuales. Sustitución temporal en la misma ubicación por un equipo de al menos el mismo tipo y capacidad.",
+      "fuente": {
+        "cuaderno": "BOMBEROCDMX · Fuentes normativas",
+        "documento": "NOM-002-STPS-2010 · 7.18",
+        "pagina": 10,
+        "url": "https://dof.gob.mx/normasOficiales/4228/stps/stps.htm"
+      }
+    },
+    {
+      "nombre": "Capacidad nominal y prestaciones del modelo",
+      "valor": "Según ficha del fabricante",
+      "fuente": "ficha del fabricante"
+    }
+  ],
+  "aplicaciones": [
+    "En una nave con andenes, documenta el ancho de puertas y los cambios de nivel entre la posición prevista y el área de interés."
+  ],
+  "cotizacion": [
+    "Solicita las medidas exteriores del carro, el peso cargado y la configuración de la manguera recogida."
+  ],
+  "mantenimiento": "Identifica en la solicitud de servicio el carro, la manguera y el recipiente para que el prestador documente el conjunto recibido.",
+  "normas": [
+    {
+      "id": "NOM-002-STPS-2010",
+      "texto": "Guía de referencia VII · selección y características de los extintores. Documento informativo de aplicación orientativa.",
+      "url": "https://dof.gob.mx/normasOficiales/4228/stps/stps.htm"
+    },
+    {
+      "id": "NOM-154-SCFI-2005",
+      "texto": "Servicio de mantenimiento y recarga de extintores.",
+      "url": "https://dof.gob.mx/normasOficiales/791/NOM-154-SCFI-2005/NOM-154-SCFI-2005.htm"
+    },
+    {
+      "id": "NOM-002 · Guía VIII.2, pág. 53",
+      "texto": "Identificación del ingrediente activo, fórmula y porcentaje en los documentos que amparan el producto. Guía orientativa.",
+      "url": "https://dof.gob.mx/normasOficiales/4228/stps/stps.htm"
+    }
+  ],
+  "faq": [
+    [
+      "¿Por qué un extintor PQS de 50 kg debe contar con carro y ruedas?",
+      "La Tabla VII.2 de la Guía de Referencia VII de la NOM-002 (pág. 49, orientativa) establece que los extintores de más de 20 kg deben ser móviles sobre ruedas."
+    ],
+    [
+      "¿Qué tiempo de descarga y longitud de manguera indica la Guía VII para 50 kg?",
+      "Para equipos Tipo II de 34 a 250 kg, la Tabla VII.2 (orientativa, pág. 49) señala alcance mínimo de 3.0 m, descarga de 30 a 60 segundos y manguera de 300 o 500 cm."
+    ],
+    [
+      "¿Qué ventaja tiene un extintor móvil en riesgo alto para fuego clase B?",
+      "La nota de la Tabla 1 del numeral 7.17 d) de la NOM-002 (pág. 10) permite ampliar la distancia máxima de recorrido en riesgo alto clase B de 10 m hasta 15 m cuando el equipo es móvil."
+    ],
+    [
+      "¿Qué debo verificar sobre pasillos y puertas antes de comprar una unidad de 50 kg?",
+      "Comprueba el ancho total del carro en la ficha del fabricante contra pasillos, rampas y puertas por donde debería rodar la unidad."
+    ],
+    [
+      "¿Influye si el PQS de 50 kg es de presión contenida o de cartucho exterior?",
+      "Sí, además del manejo operativo, la Tabla VII.5 (orientativa, pág. 51) distingue 5 años para presión contenida con costuras de soldadura y 12 años para cartucho de presurizado exterior."
+    ],
+    [
+      "¿Requiere capacitación específica operar un extintor móvil de 50 kg?",
+      "Sí, el despliegue de manguera larga y traslado del carro conviene practicarlo dentro de la capacitación de brigadas conforme al numeral 11.1 de la NOM-002."
+    ],
+    [
+      "¿Qué documentos del fabricante conviene solicitar con un extintor móvil?",
+      "Ficha técnica completa, manual de operación, datos de ruedas/carro y la documentación del producto con ingrediente activo, fórmula química y porcentaje (Guía VIII.2)."
+    ],
+    [
+      "¿Qué datos necesito para cotizar extintores móviles de 50 kg en CDMX?",
+      "Tipo de nave o patio, tipo de piso, número de unidades, si se requiere presurización contenida o cartucho exterior y señalización NOM-003."
+    ]
+  ],
+  "imagen": {
+    "src": "catalogo/extintor-pqs-movil-50-kg",
+    "alt": "Extintor móvil de polvo químico seco de 50 kg montado sobre carro metálico con dos ruedas, manómetro y manguera enrollada con pistola de descarga",
+    "origen": "ia",
+    "licencia": "render-propio"
+  },
+  "solucion": "/soluciones/industria-y-bodegas",
+  "servicio": "/servicios/recarga-y-mantenimiento-de-extintores",
+  "modulos": [
+    "Extintor Móvil PQS 50 kg",
+    "Carro con Ruedas",
+    "Bombero CDMX"
+  ],
+  "descripcion": "Ficha del extintor móvil PQS 50 kg en carro con ruedas: alcance, manguera, descarga según Guía VII NOM-002 y aplicaciones en naves. Bombero CDMX.",
+  "publicable": true,
+  "h1": "Extintor móvil PQS 50 kg sobre ruedas: ficha técnica en CDMX",
+  "badges": [
+    "Tipo: Móvil sobre ruedas (Tipo II)",
+    "Clases (Guía VII.1 orientativa): A, B, C o B, C",
+    "Uso: Naves industriales, patios y estacionamientos amplios"
+  ],
+  "secciones": [
+    "Especificaciones de referencia para extintor móvil (Tipo II)",
+    "Aplicaciones en industria, bodegas y áreas amplias",
+    "Qué pedir al fabricante y revisar en el carro",
+    "Distancias en riesgo alto (nota Tabla 1) y mantenimiento",
+    "Equipos y servicios relacionados",
+    "Preguntas frecuentes sobre el extintor móvil PQS 50 kg"
+  ],
+  "enlaces": [
+    [
+      "/extintores/pqs",
+      "extintores de polvo químico seco PQS"
+    ],
+    [
+      "/soluciones/industria-y-bodegas",
+      "protección contra incendio para industria y bodegas"
+    ],
+    [
+      "/servicios/capacitacion-de-brigadas",
+      "capacitación de brigadas contra incendio"
+    ],
+    [
+      "/normativa-cdmx/nom-002-stps",
+      "guía de la NOM-002-STPS-2010 y Tabla 1"
+    ]
+  ]
+}

@@ -1,0 +1,83 @@
+{
+  "ruta": "/normativa-cdmx/nom-154-scfi",
+  "consulta": "nom 154 scfi 2005 extintores",
+  "estado": "aprobada",
+  "preview": {
+    "fuente": "NORMATIVA 2126c230 · NOM-154 y modificación 2010 · 1, 4.9, 7.1, 7.2, 10.1 y 10.2",
+    "h1": "NOM-154-SCFI-2005: guía de mantenimiento y recarga de extintores",
+    "resumen": "La norma establece los requisitos del servicio de mantenimiento y recarga de extintores portátiles.",
+    "modulos": [
+      "NOM-154-SCFI-2005",
+      "Mantenimiento Extintores",
+      "Bombero CDMX"
+    ],
+    "descripcion": "Guía de Bombero CDMX sobre la NOM-154-SCFI-2005 de mantenimiento extintores: etiqueta, collarín, evaluación anual y dictamen favorable del prestador.",
+    "faq": [
+      [
+        "¿Cuál es el objetivo oficial de la NOM-154-SCFI-2005?",
+        "Según su numeral 1, establece los requerimientos y procedimientos con que se debe cumplir en el servicio de mantenimiento y recarga de extintores portátiles."
+      ],
+      [
+        "¿Qué documentos conviene consultar para un extintor nuevo y para su recarga?",
+        "Para el equipo nuevo, consulta la ficha técnica del modelo y, para la recarga, la NOM-154-SCFI-2005. Su numeral 1 define el alcance del servicio de mantenimiento y recarga."
+      ],
+      [
+        "¿Cómo define la norma al prestador de servicio?",
+        "El numeral 4.9 lo define como la persona física o moral que realiza el servicio de mantenimiento y recarga de extintores, verificada en la norma por una persona con acreditación y aprobación."
+      ],
+      [
+        "¿Qué debe contener la etiqueta de mantenimiento según el numeral 7.1?",
+        "Tras retirar etiquetas anteriores, debe incluir razón social o marca del prestador con RFC, teléfono y domicilio, instrucciones de operación, clases de fuego, contenido neto y agente, mes y año perforados, contraseña oficial (NOM-106-SCFI) y número del dictamen de cumplimiento."
+      ],
+      [
+        "¿Todos los extintores deben llevar collarín conforme al numeral 7.2?",
+        "No. El numeral 7.2 precisa que el collarín aplica únicamente a los extintores de presión contenida con manómetro de polvo químico seco."
+      ],
+      [
+        "¿Qué identifica el collarín de servicio?",
+        "El collarín identifica el servicio realizado (razón social del prestador, contraseña oficial y mes y año), pero el cumplimiento del prestador se respalda con su dictamen favorable (numeral 10.2)."
+      ],
+      [
+        "¿Cada cuánto tiempo se evalúa la conformidad del prestador de servicio?",
+        "La evaluación de la conformidad es anual por parte de una unidad de verificación con acreditación y aprobación, conforme al numeral 10.1 de la modificación de 2010."
+      ],
+      [
+        "¿Dónde se puede consultar el texto oficial de la NOM-154-SCFI-2005?",
+        "El texto oficial está disponible en el Diario Oficial de la Federación (DOF) y debe consultarse junto con su modificación publicada en 2010."
+      ]
+    ],
+    "secciones": [
+      "En corto: qué regula la NOM-154-SCFI-2005 y qué no regula",
+      "Definición de prestador de servicio (numeral 4.9)",
+      "Requisitos de la etiqueta de servicio (numeral 7.1)",
+      "Cuándo aplica el collarín de identificación (numeral 7.2)",
+      "Evaluación anual y dictamen favorable del prestador (numerales 10.1 y 10.2)",
+      "Lista de verificación para tu expediente y preguntas frecuentes"
+    ],
+    "enlaces": [
+      [
+        "/servicios/recarga-y-mantenimiento-de-extintores",
+        "servicio de recarga y mantenimiento de extintores en CDMX"
+      ],
+      [
+        "/extintores",
+        "catálogo de extintores portátiles en CDMX"
+      ],
+      [
+        "/",
+        "equipo y servicios contra incendio de Bombero CDMX"
+      ],
+      [
+        "/contacto",
+        "contacto para asesoría técnica sobre extintores en CDMX"
+      ]
+    ]
+  },
+  "variantesDescripcion": [
+    [],
+    [
+      "mantenimiento de extintores"
+    ],
+    []
+  ]
+}

@@ -1,12 +1,12 @@
 import { produccion } from "../../scripts/entorno.mjs";
-import mapa from "../config/mapa-keywords.json" with { type: "json" };
+import mapa from "../config/mapa-keywords.ts";
 import { pagina } from "../schemas/editorial.ts";
 import type { z } from "astro/zod";
 export type Entrada = z.output<typeof pagina>;
 export function nombreFicha(entrada: Entrada) {
   return entrada.ruta === "/extintores" ? "Extintores" : entrada.preview?.h1 ?? entrada.consulta;
 }
-import registros from "../config/fichas.json" with { type: "json" };
+import registros from "../config/fichas.ts";
 import { ficha } from "../schemas/fichas.ts";
 
 export const fichas = ficha.array().parse(Object.values(registros));
@@ -69,3 +69,7 @@ export function publicables(entradas = manifiesto, preview = esPreview) {
 }
 export const direcciones = ["d1", "d2", "d3"] as const;
 export type Direccion = (typeof direcciones)[number];
+
+export const paginas = publicables();
+export const porRuta = new Map(paginas.map(p => [p.ruta, p]));
+export const disponibles = new Set(porRuta.keys());

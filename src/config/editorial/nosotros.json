@@ -1,0 +1,110 @@
+{
+  "ruta": "/nosotros",
+  "consulta": "bomberocdmx",
+  "estado": "aprobada",
+  "preview": {
+    "fuente": "DATOS-BOMBEROCDMX-F1-L7 · alcance editorial para CDMX",
+    "h1": "Sobre Bombero CDMX: catálogo, servicios y guías para la Ciudad de México",
+    "resumen": "BOMBERO CDMX reúne información sobre equipo contra incendio, servicios técnicos y normativa para inmuebles de la Ciudad de México.",
+    "modulos": [
+      "Sobre Bombero CDMX",
+      "Alcance del Portal",
+      "Bombero CDMX"
+    ],
+    "descripcion": "Conoce sobre Bombero CDMX y el alcance del portal en Ciudad de México: familias de equipo, diez servicios y guías normativas con fuentes oficiales.",
+    "secciones": [
+      "Qué reúne este portal contra incendio enfocado en la CDMX",
+      "Familias de equipo organizadas por tipo de protección",
+      "Diez servicios técnicos confirmados para inmuebles y brigadas",
+      "Soluciones por tipo de inmueble y guía para preparar tu solicitud",
+      "Cómo documentamos las leyes locales y NOMs con fuentes oficiales",
+      "Preguntas frecuentes sobre Bombero CDMX"
+    ],
+    "bloques": [
+      {
+        "texto": "Puedes empezar por la tarea que necesitas realizar, el uso del edificio o la familia de equipo que quieres identificar."
+      },
+      {
+        "texto": "El catálogo agrupa los equipos por su función. Revisa los tipos de cada familia y la ficha técnica del modelo.",
+        "rutas": [
+          "/catalogo"
+        ]
+      },
+      {
+        "texto": "Elige la tarea que necesitas para revisar su alcance y los documentos que conviene preparar.",
+        "rutas": [
+          "/servicios"
+        ]
+      },
+      {
+        "texto": "Selecciona el uso del inmueble, identifica el equipo y anota las cantidades por área.",
+        "rutas": [
+          "/soluciones",
+          "/cotizar"
+        ]
+      },
+      {
+        "texto": "Las guías identifican el documento consultado. Las tablas de pasajes indican la página donde puedes leer el fragmento en contexto.",
+        "rutas": [
+          "/normativa-cdmx"
+        ]
+      }
+    ],
+    "faq": [
+      [
+        "¿Qué alcance tiene el portal Bombero CDMX?",
+        "Reúne información estructurada sobre equipo contra incendio, diez servicios técnicos, soluciones por tipo de inmueble y guías normativas enfocadas exclusivamente en la Ciudad de México."
+      ],
+      [
+        "¿Qué familias de equipo se pueden consultar en el catálogo?",
+        "El catálogo organiza extintores, equipo para bomberos, detección y alarma, señalización de protección civil, hidrantes y mangueras, y brigadas y primeros auxilios."
+      ],
+      [
+        "¿Cuáles son los diez servicios incluidos en el sitio?",
+        "Incluye asesoría técnica, mantenimiento SCBA, capacitación NFPA, documentación para licitaciones, post-venta, recarga y mantenimiento de extintores, prueba hidrostática, instalación de sistemas, capacitación de brigadas y apoyo para programa interno de protección civil."
+      ],
+      [
+        "¿Cómo se elaboran las guías de normativa publicadas en el portal?",
+        "Las guías identifican la norma o ley consultada y enlazan a su fuente oficial. Las tablas de pasajes indican el artículo o numeral y la página de referencia."
+      ],
+      [
+        "¿El contenido de las guías sustituye una consulta ante la Alcaldía o la SGIRPC?",
+        "No, las guías sirven para preparar la consulta técnica y ubicar el texto oficial aplicable, pero la interpretación vigente corresponde a la autoridad competente."
+      ],
+      [
+        "¿Por qué se distinguen las soluciones por tipo de inmueble?",
+        "Porque el equipamiento y las referencias normativas cambian entre oficinas, restaurantes, condominios, industria y escuelas."
+      ],
+      [
+        "¿Qué criterios siguen las fotografías mostradas en las fichas?",
+        "Son ilustraciones técnicas generadas con inteligencia artificial, identificadas con pie de origen visible, creadas únicamente para mostrar el tipo de equipo o entorno sin marcas de terceros."
+      ],
+      [
+        "¿Cómo conviene recorrer el sitio si apenas estás definiendo qué equipo necesitas?",
+        "Conviene empezar por la sección de soluciones según tu inmueble, revisar las familias del catálogo relacionadas y preparar tus datos con la guía para cotizar."
+      ]
+    ],
+    "enlaces": [
+      [
+        "/catalogo",
+        "catálogo de equipo contra incendio en CDMX"
+      ],
+      [
+        "/servicios",
+        "servicios técnicos contra incendio en CDMX"
+      ],
+      [
+        "/normativa-cdmx",
+        "guías de normativa contra incendio en CDMX"
+      ],
+      [
+        "/soluciones",
+        "soluciones contra incendio por tipo de inmueble"
+      ]
+    ],
+    "foto": {
+      "direccion": "catalogo",
+      "nombre": "nosotros"
+    }
+  }
+}

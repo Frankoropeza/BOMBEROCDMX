@@ -1,0 +1,118 @@
+{
+  "ruta": "/soluciones",
+  "consulta": "equipo contra incendio para empresas cdmx",
+  "estado": "aprobada",
+  "preview": {
+    "fuente": "DATOS-BOMBEROCDMX-F1-L6",
+    "h1": "Soluciones contra incendio por tipo de inmueble en CDMX",
+    "resumen": "Elige el uso del inmueble para organizar el inventario, identificar el equipo y preparar una consulta con el servicio correspondiente.",
+    "modulos": [
+      "Soluciones por Inmueble",
+      "Giro en CDMX",
+      "Bombero CDMX"
+    ],
+    "descripcion": "Explora soluciones por inmueble según el giro en CDMX: oficinas, restaurantes, condominios, industria y escuelas con equipo en Bombero CDMX.",
+    "secciones": [
+      "Por qué el equipo contra incendio cambia según el giro del inmueble",
+      "Oficinas, restaurantes y establecimientos comerciales",
+      "Condominios, edificios habitacionales y áreas comunes",
+      "Naves industriales, bodegas y centros escolares",
+      "Cómo combinar catálogo, servicios técnicos y normativa local",
+      "Preguntas frecuentes sobre soluciones por inmueble en CDMX"
+    ],
+    "enlaces": [
+      [
+        "/soluciones/oficinas-y-corporativos",
+        "soluciones contra incendio para oficinas y corporativos"
+      ],
+      [
+        "/soluciones/restaurantes-y-cocinas",
+        "soluciones contra incendio para restaurantes y cocinas"
+      ],
+      [
+        "/soluciones/condominios-y-edificios",
+        "soluciones contra incendio para condominios y edificios"
+      ],
+      [
+        "/soluciones/industria-y-bodegas",
+        "soluciones contra incendio para industria y bodegas"
+      ]
+    ],
+    "faq": [
+      [
+        "¿Qué tipos de inmueble cubre esta sección de soluciones?",
+        "Cubre cinco perfiles frecuentes en la CDMX: oficinas y corporativos, restaurantes y cocinas, condominios y edificios, industria y bodegas, y escuelas y guarderías."
+      ],
+      [
+        "¿Las soluciones por inmueble indican un inventario obligatorio fijo?",
+        "No, presentan una orientación de familias de equipo y servicios que suelen evaluarse por giro; las obligaciones aplicables dependen de la normativa vigente y las características del inmueble."
+      ],
+      [
+        "¿Cómo saber qué normas locales o federales consultar según mi giro?",
+        "Consulta la sección de normativa por tema: programa interno del inmueble, giro mercantil, brigadas, señales o mantenimiento de extintores."
+      ],
+      [
+        "¿Qué diferencia hay entre el equipamiento de una oficina y el de una cocina comercial?",
+        "En una cocina conviene identificar los aceites y grasas usados en la cocción. En una oficina, distingue los materiales de cada área y el equipo eléctrico antes de comparar extintores."
+      ],
+      [
+        "¿Qué suelen revisar los administradores de condominios en CDMX?",
+        "Suelen revisar extintores en áreas comunes y estacionamientos, gabinetes o hidrantes si el edificio cuenta con red, señalización de evacuación y lo dispuesto en el artículo 58 fracción I de la LGIRPC."
+      ],
+      [
+        "¿Qué servicios acompañan el equipamiento de un inmueble?",
+        "Pueden combinarse asesoría técnica, instalación de sistemas, recarga y mantenimiento de extintores, prueba hidrostática y capacitación de brigadas."
+      ],
+      [
+        "¿Puedo combinar productos de distintas familias en una misma cotización?",
+        "Sí, puedes incluir las distintas familias en tu solicitud. Distingue qué equipo necesitas por área y qué servicios deseas cotizar."
+      ],
+      [
+        "¿Qué datos ayudan a preparar una propuesta por tipo de inmueble?",
+        "El giro del inmueble, superficie aproximada, número de niveles, equipamiento existente y las áreas de mayor riesgo."
+      ]
+    ],
+    "foto": {
+      "direccion": "catalogo",
+      "nombre": "soluciones"
+    },
+    "bloques": [
+      {
+        "texto": "El uso de cada área ayuda a identificar qué comparar: el cuarto de servidores de una oficina y la zona de cocción de un restaurante plantean preguntas diferentes."
+      },
+      {
+        "texto": "En oficinas, separa los espacios arrendados de las áreas compartidas. En restaurantes, distingue cocina y comedor antes de levantar el inventario.",
+        "rutas": [
+          "/soluciones/oficinas-y-corporativos",
+          "/soluciones/restaurantes-y-cocinas"
+        ]
+      },
+      {
+        "texto": "La administración puede ordenar el equipo común por torre y nivel, con referencias para distinguir unidades del mismo modelo.",
+        "rutas": [
+          "/soluciones/condominios-y-edificios"
+        ]
+      },
+      {
+        "texto": "En industria, organiza la consulta por nave y actividad. Para un plantel, registra los equipos por edificio y los turnos en que se usan las áreas.",
+        "rutas": [
+          "/soluciones/industria-y-bodegas",
+          "/soluciones/escuelas-y-guarderias"
+        ]
+      },
+      {
+        "texto": "Reúne el inventario por área. Con esa lista puedes consultar familias del catálogo, servicios para el equipo y guías por tema.",
+        "rutas": [
+          "/catalogo",
+          "/servicios",
+          "/normativa-cdmx"
+        ]
+      }
+    ]
+  },
+  "variantesDescripcion": [
+    [],
+    [],
+    []
+  ]
+}

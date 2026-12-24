@@ -1,0 +1,94 @@
+{
+  "ruta": "/hidrantes-y-mangueras/mangueras",
+  "consulta": "Mangueras y accesorios de descarga",
+  "estado": "aprobada",
+  "preview": {
+    "fuente": "DATOS-BOMBEROCDMX-F2-L8 · SEO-BOMBEROCDMX-F2-L8",
+    "h1": "Mangueras y pitones contra incendio para redes hidráulicas en CDMX",
+    "resumen": "Esta sección reúne mangueras y pitones para responsables de equipar gabinetes de una red contra incendio.",
+    "modulos": [
+      "Mangueras y Pitones",
+      "Descarga de Agua",
+      "Bombero CDMX"
+    ],
+    "descripcion": "Conoce mangueras y pitones de descarga de agua para redes contra incendio: tramos planos con coples, boquillas y cotización en Bombero CDMX.",
+    "faq": [
+      [
+        "¿Qué incluye una consulta de mangueras y pitones?",
+        "Puedes especificar el tramo, los coples y la boquilla por separado para identificar qué partes se conservarán."
+      ],
+      [
+        "¿Qué medida se compara en los dos extremos de la manguera?",
+        "Compara el diámetro nominal y la rosca con los de la válvula y el pitón según ficha del fabricante."
+      ],
+      [
+        "¿Dónde se confirma la longitud del tramo?",
+        "En la ficha del fabricante de la manguera cotizada. Registra además el espacio que ocupa plegada en el gabinete."
+      ],
+      [
+        "¿Qué dato describe la descarga del pitón?",
+        "El patrón de descarga distingue las modalidades de la boquilla. Pide también los datos de caudal y presión según ficha del fabricante."
+      ],
+      [
+        "¿Qué revisar cuando se conserva el gabinete?",
+        "Mide el espacio interior útil con la válvula y los accesorios colocados para consultar si cabe la nueva manguera."
+      ],
+      [
+        "¿Qué función tiene la señal roja de la estación?",
+        "Identifica la ubicación de equipo contra incendio de acuerdo con la tabla 1 de la NOM-003 (pág. 18)."
+      ],
+      [
+        "¿Qué acceso debe conservarse frente al conjunto?",
+        "El numeral 7.14 de la NOM-002 pide evitar que materiales u objetos interfieran con el acceso al equipo (pág. 9)."
+      ],
+      [
+        "¿Cómo pedir el reemplazo de una sola boquilla?",
+        "Identifica la manguera que permanecerá en servicio y comparte la referencia de su conexión junto con el patrón de descarga requerido."
+      ]
+    ],
+    "secciones": [
+      "Identificación de la manguera",
+      "Acople del extremo de alimentación",
+      "Selección del pitón",
+      "Espacio disponible en gabinete",
+      "Solicitud de manguera y accesorios",
+      "Consultas sobre mangueras contra incendio"
+    ],
+    "enlaces": [
+      [
+        "/hidrantes-y-mangueras",
+        "Equipo de hidrantes y mangueras"
+      ],
+      [
+        "/catalogo",
+        "Catálogo de equipo contra incendio"
+      ],
+      [
+        "/servicios",
+        "Servicios técnicos contra incendio"
+      ],
+      [
+        "/cotizar",
+        "Cotización de equipo para el inmueble"
+      ]
+    ],
+    "familia": {
+      "aplicacion": "Puedes especificar el tramo, los coples y la boquilla por separado para identificar qué partes se conservarán.",
+      "cotizacion": "Identifica la manguera que permanecerá en servicio y comparte la referencia de su conexión junto con el patrón de descarga requerido.",
+      "parrafos": [
+        "La identificación del modelo permite pedir la longitud y el diámetro según ficha del fabricante.",
+        "Anota el tipo de acople de la válvula existente y conserva una fotografía de la unión para la consulta.",
+        "Al solicitar un pitón chorro niebla, documenta la conexión del lado de descarga y pide que se confirme la compatibilidad entre las dos piezas.",
+        "Mide el espacio útil del gabinete para revisar cómo quedará alojada la manguera junto con sus accesorios.",
+        "Desglosa la manguera, los acoples y el pitón en la solicitud para distinguir las piezas nuevas de las que deseas conservar."
+      ],
+      "normas": [
+        "NOM-002-STPS-2010"
+      ]
+    },
+    "foto": {
+      "direccion": "catalogo",
+      "nombre": "hidrantes-y-mangueras"
+    }
+  }
+}

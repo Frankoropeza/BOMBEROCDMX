@@ -1,0 +1,165 @@
+{
+  "ruta": "/extintores/co2-y-clase-k/co2-movil",
+  "familiaPadre": "/extintores/co2-y-clase-k",
+  "tipo": "Extintor CO2 Móvil",
+  "h1": "Extintor CO2 móvil sobre ruedas: ficha técnica para áreas técnicas en CDMX",
+  "badges": [
+    "Tipo: Móvil bióxido de carbono (CO₂)",
+    "Clases (Guía VII.1 orientativa): B y C",
+    "Uso: Subestaciones, cuartos eléctricos amplios y plantas"
+  ],
+  "secciones": [
+    "Especificaciones citadas y datos del fabricante",
+    "Aplicaciones en instalaciones técnicas de CDMX",
+    "Qué pedir al fabricante sobre carro, válvula y manguera",
+    "Distancias, mantenimiento y prueba hidrostática",
+    "Equipos y servicios relacionados",
+    "Preguntas frecuentes sobre el extintor CO2 móvil"
+  ],
+  "enlaces": [
+    [
+      "/extintores/co2-y-clase-k",
+      "catálogo de extintores CO2 y clase K"
+    ],
+    [
+      "/extintores/co2-y-clase-k/co2-9-kg",
+      "extintor CO2 portátil de 9 kg"
+    ],
+    [
+      "/soluciones/industria-y-bodegas",
+      "protección contra incendio para industria y subestaciones"
+    ],
+    [
+      "/servicios/prueba-hidrostatica",
+      "servicio de prueba hidrostática para cilindros de CO2"
+    ]
+  ],
+  "modulos": [
+    "Extintor CO2 Móvil",
+    "Unidad Sobre Ruedas",
+    "Bombero CDMX"
+  ],
+  "descripcion": "Conoce el extintor CO2 móvil como unidad sobre ruedas para áreas técnicas y eléctricas: clases B y C orientativas y ficha fabricante en Bombero CDMX.",
+  "solucion": "/soluciones/industria-y-bodegas",
+  "servicio": "/servicios/prueba-hidrostatica",
+  "claseDeFuego": "Clases (Guía VII.1 orientativa): B y C",
+  "usoPrevisto": "Para evaluar una unidad con carro, contrasta las medidas del conjunto con las puertas y los giros del recorrido.",
+  "specs": [
+    {
+      "nombre": "Referencia NOM-002 Guía VII (orientativa)",
+      "valor": "B y C (bióxido de carbono)",
+      "fuente": {
+        "cuaderno": "BOMBEROCDMX · Fuentes normativas",
+        "documento": "NOM-002-STPS-2010 · Tabla VII.1",
+        "pagina": 49,
+        "url": "https://dof.gob.mx/normasOficiales/4228/stps/stps.htm"
+      }
+    },
+    {
+      "nombre": "Distancia máxima de recorrido (riesgo alto clase B móvil)",
+      "valor": "Clase B riesgo alto con equipo móvil: hasta 15 m. Clase C: 23 m.",
+      "fuente": {
+        "cuaderno": "BOMBEROCDMX · Fuentes normativas",
+        "documento": "NOM-002-STPS-2010 · 7.17 d), Tabla 1",
+        "pagina": 10,
+        "url": "https://dof.gob.mx/normasOficiales/4228/stps/stps.htm"
+      }
+    },
+    {
+      "nombre": "Intervalo orientativo de prueba hidrostática",
+      "valor": "5 años (bióxido de carbono)",
+      "fuente": {
+        "cuaderno": "BOMBEROCDMX · Fuentes normativas",
+        "documento": "NOM-002-STPS-2010 · Tabla VII.5",
+        "pagina": 51,
+        "url": "https://dof.gob.mx/normasOficiales/4228/stps/stps.htm"
+      }
+    },
+    {
+      "nombre": "Mantenimiento en centros de trabajo",
+      "valor": "Al menos una vez al año y tras revisiones mensuales, con reemplazo temporal del mismo tipo y capacidad.",
+      "fuente": {
+        "cuaderno": "BOMBEROCDMX · Fuentes normativas",
+        "documento": "NOM-002-STPS-2010 · 7.18",
+        "pagina": 10,
+        "url": "https://dof.gob.mx/normasOficiales/4228/stps/stps.htm"
+      }
+    },
+    {
+      "nombre": "Capacidad nominal, peso total, manguera y alcance",
+      "valor": "Según ficha del fabricante",
+      "fuente": "ficha del fabricante"
+    }
+  ],
+  "aplicaciones": [
+    "En el acceso a un cuarto eléctrico, mide el tramo más estrecho y documenta los cambios de nivel."
+  ],
+  "cotizacion": [
+    "Pide el ancho entre ruedas y el espacio que ocupa la manguera recogida."
+  ],
+  "mantenimiento": "Consulta en el manual del carro los puntos de inspección de ruedas, sujeciones y manguera.",
+  "normas": [
+    {
+      "id": "NOM-002-STPS-2010 · Tabla VII.1",
+      "texto": "Referencia orientativa. Referencia NOM-002 Guía VII (orientativa).",
+      "url": "https://dof.gob.mx/normasOficiales/4228/stps/stps.htm"
+    },
+    {
+      "id": "NOM-002-STPS-2010 · 7.17 d), Tabla 1",
+      "texto": "Distancia máxima de recorrido (riesgo alto clase B móvil).",
+      "url": "https://dof.gob.mx/normasOficiales/4228/stps/stps.htm"
+    },
+    {
+      "id": "NOM-002-STPS-2010 · Tabla VII.5",
+      "texto": "Referencia orientativa. Intervalo orientativo de prueba hidrostática.",
+      "url": "https://dof.gob.mx/normasOficiales/4228/stps/stps.htm"
+    },
+    {
+      "id": "NOM-002-STPS-2010 · 7.18",
+      "texto": "Mantenimiento en centros de trabajo.",
+      "url": "https://dof.gob.mx/normasOficiales/4228/stps/stps.htm"
+    }
+  ],
+  "faq": [
+    [
+      "¿Para qué clases de fuego se destina un extintor CO₂ móvil?",
+      "La Tabla VII.1 de la Guía VII (pág. 49, orientativa) asocia el bióxido de carbono a fuegos clase B (líquidos inflamables) y clase C (equipo eléctrico energizado)."
+    ],
+    [
+      "¿Dónde verifico la capacidad en kg, largo de manguera y alcance de un CO₂ móvil?",
+      "Directamente en la ficha técnica del fabricante del modelo, ya que la Tabla VII.2 de la NOM-002 corresponde exclusivamente a extintores de polvo químico seco."
+    ],
+    [
+      "¿Dónde se consulta el procedimiento de revisión de la carga del CO₂ móvil?",
+      "Solicita el manual del modelo y el procedimiento de revisión que aplica el prestador al cilindro identificado en la cotización."
+    ],
+    [
+      "¿Qué ventaja tiene el formato móvil en áreas de riesgo alto clase B?",
+      "La nota de la Tabla 1 del numeral 7.17 d) de la NOM-002 (pág. 10) permite ampliar la distancia máxima de recorrido en clase B riesgo alto de 10 m hasta 15 m para equipos móviles."
+    ],
+    [
+      "¿Qué debo comprobar en pasillos y accesos antes de adquirir una unidad CO₂ móvil?",
+      "El ancho total del carro y radio de giro en la ficha del fabricante contra puertas, rampas y accesos al cuarto eléctrico o nave."
+    ],
+    [
+      "¿Cada cuánto señala la Guía VII la prueba hidrostática para cilindros de CO₂?",
+      "La Tabla VII.5 (pág. 51, orientativa y no obligatoria) indica un intervalo de 5 años para bióxido de carbono."
+    ],
+    [
+      "¿Aplica el collarín de verificación de la NOM-154 en un CO₂ móvil?",
+      "No, el numeral 7.2 de la NOM-154-SCFI-2005 aplica específicamente a extintores de polvo químico seco de presión contenida con manómetro."
+    ],
+    [
+      "¿Qué datos reunir para cotizar un extintor CO₂ móvil en CDMX?",
+      "Indica el tipo de instalación técnica, ancho de accesos, capacidad deseada según proyecto y si requieres señalización NOM-003."
+    ]
+  ],
+  "imagen": {
+    "src": "catalogo/extintor-co2-movil",
+    "alt": "Extintor móvil de bióxido de carbono CO2 rojo sobre carro metálico negro con dos ruedas, válvula sin manómetro, manguera enrollada y bocina negra",
+    "origen": "ia",
+    "licencia": "render-propio"
+  },
+  "publicable": true,
+  "fuente": "DATOS-BOMBEROCDMX-F2-L6"
+}

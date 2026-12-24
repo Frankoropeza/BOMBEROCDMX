@@ -1,0 +1,102 @@
+{
+  "ruta": "/extintores/agentes-limpios",
+  "consulta": "extintores de agentes limpios cdmx",
+  "estado": "aprobada",
+  "preview": {
+    "fuente": "SEO-BOMBEROCDMX-F1-L4 §3 · DATOS-BOMBEROCDMX-F1-L4",
+    "h1": "Extintores de agentes limpios en CDMX",
+    "resumen": "Esta familia agrupa extintores por tipo de agente. Las aplicaciones dependen del agente específico y del modelo.",
+    "modulos": [
+      "Extintores Agentes Limpios",
+      "Salas de Cómputo",
+      "Bombero CDMX"
+    ],
+    "descripcion": "Información sobre extintores agentes limpios para salas de cómputo y equipo electrónico sensible sin residuos sólidos en la capital con Bombero CDMX.",
+    "faq": [
+      [
+        "¿Qué caracteriza a un extintor de agente limpio?",
+        "Usa un agente que se evapora sin dejar polvo tras la descarga. Revisa en la ficha del modelo sus aplicaciones y limitaciones."
+      ],
+      [
+        "¿En qué áreas se prefieren los extintores de agentes limpios?",
+        "En centros de datos, cuartos de servidores, telecomunicaciones, laboratorios, equipos médicos, archivos y salas de control electrónico."
+      ],
+      [
+        "¿Por qué no usar polvo químico seco en una sala de servidores?",
+        "Porque el polvo químico seco deja residuos abrasivos y difíciles de limpiar que pueden dañar tarjetas electrónicas y ventiladores."
+      ],
+      [
+        "¿Qué datos conviene comparar al elegir entre CO₂ y un agente limpio?",
+        "Compara las aplicaciones y limitaciones que indica el fabricante para cada modelo, tomando en cuenta el espacio, la ventilación y el equipo que se busca proteger."
+      ],
+      [
+        "¿Qué revisar en la ficha técnica de un extintor de agente limpio?",
+        "Verifica el tipo exacto de agente, las clases de fuego indicadas en la etiqueta, las instrucciones de operación y las condiciones de cobertura del fabricante."
+      ],
+      [
+        "¿A qué servicio se refiere la referencia del DOF?",
+        "La NOM-154-SCFI-2005 trata del mantenimiento y la recarga de extintores portátiles."
+      ],
+      [
+        "¿Se combinan los agentes limpios con detección temprana?",
+        "Sí, con frecuencia se instalan junto con sistemas de detección de humo para alertar de forma temprana en cuartos críticos."
+      ],
+      [
+        "¿Dónde se pueden comparar otras familias de extintores?",
+        "En la guía de extintores puedes comparar equipos de polvo químico seco, de dióxido de carbono, de clase K y de agentes limpios."
+      ]
+    ],
+    "secciones": [
+      "Qué es un agente extintor limpio",
+      "Ventajas frente al polvo químico en áreas críticas",
+      "Inmuebles y salas donde se utilizan agentes limpios",
+      "Mantenimiento y revisión bajo la NOM-154-SCFI-2005",
+      "Qué documentación solicitar al cotizar agentes limpios",
+      "Preguntas frecuentes sobre extintores de agentes limpios"
+    ],
+    "enlaces": [
+      [
+        "/extintores",
+        "catálogo de extintores portátiles en CDMX"
+      ],
+      [
+        "/extintores/co2-y-clase-k",
+        "extintores de CO2 y clase K en CDMX"
+      ],
+      [
+        "/deteccion-y-alarma",
+        "detectores de humo y alarmas para oficinas y sitios críticos"
+      ],
+      [
+        "/normativa-cdmx/nom-154-scfi",
+        "requisitos de la NOM-154-SCFI-2005"
+      ]
+    ],
+    "familia": {
+      "aplicacion": "Si el inmueble alberga equipos sensibles, describe el espacio y los materiales al solicitar opciones.",
+      "cotizacion": "Pide el nombre del agente, sus aplicaciones y las limitaciones indicadas por el fabricante.",
+      "parrafos": [
+        "El agente limpio se evapora sin dejar polvo después de la descarga. Consulta las limitaciones del modelo.",
+        "Para equipos sensibles, compara el residuo del agente y las aplicaciones descritas por el fabricante.",
+        "Los cuartos de servidores y las salas de control son ejemplos de espacios donde se evalúan estos equipos.",
+        "La referencia del DOF trata del servicio de mantenimiento y recarga de extintores portátiles.",
+        "Identifica el agente exacto y solicita las clases de fuego previstas en la ficha del extintor."
+      ],
+      "normas": [
+        "NFPA 10",
+        "NOM-154-SCFI-2005"
+      ]
+    },
+    "foto": {
+      "direccion": "catalogo",
+      "nombre": "extintores-agentes-limpios"
+    }
+  },
+  "variantesDescripcion": [
+    [
+      "extintores de agentes limpios"
+    ],
+    [],
+    []
+  ]
+}

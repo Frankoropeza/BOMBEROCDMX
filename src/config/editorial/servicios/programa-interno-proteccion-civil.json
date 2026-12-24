@@ -1,0 +1,119 @@
+{
+  "ruta": "/servicios/programa-interno-proteccion-civil",
+  "consulta": "programa interno proteccion civil cdmx",
+  "estado": "aprobada",
+  "preview": {
+    "fuente": "SEO-BOMBEROCDMX-F1-L5 · DATOS-BOMBEROCDMX-F1-L5",
+    "h1": "Apoyo para programa interno de protección civil en CDMX",
+    "resumen": "BOMBERO CDMX ofrece programa interno de protección civil en la Ciudad de México.",
+    "modulos": [
+      "Programa Interno PC CDMX",
+      "Gestión Riesgos",
+      "Bombero CDMX"
+    ],
+    "descripcion": "Apoyo para programa interno PC CDMX en gestión riesgos de inmuebles. Consulta el trámite oficial de la SGIRPC y las guías técnicas de Bombero CDMX.",
+    "secciones": [
+      "Qué es el Programa Interno de Protección Civil en CDMX",
+      "Marco oficial de la SGIRPC y trámite de registro",
+      "Qué inmuebles consultan apoyo de equipamiento y prevención",
+      "Relación entre el programa interno y el equipo contra incendio",
+      "Qué documentación del inmueble conviene reunir primero",
+      "Preguntas frecuentes sobre programa interno de protección civil"
+    ],
+    "faq": [
+      [
+        "¿Bombero CDMX ofrece apoyo relacionado con el programa interno de protección civil?",
+        "Sí; Bombero CDMX ofrece orientación y apoyo técnico en equipamiento y prevención relacionados con el programa interno de protección civil en la Ciudad de México."
+      ],
+      [
+        "¿Dónde se consulta el trámite oficial de registro en la CDMX?",
+        "El trámite se consulta en la ficha Registro de Programa Interno de Protección Civil del portal oficial de la Ciudad de México."
+      ],
+      [
+        "¿A qué fuente debo acudir para conocer los requisitos de registro?",
+        "Acude a la ficha oficial del trámite de la Ciudad de México para consultar los requisitos del registro."
+      ],
+      [
+        "¿Qué marco legal regula el programa interno en la Ciudad de México?",
+        "La Ley de Gestión Integral de Riesgos y Protección Civil de la Ciudad de México y su Reglamento, consultables en el portal de marco normativo de la SGIRPC."
+      ],
+      [
+        "¿Cómo se relaciona el programa interno con el catálogo de equipo?",
+        "Las medidas de prevención suelen apoyarse en extintores adecuados, señalización, lámparas de emergencia, detección y equipo para brigadas."
+      ],
+      [
+        "¿Qué información del inmueble conviene reunir antes de pedir orientación?",
+        "Reúne el giro del establecimiento, la distribución de áreas, el equipo contra incendio instalado y la documentación vigente de mantenimiento."
+      ],
+      [
+        "¿Qué datos ayudan a plantear una consulta sobre mi inmueble?",
+        "Describe el giro del inmueble, quiénes lo ocupan y cómo se utiliza cada área."
+      ],
+      [
+        "¿Con qué otros servicios de Bombero CDMX se complementa este apoyo?",
+        "Con asesoría técnica, capacitación de brigadas, recarga y mantenimiento de extintores e instalación de sistemas contra incendio."
+      ]
+    ],
+    "enlaces": [
+      [
+        "/servicios/capacitacion-de-brigadas",
+        "capacitación de brigadas contra incendio en CDMX"
+      ],
+      [
+        "/senalizacion-proteccion-civil",
+        "señalización de protección civil en CDMX"
+      ],
+      [
+        "/extintores",
+        "extintores portátiles para inmuebles en CDMX"
+      ],
+      [
+        "/contacto",
+        "contacto de Bombero CDMX"
+      ]
+    ],
+    "servicio": {
+      "alcance": "El programa reúne información del inmueble y de la organización de sus responsables ante una emergencia.",
+      "preparacion": "Reúne planos, usos de las áreas y la distribución de funciones entre las brigadas.",
+      "documento": "Solicita copia de los documentos revisados y la relación de anexos que corresponde mantener al día.",
+      "familias": [
+        [
+          "/senalizacion-proteccion-civil",
+          "Señalización de protección civil en CDMX"
+        ],
+        [
+          "/brigadas-y-primeros-auxilios",
+          "Equipo para brigadas y primeros auxilios en CDMX"
+        ],
+        [
+          "/normativa-cdmx/ley-proteccion-civil-cdmx",
+          "Programa interno por tipo de inmueble: artículo 58 de la ley de protección civil"
+        ]
+      ],
+      "parrafos": [
+        "El programa reúne información del inmueble y de la organización de sus responsables ante una emergencia.",
+        "Consulta la ficha oficial de registro y el marco normativo de la SGIRPC para revisar la Ley de Gestión Integral de Riesgos y Protección Civil de la Ciudad de México y su Reglamento.",
+        "La orientación puede ser útil para responsables de inmuebles que necesitan organizar la información sobre sus áreas y equipos.",
+        "Separa en el inventario los extintores, la señalización y el equipo de brigadas para poder localizarlos por área.",
+        "Reúne planos, usos de las áreas y la distribución de funciones entre las brigadas."
+      ],
+      "referencias": [
+        "Registro PIPC",
+        "SGIRPC"
+      ]
+    },
+    "foto": {
+      "direccion": "catalogo",
+      "nombre": "programa-interno-proteccion-civil"
+    }
+  },
+  "variantesDescripcion": [
+    [
+      "programa interno de protección civil en CDMX"
+    ],
+    [
+      "gestión de riesgos"
+    ],
+    []
+  ]
+}

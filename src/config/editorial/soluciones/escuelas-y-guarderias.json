@@ -1,0 +1,107 @@
+{
+  "ruta": "/soluciones/escuelas-y-guarderias",
+  "consulta": "proteccion civil y extintores para escuelas cdmx",
+  "estado": "aprobada",
+  "preview": {
+    "fuente": "DATOS-BOMBEROCDMX-F1-L6",
+    "h1": "Seguridad contra incendio para escuelas y guarderías en CDMX",
+    "resumen": "Prepara una relación de los espacios que utiliza cada grupo y de los equipos que tiene a su alcance el personal responsable. Distingue aulas y áreas compartidas.",
+    "modulos": [
+      "Seguridad Escuelas CDMX",
+      "Aulas y Evacuación",
+      "Bombero CDMX"
+    ],
+    "descripcion": "Orientación de seguridad escuelas CDMX para aulas y evacuación: señalización, lámparas de emergencia, botiquines y brigadas en Bombero CDMX.",
+    "secciones": [
+      "Prioridades en planteles escolares: evacuación clara, pasillos libres y prevención",
+      "Señalización de rutas de evacuación y lámparas de emergencia en aulas y escaleras",
+      "Extintores adecuados por zona: pasillos, laboratorios, cómputo y cocina escolar",
+      "Botiquines de primeros auxilios y camillas de apoyo en enfermería",
+      "Capacitación de personal docente y administrativo en brigadas",
+      "Preguntas frecuentes sobre seguridad contra incendio en escuelas"
+    ],
+    "enlaces": [
+      [
+        "/senalizacion-proteccion-civil",
+        "señalización de rutas de evacuación para planteles escolares"
+      ],
+      [
+        "/brigadas-y-primeros-auxilios/botiquines-y-camillas",
+        "botiquines y camillas de primeros auxilios para escuelas"
+      ],
+      [
+        "/servicios/capacitacion-de-brigadas",
+        "capacitación de brigadas para personal escolar"
+      ],
+      [
+        "/normativa-cdmx/nom-003-segob",
+        "guía de la NOM-003-SEGOB-2011 sobre señales de protección civil"
+      ]
+    ],
+    "faq": [
+      [
+        "¿Qué elementos de seguridad suelen priorizarse en pasillos y salidas de una escuela?",
+        "Suelen priorizarse señalización clara de rutas de evacuación y salidas de emergencia, lámparas de emergencia funcionales y extintores ubicados fuera de obstrucciones."
+      ],
+      [
+        "¿Qué norma sirve de referencia para las señales en aulas, pasillos y patios?",
+        "La NOM-003-SEGOB-2011 es la referencia. Su numeral 2 acota el alcance a los espacios donde la normativa aplicable exige implementar un sistema de señalización de protección civil."
+      ],
+      [
+        "¿Se utiliza el mismo extintor en todo un plantel escolar?",
+        "No necesariamente: en pasillos suele evaluarse PQS, en aulas de cómputo CO2, y si el plantel tiene cocina comercial o comedor con freidoras, extintor clase K."
+      ],
+      [
+        "¿Qué equipo de primeros auxilios suele considerarse en escuelas y guarderías?",
+        "Suelen considerarse botiquines de primeros auxilios equipados según las necesidades del plantel y camillas o inmovilizadores para el área de enfermería."
+      ],
+      [
+        "¿Qué papel tiene la capacitación del personal docente y administrativo?",
+        "Permite organizar brigadas de evacuación, prevención y primeros auxilios para actuar con orden durante simulacros o incidentes reales."
+      ],
+      [
+        "¿Qué información conviene reunir sobre las lámparas y los extintores del plantel?",
+        "Registra las lámparas por pasillo o escalera y anota la ubicación e identificación de cada extintor junto con su última etiqueta de servicio."
+      ],
+      [
+        "¿Dónde se consultan los requisitos locales de Programa Interno para un inmueble en CDMX?",
+        "En nuestra guía de la Ley de Gestión Integral de Riesgos y Protección Civil de la CDMX y confirmando el nivel de riesgo aplicable ante la Alcaldía o la SGIRPC."
+      ],
+      [
+        "¿Qué información conviene compartir para cotizar equipamiento escolar en CDMX?",
+        "Número de edificios y niveles, cantidad de aulas, presencia de cocina o laboratorio, población aproximada y equipo instalado actualmente."
+      ]
+    ],
+    "foto": {
+      "direccion": "catalogo",
+      "nombre": "escuelas-y-guarderias"
+    },
+    "bloques": [
+      {
+        "texto": "Recorre aulas, patios y accesos con el personal que los utiliza. Anota qué equipos y señales se pueden localizar desde cada recorrido."
+      },
+      {
+        "texto": "Revisa qué señales se distinguen desde las escaleras y dónde se encuentran las lámparas. Registra el mensaje y el punto desde el cual se lee."
+      },
+      {
+        "texto": "Describe por separado aulas de cómputo, laboratorios y cocinas. Copia la clase de fuego de la etiqueta antes de comparar opciones para cada zona."
+      },
+      {
+        "texto": "Registra los botiquines y camillas por edificio, su ubicación habitual y las áreas que comparten el equipo."
+      },
+      {
+        "texto": "Distingue los turnos al consultar la capacitación de brigadas. Describe las áreas que atiende el personal docente y administrativo en cada jornada.",
+        "rutas": [
+          "/servicios/programa-interno-proteccion-civil"
+        ]
+      }
+    ]
+  },
+  "variantesDescripcion": [
+    [
+      "seguridad contra incendio para escuelas en CDMX"
+    ],
+    [],
+    []
+  ]
+}

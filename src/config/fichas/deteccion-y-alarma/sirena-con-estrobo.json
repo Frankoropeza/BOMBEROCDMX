@@ -1,0 +1,135 @@
+{
+  "ruta": "/deteccion-y-alarma/sirena-con-estrobo",
+  "familiaPadre": "/deteccion-y-alarma",
+  "tipo": "Sirena con estrobo contra incendio",
+  "h1": "Sirena con estrobo contra incendio: ficha técnica de alerta audiovisual en CDMX",
+  "fuente": "DATOS-BOMBEROCDMX-F2-L8",
+  "badges": [
+    "Tipo: Dispositivo de notificación audible y visible",
+    "Normativa: Acceso libre (NOM-002 7.14) y color rojo (NOM-003 Tabla 1)",
+    "Uso: Pasillos, áreas con ruido y espacios con público"
+  ],
+  "secciones": [
+    "Especificaciones de referencia y datos del fabricante",
+    "Aplicaciones por inmueble en CDMX",
+    "Qué pedir al fabricante sobre candelas, decibeles y voltaje",
+    "Visibilidad, acceso libre y pruebas",
+    "Equipos y servicios relacionados",
+    "Preguntas frecuentes sobre la sirena con estrobo"
+  ],
+  "enlaces": [
+    [
+      "/deteccion-y-alarma",
+      "catálogo de detección y alarma en CDMX"
+    ],
+    [
+      "/deteccion-y-alarma/panel-de-alarma-convencional",
+      "panel de alarma convencional"
+    ],
+    [
+      "/soluciones/escuelas-y-guarderias",
+      "alerta audiovisual para escuelas y guarderías"
+    ],
+    [
+      "/servicios/instalacion-de-sistemas",
+      "instalación de dispositivos de notificación en CDMX"
+    ]
+  ],
+  "modulos": [
+    "Sirena con Estrobo",
+    "Alerta Audiovisual",
+    "Bombero CDMX"
+  ],
+  "descripcion": "Revisa la sirena con estrobo para alerta audiovisual en inmuebles de CDMX: acceso libre NOM-002 7.14 y compatibilidad de panel en Bombero CDMX.",
+  "solucion": "/soluciones/escuelas-y-guarderias",
+  "servicio": "/servicios/instalacion-de-sistemas",
+  "claseDeFuego": null,
+  "usoPrevisto": "La sirena con estrobo ofrece aviso audible y visual para recintos donde el proyecto de alarma contempla ambos medios de notificación.",
+  "specs": [
+    {
+      "nombre": "Acceso libre y sin interferencias",
+      "valor": "Evitar objetos o materiales que obstruyan o interfieran con los dispositivos de alarma de incendio.",
+      "fuente": {
+        "cuaderno": "BOMBEROCDMX · Fuentes normativas",
+        "documento": "NOM-002-STPS-2010 · 7.14",
+        "pagina": 9,
+        "url": "https://dof.gob.mx/normasOficiales/4228/stps/stps.htm"
+      }
+    },
+    {
+      "nombre": "Color de seguridad para equipo contra incendio",
+      "valor": "Rojo identifica equipo contra incendio.",
+      "fuente": {
+        "cuaderno": "BOMBEROCDMX · Fuentes normativas",
+        "documento": "NOM-003-SEGOB-2011 · Tabla 1",
+        "pagina": 18,
+        "url": "https://dof.gob.mx/nota_detalle.php?codigo=5226545&fecha=23/12/2011"
+      }
+    },
+    {
+      "nombre": "Nivel sonoro (dB), intensidad luminosa (cd), voltaje y consumo",
+      "valor": "Según ficha del fabricante",
+      "fuente": "ficha del fabricante"
+    }
+  ],
+  "aplicaciones": [
+    "En una escuela, identifica los salones y pasillos que el proyecto de notificación trata por separado."
+  ],
+  "cotizacion": [
+    "Número de pasillos o salones, nivel aproximado de ruido ambiental, modelo del panel de alarma y si la instalación es en muro o techo."
+  ],
+  "mantenimiento": "Coordina las pruebas de notificación con el responsable del inmueble y documenta por separado el resultado audible y el visual.",
+  "normas": [
+    {
+      "id": "NOM-002-STPS-2010 · 7.14",
+      "texto": "Acceso libre y sin interferencias",
+      "url": "https://dof.gob.mx/normasOficiales/4228/stps/stps.htm"
+    },
+    {
+      "id": "NOM-003-SEGOB-2011 · Tabla 1",
+      "texto": "Color de seguridad para equipo contra incendio",
+      "url": "https://dof.gob.mx/nota_detalle.php?codigo=5226545&fecha=23/12/2011"
+    }
+  ],
+  "faq": [
+    [
+      "¿Por qué combinar sirena audible con luz estroboscópica en un mismo dispositivo?",
+      "Para alertar simultáneamente a personas en zonas con ruido ambiental alto y a personas con discapacidad auditiva en rutas y salones."
+    ],
+    [
+      "¿Dónde verifico los decibeles y candelas de una sirena con estrobo?",
+      "Directamente en la ficha técnica del fabricante del modelo, junto con el consumo de corriente en cada selección de candela."
+    ],
+    [
+      "¿Qué señala la NOM-002 numeral 7.14 sobre los dispositivos de alarma?",
+      "Prohíbe almacenar materiales o colocar objetos que obstruyan o interfieran con el acceso de los dispositivos de alarma (pág. 9)."
+    ],
+    [
+      "¿Qué debo confirmar antes de agregar sirenas a un panel existente?",
+      "El voltaje de salida del circuito de notificación (NAC) y la capacidad de corriente disponible en el panel o fuente auxiliar según la ficha del fabricante."
+    ],
+    [
+      "¿Sirve el mismo modelo de sirena con estrobo para interior y exterior?",
+      "No necesariamente; para exteriores o zonas húmedas debes solicitar explícitamente un modelo con carcasa para intemperie en la ficha del fabricante."
+    ],
+    [
+      "¿Qué color de identificación corresponde al equipo contra incendio según la NOM-003?",
+      "El color rojo conforme a la Tabla 1 de la NOM-003-SEGOB-2011 (pág. 18)."
+    ],
+    [
+      "¿Cómo se comprueba el funcionamiento de la sirena y el estrobo sin generar pánico?",
+      "Programando pruebas avisadas al personal o durante simulacros, registrando en bitácora la activación audible y visual de cada unidad."
+    ],
+    [
+      "¿Qué datos reunir para cotizar sirenas con estrobo en CDMX?",
+      "Número de pasillos o salones, nivel aproximado de ruido ambiental, modelo del panel de alarma y si la instalación es en muro o techo."
+    ]
+  ],
+  "imagen": {
+    "src": "catalogo/sirena-con-estrobo",
+    "alt": "Sirena con estrobo contra incendio roja de montaje mural con rejilla acústica inferior y domo estroboscópico transparente superior sin marcas",
+    "origen": "ia",
+    "licencia": "render-propio"
+  },
+  "publicable": true
+}

@@ -1,0 +1,112 @@
+{
+  "ruta": "/servicios/mantenimiento-scba",
+  "consulta": "mantenimiento scba",
+  "estado": "aprobada",
+  "preview": {
+    "fuente": "SEO-BOMBEROCDMX-F1-L5 · DATOS-BOMBEROCDMX-F1-L5",
+    "h1": "Mantenimiento de equipos SCBA en CDMX",
+    "resumen": "BOMBERO CDMX ofrece mantenimiento SCBA en la Ciudad de México.",
+    "modulos": [
+      "Mantenimiento SCBA CDMX",
+      "Equipos Autónomos",
+      "Bombero CDMX"
+    ],
+    "descripcion": "Servicio de mantenimiento SCBA CDMX para equipos autónomos de respiración. Qué preparar para la revisión y qué reporte solicitar en Bombero CDMX.",
+    "secciones": [
+      "Alcance del servicio de mantenimiento SCBA en CDMX",
+      "Componentes que se revisan: cilindro, arnés y máscara",
+      "Referencia temática NFPA 1981 para equipos autónomos",
+      "Qué preparar antes de enviar equipos SCBA a revisión",
+      "Qué reporte solicitar al concluir el mantenimiento",
+      "Preguntas frecuentes sobre mantenimiento SCBA en CDMX"
+    ],
+    "faq": [
+      [
+        "¿Bombero CDMX ofrece servicio de mantenimiento SCBA en CDMX?",
+        "Sí; Bombero CDMX ofrece mantenimiento para equipos de respiración autónoma (SCBA) en la Ciudad de México."
+      ],
+      [
+        "¿Qué componentes conviene identificar al solicitar la revisión de un SCBA?",
+        "Identifica los componentes del modelo en su manual, como el cilindro, el arnés y la máscara, e indica sobre cuáles necesitas orientación."
+      ],
+      [
+        "¿A quién está dirigido el mantenimiento SCBA?",
+        "A cuerpos de emergencia, brigadas industriales y organizaciones en la CDMX que operan equipos autónomos de respiración."
+      ],
+      [
+        "¿Qué relación tiene la norma NFPA 1981 con estos equipos?",
+        "La NFPA 1981 es la referencia técnica internacional sobre equipos de respiración autónoma de circuito abierto para servicios de emergencia."
+      ],
+      [
+        "¿Qué información conviene preparar antes de solicitar mantenimiento SCBA?",
+        "Anota la cantidad de equipos, la referencia de cada modelo, el estado general de cilindros y máscaras y el historial de revisiones previas."
+      ],
+      [
+        "¿Qué documentación conviene pedir al concluir el mantenimiento?",
+        "Solicita el reporte escrito de inspección por equipo, las observaciones detectadas y las recomendaciones de cuidado conforme al manual del fabricante."
+      ],
+      [
+        "¿Dónde puedo consultar opciones si necesito equipo SCBA nuevo?",
+        "Consulta la familia de equipos de respiración autónoma del catálogo y el servicio de asesoría técnica."
+      ],
+      [
+        "¿Dónde se consultan los intervalos específicos de revisión de un SCBA?",
+        "En el manual de inspección y cuidado del fabricante correspondiente a ese modelo de equipo y cilindro."
+      ]
+    ],
+    "enlaces": [
+      [
+        "/equipo-para-bomberos/respiracion-autonoma-scba",
+        "equipos de respiración autónoma SCBA en CDMX"
+      ],
+      [
+        "/equipo-para-bomberos",
+        "equipo de protección personal para bomberos en CDMX"
+      ],
+      [
+        "/servicios",
+        "servicios contra incendio de Bombero CDMX"
+      ],
+      [
+        "/contacto",
+        "contacto técnico en Bombero CDMX"
+      ]
+    ],
+    "servicio": {
+      "alcance": "El mantenimiento atiende el estado de los equipos de respiración autónoma de la brigada.",
+      "preparacion": "Reúne marca, modelo, identificación e historial de servicio del equipo.",
+      "documento": "Pide un reporte que identifique cada equipo y describa las intervenciones realizadas.",
+      "familias": [
+        [
+          "/equipo-para-bomberos/respiracion-autonoma-scba",
+          "Equipos de respiración autónoma (SCBA) en CDMX"
+        ],
+        [
+          "/equipo-para-bomberos",
+          "Equipo para bomberos en CDMX: protección personal y respiración autónoma"
+        ]
+      ],
+      "parrafos": [
+        "El mantenimiento atiende el estado de los equipos de respiración autónoma de la brigada.",
+        "Identifica en el manual el cilindro, el arnés y la máscara. Pregunta qué componentes incluye la propuesta de revisión para tu modelo.",
+        "La NFPA 1981 es una referencia temática para equipos de respiración autónoma de circuito abierto de servicios de emergencia.",
+        "Reúne marca, modelo, identificación e historial de servicio del equipo.",
+        "Pide un reporte que identifique cada equipo y describa las intervenciones realizadas."
+      ],
+      "referencias": [
+        "NFPA 1981"
+      ]
+    },
+    "foto": {
+      "direccion": "catalogo",
+      "nombre": "mantenimiento-scba"
+    }
+  },
+  "variantesDescripcion": [
+    [
+      "mantenimiento SCBA en CDMX"
+    ],
+    [],
+    []
+  ]
+}

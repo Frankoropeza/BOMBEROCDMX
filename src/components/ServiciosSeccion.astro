@@ -1,27 +1,27 @@
 ---
-import { publicables } from '../lib/rutas'
+import { consulta } from '../config/interiores'
+import { paginas, disponibles } from '../lib/rutas'
 import Icono from './Icono.astro'
 import Foto from './Foto.astro'
 interface Props { titulo?: string; portada?: boolean }
 const { titulo = 'Servicios contra incendio' } = Astro.props
-const paginas = publicables()
 const servicios = paginas.filter(p => p.ruta.startsWith('/servicios/'))
-const enlazarIndice = Astro.url.pathname !== '/servicios' && paginas.some(p => p.ruta === '/servicios')
-import { SERVICIOS_PORTADA, DETALLE_SERVICIOS } from '../config/servicios-portada'
+const enlazarIndice = Astro.url.pathname !== '/servicios' && disponibles.has('/servicios')
+import { SERVICIOS_PORTADA, DETALLE_SERVICIOS, enlaceServicios, gruposServicios } from '../config/servicios-portada'
 import CategoryDetail from './CategoryDetail.astro'
 import SectionHeading from './SectionHeading.astro'
 import CategoryCard from './CategoryCard.astro'
 ---
 {Astro.props.portada ? <section class="section" data-modulo="servicios"><div class="container">
-  <SectionHeading modulo="servicios" conFoto/><a href="/servicios">Catálogo de servicios contra incendio</a>
-  {['Servicios para inmuebles, extintores y protección civil','Asesoría, bomberos SCBA, licitaciones y post-venta'].map((grupo,i) => <div>
+  <SectionHeading modulo="servicios" conFoto/><a href={enlaceServicios.href}>{enlaceServicios.text}</a>
+  {gruposServicios.map((grupo,i) => <div>
     <h3>{grupo}</h3><ul class="reticula">{SERVICIOS_PORTADA.slice(5*i,5*i+5).map(card => <li><CategoryCard {card} nivel="h4"/></li>)}</ul>
   </div>)}
   {DETALLE_SERVICIOS.map(detalle => <CategoryDetail {detalle}/>)}
 </div></section> : servicios.length > 0 && <section class="wrap bloque" aria-labelledby="servicios"><h2 id="servicios">{titulo}</h2>
-  {enlazarIndice && <a href="/servicios">Catálogo de servicios contra incendio</a>}
+  {enlazarIndice && <a href={enlaceServicios.href}>{enlaceServicios.text}</a>}
   <ul class="servicios tarjetas-servicios">{servicios.map(s => <li>
-    {s.preview?.foto && <figure><Foto {...s.preview.foto} sizes="(max-width:600px) 90vw, 30vw"/><figcaption>Ilustración generada con IA.</figcaption></figure>}
+    {s.preview?.foto && <figure><Foto {...s.preview.foto} sizes="(max-width:600px) 90vw, 30vw"/><figcaption>{consulta.ilustracion}</figcaption></figure>}
     <Icono ruta={s.ruta}/><h3><a href={s.ruta}>{s.consulta}</a></h3>
     <p>{s.preview?.servicio?.alcance ?? s.contenido}</p>
   </li>)}</ul>

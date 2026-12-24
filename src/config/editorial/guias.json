@@ -1,0 +1,74 @@
+{
+  "ruta": "/guias",
+  "consulta": "Guías de decisión contra incendio y protección civil en CDMX",
+  "estado": "aprobada",
+  "preview": {
+    "fuente": "DATOS-BOMBEROCDMX-F2-L6",
+    "h1": "Guías de decisión contra incendio y protección civil en CDMX",
+    "resumen": "Estas guías reúnen referencias del DOF y de la legislación de la Ciudad de México. La revisión del responsable de seguridad y el dictamen de la autoridad corresponden a cada inmueble.",
+    "modulos": [
+      "Guías de Decisión",
+      "Criterios CDMX",
+      "Bombero CDMX"
+    ],
+    "descripcion": "Explora las guías de decisión con criterios CDMX: selección de extintores, inspección, PIPC, brigadas y prueba hidrostática en Bombero CDMX.",
+    "secciones": [
+      "Guías sobre selección y mantenimiento de extintores",
+      "Guías sobre inspección, PIPC y señalización en CDMX",
+      "Guía sobre brigadas contra incendio",
+      "Preguntas frecuentes sobre estas guías técnicas"
+    ],
+    "enlaces": [
+      [
+        "/catalogo",
+        "Catálogo de equipo contra incendio"
+      ],
+      [
+        "/servicios",
+        "Servicios contra incendio en CDMX"
+      ],
+      [
+        "/normativa-cdmx",
+        "Guías de normativa en CDMX"
+      ],
+      [
+        "/soluciones",
+        "Soluciones por tipo de inmueble"
+      ]
+    ],
+    "faq": [
+      [
+        "¿Cómo encuentro una guía para elegir el agente extintor?",
+        "La guía sobre PQS, CO₂ y agentes limpios organiza la comparación por clase de fuego y área del inmueble."
+      ],
+      [
+        "¿Dónde se consulta la cobertura por superficie del local?",
+        "La guía de dotación reúne la superficie, los recorridos y la altura de montaje en una tabla."
+      ],
+      [
+        "¿Qué guía sirve para recibir un extintor del taller?",
+        "La guía sobre etiqueta y collarín distingue el marcado del equipo y los documentos del prestador."
+      ],
+      [
+        "¿En qué guía aparecen las vigencias del programa interno?",
+        "Consulta la guía sobre quién requiere PIPC para identificar las disposiciones correspondientes al inmueble."
+      ],
+      [
+        "¿Cómo se distinguen los colores de seguridad y de contraste?",
+        "La guía de señalización muestra las dos columnas y explica cómo elegir las dimensiones del aviso."
+      ],
+      [
+        "¿Dónde se revisan los criterios de integración por turno?",
+        "La guía de brigadas relaciona los trabajadores por turno, la rotación y los resultados de simulacros."
+      ],
+      [
+        "¿Qué información prepara una inspección del negocio?",
+        "La guía de inspección reúne los puntos documentales y los avisos visibles para el recorrido del establecimiento."
+      ],
+      [
+        "¿Dónde están las referencias sobre la prueba del cilindro?",
+        "La guía de prueba hidrostática distingue los intervalos de la tabla orientativa y los supuestos de mantenimiento de la NOM-154."
+      ]
+    ]
+  }
+}

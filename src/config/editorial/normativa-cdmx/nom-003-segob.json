@@ -1,0 +1,112 @@
+{
+  "ruta": "/normativa-cdmx/nom-003-segob",
+  "consulta": "nom 003 segob sspc señalizacion",
+  "estado": "aprobada",
+  "preview": {
+    "fuente": "DATOS-BOMBEROCDMX-F1-L6",
+    "h1": "NOM-003-SEGOB-2011: señales y avisos para protección civil",
+    "resumen": "Al revisar un aviso de protección civil, identifica qué mensaje debe comunicar y en qué espacio se usará. El objetivo y el campo de aplicación orientan esa lectura.",
+    "modulos": [
+      "NOM-003-SEGOB-2011",
+      "Señales y Avisos PC",
+      "Bombero CDMX"
+    ],
+    "descripcion": "Guía de la NOM-003-SEGOB-2011 sobre señales y avisos PC: objetivo, campo de aplicación y referencias oficiales en inmuebles por Bombero CDMX.",
+    "secciones": [
+      "Numeral 1: objetivo de la NOM-003-SEGOB-2011",
+      "Numeral 2: campo de aplicación en inmuebles y espacios",
+      "Relación con la señalización exigida en establecimientos mercantiles de CDMX",
+      "Criterios prácticos para ubicar señales de evacuación y equipo contra incendio",
+      "Cómo elegir señalización junto con iluminación de emergencia",
+      "Preguntas frecuentes sobre la NOM-003-SEGOB-2011"
+    ],
+    "enlaces": [
+      [
+        "/senalizacion-proteccion-civil",
+        "catálogo de señalización y evacuación para inmuebles"
+      ],
+      [
+        "/senalizacion-proteccion-civil/lamparas-de-emergencia",
+        "lámparas de emergencia para rutas de evacuación"
+      ],
+      [
+        "/normativa-cdmx/establecimientos-mercantiles-cdmx",
+        "guía de la Ley de Establecimientos Mercantiles de la CDMX"
+      ],
+      [
+        "/servicios/instalacion-de-sistemas",
+        "servicio de instalación de sistemas y señalización en CDMX"
+      ]
+    ],
+    "faq": [
+      [
+        "¿Cuál es el objetivo oficial de la NOM-003-SEGOB-2011?",
+        "Su numeral 1 establece especificar y homologar las señales y avisos de protección civil para que la población pueda identificarlos y comprenderlos."
+      ],
+      [
+        "¿A qué inmuebles aplica la NOM-003-SEGOB-2011?",
+        "Aplica en inmuebles, establecimientos y espacios de los sectores público, social y privado donde la normativa de prevención de riesgos exige implementar un sistema de señalización de protección civil."
+      ],
+      [
+        "¿Dónde se consulta el texto oficial y las tablas de colores y formas de la norma?",
+        "En la publicación oficial del Diario Oficial de la Federación del 23 de diciembre de 2011, enlazada en la sección de fuentes de esta guía."
+      ],
+      [
+        "¿Qué relación tiene con la Ley de Establecimientos Mercantiles de la CDMX?",
+        "La fracción XII del artículo 10 de la ley mercantil menciona la señalización visible de acciones ante sismos e incendios para establecimientos que no requieren Programa Interno. La NOM-003 describe el objetivo de homologar señales y avisos de protección civil."
+      ],
+      [
+        "¿Qué señales son más frecuentes en un proyecto contra incendio?",
+        "Suelen considerarse señales de ubicación de extintores, hidrantes o gabinetes, rutas de evacuación, salidas de emergencia, puntos de reunión y qué hacer en caso de sismo o incendio."
+      ],
+      [
+        "¿Por qué conviene evaluar la señalización junto con lámparas de emergencia?",
+        "Porque ante un corte de energía eléctrica la iluminación de emergencia ayuda a mantener visibles las salidas y recorridos señalizados."
+      ],
+      [
+        "¿Qué información sirve para cotizar señalización en un inmueble?",
+        "Conviene indicar número de niveles, salidas de emergencia, cantidad de extintores o gabinetes y si el espacio es interior o exterior."
+      ],
+      [
+        "¿Esta guía sustituye la revisión de dimensiones y distancias en la norma oficial?",
+        "No, para medidas exactas de visibilidad, colores y símbolos específicos debe consultarse el texto completo de la NOM-003-SEGOB-2011 en el DOF."
+      ]
+    ],
+    "guia": {
+      "pasajes": [
+        "objetivo",
+        "campo",
+        "acciones"
+      ],
+      "corto": "El numeral 1 explica qué mensajes buscan comunicar las señales. El numeral 2 acota los espacios a los que se refiere la norma."
+    },
+    "foto": {
+      "direccion": "catalogo",
+      "nombre": "nom-003-segob"
+    },
+    "bloques": [
+      {
+        "texto": "El objetivo del texto publicado el 23/12/2011 es homologar las señales y avisos para que se comprendan los mensajes de información, precaución, prohibición y obligación."
+      },
+      {
+        "texto": "El numeral 2 se refiere a los espacios donde la normativa aplicable exige implementar un sistema de señalización de protección civil. La tabla conserva la condición completa."
+      },
+      {
+        "texto": "Para los establecimientos que no requieren Programa Interno, el artículo 10, fracción XII, de la ley mercantil menciona señalización visible de acciones en caso de emergencias, al menos para sismos e incendios."
+      },
+      {
+        "texto": "Recorre el inmueble desde los accesos y anota dónde se lee cada aviso, cuál es su mensaje y qué equipo o salida permite localizar."
+      },
+      {
+        "texto": "Identifica qué tramos del recorrido pierden iluminación durante un corte eléctrico. Reúne esa información al consultar señales y lámparas para la misma área."
+      }
+    ]
+  },
+  "variantesDescripcion": [
+    [],
+    [
+      "señales y avisos de protección civil"
+    ],
+    []
+  ]
+}

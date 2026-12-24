@@ -1,0 +1,135 @@
+{
+  "ruta": "/hidrantes-y-mangueras/mangueras/piton-chorro-niebla",
+  "familiaPadre": "/hidrantes-y-mangueras/mangueras",
+  "tipo": "Pitón chorro-niebla contra incendio",
+  "h1": "Pitón chorro-niebla contra incendio: ficha técnica de boquilla en CDMX",
+  "fuente": "DATOS-BOMBEROCDMX-F2-L8",
+  "badges": [
+    "Tipo: Boquilla regulable chorro directo / niebla",
+    "Normativa: Acceso libre (NOM-002 7.14) y color rojo (NOM-003)",
+    "Uso: Gabinetes de manguera, hidrantes y brigadas"
+  ],
+  "secciones": [
+    "Especificaciones de referencia y datos del fabricante",
+    "Aplicaciones en redes hidráulicas y brigadas de CDMX",
+    "Qué pedir al fabricante sobre rosca, caudal y material",
+    "Inspección de empaques y cierre",
+    "Equipos y servicios relacionados",
+    "Preguntas frecuentes sobre el pitón chorro-niebla"
+  ],
+  "enlaces": [
+    [
+      "/hidrantes-y-mangueras/mangueras",
+      "mangueras y pitones contra incendio"
+    ],
+    [
+      "/hidrantes-y-mangueras/mangueras/manguera-contra-incendio-38-mm",
+      "manguera contra incendio de 38 mm"
+    ],
+    [
+      "/soluciones/industria-y-bodegas",
+      "equipos hidráulicos para industria y bodegas"
+    ],
+    [
+      "/servicios/capacitacion-de-brigadas",
+      "capacitación de brigadas contra incendio"
+    ]
+  ],
+  "modulos": [
+    "Pitón Chorro-Niebla",
+    "Boquilla Hidrante",
+    "Bombero CDMX"
+  ],
+  "descripcion": "Conoce el pitón chorro-niebla como boquilla hidrante para mangueras contra incendio: ajuste de patrón, rosca y ficha técnica en Bombero CDMX.",
+  "solucion": "/soluciones/industria-y-bodegas",
+  "servicio": "/servicios/capacitacion-de-brigadas",
+  "claseDeFuego": null,
+  "usoPrevisto": "El pitón chorro-niebla es una boquilla para brigadas que necesitan seleccionar el patrón de descarga de una manguera compatible.",
+  "specs": [
+    {
+      "nombre": "Acceso libre al conjunto de manguera",
+      "valor": "Evitar objetos que obstruyan el acceso al equipo contra incendio.",
+      "fuente": {
+        "cuaderno": "BOMBEROCDMX · Fuentes normativas",
+        "documento": "NOM-002-STPS-2010 · 7.14",
+        "pagina": 9,
+        "url": "https://dof.gob.mx/normasOficiales/4228/stps/stps.htm"
+      }
+    },
+    {
+      "nombre": "Color de identificación del equipo",
+      "valor": "Rojo identifica equipo contra incendio.",
+      "fuente": {
+        "cuaderno": "BOMBEROCDMX · Fuentes normativas",
+        "documento": "NOM-003-SEGOB-2011 · Tabla 1",
+        "pagina": 18,
+        "url": "https://dof.gob.mx/nota_detalle.php?codigo=5226545&fecha=23/12/2011"
+      }
+    },
+    {
+      "nombre": "Diámetro de entrada, tipo de rosca, caudal, patrón y presión de operación",
+      "valor": "Según ficha del fabricante",
+      "fuente": "ficha del fabricante"
+    }
+  ],
+  "aplicaciones": [
+    "Cuando se sustituye la boquilla de una estación, conserva la referencia de la manguera con la que se integrará."
+  ],
+  "cotizacion": [
+    "Diámetro y tipo de rosca de la manguera, material preferido, presión aproximada de la red y cantidad de piezas."
+  ],
+  "mantenimiento": "Revisa el estado del acople y registra daños visibles para que la brigada solicite la evaluación de la boquilla.",
+  "normas": [
+    {
+      "id": "NOM-002-STPS-2010 · 7.14",
+      "texto": "Acceso libre al conjunto de manguera",
+      "url": "https://dof.gob.mx/normasOficiales/4228/stps/stps.htm"
+    },
+    {
+      "id": "NOM-003-SEGOB-2011 · Tabla 1",
+      "texto": "Color de identificación del equipo",
+      "url": "https://dof.gob.mx/nota_detalle.php?codigo=5226545&fecha=23/12/2011"
+    }
+  ],
+  "faq": [
+    [
+      "¿Qué permite ajustar un pitón tipo chorro-niebla?",
+      "Permite pasar de un chorro compacto de mayor alcance a un abanico o cortina de niebla girando la boquilla, además de cerrar el paso según el diseño del modelo."
+    ],
+    [
+      "¿Cómo aseguro que el pitón acopla a mi manguera actual?",
+      "Comprueba el diámetro nominal y el estándar de rosca del cople según ficha del fabricante de ambos componentes."
+    ],
+    [
+      "¿Dónde consulto el gasto en litros por minuto y la presión de trabajo del pitón?",
+      "En la ficha técnica del fabricante del modelo elegido, donde constan también los materiales del cuerpo (bronce, aluminio o policarbonato)."
+    ],
+    [
+      "¿Qué conviene revisar físicamente en el pitón durante las inspecciones del gabinete?",
+      "Que la rosca y el empaque interior estén íntegros, que la boquilla gire suavemente sin trabarse y que no haya obstrucciones en la salida."
+    ],
+    [
+      "¿Un pitón metálico pesa y resiste distinto a uno de policarbonato?",
+      "Sí, el material influye en peso, resistencia a golpes y compatibilidad con la presión de la red; evalúa ambos contra las condiciones del inmueble en la ficha del fabricante."
+    ],
+    [
+      "¿Qué exige la NOM-002 numeral 7.14 respecto al gabinete donde se guarda el pitón?",
+      "Que permanezca libre de objetos o materiales que obstruyan el acceso inmediato al equipo contra incendio (pág. 9)."
+    ],
+    [
+      "¿Requiere práctica operar un pitón conectado a una red presurizada?",
+      "Sí, la reacción del chorro y el cambio de patrón conviene practicarlos dentro del entrenamiento de brigadas siguiendo las instrucciones del fabricante."
+    ],
+    [
+      "¿Qué datos compartir para cotizar pitones chorro-niebla en CDMX?",
+      "Diámetro y tipo de rosca de la manguera, material preferido, presión aproximada de la red y cantidad de piezas."
+    ]
+  ],
+  "imagen": {
+    "src": "catalogo/piton-chorro-niebla",
+    "alt": "Pitón regulable tipo chorro-niebla de bronce con empuñadura ergonómica, aro frontal de goma negra y conexión trasera roscada sobre fondo neutro",
+    "origen": "ia",
+    "licencia": "render-propio"
+  },
+  "publicable": true
+}

@@ -1,0 +1,83 @@
+{
+  "ruta": "/contacto",
+  "consulta": "contacto bomberocdmx",
+  "estado": "aprobada",
+  "preview": {
+    "fuente": "DATOS-BOMBEROCDMX-F1-L3 · decisión de Frank sobre contacto",
+    "h1": "Contacto de Bombero CDMX",
+    "resumen": "Identifica el equipo, el servicio y las características de tu inmueble en la Ciudad de México antes de solicitar una cotización.",
+    "modulos": [
+      "Contacto",
+      "Equipo Contra Incendio CDMX",
+      "Bombero CDMX"
+    ],
+    "descripcion": "Contacto de Bombero CDMX para preparar consultas de equipo contra incendio CDMX. Identifica los datos del inmueble y el alcance del servicio.",
+    "faq": [
+      [
+        "¿Dónde encuentro una lista para preparar mi solicitud?",
+        "La página de cotización reúne los datos del inmueble, las cantidades y los documentos por partida."
+      ],
+      [
+        "¿En qué zona geográfica atiende Bombero CDMX?",
+        "La operación de Bombero CDMX está enfocada exclusivamente en la Ciudad de México."
+      ],
+      [
+        "¿Qué datos conviene reunir antes de pedir una cotización de extintores o equipo?",
+        "Resulta útil indicar el tipo de inmueble, cantidad aproximada de equipos, agente o familia requerida y si necesitas también servicio de mantenimiento o instalación."
+      ],
+      [
+        "¿Qué servicios técnicos se pueden consultar con Bombero CDMX?",
+        "Asesoría técnica, recarga y mantenimiento de extintores, prueba hidrostática, instalación de sistemas, mantenimiento SCBA, capacitación NFPA, capacitación de brigadas, apoyo con programa interno de protección civil, documentación para licitaciones y post-venta."
+      ],
+      [
+        "¿Cómo organizo los equipos de varios pisos?",
+        "Agrúpalos por piso y por tipo de equipo para identificar la cantidad en cada zona."
+      ],
+      [
+        "¿Qué documentación puedo pedir al cotizar un equipo?",
+        "Puedes pedir la ficha técnica del modelo y las instrucciones del fabricante."
+      ],
+      [
+        "¿Dónde puedo leer los requisitos de mantenimiento antes de contratar la recarga?",
+        "En la guía de la NOM-154-SCFI-2005 de este sitio se explican la etiqueta, el collarín y el dictamen del prestador."
+      ],
+      [
+        "¿Cómo indico qué servicio necesito?",
+        "Describe si buscas mantenimiento, instalación, capacitación o asesoría y señala los equipos involucrados."
+      ]
+    ],
+    "secciones": [
+      "Guía para preparar tu solicitud",
+      "Qué información preparar para solicitar una cotización",
+      "Cobertura exclusiva en la Ciudad de México",
+      "Equipos disponibles para consulta técnica",
+      "Servicios contra incendio sobre los que puedes consultar",
+      "Preguntas frecuentes sobre contacto y cotizaciones"
+    ],
+    "enlaces": [
+      [
+        "/",
+        "portada de equipo contra incendio en CDMX"
+      ],
+      [
+        "/extintores",
+        "guía de extintores PQS, CO2 y clase K en CDMX"
+      ],
+      [
+        "/servicios/recarga-y-mantenimiento-de-extintores",
+        "alcance del servicio de recarga y mantenimiento de extintores"
+      ],
+      [
+        "/normativa-cdmx/nom-154-scfi",
+        "guía de cumplimiento de la NOM-154-SCFI-2005"
+      ]
+    ]
+  },
+  "variantesDescripcion": [
+    [],
+    [
+      "equipo contra incendio en CDMX"
+    ],
+    []
+  ]
+}

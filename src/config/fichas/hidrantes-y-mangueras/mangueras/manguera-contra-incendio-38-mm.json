@@ -1,0 +1,135 @@
+{
+  "ruta": "/hidrantes-y-mangueras/mangueras/manguera-contra-incendio-38-mm",
+  "familiaPadre": "/hidrantes-y-mangueras/mangueras",
+  "tipo": "Manguera contra incendio de 38 mm",
+  "h1": "Manguera contra incendio de 38 mm: ficha técnica de tramo con coples en CDMX",
+  "fuente": "DATOS-BOMBEROCDMX-F2-L8",
+  "badges": [
+    "Tipo: Manguera plana tejida con coples",
+    "Normativa: Acceso libre (NOM-002 7.14) y señalización roja (NOM-003)",
+    "Uso: Gabinetes interiores, estacionamientos, edificios y bodegas"
+  ],
+  "secciones": [
+    "Especificaciones de referencia y datos del fabricante",
+    "Aplicaciones en gabinetes e hidrantes de CDMX",
+    "Qué pedir al fabricante sobre longitud, coples y presión",
+    "Almacenamiento, plegado y cuidado periódico",
+    "Equipos y servicios relacionados",
+    "Preguntas frecuentes sobre la manguera contra incendio de 38 mm"
+  ],
+  "enlaces": [
+    [
+      "/hidrantes-y-mangueras/mangueras",
+      "catálogo de mangueras y pitones en CDMX"
+    ],
+    [
+      "/hidrantes-y-mangueras/mangueras/piton-chorro-niebla",
+      "pitón chorro-niebla para manguera"
+    ],
+    [
+      "/soluciones/industria-y-bodegas",
+      "equipo hidráulico para industria y bodegas"
+    ],
+    [
+      "/servicios/instalacion-de-sistemas",
+      "instalación y reposición de mangueras contra incendio"
+    ]
+  ],
+  "modulos": [
+    "Manguera 38 mm",
+    "Tramo Contra Incendio",
+    "Bombero CDMX"
+  ],
+  "descripcion": "Consulta la manguera 38 mm como tramo contra incendio para gabinetes e hidrantes: coples, presión y ficha técnica del fabricante en Bombero CDMX.",
+  "solucion": "/soluciones/industria-y-bodegas",
+  "servicio": "/servicios/instalacion-de-sistemas",
+  "claseDeFuego": null,
+  "usoPrevisto": "Esta ficha orienta a responsables de gabinetes que buscan un tramo de manguera de diámetro nominal de 38 mm. Confirma la medida según ficha del fabricante.",
+  "specs": [
+    {
+      "nombre": "Acceso libre al gabinete o estación",
+      "valor": "Evitar objetos o materiales que obstruyan el acceso al equipo contra incendio.",
+      "fuente": {
+        "cuaderno": "BOMBEROCDMX · Fuentes normativas",
+        "documento": "NOM-002-STPS-2010 · 7.14",
+        "pagina": 9,
+        "url": "https://dof.gob.mx/normasOficiales/4228/stps/stps.htm"
+      }
+    },
+    {
+      "nombre": "Color de seguridad del equipo",
+      "valor": "Rojo identifica equipo contra incendio.",
+      "fuente": {
+        "cuaderno": "BOMBEROCDMX · Fuentes normativas",
+        "documento": "NOM-003-SEGOB-2011 · Tabla 1",
+        "pagina": 18,
+        "url": "https://dof.gob.mx/nota_detalle.php?codigo=5226545&fecha=23/12/2011"
+      }
+    },
+    {
+      "nombre": "Longitud del tramo, forro, material de coples, rosca y presión de trabajo/prueba",
+      "valor": "Según ficha del fabricante",
+      "fuente": "ficha del fabricante"
+    }
+  ],
+  "aplicaciones": [
+    "En una nave industrial con varios gabinetes, identifica el tramo por su ubicación y por ambos acoples antes de solicitar el reemplazo."
+  ],
+  "cotizacion": [
+    "Longitud requerida del tramo, tipo de forro, rosca de coples, cantidad de piezas y si requieres pitón o bastidor."
+  ],
+  "mantenimiento": "Consulta las instrucciones del fabricante para secado, inspección y almacenamiento del tramo tras su uso.",
+  "normas": [
+    {
+      "id": "NOM-002-STPS-2010 · 7.14",
+      "texto": "Acceso libre al gabinete o estación",
+      "url": "https://dof.gob.mx/normasOficiales/4228/stps/stps.htm"
+    },
+    {
+      "id": "NOM-003-SEGOB-2011 · Tabla 1",
+      "texto": "Color de seguridad del equipo",
+      "url": "https://dof.gob.mx/nota_detalle.php?codigo=5226545&fecha=23/12/2011"
+    }
+  ],
+  "faq": [
+    [
+      "¿Dónde suele utilizarse una manguera contra incendio de 38 mm (1.5 pulgadas)?",
+      "En gabinetes interiores de edificios, oficinas, plazas, estacionamientos y bodegas conectados a tomas de ese diámetro."
+    ],
+    [
+      "¿Dónde verifico la longitud exacta, presión de trabajo y tipo de forro de la manguera?",
+      "Directamente en la ficha técnica del fabricante del tramo cotizado (forro sencillo o doble, forro interior y presión de prueba)."
+    ],
+    [
+      "¿Qué debo confirmar sobre los coples antes de comprar un tramo de reemplazo?",
+      "El diámetro nominal, el estándar de rosca y el material de los coples para asegurar compatibilidad con la válvula del gabinete y el pitón existente."
+    ],
+    [
+      "¿Qué señala el numeral 7.14 de la NOM-002 sobre el acceso a la estación de manguera?",
+      "Prohíbe almacenar materiales o colocar objetos que obstruyan el acceso al equipo contra incendio (pág. 9)."
+    ],
+    [
+      "¿Conviene secar completamente la manguera después de cualquier prueba con agua?",
+      "Sí, guardar una manguera húmeda dentro del gabinete puede deteriorar el tejido y favorecer corrosión en empaques y coples; sigue las instrucciones del fabricante."
+    ],
+    [
+      "¿Cada cuánto conviene cambiar los dobleces de una manguera plegada en gabinete?",
+      "Según el plan de inspección del inmueble y recomendaciones del fabricante, repliegues periódicos ayudan a evitar marcas permanentes o grietas en el recubrimiento interno."
+    ],
+    [
+      "¿Una manguera de 38 mm incluye automáticamente el pitón o boquilla?",
+      "No siempre; confirma en la cotización si se entrega solo el tramo acoplado o el conjunto completo con pitón."
+    ],
+    [
+      "¿Qué datos enviar para cotizar mangueras de 38 mm en CDMX?",
+      "Longitud requerida del tramo, tipo de forro, rosca de coples, cantidad de piezas y si requieres pitón o bastidor."
+    ]
+  ],
+  "imagen": {
+    "src": "catalogo/manguera-contra-incendio-38-mm",
+    "alt": "Manguera contra incendio plana blanca tejida enrollada en espiral con coples metálicos roscados macho y hembra visibles sobre fondo neutro",
+    "origen": "ia",
+    "licencia": "render-propio"
+  },
+  "publicable": true
+}

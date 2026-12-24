@@ -1,0 +1,111 @@
+{
+  "ruta": "/servicios/instalacion-de-sistemas",
+  "consulta": "instalacion de detectores de humo y alarmas cdmx",
+  "estado": "aprobada",
+  "preview": {
+    "fuente": "SEO-BOMBEROCDMX-F1-L5 · DATOS-BOMBEROCDMX-F1-L5",
+    "h1": "Instalación de sistemas contra incendio en CDMX",
+    "resumen": "BOMBERO CDMX ofrece instalación de sistemas en la Ciudad de México.",
+    "modulos": [
+      "Instalación de Sistemas",
+      "Protección en CDMX",
+      "Bombero CDMX"
+    ],
+    "descripcion": "Servicio de instalación de sistemas de protección en CDMX: detectores de humo, alarmas, gabinetes e hidrantes para inmuebles con Bombero CDMX.",
+    "secciones": [
+      "Qué abarca la instalación de sistemas contra incendio",
+      "Detección y alarma, hidrantes y gabinetes en inmuebles",
+      "Referencias técnicas NOM-002-STPS-2010 y NFPA 72",
+      "Qué preparar antes de una visita técnica en CDMX",
+      "Qué documentación pedir al recibir una instalación",
+      "Preguntas frecuentes sobre instalación de sistemas en CDMX"
+    ],
+    "faq": [
+      [
+        "¿Bombero CDMX ofrece instalación de sistemas contra incendio en CDMX?",
+        "Sí; Bombero CDMX ofrece instalación de sistemas contra incendio para inmuebles en la Ciudad de México."
+      ],
+      [
+        "¿Qué componentes conviene identificar en un proyecto de instalación?",
+        "Identifica los dispositivos previstos en el proyecto, como paneles, detectores, alarmas, gabinetes o hidrantes."
+      ],
+      [
+        "¿Qué datos del inmueble ayudan a describir un proyecto de instalación?",
+        "Indica si se trata de una oficina, escuela, comercio, bodega u otro inmueble y describe las áreas que abarca el proyecto."
+      ],
+      [
+        "¿Qué normas se consultan como referencia en proyectos de instalación?",
+        "Se consultan la NOM-002-STPS-2010 para condiciones en centros de trabajo y, como referencia técnica de detección y alarma, la NFPA 72."
+      ],
+      [
+        "¿Qué información conviene preparar antes de solicitar una propuesta de instalación?",
+        "Reúne planos o croquis del inmueble, el uso de cada zona, el tipo de sistema previsto y si se trata de obra nueva o adecuación."
+      ],
+      [
+        "¿Qué entregables conviene solicitar al concluir una instalación?",
+        "Pide el listado de equipos instalados con sus fichas técnicas, los manuales de operación del fabricante y el reporte escrito de pruebas de funcionamiento."
+      ],
+      [
+        "¿Qué otros servicios puedo consultar al planear la instalación?",
+        "Puedes consultar asesoría técnica y servicio post-venta con Bombero CDMX."
+      ],
+      [
+        "¿Dónde consultar las familias de equipos que se instalan?",
+        "En las secciones de detección y alarma, hidrantes y mangueras, y señalización de protección civil del catálogo de Bombero CDMX."
+      ]
+    ],
+    "enlaces": [
+      [
+        "/deteccion-y-alarma",
+        "detectores de humo y sistemas de alarma en CDMX"
+      ],
+      [
+        "/hidrantes-y-mangueras",
+        "hidrantes, mangueras y gabinetes contra incendio"
+      ],
+      [
+        "/senalizacion-proteccion-civil",
+        "señalización y lámparas de emergencia en CDMX"
+      ],
+      [
+        "/contacto",
+        "contacto de Bombero CDMX"
+      ]
+    ],
+    "servicio": {
+      "alcance": "La instalación relaciona los componentes del sistema contra incendio con las áreas que requieren atención.",
+      "preparacion": "Reúne los planos disponibles e identifica paneles, dispositivos existentes y áreas del proyecto.",
+      "documento": "Solicita la relación de componentes instalados, su ubicación y los manuales correspondientes.",
+      "familias": [
+        [
+          "/deteccion-y-alarma",
+          "Detección y alarma contra incendio en CDMX"
+        ],
+        [
+          "/hidrantes-y-mangueras",
+          "Hidrantes y mangueras contra incendio en CDMX"
+        ]
+      ],
+      "parrafos": [
+        "La instalación relaciona los componentes del sistema contra incendio con las áreas que requieren atención.",
+        "Señala en el plano dónde están los dispositivos existentes y distingue los componentes que contempla el proyecto.",
+        "La NOM-002-STPS-2010 trata la prevención y protección contra incendios en centros de trabajo. La NFPA 72 es una referencia temática para detección y alarma.",
+        "Reúne los planos disponibles e identifica paneles, dispositivos existentes y áreas del proyecto.",
+        "Solicita la relación de componentes instalados, su ubicación y los manuales correspondientes."
+      ],
+      "referencias": [
+        "NOM-002-STPS-2010",
+        "NFPA 72"
+      ]
+    },
+    "foto": {
+      "direccion": "catalogo",
+      "nombre": "instalacion-de-sistemas"
+    }
+  },
+  "variantesDescripcion": [
+    [],
+    [],
+    []
+  ]
+}

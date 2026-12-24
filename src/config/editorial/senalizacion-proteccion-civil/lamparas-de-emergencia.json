@@ -1,0 +1,95 @@
+{
+  "ruta": "/senalizacion-proteccion-civil/lamparas-de-emergencia",
+  "consulta": "lamparas de emergencia proteccion civil cdmx",
+  "estado": "aprobada",
+  "preview": {
+    "fuente": "SEO-BOMBEROCDMX-F1-L4 §3 · DATOS-BOMBEROCDMX-F1-L4",
+    "h1": "Lámparas de emergencia para evacuación en CDMX",
+    "resumen": "Las lámparas de emergencia iluminan espacios de circulación cuando se interrumpe el alumbrado habitual.",
+    "modulos": [
+      "Lámparas de Emergencia",
+      "Evacuación en CDMX",
+      "Bombero CDMX"
+    ],
+    "descripcion": "Orientación sobre lámparas de emergencia para rutas de evacuación en CDMX, escaleras y pasillos de inmuebles laborales y comercios. Bombero CDMX.",
+    "faq": [
+      [
+        "¿Cómo funciona una lámpara de emergencia en un corte de luz?",
+        "Permanece conectada al suministro eléctrico cargando su batería interna y se enciende de forma automática al interrumpirse la energía normal."
+      ],
+      [
+        "¿Dónde conviene ubicar las lámparas de emergencia en un edificio?",
+        "En pasillos de evacuación, cubos de escaleras, cambios de nivel, puertas de salida de emergencia y cuartos de equipos críticos."
+      ],
+      [
+        "¿Las lámparas de emergencia reemplazan a los señalamientos fotoluminiscentes?",
+        "No; las lámparas iluminan el recorrido físico y los señalamientos orientan la dirección hacia la salida y la ubicación de equipos."
+      ],
+      [
+        "¿Qué inmuebles en CDMX suelen instalar iluminación de emergencia?",
+        "Oficinas, restaurantes, comercios, condominios, escuelas, clínicas, estacionamientos y naves industriales."
+      ],
+      [
+        "¿Dónde consulto cómo revisar la batería de una lámpara de emergencia?",
+        "En las instrucciones de revisión y funcionamiento del fabricante para ese modelo de luminaria."
+      ],
+      [
+        "¿Qué información pedir al cotizar lámparas de emergencia?",
+        "Solicita la ficha técnica del fabricante, tipo de montaje (muro o techo), alimentación eléctrica, manual de instalación y condiciones de cobertura del fabricante."
+      ],
+      [
+        "¿Existen modelos de doble faro orientable y luminarias lineales?",
+        "Sí; la elección depende de la altura del muro o plafón, la geometría del pasillo y el área que se busca iluminar."
+      ],
+      [
+        "¿Dónde consultar otros elementos para rutas de evacuación en CDMX?",
+        "En la sección de señalización de protección civil y en el catálogo general de Bombero CDMX."
+      ]
+    ],
+    "secciones": [
+      "Para qué sirven las lámparas de emergencia en un inmueble",
+      "Zonas prioritarias: escaleras, pasillos y salidas",
+      "Complemento con la señalización fotoluminiscente",
+      "Revisión periódica de funcionamiento y batería",
+      "Qué pedir al cotizar lámparas de emergencia en CDMX",
+      "Preguntas frecuentes sobre lámparas de emergencia"
+    ],
+    "enlaces": [
+      [
+        "/senalizacion-proteccion-civil",
+        "señalización de protección civil en CDMX"
+      ],
+      [
+        "/deteccion-y-alarma",
+        "sistemas de detección y alarma contra incendio"
+      ],
+      [
+        "/brigadas-y-primeros-auxilios",
+        "equipo para brigadas de evacuación en CDMX"
+      ],
+      [
+        "/contacto",
+        "contacto de Bombero CDMX"
+      ]
+    ],
+    "familia": {
+      "aplicacion": "Identifica los pasillos, escaleras y salidas donde se prevé instalar las luminarias.",
+      "cotizacion": "Solicita las condiciones de montaje, alimentación y autonomía documentadas para el modelo.",
+      "parrafos": [
+        "La iluminación de emergencia da luz al recorrido cuando falla el alumbrado habitual.",
+        "Identifica los cambios de nivel y los tramos que comunican con las salidas del inmueble.",
+        "El señalamiento identifica la dirección o el destino. La luminaria ayuda a distinguir el camino.",
+        "Consulta las instrucciones del fabricante para la revisión de la batería y las pruebas de funcionamiento del modelo.",
+        "Solicita la ficha de montaje y las características de alimentación y autonomía del modelo."
+      ],
+      "normas": [
+        "NOM-002-STPS-2010",
+        "NOM-003-SEGOB-2011"
+      ]
+    },
+    "foto": {
+      "direccion": "catalogo",
+      "nombre": "lamparas-de-emergencia"
+    }
+  }
+}

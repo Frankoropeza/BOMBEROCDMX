@@ -1,0 +1,97 @@
+{
+  "ruta": "/cotizar",
+  "consulta": "cotizar extintores y equipo contra incendio cdmx",
+  "estado": "aprobada",
+  "preview": {
+    "fuente": "DATOS-BOMBEROCDMX-F1-L7 · alcance editorial para CDMX",
+    "h1": "Cómo preparar tu solicitud para cotizar equipo y servicios en CDMX",
+    "resumen": "Prepara una lista por área del inmueble. Así podrás distinguir qué equipo necesitas, cuántas piezas son y qué servicio quieres solicitar.",
+    "modulos": [
+      "Cotizar equipo",
+      "Datos Previos",
+      "Bombero CDMX"
+    ],
+    "descripcion": "Prepara tu solicitud para cotizar equipo contra incendio en CDMX: datos previos del inmueble, catálogo, servicios y guías técnicas en Bombero CDMX.",
+    "secciones": [
+      "Datos del inmueble para una cotización",
+      "Cómo detallar cantidades y características de equipo del catálogo",
+      "Qué incluir cuando solicitas recarga, prueba hidrostática o mantenimiento",
+      "Información útil para instalación de sistemas, capacitación o licitaciones",
+      "Documentos de referencia que conviene tener a la mano",
+      "Preguntas frecuentes sobre cómo cotizar equipo contra incendio"
+    ],
+    "bloques": [
+      {
+        "texto": "Anota el uso del inmueble, la alcaldía, los niveles y la superficie aproximada de cada área."
+      },
+      {
+        "texto": "Agrupa las piezas por tipo y modelo. Distingue las que buscas adquirir de las que ya tienes."
+      },
+      {
+        "texto": "Copia el agente, la capacidad y la fecha de servicio de la etiqueta. Indica qué trabajo quieres solicitar y cuántos equipos comprende."
+      },
+      {
+        "texto": "Para instalación, describe las zonas del proyecto. Para capacitación, indica turnos y participantes. En una licitación, relaciona las cantidades con las partidas de las bases."
+      },
+      {
+        "texto": "Reúne los croquis y las etiquetas disponibles. Enumera las fichas técnicas, instrucciones del fabricante o anexos que necesitas solicitar."
+      }
+    ],
+    "faq": [
+      [
+        "¿Qué datos del inmueble conviene reunir antes de pedir una cotización?",
+        "Conviene reunir el giro de operación, la alcaldía en CDMX, la superficie aproximada, el número de niveles y las áreas con riesgos específicos como cocina o cuartos eléctricos."
+      ],
+      [
+        "¿Cómo conviene describir los extintores que ya tiene el inmueble?",
+        "Anota la cantidad de cilindros, el agente (polvo químico seco, CO2, clase K o agente limpio), la capacidad y la fecha visible en la última etiqueta de servicio."
+      ],
+      [
+        "¿Se pueden incluir productos y servicios en una misma lista de requerimiento?",
+        "Sí, separar en dos bloques el suministro de equipo y los servicios requeridos facilita comparar partidas y alcances."
+      ],
+      [
+        "¿Qué información ayuda a cotizar señalización y lámparas de emergencia?",
+        "El número de niveles, salidas de emergencia, escaleras, equipos contra incendio por señalizar y si los avisos se colocarán en interior o exterior."
+      ],
+      [
+        "¿Qué datos preparar para solicitar capacitación de brigadas o capacitación NFPA?",
+        "Número aproximado de participantes, turnos de trabajo, actividades del inmueble y si se requiere enfoque preventivo general o práctico para brigada."
+      ],
+      [
+        "¿Qué conviene reunir antes de solicitar apoyo para documentación de licitaciones?",
+        "Las bases o especificaciones técnicas del proyecto, partidas requeridas, cantidades y formatos documentales solicitados por la convocante."
+      ],
+      [
+        "¿Por qué conviene revisar primero el inventario por área antes de cotizar instalación?",
+        "El inventario distingue los equipos existentes de los que solicitas para cada zona y ayuda a reconocer partidas repetidas."
+      ],
+      [
+        "¿Qué documentos del inmueble resultan útiles al consultar por Programa Interno?",
+        "Planos o croquis de distribución, uso del inmueble, inventario actual de seguridad y antecedentes previos si el inmueble ya contó con programa."
+      ]
+    ],
+    "enlaces": [
+      [
+        "/catalogo",
+        "familias y subfamilias del catálogo contra incendio"
+      ],
+      [
+        "/servicios",
+        "lista de servicios técnicos contra incendio"
+      ],
+      [
+        "/soluciones",
+        "orientación de equipamiento por tipo de inmueble"
+      ],
+      [
+        "/contacto",
+        "sección de contacto de Bombero CDMX"
+      ]
+    ],
+    "foto": {
+      "direccion": "catalogo",
+      "nombre": "cotizar"
+    }
+  }
+}

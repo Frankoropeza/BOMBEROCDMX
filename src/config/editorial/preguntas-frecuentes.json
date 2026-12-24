@@ -1,0 +1,113 @@
+{
+  "ruta": "/preguntas-frecuentes",
+  "consulta": "preguntas frecuentes extintores y proteccion civil cdmx",
+  "estado": "aprobada",
+  "preview": {
+    "fuente": "DATOS-BOMBEROCDMX-F1-L7 · alcance editorial para CDMX",
+    "h1": "Preguntas frecuentes sobre equipo contra incendio y normativa en CDMX",
+    "resumen": "Estas respuestas reúnen consultas del catálogo y de las guías. Cada tema enlaza a la página que desarrolla la respuesta.",
+    "modulos": [
+      "Preguntas Frecuentes",
+      "Dudas Generales",
+      "Bombero CDMX"
+    ],
+    "descripcion": "Consulta las preguntas frecuentes y dudas generales de Bombero CDMX sobre extintores, servicios técnicos, normativa local y soluciones por inmueble.",
+    "secciones": [
+      "Dudas generales sobre selección de extintores y familias de equipo",
+      "Mantenimiento, recarga, prueba hidrostática y otros servicios",
+      "Normativa de protección civil y NOMs federales en la CDMX",
+      "Equipamiento según el giro del inmueble",
+      "Cómo ubicar la guía o ficha específica dentro del portal",
+      "Preguntas frecuentes generales de Bombero CDMX"
+    ],
+    "bloques": [
+      {
+        "texto": "Empieza por las clases de fuego indicadas en la etiqueta del modelo.",
+        "rutas": [
+          "/extintores"
+        ]
+      },
+      {
+        "texto": "La guía de mantenimiento y las páginas de servicio explican qué revisar por cilindro.",
+        "rutas": [
+          "/normativa-cdmx/nom-154-scfi",
+          "/servicios/prueba-hidrostatica"
+        ]
+      },
+      {
+        "texto": "Las guías locales identifican artículos, fechas y fuentes. La guía de señalización indica dónde consultar la norma federal.",
+        "rutas": [
+          "/normativa-cdmx/ley-proteccion-civil-cdmx",
+          "/normativa-cdmx/establecimientos-mercantiles-cdmx",
+          "/normativa-cdmx/nom-003-segob"
+        ]
+      },
+      {
+        "texto": "Distingue el equipo que necesita la brigada del equipo de protección para bomberos.",
+        "rutas": [
+          "/equipo-para-bomberos",
+          "/brigadas-y-primeros-auxilios"
+        ]
+      },
+      {
+        "texto": "Desde el catálogo puedes entrar a la familia y al tipo de equipo. Si ya conoces el trabajo que necesitas, el índice de servicios lo organiza por tarea."
+      }
+    ],
+    "faq": [
+      [
+        "¿Cómo elijo entre extintor de polvo químico seco, CO2 y clase K?",
+        "Compara las clases de fuego indicadas en la etiqueta con el riesgo del área. En los equipos de polvo químico seco la clasificación depende de la formulación. Para CO₂ revisa las clases B y C, y para aceites y grasas de cocina busca la identificación K."
+      ],
+      [
+        "¿Dónde encuentro las referencias oficiales para recarga y prueba hidrostática?",
+        "Ambas referencias se consultan en la guía de la NOM-154-SCFI-2005 y en las fichas de recarga y prueba hidrostática, con enlace al Diario Oficial de la Federación."
+      ],
+      [
+        "¿Qué diferencia hay entre la Ley de Protección Civil CDMX y la NOM-002-STPS-2010?",
+        "La primera es una ley local de la Ciudad de México que regula el Programa Interno y su póliza (artículos 58 y 62), mientras que la segunda es una norma federal sobre prevención contra incendios en centros de trabajo."
+      ],
+      [
+        "¿Qué norma federal sirve como referencia para señales de evacuación y equipo?",
+        "La NOM-003-SEGOB-2011 homologa las señales y avisos de protección civil en los espacios donde la normativa aplicable exige implementar señalización."
+      ],
+      [
+        "¿Qué debe verificar un establecimiento mercantil que no requiere Programa Interno?",
+        "El artículo 10, fracción XII, de la Ley de Establecimientos Mercantiles indica exhibir el número de emergencia 911 y colocar en un lugar visible la señalización de las acciones a seguir, al menos para sismos e incendios."
+      ],
+      [
+        "¿Por qué las guías locales muestran plazos distintos entre vigencias y revalidación?",
+        "Porque la LGIRPC (artículo 58, versión 28/04/2023) indica vigencias de 5, 3 y 2 años según el supuesto, mientras la LEM (artículo 10 fracción XI, versión 21/08/2026) menciona revalidación cada dos años. El plazo concreto se confirma ante la Alcaldía o la SGIRPC."
+      ],
+      [
+        "¿Qué apartados del sitio cubren equipo para brigadas y bomberos?",
+        "Las secciones de equipo para bomberos (trajes, cascos y respiración autónoma SCBA) y de brigadas y primeros auxilios (botiquines y camillas) detallan cada familia."
+      ],
+      [
+        "¿Qué debo preparar antes de solicitar una cotización de equipo o servicio?",
+        "El tipo de inmueble, su alcaldía en CDMX, el inventario actual con ubicaciones y las familias de equipo o servicios que necesitas evaluar."
+      ]
+    ],
+    "enlaces": [
+      [
+        "/extintores",
+        "catálogo de extintores portátiles en CDMX"
+      ],
+      [
+        "/servicios/recarga-y-mantenimiento-de-extintores",
+        "servicio de recarga y mantenimiento de extintores"
+      ],
+      [
+        "/normativa-cdmx",
+        "biblioteca de normativa contra incendio en CDMX"
+      ],
+      [
+        "/soluciones",
+        "soluciones contra incendio por giro de inmueble"
+      ]
+    ],
+    "foto": {
+      "direccion": "catalogo",
+      "nombre": "preguntas-frecuentes"
+    }
+  }
+}

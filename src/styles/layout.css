@@ -19,14 +19,12 @@
   .reticula:where(:has(> :nth-child(5):last-child)) { grid-template-columns: repeat(5, minmax(0, 1fr)); }
 }
 
-
 @container contenido (min-width: 34rem) { .reticula { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 @container contenido (min-width: 48rem) { .reticula { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
 
 .container { width: var(--container-max); margin-inline: auto; padding-inline: var(--container-px); min-width: 0 }
 .section, .portada .preguntas { padding-block: var(--space-fluid-56-96) }
-.section--surface, .portada main > :is([data-modulo="familias"],[data-modulo="servicios"],[data-modulo="proceso"],[data-modulo="contenido"]) { background: var(--c-surface) }
-.section--dark { background: var(--c-dark); color: var(--c-on-dark) }
+.portada main > :is([data-modulo="familias"],[data-modulo="servicios"],[data-modulo="proceso"],[data-modulo="contenido"]) { background: var(--c-surface) }
 .section-heading--duo, .detalle-familia, .dos-columnas { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: var(--space-fluid-32-56); align-items: start }
 .section-heading { padding-bottom: var(--space-fluid-20-32); margin-bottom: var(--space-fluid-24-36); border-bottom: 1px solid var(--c-line) }
 .section-heading h2 { font-size: var(--text-fluid-30-48) }

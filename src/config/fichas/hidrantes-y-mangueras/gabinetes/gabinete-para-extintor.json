@@ -1,0 +1,120 @@
+{
+  "ruta": "/hidrantes-y-mangueras/gabinetes/gabinete-para-extintor",
+  "familiaPadre": "/hidrantes-y-mangueras/gabinetes",
+  "tipo": "Gabinete para Extintor",
+  "h1": "Gabinete para extintor: ficha técnica de protección mural en CDMX",
+  "badges": [
+    "Tipo: Gabinete metálico de resguardo para extintor",
+    "Señalización (NOM-003): Rojo identifica equipo contra incendio",
+    "Uso: Pasillos, exteriores cubiertos, condominios y oficinas"
+  ],
+  "secciones": [
+    "Especificaciones de referencia y datos del fabricante",
+    "Aplicaciones por inmueble en CDMX",
+    "Qué pedir al fabricante sobre medidas y montaje",
+    "Señalización roja NOM-003 y altura de colocación",
+    "Equipos y servicios relacionados",
+    "Preguntas frecuentes sobre el gabinete para extintor"
+  ],
+  "enlaces": [
+    [
+      "/hidrantes-y-mangueras/gabinetes",
+      "catálogo de gabinetes contra incendio en CDMX"
+    ],
+    [
+      "/extintores/pqs/6-kg",
+      "extintor PQS de 6 kg"
+    ],
+    [
+      "/soluciones/condominios-y-edificios",
+      "equipo contra incendio para condominios y edificios"
+    ],
+    [
+      "/servicios/instalacion-de-sistemas",
+      "servicio de instalación de equipos contra incendio"
+    ]
+  ],
+  "modulos": [
+    "Gabinete para Extintor",
+    "Protección Mural",
+    "Bombero CDMX"
+  ],
+  "descripcion": "Consulta el gabinete para extintor de protección mural: resguardo del equipo, señalización roja NOM-003 y medidas del fabricante en Bombero CDMX.",
+  "solucion": "/soluciones/condominios-y-edificios",
+  "servicio": "/servicios/instalacion-de-sistemas",
+  "claseDeFuego": null,
+  "usoPrevisto": "Para cotizar el gabinete mural, mide el extintor completo con su válvula y accesorios antes de definir el espacio interior.",
+  "specs": [
+    {
+      "nombre": "Color de seguridad para equipo contra incendio",
+      "valor": "Rojo para identificar equipo y dispositivos contra incendio.",
+      "fuente": {
+        "cuaderno": "BOMBEROCDMX · Fuentes normativas",
+        "documento": "NOM-003-SEGOB-2011 · Tabla 1",
+        "pagina": 18,
+        "url": "https://dof.gob.mx/nota_detalle.php?codigo=5226545&fecha=23/12/2011"
+      }
+    },
+    {
+      "nombre": "Dimensiones internas, calibre, tipo de puerta y montaje",
+      "valor": "Según ficha del fabricante",
+      "fuente": "ficha del fabricante"
+    }
+  ],
+  "aplicaciones": [
+    "En un pasillo registra el sentido de apertura de la puerta del gabinete y el espacio disponible para retirar el cilindro."
+  ],
+  "cotizacion": [
+    "Pide medidas interiores útiles, tipo de fijación y dibujo de la puerta abierta."
+  ],
+  "mantenimiento": "Consulta las indicaciones del fabricante para revisar bisagras, cierre y acabado según el lugar de instalación.",
+  "normas": [
+    {
+      "id": "NOM-003-SEGOB-2011 · Tabla 1",
+      "texto": "Color de seguridad para equipo contra incendio.",
+      "url": "https://dof.gob.mx/nota_detalle.php?codigo=5226545&fecha=23/12/2011"
+    }
+  ],
+  "faq": [
+    [
+      "¿Para qué sirve alojar un extintor portátil dentro de un gabinete metálico?",
+      "Resguarda el cilindro de polvo, golpes accidentales o manipulación indebida en pasillos de alto tránsito y áreas semicubiertas, manteniendo acceso rápido ante emergencia."
+    ],
+    [
+      "¿Cómo confirmo si mi extintor cabe dentro de un gabinete específico?",
+      "Compara el diámetro, altura total y ancho con manguera del extintor contra las dimensiones interiores útiles publicadas en la ficha del fabricante del gabinete."
+    ],
+    [
+      "¿Qué color de señalización identifica el equipo contra incendio según la NOM-003?",
+      "La Tabla 1 de la NOM-003-SEGOB-2011 (pág. 18) asigna el color rojo para identificar ubicación de equipo contra incendio."
+    ],
+    [
+      "¿Qué medida sirve para confirmar el espacio de instalación?",
+      "Contrasta el dibujo de montaje del fabricante con el ancho del muro y el espacio libre frente a la puerta abierta."
+    ],
+    [
+      "¿Qué diferencia hay entre gabinete de sobreponer y de empotrar?",
+      "El de sobreponer se fija directamente sobre el muro terminado, mientras el de empotrar requiere vano o nicho en obra; confirma medidas de vano en la ficha del fabricante."
+    ],
+    [
+      "¿Qué conviene revisar sobre la puerta o mirilla del gabinete?",
+      "Verifica en la ficha del fabricante el tipo de chapa o manija, si permite inspección visual del manómetro y qué tipo de vidrio o acrílico emplea."
+    ],
+    [
+      "¿Puedo colocar un gabinete en exterior expuesto a lluvia?",
+      "Solo si el modelo del fabricante contempla acabado y sellado para intemperie; indícalo expresamente al solicitar cotización."
+    ],
+    [
+      "¿Qué datos enviar para cotizar gabinetes para extintor en CDMX?",
+      "Indica la capacidad del extintor que alojará, cantidad de piezas, si es sobrepuesto o empotrado y si se instala en interior o exterior."
+    ]
+  ],
+  "imagen": {
+    "src": "catalogo/gabinete-para-extintor",
+    "alt": "Gabinete metálico rojo para extintor de pared con puerta de cristal transparente, bisagras laterales y manija cromada sobre fondo neutro de estudio",
+    "origen": "ia",
+    "licencia": "render-propio"
+  },
+  "publicable": true,
+  "fuente": "DATOS-BOMBEROCDMX-F2-L6"
+}

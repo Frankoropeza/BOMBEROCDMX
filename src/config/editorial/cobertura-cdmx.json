@@ -1,0 +1,109 @@
+{
+  "ruta": "/cobertura-cdmx",
+  "consulta": "cobertura equipo contra incendio alcaldias cdmx",
+  "estado": "aprobada",
+  "preview": {
+    "fuente": "DATOS-BOMBEROCDMX-F1-L7 · alcance editorial para CDMX",
+    "h1": "Cobertura enfocada en la Ciudad de México y sus 16 alcaldías",
+    "resumen": "Las páginas de BOMBERO CDMX se enfocan en proyectos e inmuebles de la Ciudad de México. Puedes empezar por el uso del espacio o por el equipo que buscas.",
+    "modulos": [
+      "Cobertura en CDMX",
+      "Las 16 Alcaldías",
+      "Bombero CDMX"
+    ],
+    "descripcion": "La cobertura en CDMX de Bombero CDMX reúne guías de equipo y servicios para inmuebles. Ubica las 16 alcaldías en el texto de la Constitución local.",
+    "secciones": [
+      "Enfoque exclusivo en la Ciudad de México",
+      "Las 16 demarcaciones territoriales conforme a la Constitución de la CDMX",
+      "Catálogo de equipo y servicios para inmuebles en la capital",
+      "Por qué importa la alcaldía al revisar trámites de protección civil",
+      "Guías normativas locales y soluciones por giro en la CDMX",
+      "Preguntas frecuentes sobre la cobertura en Ciudad de México"
+    ],
+    "bloques": [
+      {
+        "texto": "Identifica la alcaldía y el uso de cada edificio para organizar tu consulta."
+      },
+      {
+        "texto": "Álvaro Obregón, Azcapotzalco, Benito Juárez, Coyoacán, Cuajimalpa de Morelos, Cuauhtémoc, Gustavo A. Madero, Iztacalco, Iztapalapa, Magdalena Contreras, Miguel Hidalgo, Milpa Alta, Tláhuac, Tlalpan, Venustiano Carranza y Xochimilco.",
+        "cita": {
+          "titulo": "Constitución Política de la Ciudad de México, artículo 52, numeral 4 (DOF, 5 de febrero de 2017)",
+          "url": "https://dof.gob.mx/nota_detalle.php?codigo=5470989&fecha=05/02/2017"
+        }
+      },
+      {
+        "texto": "Distingue las áreas de uso compartido, las cocinas y las zonas de almacenamiento antes de agrupar los equipos.",
+        "rutas": [
+          "/catalogo",
+          "/servicios"
+        ]
+      },
+      {
+        "texto": "La ubicación identifica el inmueble cuando consultas a la autoridad sobre el trámite que le corresponde."
+      },
+      {
+        "texto": "Las guías citan las leyes consultadas y el índice de soluciones organiza las lecturas por uso del inmueble.",
+        "rutas": [
+          "/normativa-cdmx",
+          "/soluciones"
+        ]
+      }
+    ],
+    "faq": [
+      [
+        "¿Qué territorio abarca el enfoque de Bombero CDMX?",
+        "El portal está enfocado exclusivamente en la Ciudad de México y sus 16 demarcaciones territoriales."
+      ],
+      [
+        "¿Cuál es la fuente oficial que lista las 16 alcaldías de la Ciudad de México?",
+        "El artículo 52, numeral 4, de la Constitución Política de la Ciudad de México, publicada en el Diario Oficial de la Federación el 5 de febrero de 2017."
+      ],
+      [
+        "¿Cuáles son las 16 demarcaciones territoriales listadas en el artículo 52?",
+        "Álvaro Obregón, Azcapotzalco, Benito Juárez, Coyoacán, Cuajimalpa de Morelos, Cuauhtémoc, Gustavo A. Madero, Iztacalco, Iztapalapa, Magdalena Contreras, Miguel Hidalgo, Milpa Alta, Tláhuac, Tlalpan, Venustiano Carranza y Xochimilco."
+      ],
+      [
+        "¿Por qué conviene indicar la alcaldía al preparar una solicitud técnica?",
+        "La alcaldía permite ubicar el inmueble y distinguir su documentación de la de otros proyectos."
+      ],
+      [
+        "¿Existen páginas separadas por cada alcaldía en este portal?",
+        "No. Esta página reúne la información territorial de la Ciudad de México."
+      ],
+      [
+        "¿Qué leyes locales puedo consultar en este sitio?",
+        "Las guías enlazan a la Ley de Gestión Integral de Riesgos y Protección Civil de la Ciudad de México y a la Ley de Establecimientos Mercantiles para la Ciudad de México."
+      ],
+      [
+        "¿Qué familias de equipo y servicios se orientan a inmuebles en la capital?",
+        "Todas las familias del catálogo (extintores, equipo para bomberos, detección, señalización, hidrantes y primeros auxilios) y los diez servicios técnicos listados en el sitio."
+      ],
+      [
+        "¿Qué información conviene reunir si administras inmuebles en más de una alcaldía?",
+        "Conviene separar el inventario de equipo, giro y antecedentes de protección civil por cada inmueble y demarcación antes de solicitar asesoría o cotización."
+      ]
+    ],
+    "enlaces": [
+      [
+        "/normativa-cdmx/ley-proteccion-civil-cdmx",
+        "guía de la Ley de Protección Civil de la CDMX"
+      ],
+      [
+        "/normativa-cdmx/establecimientos-mercantiles-cdmx",
+        "guía de la Ley de Establecimientos Mercantiles de la CDMX"
+      ],
+      [
+        "/catalogo",
+        "catálogo de equipo contra incendio para la CDMX"
+      ],
+      [
+        "/servicios",
+        "servicios técnicos contra incendio en la CDMX"
+      ]
+    ],
+    "foto": {
+      "direccion": "catalogo",
+      "nombre": "cobertura-cdmx"
+    }
+  }
+}

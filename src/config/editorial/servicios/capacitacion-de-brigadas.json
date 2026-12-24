@@ -1,0 +1,112 @@
+{
+  "ruta": "/servicios/capacitacion-de-brigadas",
+  "consulta": "capacitacion brigadas contra incendio cdmx",
+  "estado": "aprobada",
+  "preview": {
+    "fuente": "SEO-BOMBEROCDMX-F1-L5 · DATOS-BOMBEROCDMX-F1-L5",
+    "h1": "Capacitación de brigadas contra incendio en CDMX",
+    "resumen": "BOMBERO CDMX ofrece capacitación de brigadas en la Ciudad de México.",
+    "modulos": [
+      "Capacitación de Brigadas",
+      "Prevención CDMX",
+      "Bombero CDMX"
+    ],
+    "descripcion": "Servicio de capacitación de brigadas y prevención CDMX: preparación práctica de personal interno con referencia NOM-002-STPS en Bombero CDMX.",
+    "secciones": [
+      "Objetivo de la capacitación para brigadas internas",
+      "Referencia NOM-002-STPS-2010 (numerales 9.1 y 11.1)",
+      "Organizaciones y centros de trabajo en CDMX",
+      "Temas prácticos de prevención, evacuación y primeros auxilios",
+      "Qué preparar antes de programar una capacitación",
+      "Preguntas frecuentes sobre capacitación de brigadas en CDMX"
+    ],
+    "faq": [
+      [
+        "¿Bombero CDMX ofrece capacitación de brigadas en la Ciudad de México?",
+        "Sí; Bombero CDMX ofrece capacitación de brigadas contra incendio y prevención para centros de trabajo en la Ciudad de México."
+      ],
+      [
+        "¿Qué señala el numeral 11.1 de la NOM-002-STPS-2010 sobre capacitación?",
+        "Establece que los trabajadores deberán ser capacitados para prevenir incendios en el centro de trabajo, de acuerdo con los riesgos que puedan presentarse en sus áreas o puestos."
+      ],
+      [
+        "¿Qué indica el numeral 9.1 de la NOM-002-STPS-2010 sobre las brigadas?",
+        "Trata sobre los criterios que deben considerarse para determinar el número de integrantes de las brigadas contra incendio del centro de trabajo."
+      ],
+      [
+        "¿Para qué organizaciones puede ser útil capacitar a una brigada?",
+        "Puede ser útil para centros de trabajo que organizan a su personal para responder ante emergencias."
+      ],
+      [
+        "¿Qué temas conviene proponer al definir el temario de una brigada?",
+        "Propón los temas que correspondan a las funciones del grupo, como prevención de incendios, evacuación o primeros auxilios."
+      ],
+      [
+        "¿Qué datos conviene reunir antes de solicitar una sesión para tu equipo?",
+        "Define el número de participantes, el giro del inmueble, el equipo disponible en el sitio y si requieren enfoque teórico-práctico."
+      ],
+      [
+        "¿Qué documentación conviene acordar al contratar una capacitación?",
+        "Acuerda el temario por escrito y pregunta cómo se documentarán la asistencia y las actividades del grupo."
+      ],
+      [
+        "¿Cómo preparo el inventario de equipo para la capacitación?",
+        "Anota qué extintores, botiquines, señalización y otros equipos tiene la brigada y confirma cuáles se utilizarán en la sesión."
+      ]
+    ],
+    "enlaces": [
+      [
+        "/brigadas-y-primeros-auxilios",
+        "equipo para brigadas y primeros auxilios en CDMX"
+      ],
+      [
+        "/extintores",
+        "guía de extintores portátiles en CDMX"
+      ],
+      [
+        "/servicios/capacitacion-nfpa",
+        "capacitación con referencia NFPA para equipo de bomberos"
+      ],
+      [
+        "/contacto",
+        "contacto de Bombero CDMX"
+      ]
+    ],
+    "servicio": {
+      "alcance": "La capacitación prepara a los integrantes de la brigada para las funciones que les asigna su organización.",
+      "preparacion": "Describe los turnos, las funciones del grupo y el equipo disponible para las actividades.",
+      "documento": "Pide el temario trabajado y la relación de actividades realizadas por el grupo.",
+      "familias": [
+        [
+          "/brigadas-y-primeros-auxilios",
+          "Equipo para brigadas y primeros auxilios en CDMX"
+        ],
+        [
+          "/extintores",
+          "Extintores en CDMX: tipos de agente y selección por uso"
+        ]
+      ],
+      "parrafos": [
+        "La capacitación prepara a los integrantes de la brigada para las funciones que les asigna su organización.",
+        "El numeral 9.1 trata de los criterios para determinar el número de integrantes de la brigada. El 11.1 aborda la capacitación para prevenir incendios según los riesgos del centro de trabajo.",
+        "Identifica los turnos, las áreas de trabajo y las personas que integran la brigada del inmueble.",
+        "Propón los temas que correspondan a las funciones del grupo, como prevención de incendios, evacuación o primeros auxilios.",
+        "Describe los turnos, las funciones del grupo y el equipo disponible para las actividades."
+      ],
+      "referencias": [
+        "NOM-002-STPS-2010"
+      ]
+    },
+    "foto": {
+      "direccion": "catalogo",
+      "nombre": "capacitacion-de-brigadas"
+    }
+  },
+  "variantesDescripcion": [
+    [],
+    [
+      "prevención en CDMX"
+    ],
+    []
+  ]
+}

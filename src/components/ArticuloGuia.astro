@@ -1,15 +1,14 @@
 ---
 import { getEntry, render } from "astro:content";
-import { execFileSync } from "node:child_process";
-
+import { fechaArticulo } from "../lib/fecha-articulo";
 
 interface Props { ruta: string }
 const { ruta } = Astro.props;
-const slug = ruta.split("/").pop()!;
+const slug = ruta.slice(ruta.lastIndexOf("/") + 1);
 const guia = await getEntry("articulos", slug);
 if (!guia) throw new Error("Guía ausente en la colección: " + ruta);
 const { Content, headings } = await render(guia);
-const fecha = execFileSync("git", ["log", "-1", "--format=%cs", "--", "src/content/articulos/" + slug + ".md"], { encoding: "utf8" }).trim() || guia.data.fecha;
+const fecha = fechaArticulo(slug) ?? guia.data.fecha;
 ---
 <div class="con-lateral cuerpo-guia">
   <aside class="tarjeta indice-guia" aria-label="Índice del artículo">

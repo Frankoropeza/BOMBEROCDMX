@@ -1,0 +1,110 @@
+{
+  "ruta": "/servicios/documentacion-para-licitaciones",
+  "consulta": "documentacion para licitaciones",
+  "estado": "aprobada",
+  "preview": {
+    "fuente": "SEO-BOMBEROCDMX-F1-L5 · DATOS-BOMBEROCDMX-F1-L5",
+    "h1": "Documentación para licitaciones de equipo contra incendio en CDMX",
+    "resumen": "BOMBERO CDMX ofrece documentación para licitaciones en la Ciudad de México.",
+    "modulos": [
+      "Documentación Licitaciones",
+      "Equipo en CDMX",
+      "Bombero CDMX"
+    ],
+    "descripcion": "Apoyo en documentación licitaciones de equipo en CDMX: integración de fichas técnicas, manuales y especificaciones del catálogo en Bombero CDMX.",
+    "secciones": [
+      "Qué abarca el apoyo en documentación para licitaciones",
+      "Organizaciones y áreas de compras que lo utilizan",
+      "Fichas técnicas, manuales y partidas de catálogo",
+      "Qué bases y anexos debe compartir el comprador",
+      "Qué revisar antes de presentar una propuesta técnica",
+      "Preguntas frecuentes sobre documentación para licitaciones"
+    ],
+    "faq": [
+      [
+        "¿Bombero CDMX ofrece apoyo en documentación para licitaciones en CDMX?",
+        "Sí; Bombero CDMX ofrece integración de documentación técnica para procesos de compra y licitaciones en la Ciudad de México."
+      ],
+      [
+        "¿Qué documentos técnicos suelen reunirse en una carpeta de propuesta?",
+        "Fichas técnicas del fabricante, manuales de uso y cuidado, desglose de partidas por familia y condiciones de cobertura del fabricante."
+      ],
+      [
+        "¿A qué tipo de compradores les resulta útil este servicio?",
+        "A áreas de compras corporativas, administradores de inmuebles, contratistas y dependencias que comparan propuestas técnicas de equipo contra incendio."
+      ],
+      [
+        "¿Qué información conviene compartir al solicitar apoyo documental?",
+        "El anexo técnico o listado de partidas requeridas, las familias de equipo involucradas y el formato en que se solicita cada ficha."
+      ],
+      [
+        "¿Cómo indico que también necesito una cotización?",
+        "Señala las partidas que quieres cotizar e identifica por separado los documentos que pide la convocatoria."
+      ],
+      [
+        "¿Cómo se valida la documentación de cada modelo incluido?",
+        "Cotejando que el código o referencia del modelo coincida en la ficha técnica, el manual y cualquier documento de conformidad emitido por el fabricante."
+      ],
+      [
+        "¿Qué revisar antes de entregar un expediente técnico?",
+        "Verifica que no falte ninguna partida, que cada ficha corresponda al modelo exacto y que las unidades de medida sean consistentes."
+      ],
+      [
+        "¿Dónde se pueden revisar las familias de equipo disponibles?",
+        "En el catálogo general de Bombero CDMX y en las fichas de extintores, bomberos, detección, señalización, hidrantes y brigadas."
+      ]
+    ],
+    "enlaces": [
+      [
+        "/catalogo",
+        "catálogo de equipo contra incendio en CDMX"
+      ],
+      [
+        "/servicios/asesoria-tecnica",
+        "asesoría técnica contra incendio en CDMX"
+      ],
+      [
+        "/equipo-para-bomberos",
+        "equipo para bomberos en CDMX"
+      ],
+      [
+        "/contacto",
+        "contacto de Bombero CDMX"
+      ]
+    ],
+    "servicio": {
+      "alcance": "El servicio ayuda a organizar la información del equipo que pide una convocatoria.",
+      "preparacion": "Comparte las bases, los anexos técnicos y las partidas que necesitas documentar.",
+      "documento": "Pide una relación de documentos por partida para identificar qué anexos faltan.",
+      "familias": [
+        [
+          "/extintores",
+          "Extintores en CDMX: tipos de agente y selección por uso"
+        ],
+        [
+          "/equipo-para-bomberos",
+          "Equipo para bomberos en CDMX: protección personal y respiración autónoma"
+        ]
+      ],
+      "parrafos": [
+        "El servicio ayuda a organizar la información del equipo que pide una convocatoria.",
+        "Las áreas de compras pueden utilizar las partidas de la convocatoria para ordenar los documentos que necesitan de cada modelo.",
+        "Relaciona cada partida con una ficha del fabricante. Comprueba que el modelo del manual coincida con el de la propuesta.",
+        "Comparte las bases, los anexos técnicos y las partidas que necesitas documentar.",
+        "Pide una relación de documentos por partida para identificar qué anexos faltan."
+      ],
+      "referencias": []
+    },
+    "foto": {
+      "direccion": "catalogo",
+      "nombre": "documentacion-para-licitaciones"
+    }
+  },
+  "variantesDescripcion": [
+    [
+      "documentación para licitaciones"
+    ],
+    [],
+    []
+  ]
+}

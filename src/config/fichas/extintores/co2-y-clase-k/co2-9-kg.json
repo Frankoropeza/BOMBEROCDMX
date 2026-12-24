@@ -1,0 +1,169 @@
+{
+  "ruta": "/extintores/co2-y-clase-k/co2-9-kg",
+  "familiaPadre": "/extintores/co2-y-clase-k",
+  "tipo": "Extintor de CO₂ · variante 9 kg",
+  "claseDeFuego": "B y C",
+  "usoPrevisto": "En una planta con equipos eléctricos, compras puede usar esta ficha para solicitar una propuesta de bióxido de carbono con sus datos de manejo y montaje.",
+  "specs": [
+    {
+      "nombre": "Referencia NOM-002 Guía VII (orientativa)",
+      "valor": "B y C",
+      "fuente": {
+        "cuaderno": "BOMBEROCDMX · Fuentes normativas",
+        "documento": "NOM-002-STPS-2010 · Tabla VII.1",
+        "pagina": 49,
+        "url": "https://dof.gob.mx/normasOficiales/4228/stps/stps.htm"
+      }
+    },
+    {
+      "nombre": "Altura máxima de colocación en centros de trabajo",
+      "valor": "1.50 m desde el piso hasta la parte más alta del extintor.",
+      "fuente": {
+        "cuaderno": "BOMBEROCDMX · Fuentes normativas",
+        "documento": "NOM-002-STPS-2010 · 7.17 f)",
+        "pagina": 10,
+        "url": "https://dof.gob.mx/normasOficiales/4228/stps/stps.htm"
+      }
+    },
+    {
+      "nombre": "Intervalo orientativo de prueba hidrostática",
+      "valor": "5 años",
+      "fuente": {
+        "cuaderno": "BOMBEROCDMX · Fuentes normativas",
+        "documento": "NOM-002-STPS-2010 · Tabla VII.5 (orientativa)",
+        "pagina": 51,
+        "url": "https://dof.gob.mx/normasOficiales/4228/stps/stps.htm"
+      }
+    },
+    {
+      "nombre": "Distancia máxima de recorrido en el centro de trabajo",
+      "valor": "Clase C: 23 m. Clase B con equipo portátil: 15 m en riesgo ordinario y 10 m en riesgo alto.",
+      "fuente": {
+        "cuaderno": "BOMBEROCDMX · Fuentes normativas",
+        "documento": "NOM-002-STPS-2010 · 7.17 d), Tabla 1",
+        "pagina": 10,
+        "url": "https://dof.gob.mx/normasOficiales/4228/stps/stps.htm"
+      }
+    },
+    {
+      "nombre": "Mantenimiento en centros de trabajo",
+      "valor": "Por lo menos una vez al año y como resultado de las revisiones mensuales. Sustitución temporal en la misma ubicación por un equipo de al menos el mismo tipo y capacidad.",
+      "fuente": {
+        "cuaderno": "BOMBEROCDMX · Fuentes normativas",
+        "documento": "NOM-002-STPS-2010 · 7.18",
+        "pagina": 10,
+        "url": "https://dof.gob.mx/normasOficiales/4228/stps/stps.htm"
+      }
+    },
+    {
+      "nombre": "Capacidad nominal y prestaciones del modelo",
+      "valor": "Según ficha del fabricante",
+      "fuente": "ficha del fabricante"
+    }
+  ],
+  "aplicaciones": [
+    "Para un tablero dentro de una nave, identifica el acceso al recinto y pide al responsable de seguridad que valore la selección del agente."
+  ],
+  "cotizacion": [
+    "Distingue en la cotización la masa del agente, el peso total cargado y el tipo de soporte previsto."
+  ],
+  "mantenimiento": "Vincula el historial de prueba del recipiente con su identificación y solicita al prestador el resultado por escrito.",
+  "normas": [
+    {
+      "id": "NOM-002-STPS-2010",
+      "texto": "Guía de referencia VII · selección y características de los extintores. Documento informativo de aplicación orientativa.",
+      "url": "https://dof.gob.mx/normasOficiales/4228/stps/stps.htm"
+    },
+    {
+      "id": "NOM-154-SCFI-2005",
+      "texto": "Servicio de mantenimiento y recarga de extintores.",
+      "url": "https://dof.gob.mx/normasOficiales/791/NOM-154-SCFI-2005/NOM-154-SCFI-2005.htm"
+    },
+    {
+      "id": "NOM-002 · Guía VIII.2, pág. 53",
+      "texto": "Identificación del ingrediente activo, fórmula y porcentaje en los documentos que amparan el producto. Guía orientativa.",
+      "url": "https://dof.gob.mx/normasOficiales/4228/stps/stps.htm"
+    }
+  ],
+  "faq": [
+    [
+      "¿Cuándo conviene evaluar un CO₂ de 9 kg frente a uno de 4.5 kg?",
+      "En cuartos de tableros principales, subestaciones o áreas técnicas donde se busca mayor cantidad de agente sin residuo sólido que en el formato de 4.5 kg."
+    ],
+    [
+      "¿Qué conviene revisar sobre el peso total de un cilindro de CO₂ de 9 kg?",
+      "Pide el peso bruto cargado en la ficha del fabricante, y contrástalo con las condiciones del soporte o la base prevista."
+    ],
+    [
+      "¿Cómo se verifica que un CO₂ de 9 kg conserva su carga?",
+      "Mediante pesaje comparado contra el peso tara y peso lleno marcados en el cilindro y su ficha, ya que no utiliza manómetro."
+    ],
+    [
+      "¿Qué distancia máxima de recorrido fija la NOM-002 para clase B y C?",
+      "La Tabla 1 (pág. 10) fija 23 m para clase C y 15 m (riesgo ordinario) o 10 m (riesgo alto) para clase B."
+    ],
+    [
+      "¿Cada cuánto se programa su mantenimiento y prueba hidrostática?",
+      "Mantenimiento al menos anual con reemplazo temporal (NOM-002 numeral 7.18) y referencia orientativa de 5 años para prueba hidrostática en la Tabla VII.5 (pág. 51)."
+    ],
+    [
+      "¿Un extintor de CO₂ de 9 kg sirve para fuegos clase A de sólidos comunes?",
+      "La Tabla VII.1 (orientativa, pág. 49) asigna el CO₂ a clases B y C, no a clase A; revisa siempre la etiqueta del modelo."
+    ],
+    [
+      "¿Qué debe entregar el taller al devolver un CO₂ de 9 kg tras recarga?",
+      "Etiqueta de servicio conforme al numeral 7.1 de la NOM-154 con datos del prestador, fecha, agente, contenido neto y número de dictamen."
+    ],
+    [
+      "¿Qué datos ayudan a cotizar unidades de CO₂ de 9 kg en CDMX?",
+      "Cantidad de cilindros, área técnica donde se ubicarán, tipo de muro o base requerida y si se acompaña de señalización NOM-003."
+    ]
+  ],
+  "imagen": {
+    "src": "catalogo/extintor-co2-9-kg",
+    "alt": "Extintor portátil de bióxido de carbono CO2 de 9 kg en cilindro rojo alto sin manómetro con válvula de latón y bocina negra acanalada",
+    "origen": "ia",
+    "licencia": "render-propio"
+  },
+  "solucion": "/soluciones/industria-y-bodegas",
+  "servicio": "/servicios/recarga-y-mantenimiento-de-extintores",
+  "modulos": [
+    "Extintor CO2 9 kg",
+    "Bióxido de Carbono",
+    "Bombero CDMX"
+  ],
+  "descripcion": "Revisa el extintor CO2 9 kg de bióxido de carbono para cuartos eléctricos y tableros: qué pedir al fabricante y referencias NOM-002 en Bombero CDMX.",
+  "publicable": true,
+  "h1": "Extintor CO2 9 kg: ficha técnica para cuartos eléctricos en CDMX",
+  "badges": [
+    "Tipo: Portátil bióxido de carbono (CO₂) alta capacidad",
+    "Clases (Guía VII.1 orientativa): B y C",
+    "Uso: Subestaciones, tableros principales y cuartos técnicos"
+  ],
+  "secciones": [
+    "Especificaciones de referencia y ficha del fabricante",
+    "Inmuebles donde suele evaluarse CO2 de 9 kg",
+    "Qué revisar antes de instalar por peso y maniobra",
+    "Mantenimiento anual y prueba hidrostática",
+    "Comparativa con CO2 4.5 kg y agente limpio",
+    "Preguntas frecuentes sobre el extintor CO2 9 kg"
+  ],
+  "enlaces": [
+    [
+      "/extintores/co2-y-clase-k/co2-4-5-kg",
+      "extintor CO2 4.5 kg"
+    ],
+    [
+      "/soluciones/industria-y-bodegas",
+      "protección contra incendio para industria y subestaciones"
+    ],
+    [
+      "/soluciones/condominios-y-edificios",
+      "equipo para cuartos de máquinas en condominios"
+    ],
+    [
+      "/servicios/recarga-y-mantenimiento-de-extintores",
+      "servicio de recarga y mantenimiento de extintores"
+    ]
+  ]
+}

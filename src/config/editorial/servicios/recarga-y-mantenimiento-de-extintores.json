@@ -1,0 +1,87 @@
+{
+  "ruta": "/servicios/recarga-y-mantenimiento-de-extintores",
+  "consulta": "recarga de extintores cdmx",
+  "estado": "aprobada",
+  "preview": {
+    "fuente": "NORMATIVA 2126c230 · NOM-154 y modificación 2010 · 1, 4.9, 7.1, 7.2, 10.1 y 10.2",
+    "h1": "Recarga y mantenimiento de extintores en CDMX",
+    "resumen": "Al contratar el servicio, pide al prestador los documentos que identifican su dictamen y revisa la etiqueta al recibir el equipo.",
+    "modulos": [
+      "Recarga de Extintores CDMX",
+      "NOM-154-SCFI",
+      "Bombero CDMX"
+    ],
+    "descripcion": "Recarga de extintores CDMX y mantenimiento técnico. Bombero CDMX explica qué pedir al prestador según la NOM-154-SCFI y qué revisar en etiqueta.",
+    "faq": [
+      [
+        "¿Qué norma regula el servicio de mantenimiento y recarga de extintores en México?",
+        "La NOM-154-SCFI-2005 establece los requerimientos y procedimientos con que se debe cumplir en el servicio de mantenimiento y recarga de extintores portátiles (numeral 1)."
+      ],
+      [
+        "¿Qué debe verificar un cliente al contratar un prestador de servicio?",
+        "Verifica el número y la vigencia del dictamen favorable del prestador. Los numerales 4.9 y 10.2 de la NOM-154-SCFI-2005 identifican al prestador y el dictamen que emite una unidad de verificación con acreditación y aprobación."
+      ],
+      [
+        "¿Cada cuánto se evalúa la conformidad del prestador bajo la NOM-154?",
+        "De acuerdo con la modificación de 2010 a la NOM-154-SCFI-2005 (numeral 10.1), la evaluación de la conformidad del prestador debe realizarse de forma anual por una unidad de verificación con acreditación y aprobación."
+      ],
+      [
+        "¿Qué datos obligatorios lleva la etiqueta de servicio del numeral 7.1?",
+        "El numeral 7.1 pide retirar etiquetas anteriores e instalar una nueva con nombre, razón social o marca del prestador (con RFC, teléfono y domicilio), instrucciones de operación, clases de fuego, contenido neto y agente, fecha de servicio perforada (mes y año), contraseña oficial y número del dictamen de cumplimiento con la norma."
+      ],
+      [
+        "¿La etiqueta de la NOM-154 pide datos profesionales individuales de quien recarga?",
+        "No. El numeral 7.1 identifica al prestador mediante sus datos de contacto y fiscales. La etiqueta también incluye datos del equipo, fecha del servicio y número de dictamen."
+      ],
+      [
+        "¿A qué extintores aplica el collarín del numeral 7.2 y qué indica?",
+        "El numeral 7.2 establece que el collarín aplica únicamente a los extintores de presión contenida con manómetro de polvo químico seco, con al menos razón social del prestador, contraseña oficial y mes y año del servicio. Identifica el servicio realizado, pero no sustituye al dictamen del prestador."
+      ],
+      [
+        "¿Cómo se identifica la fecha del servicio en la etiqueta?",
+        "El numeral 7.1 indica que se perforan el mes y el año del servicio en la etiqueta."
+      ],
+      [
+        "¿Qué número se puede cotejar al recibir el extintor?",
+        "Compara el número de dictamen de la etiqueta (7.1) con el del documento favorable del prestador (10.2)."
+      ]
+    ],
+    "secciones": [
+      "Alcance del servicio de recarga y mantenimiento en CDMX",
+      "Qué regula la NOM-154-SCFI-2005 en el servicio de extintores",
+      "Qué debe incluir la etiqueta de servicio (numeral 7.1)",
+      "Cuándo aplica el collarín de servicio (numeral 7.2)",
+      "Dictamen favorable y evaluación anual del prestador (numerales 10.1 y 10.2)",
+      "Preguntas frecuentes sobre recarga de extintores en CDMX"
+    ],
+    "enlaces": [
+      [
+        "/normativa-cdmx/nom-154-scfi",
+        "guía completa de la NOM-154-SCFI-2005 y sus numerales"
+      ],
+      [
+        "/extintores",
+        "tipos de extintores PQS, CO2, clase K y agentes limpios"
+      ],
+      [
+        "/",
+        "servicios y equipo contra incendio en CDMX"
+      ],
+      [
+        "/contacto",
+        "contacto para solicitar información del servicio en Bombero CDMX"
+      ]
+    ],
+    "foto": {
+      "direccion": "catalogo",
+      "nombre": "recarga-extintores"
+    }
+  },
+  "variantesDescripcion": [
+    [
+      "recarga de extintores en CDMX"
+    ],
+    [],
+    []
+  ]
+}

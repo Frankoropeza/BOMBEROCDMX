@@ -1,0 +1,114 @@
+{
+  "ruta": "/servicios/prueba-hidrostatica",
+  "consulta": "prueba hidrostatica de extintores cdmx",
+  "estado": "aprobada",
+  "preview": {
+    "fuente": "SEO-BOMBEROCDMX-F1-L5 · DATOS-BOMBEROCDMX-F1-L5",
+    "h1": "Prueba hidrostática de extintores en CDMX",
+    "resumen": "BOMBERO CDMX ofrece prueba hidrostática en la Ciudad de México.",
+    "modulos": [
+      "Prueba Hidrostática CDMX",
+      "Cilindros Equipo",
+      "Bombero CDMX"
+    ],
+    "descripcion": "Servicio de prueba hidrostática CDMX para cilindros equipo contra incendio, con referencia del numeral 5.6 de la NOM-154-SCFI en Bombero CDMX.",
+    "secciones": [
+      "Qué es la prueba hidrostática en cilindros de extintores",
+      "Referencia del numeral 5.6 de la NOM-154-SCFI-2005",
+      "Para qué inmuebles y equipos aplica este servicio",
+      "Qué revisar antes de enviar cilindros a prueba",
+      "Qué información solicitar al concluir la prueba",
+      "Preguntas frecuentes sobre prueba hidrostática en CDMX"
+    ],
+    "faq": [
+      [
+        "¿Bombero CDMX ofrece el servicio de prueba hidrostática en CDMX?",
+        "Sí; Bombero CDMX ofrece prueba hidrostática para cilindros de extintores en la Ciudad de México."
+      ],
+      [
+        "¿Cómo identifico el cilindro en la solicitud de prueba?",
+        "Anota la identificación visible del cilindro y la fecha de prueba que puedas leer en su marca o placa."
+      ],
+      [
+        "¿Qué señala el numeral 5.6 de la NOM-154-SCFI-2005 sobre la prueba hidrostática?",
+        "Indica que si los equipos no cuentan con una marca clara de la fecha de la prueba hidrostática, el prestador del servicio debe efectuar la prueba al cilindro y colocar una placa permanente."
+      ],
+      [
+        "¿Cómo distingo una solicitud de recarga de una solicitud de prueba?",
+        "Indica por separado qué extintor requiere recarga y para qué cilindro solicitas la prueba hidrostática."
+      ],
+      [
+        "¿Qué información conviene preparar antes de solicitar prueba hidrostática?",
+        "Anota la cantidad de cilindros, el tipo de agente de cada equipo y si muestran o no una marca visible de fecha de prueba previa."
+      ],
+      [
+        "¿Qué conviene pedir al terminar la prueba hidrostática de un cilindro?",
+        "Pide un reporte que identifique el cilindro, la fecha de la prueba y el resultado correspondiente."
+      ],
+      [
+        "¿Qué información doy si observo corrosión o un golpe en el cilindro?",
+        "Describe el daño visible, identifica el cilindro y pide al prestador indicaciones antes de trasladarlo."
+      ],
+      [
+        "¿Dónde consultar todos los requisitos de la NOM-154-SCFI-2005?",
+        "En nuestra guía de la NOM-154-SCFI-2005 y directamente en el texto oficial publicado en el Diario Oficial de la Federación."
+      ]
+    ],
+    "enlaces": [
+      [
+        "/servicios/recarga-y-mantenimiento-de-extintores",
+        "servicio de recarga y mantenimiento de extintores en CDMX"
+      ],
+      [
+        "/normativa-cdmx/nom-154-scfi",
+        "guía de la NOM-154-SCFI-2005 para extintores"
+      ],
+      [
+        "/extintores",
+        "catálogo de extintores en CDMX"
+      ],
+      [
+        "/contacto",
+        "contacto de Bombero CDMX"
+      ]
+    ],
+    "servicio": {
+      "alcance": "La prueba hidrostática es un servicio para cilindros de extintores.",
+      "preparacion": "Identifica el cilindro por sus marcas y reúne los antecedentes de pruebas disponibles.",
+      "documento": "Pide el reporte del resultado asociado a la identificación del cilindro.",
+      "familias": [
+        [
+          "/extintores",
+          "Extintores en CDMX: tipos de agente y selección por uso"
+        ],
+        [
+          "/equipo-para-bomberos/respiracion-autonoma-scba",
+          "Equipos de respiración autónoma (SCBA) en CDMX"
+        ]
+      ],
+      "parrafos": [
+        "La prueba hidrostática es un servicio para cilindros de extintores. Identifica la unidad para la que solicitas la prueba. Pregunta al prestador cómo evalúa la integridad del cilindro bajo presión hidráulica y cómo identifica el resultado de esa unidad.",
+        "Indica que si los equipos no cuentan con una marca clara de la fecha de la prueba hidrostática, el prestador del servicio debe efectuar la prueba al cilindro y colocar una placa permanente.",
+        "Los responsables de extintores en oficinas, comercios y otros inmuebles pueden preparar la solicitud por cilindro.",
+        "Identifica el cilindro por sus marcas y reúne los antecedentes de pruebas disponibles.",
+        "Pide el reporte del resultado asociado a la identificación del cilindro."
+      ],
+      "referencias": [
+        "NOM-154-SCFI-2005"
+      ]
+    },
+    "foto": {
+      "direccion": "catalogo",
+      "nombre": "prueba-hidrostatica"
+    }
+  },
+  "variantesDescripcion": [
+    [
+      "prueba hidrostática en CDMX"
+    ],
+    [
+      "cilindros de equipo"
+    ],
+    []
+  ]
+}

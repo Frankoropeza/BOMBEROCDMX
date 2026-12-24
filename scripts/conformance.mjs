@@ -2,7 +2,7 @@ import assert from 'node:assert/strict';
 import { comprobarCascada } from './gates/cascada.mjs';
 import { cargarPaginas } from './gates/lib.mjs';
 import { familias } from '../src/config/catalogo.ts';
-import mapa from '../src/config/mapa-keywords.json' with { type: 'json' };
+import mapa from '../src/config/mapa-keywords.ts';
 
 const paginas = cargarPaginas();
 comprobarCascada(paginas);

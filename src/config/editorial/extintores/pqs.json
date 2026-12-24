@@ -1,0 +1,95 @@
+{
+  "ruta": "/extintores/pqs",
+  "consulta": "extintores pqs abc cdmx",
+  "estado": "aprobada",
+  "preview": {
+    "fuente": "SEO-BOMBEROCDMX-F1-L4 §3 · DATOS-BOMBEROCDMX-F1-L4",
+    "h1": "Extintores de polvo químico seco (PQS) en CDMX",
+    "resumen": "El polvo químico seco es el agente de estos extintores. La etiqueta del modelo identifica las clases de fuego previstas.",
+    "modulos": [
+      "Extintores PQS en CDMX",
+      "Polvo Químico Seco",
+      "Bombero CDMX"
+    ],
+    "descripcion": "Conoce los extintores PQS en CDMX de polvo químico seco. Revisa en la etiqueta las clases de fuego de cada modelo para tu inmueble con Bombero CDMX.",
+    "faq": [
+      [
+        "¿Qué significa PQS en un extintor portátil?",
+        "Significa polvo químico seco, un agente extintor en polvo diseñado para interrumpir la reacción del fuego en distintas clases según la formulación del equipo."
+      ],
+      [
+        "¿Para qué clases de fuego suele emplearse el PQS multipropósito?",
+        "Cuando la etiqueta del fabricante indica clasificación ABC, cubre sólidos combustibles (A), líquidos inflamables (B) y equipo eléctrico energizado (C)."
+      ],
+      [
+        "¿En qué áreas se instalan habitualmente los extintores PQS?",
+        "Son habituales en pasillos de oficinas, comercios, estacionamientos, bodegas, talleres y áreas comunes de condominios."
+      ],
+      [
+        "¿Cuándo conviene evitar el PQS y evaluar otro agente?",
+        "En salas de cómputo o tableros electrónicos delicados, porque el residuo del polvo puede afectar componentes internos; allí suele evaluarse CO₂ o agentes limpios."
+      ],
+      [
+        "¿Qué información conviene reunir para pedir mantenimiento?",
+        "Anota el agente, la referencia del extintor y los datos que aparecen en la etiqueta del servicio anterior."
+      ],
+      [
+        "¿Qué información de la etiqueta sirve para comparar equipos PQS?",
+        "Identifica el agente, la clasificación de fuego y la referencia del modelo."
+      ],
+      [
+        "¿Qué documentación pedir al comprar extintores PQS nuevos?",
+        "Solicita la ficha técnica del fabricante, las instrucciones de operación, las condiciones de cobertura del fabricante y, si aplica al modelo, el documento de conformidad del producto correspondiente."
+      ],
+      [
+        "¿Dónde consultar el servicio de recarga para equipos PQS en CDMX?",
+        "Puedes revisar los requisitos del servicio y la NOM-154 en nuestra página de recarga y mantenimiento de extintores."
+      ]
+    ],
+    "secciones": [
+      "Qué es un extintor de polvo químico seco (PQS)",
+      "Clases de fuego A, B y C indicadas en la etiqueta",
+      "En qué inmuebles se utiliza el extintor PQS",
+      "Mantenimiento, manómetro y collarín NOM-154",
+      "Qué pedir al cotizar extintores PQS en CDMX",
+      "Preguntas frecuentes sobre extintores PQS"
+    ],
+    "enlaces": [
+      [
+        "/extintores",
+        "guía general de extintores en CDMX"
+      ],
+      [
+        "/extintores/co2-y-clase-k",
+        "extintores de CO2 y clase K en CDMX"
+      ],
+      [
+        "/servicios/recarga-y-mantenimiento-de-extintores",
+        "servicio de recarga y mantenimiento de extintores"
+      ],
+      [
+        "/normativa-cdmx/nom-154-scfi",
+        "guía de la NOM-154-SCFI-2005 para extintores"
+      ]
+    ],
+    "familia": {
+      "aplicacion": "Para oficinas o talleres, describe los materiales presentes en el área donde se ubicará el extintor.",
+      "cotizacion": "Pide que la propuesta identifique el agente y la clasificación indicada en la etiqueta del modelo.",
+      "parrafos": [
+        "PQS es la abreviatura de polvo químico seco. La formulación determina las aplicaciones del modelo.",
+        "En modelos identificados como ABC, la etiqueta distingue sólidos combustibles, líquidos inflamables y equipo eléctrico energizado.",
+        "Puede encontrarse en oficinas, talleres, comercios y estacionamientos según los riesgos del área.",
+        "Para identificar el servicio anterior, revisa la etiqueta. La guía de mantenimiento explica el alcance del collarín en equipos PQS de presión contenida con manómetro.",
+        "Pide la referencia del modelo, la ficha del agente y las instrucciones del fabricante."
+      ],
+      "normas": [
+        "NOM-154-SCFI-2005",
+        "NFPA 10"
+      ]
+    },
+    "foto": {
+      "direccion": "catalogo",
+      "nombre": "extintores-pqs"
+    }
+  }
+}

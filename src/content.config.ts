@@ -6,20 +6,12 @@ import { producto, marca } from "./schemas/productos";
 import { ficha } from "./schemas/fichas";
 export const collections = {
   articulos: defineCollection({ loader: glob({ base: "./src/content/articulos", pattern: "*.md" }), schema: articulo }),
-  fichas: defineCollection({ loader: file("src/config/fichas.json"), schema: ficha }),
+  fichas: defineCollection({
+    loader: glob({ base: "./src/config/fichas", pattern: "**/*.json", generateId: ({ entry }) => entry.slice(0, -5) }),
+    schema: ficha,
+  }),
   editorial: defineCollection({
-    loader: file("src/config/mapa-keywords.json", {
-      parser: (texto) =>
-        Object.fromEntries(
-          pagina
-            .array()
-            .parse(JSON.parse(texto))
-            .map((entrada) => [
-              entrada.ruta === "/" ? "portada" : entrada.ruta.slice(1),
-              entrada,
-            ]),
-        ),
-    }),
+    loader: glob({ base: "./src/config/editorial", pattern: "**/*.json", generateId: ({ entry }) => entry.slice(0, -5) }),
     schema: pagina,
   }),
   productos: defineCollection({

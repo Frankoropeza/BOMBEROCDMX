@@ -1,0 +1,94 @@
+{
+  "ruta": "/brigadas-y-primeros-auxilios/botiquines-y-camillas",
+  "consulta": "botiquin primeros auxilios empresa cdmx",
+  "estado": "aprobada",
+  "preview": {
+    "fuente": "SEO-BOMBEROCDMX-F1-L4 §3 · DATOS-BOMBEROCDMX-F1-L4",
+    "h1": "Botiquines y camillas de rescate en CDMX",
+    "resumen": "El botiquín reúne insumos de primeros auxilios. La camilla apoya el traslado de personas.",
+    "modulos": [
+      "Botiquines y Camillas",
+      "Rescate de Brigadas",
+      "Bombero CDMX"
+    ],
+    "descripcion": "Consulta botiquines y camillas para rescate de brigadas en centros de trabajo, escuelas y edificios de la Ciudad de México con Bombero CDMX.",
+    "faq": [
+      [
+        "¿Para qué sirve contar con botiquín y camilla rígida en un inmueble?",
+        "Permiten a la brigada de primeros auxilios brindar atención inicial a lesiones y trasladar a una persona de forma controlada mientras llegan los servicios médicos."
+      ],
+      [
+        "¿Qué diferencia hay entre un botiquín de gabinete y uno portátil?",
+        "El gabinete se fija en muro en un punto visible y fijo; la maleta o mochila portátil facilita llevar los insumos hasta el lugar donde ocurrió el incidente."
+      ],
+      [
+        "¿Qué elementos acompañan normalmente a una camilla rígida de rescate?",
+        "Suele equiparse con correas de sujeción tipo araña o cinturones y bloques inmovilizadores laterales para estabilizar al lesionado durante el traslado."
+      ],
+      [
+        "¿Qué debe revisarse periódicamente en un botiquín de primeros auxilios?",
+        "Conviene comprobar que el inventario esté completo, limpio, protegido de humedad y que ningún material de curación esté caducado."
+      ],
+      [
+        "¿Cómo comparar el contenido de dos botiquines?",
+        "Solicita el inventario de cada presentación y distingue los insumos incluidos de los que se adquieren por separado."
+      ],
+      [
+        "¿En qué inmuebles de CDMX se utilizan botiquines y camillas?",
+        "En oficinas, escuelas, centros comerciales, restaurantes, condominios, gimnasios, bodegas y plantas industriales."
+      ],
+      [
+        "¿Qué documentación pedir al cotizar botiquines y camillas en CDMX?",
+        "Solicita la ficha técnica de la camilla y el contenedor, la lista detallada de insumos del botiquín, instrucciones de uso y condiciones de cobertura del fabricante."
+      ],
+      [
+        "¿Los brigadistas requieren capacitación para usar la camilla rígida?",
+        "Sí; la movilización segura y los primeros auxilios requieren capacitación práctica de la brigada interna."
+      ]
+    ],
+    "secciones": [
+      "Botiquines de primeros auxilios para centros de trabajo",
+      "Tipos de gabinete y maleta de trauma",
+      "Camillas rígidas de rescate y accesorios de sujeción",
+      "Ubicación, acceso y control de caducidades",
+      "Qué pedir al cotizar botiquines y camillas en CDMX",
+      "Preguntas frecuentes sobre botiquines y camillas"
+    ],
+    "enlaces": [
+      [
+        "/brigadas-y-primeros-auxilios",
+        "equipo para brigadas y primeros auxilios en CDMX"
+      ],
+      [
+        "/senalizacion-proteccion-civil",
+        "señalización de protección civil para puntos de auxilio"
+      ],
+      [
+        "/catalogo",
+        "catálogo de equipo contra incendio y seguridad en CDMX"
+      ],
+      [
+        "/contacto",
+        "contacto de Bombero CDMX"
+      ]
+    ],
+    "familia": {
+      "aplicacion": "En escuelas y centros de trabajo, identifica dónde se guardará el botiquín y por dónde pasaría la camilla.",
+      "cotizacion": "Pide la lista de insumos y las dimensiones de la camilla para el espacio disponible.",
+      "parrafos": [
+        "El botiquín mantiene juntos los insumos de atención inicial de la brigada.",
+        "El gabinete se instala en un punto fijo. La maleta permite llevar el material hasta el área de atención.",
+        "La ficha de la camilla indica qué correas y accesorios de sujeción corresponden al modelo.",
+        "Identifica el punto de resguardo y conserva el inventario con las fechas marcadas en los insumos.",
+        "Pide el listado del botiquín y la referencia de los accesorios incluidos con la camilla."
+      ],
+      "normas": [
+        "NOM-002-STPS-2010"
+      ]
+    },
+    "foto": {
+      "direccion": "catalogo",
+      "nombre": "botiquines-y-camillas"
+    }
+  }
+}

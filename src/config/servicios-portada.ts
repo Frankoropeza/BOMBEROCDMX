@@ -1,3 +1,6 @@
+export const enlaceServicios = { href: "/servicios", text: "Catálogo de servicios contra incendio" };
+export const gruposServicios = ["Servicios para inmuebles, extintores y protección civil", "Asesoría, bomberos SCBA, licitaciones y post-venta"];
+
 export const SERVICIOS_PORTADA = [
   {
     title: "Recarga y mantenimiento de extintores",

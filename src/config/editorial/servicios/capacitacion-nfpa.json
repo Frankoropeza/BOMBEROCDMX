@@ -1,0 +1,111 @@
+{
+  "ruta": "/servicios/capacitacion-nfpa",
+  "consulta": "capacitacion nfpa",
+  "estado": "aprobada",
+  "preview": {
+    "fuente": "SEO-BOMBEROCDMX-F1-L5 · DATOS-BOMBEROCDMX-F1-L5",
+    "h1": "Capacitación con referencia NFPA en CDMX",
+    "resumen": "BOMBERO CDMX ofrece capacitación NFPA en la Ciudad de México.",
+    "modulos": [
+      "Capacitación NFPA en CDMX",
+      "Uso de Equipo",
+      "Bombero CDMX"
+    ],
+    "descripcion": "Servicio de capacitación NFPA en CDMX enfocada en uso de equipo de protección personal y respuesta operativa para brigadas y bomberos en Bombero CDMX.",
+    "secciones": [
+      "Enfoque de la capacitación con referencia NFPA",
+      "Para quién está diseñada esta capacitación en CDMX",
+      "Temas operativos: EPP estructural y equipos SCBA",
+      "Referencias técnicas NFPA 1971 y NFPA 1981",
+      "Qué definir al organizar una sesión de capacitación",
+      "Preguntas frecuentes sobre capacitación NFPA en CDMX"
+    ],
+    "faq": [
+      [
+        "¿Bombero CDMX ofrece capacitación con referencia NFPA en CDMX?",
+        "Sí; Bombero CDMX ofrece capacitación orientada a contenidos de referencia NFPA para organizaciones y brigadas en la Ciudad de México."
+      ],
+      [
+        "¿Qué conviene aclarar al elegir entre capacitación NFPA y capacitación de brigadas?",
+        "Aclara si el grupo necesita estudiar referencias NFPA sobre equipo especializado o preparar las funciones de la brigada del inmueble."
+      ],
+      [
+        "¿Qué papel cumplen las normas NFPA 1971 y NFPA 1981 en el contenido?",
+        "Sirven como referencias de contenido sobre equipo de protección estructural y equipos de respiración autónoma, respectivamente."
+      ],
+      [
+        "¿Quiénes suelen tomar capacitación enfocada en equipo de bomberos?",
+        "Brigadas industriales de respuesta especializada, personal de seguridad interna y grupos operativos que emplean EPP estructural o SCBA."
+      ],
+      [
+        "¿Qué información conviene preparar antes de programar una capacitación?",
+        "Define el número aproximado de participantes, el equipo con el que cuenta el grupo y los objetivos prácticos de la sesión."
+      ],
+      [
+        "¿Qué documentación conviene acordar antes de iniciar el curso?",
+        "Acuerda por escrito el temario, los objetivos de aprendizaje y cómo quedará documentada la participación del grupo."
+      ],
+      [
+        "¿Qué conviene preguntar sobre el equipo para las prácticas?",
+        "Pregunta qué equipo debe aportar el grupo y cuál estará disponible durante la sesión."
+      ],
+      [
+        "¿Dónde se consultan los equipos relacionados con esta capacitación?",
+        "En las secciones de equipo para bomberos, trajes y cascos y respiración autónoma SCBA de Bombero CDMX."
+      ]
+    ],
+    "enlaces": [
+      [
+        "/equipo-para-bomberos",
+        "equipo para bomberos y EPP estructural en CDMX"
+      ],
+      [
+        "/equipo-para-bomberos/trajes-y-cascos",
+        "trajes y cascos para bomberos en CDMX"
+      ],
+      [
+        "/servicios/capacitacion-de-brigadas",
+        "capacitación de brigadas contra incendio en CDMX"
+      ],
+      [
+        "/contacto",
+        "contacto de Bombero CDMX"
+      ]
+    ],
+    "servicio": {
+      "alcance": "La capacitación toma referencias NFPA como material de estudio para el personal de la organización.",
+      "preparacion": "Describe las funciones del grupo y los temas que necesita estudiar.",
+      "documento": "Solicita el temario revisado y la relación de referencias utilizadas.",
+      "familias": [
+        [
+          "/equipo-para-bomberos",
+          "Equipo para bomberos en CDMX: protección personal y respiración autónoma"
+        ],
+        [
+          "/brigadas-y-primeros-auxilios",
+          "Equipo para brigadas y primeros auxilios en CDMX"
+        ]
+      ],
+      "parrafos": [
+        "La capacitación toma referencias NFPA como material de estudio para el personal de la organización.",
+        "Describe las funciones del personal de seguridad o de la brigada para definir los objetivos del grupo.",
+        "Si el grupo utiliza cascos, trajes estructurales o equipos SCBA, indica qué modelos tiene y qué temas necesita estudiar.",
+        "La NFPA 1971 sirve como referencia temática para equipo de protección estructural y la NFPA 1981 para equipos SCBA.",
+        "Describe las funciones del grupo y los temas que necesita estudiar."
+      ],
+      "referencias": [
+        "NFPA 1971",
+        "NFPA 1981"
+      ]
+    },
+    "foto": {
+      "direccion": "catalogo",
+      "nombre": "capacitacion-nfpa"
+    }
+  },
+  "variantesDescripcion": [
+    [],
+    [],
+    []
+  ]
+}
