@@ -113,6 +113,9 @@
     "src": "catalogo/detector-termico"
   },
   "publicable": true,
-  "actualizacion": "2026-12-23",
-  "definicion": "El detector térmico se cotiza para cocinas y cuartos de máquinas donde el proyecto contemple detección por temperatura."
+  "actualizacion": "2026-12-24",
+  "definicion": "El detector térmico es un detector puntual de temperatura. Se usa en cocinas, cuartos de máquinas, estacionamientos y bodegas con polvo.",
+  "heroDerecho": [
+    "Antes de cotizar, indica qué actividad se realiza en el área y qué panel recibirá la señal del detector."
+  ]
 }

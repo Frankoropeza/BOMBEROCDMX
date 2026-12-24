@@ -5,7 +5,7 @@
   "preview": {
     "fuente": "SEO-BOMBEROCDMX-F1-L5 · DATOS-BOMBEROCDMX-F1-L5",
     "h1": "Servicio post-venta para equipo contra incendio en CDMX",
-    "resumen": "Bombero CDMX ofrece post-venta en la Ciudad de México.",
+    "resumen": "Seguimiento posterior a la compra de equipo contra incendio en la Ciudad de México. Ten a la mano el modelo, el comprobante de compra y tu consulta, y solicita la respuesta por escrito.",
     "modulos": [
       "Servicio Post-Venta CDMX",
       "Soporte de Equipo",
@@ -88,20 +88,24 @@
       ],
       "parrafos": [
         [
-          "El seguimiento posterior a la compra permite plantear dudas sobre un equipo identificado."
+          "El seguimiento posterior a la compra permite plantear dudas sobre un equipo identificado.",
+          "Una consulta de post-venta se refiere siempre a un equipo concreto. Cuanto más preciso sea el dato que lo identifica —modelo, partida, fecha de compra—, más directa será la respuesta."
         ],
         [
-          "Describe quién utiliza el equipo y qué duda necesita resolver el responsable del inmueble o la brigada."
+          "Describe quién utiliza el equipo y qué duda necesita resolver el responsable del inmueble o la brigada.",
+          "Si la duda viene de la brigada, pide a quien usa el equipo que la describa con sus palabras y anota en qué situación apareció. Un intermediario que resume puede dejar fuera el detalle que importa."
         ],
         [
-          "Indica si tu consulta se refiere al cuidado del equipo, a una pieza identificada en el manual o al servicio de recarga."
+          "Indica si tu consulta se refiere al cuidado del equipo, a una pieza identificada en el manual o al servicio de recarga.",
+          "Las tres vías llevan a respuestas distintas: el cuidado se resuelve con el manual, la pieza con la referencia del fabricante y la recarga con el servicio que corresponde al tipo de extintor."
         ],
         [
-          "Reúne el modelo, el comprobante de compra y una descripción de la consulta."
+          "Reúne el modelo, el comprobante de compra y una descripción de la consulta.",
+          "Una foto de la placa o etiqueta del equipo ahorra idas y vueltas: permite identificar el modelo aunque el manual se haya extraviado."
         ],
         [
           "Conserva las condiciones escritas de cobertura junto con el comprobante de compra y el manual del modelo.",
-          "Reúne modelo, comprobante de compra y la consulta, y solicita la respuesta por escrito."
+          "La cobertura la define el fabricante en sus condiciones escritas. Léelas antes de intervenir el equipo por tu cuenta y pregunta qué acciones podrían dejarla sin efecto."
         ]
       ],
       "referencias": []
@@ -109,7 +113,11 @@
     "foto": {
       "direccion": "catalogo",
       "nombre": "post-venta"
-    }
+    },
+    "heroDerecho": [
+      "Sirve cuando el equipo ya está en el inmueble y surge una duda de operación, de cuidado o de piezas que el manual no resuelve.",
+      "Esta página explica cómo plantear la consulta, qué documentos conservar y a qué servicio acudir según el tipo de duda."
+    ]
   },
   "variantesDescripcion": [
     [
@@ -118,5 +126,5 @@
     [],
     []
   ],
-  "actualizacion": "2026-12-22"
+  "actualizacion": "2026-12-24"
 }

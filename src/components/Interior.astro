@@ -13,16 +13,17 @@ const tarjetas = (await Astro.slots.render('coleccion')).trim()
 const indice = ({'/guias':'guias','/catalogo':'familias','/normativa-cdmx':'normas','/soluciones':'giros'} as Record<string,string>)[entrada.ruta]
 const idTarjetas = indice ?? (contenido.cta1[1] === '#fichas' ? 'fichas' : undefined)
 const original = await Astro.slots.render('default')
-const {cuerpo,derecha} = contenido.descRight.length ? {cuerpo:original,derecha:''} : distribuirParrafos(original)
-const posicion = alrededorDeFoto(cuerpo)
+const {cuerpo,derecha} = contenido.descRight.length ? {cuerpo:original,derecha:''} : distribuirParrafos(original, ['/normativa-cdmx/nom-154-scfi','/soluciones/restaurantes-y-cocinas'].includes(entrada.ruta))
+const hoja = cuerpo.indexOf('<section id="hoja"')
+const posicion = entrada.ruta === '/cotizar' && hoja >= 0 ? {antes:cuerpo.slice(0,hoja),despues:cuerpo.slice(hoja)} : alrededorDeFoto(cuerpo)
 const foto = entrada.preview?.foto ?? (entrada.ruta === '/contacto' ? porRuta.get('/cotizar')?.preview?.foto : undefined)
 ---
 <CabeceraInterior {entrada} {badges} {contenido}><Fragment set:html={derecha}/></CabeceraInterior>
 {!['/contacto','/cotizar'].includes(entrada.ruta) && <SectionMenu items={menu} interior/>}
 <slot name="faq"/>
 {tarjetas && <section class="section cuerpo-interior banda-catalogo" id={idTarjetas}><div class="container"><Fragment set:html={tarjetas}/></div></section>}
-<section class="section cuerpo-interior banda-lectura" id={tarjetas ? undefined : idTarjetas}><div class="container">
+{entrada.ruta !== '/guias' && <section class="section cuerpo-interior banda-lectura" id={tarjetas ? undefined : idTarjetas}><div class="container">
   <Fragment set:html={posicion.antes}/>
   {foto && <figure class="foto-interior"><Foto {...foto} prioritaria sizes={tamanosInterior}/></figure>}
   <Fragment set:html={posicion.despues}/>
-</div></section>
+</div></section>}

@@ -128,6 +128,9 @@
     "src": "catalogo/piton-chorro-niebla"
   },
   "publicable": true,
-  "actualizacion": "2026-12-23",
-  "definicion": "El pitón chorro-niebla es una boquilla para brigadas que necesitan seleccionar el patrón de descarga de una manguera compatible."
+  "actualizacion": "2026-12-24",
+  "definicion": "El pitón chorro-niebla es la boquilla regulable que cambia la descarga de la manguera entre chorro directo y niebla. Se usa en gabinetes de manguera, hidrantes y brigadas.",
+  "heroDerecho": [
+    "Antes de cotizar, confirma el diámetro de la manguera y el tipo de cople al que se conectará el pitón."
+  ]
 }

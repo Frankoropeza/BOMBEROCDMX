@@ -38,3 +38,10 @@ if (hoja) {
     }
   });
 }
+
+const escritorio = matchMedia('(min-width: 1024px)');
+function ajustarIndices() {
+  document.querySelectorAll('details.toc-card').forEach(indice => { indice.open = escritorio.matches; });
+}
+ajustarIndices();
+escritorio.addEventListener('change', ajustarIndices);

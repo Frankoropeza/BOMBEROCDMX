@@ -17,7 +17,7 @@ const [specs, aplicaciones, cotizacion, mantenimiento] = titulos
           <td>{typeof s.fuente === 'object' ? <a data-fuente href={s.fuente.url}>{s.fuente.documento}, pág. {s.fuente.pagina}</a> : 'Ficha del fabricante'}</td></tr>)}</tbody>
       </table>
     </div>
-    <section><h2 id="seccion-2">{aplicaciones}</h2>{ficha.aplicaciones.map(t => <p>{t}</p>)}{solucion && <a href={solucion[0]}>{solucion[1]}</a>}</section>
+    <section><h2 id="seccion-2">{aplicaciones}</h2>{ficha.aplicaciones.map(t => <p data-solo-cuerpo={ficha.aplicacionesSoloEnCuerpo}>{t}</p>)}{solucion && <a href={solucion[0]}>{solucion[1]}</a>}</section>
     <section><h2 id="seccion-3">{cotizacion}</h2><ul class="lista-cotizacion">{ficha.cotizacion.map(t => {
       const i = ficha.faq.findIndex(([,a]) => a === t)
       return <li><Icono nombre="util-verificacion"/> {i < 0 ? t : <a href={'#faq-' + (i+1)}>{ficha.secciones[2]} · {ficha.tipo}</a>}</li>

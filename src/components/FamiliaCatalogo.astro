@@ -1,6 +1,5 @@
 ---
 import CategoryCard from './CategoryCard.astro'
-import Icono from './Icono.astro'
 import normas from '../config/normas-catalogo.json'
 import { fichas as equipos, nombreFicha as nombre } from '../lib/rutas'
 import type { Entrada } from '../lib/rutas'
@@ -21,9 +20,8 @@ const titulos = entrada.preview?.secciones ?? []
   </li>)}</ul>
 </section>}
     {tarjetas && indice && <section aria-label="Familias de equipo"><h2>{titulos[0]}</h2><div class="reticula familias catalogo">
-  {familias.map(f => <article>{f.preview?.foto && <CategoryCard nivel="strong" card={{href:f.ruta,title:nombre(f),blurb:f.contenido,foto:f.preview.foto.direccion+'/'+f.preview.foto.nombre}}/>}
-    {hijos(f.ruta).length > 0 && <ul>{hijos(f.ruta).map(h => <li><Icono ruta={h.ruta}/><a href={h.ruta}>{nombre(h)}</a></li>)}</ul>}
-  </article>)}
+  {familias.map(f => f.preview?.foto && <CategoryCard nivel="strong" card={{href:f.ruta,title:nombre(f),blurb:f.contenido,
+    links:hijos(f.ruta).map(h => ({text:nombre(h),href:h.ruta})),foto:f.preview.foto.direccion+'/'+f.preview.foto.nombre}}/>)}
 </div></section>}
 {!tarjetas && ficha && <article class="lectura">
   {ficha.parrafos.map((parrafo, i) => <section>

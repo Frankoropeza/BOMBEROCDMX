@@ -2,7 +2,7 @@
 title: "Inspección de Protección Civil en CDMX: qué revisan y cómo preparar el inmueble"
 tripleta: ["Inspección Protección Civil", "Qué Revisan", "Bombero CDMX"]
 description: "Inspección de Protección Civil en CDMX: qué revisan en un establecimiento y cómo preparar equipo, señalización NOM-003 y PIPC. Guía de Bombero CDMX."
-actualizacion: "2026-12-23"
+actualizacion: "2026-12-24"
 relatedServices: ["/servicios/programa-interno-proteccion-civil", "/servicios/asesoria-tecnica"]
 variantesDescripcion: [["Inspección de Protección Civil"], [], []]
 fecha: "2026-12-23"

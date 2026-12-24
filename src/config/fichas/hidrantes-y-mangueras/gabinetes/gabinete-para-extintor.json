@@ -114,6 +114,9 @@
   },
   "publicable": true,
   "fuente": "DATOS-BOMBEROCDMX-F2-L6",
-  "actualizacion": "2026-12-23",
-  "definicion": "El gabinete para extintor de protección mural."
+  "actualizacion": "2026-12-24",
+  "definicion": "El gabinete para extintor es un gabinete metálico que resguarda el extintor en el muro. Se usa en pasillos, exteriores cubiertos, condominios y oficinas, señalizado en rojo.",
+  "heroDerecho": [
+    "Para cotizar, anota la capacidad del extintor que resguardará y si el muro está en interior o en exterior cubierto."
+  ]
 }

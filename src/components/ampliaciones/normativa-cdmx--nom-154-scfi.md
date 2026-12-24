@@ -1,6 +1,8 @@
 ## Conexión entre NOM-154-SCFI-2005 y NOM-002-STPS-2010 (mantenimiento anual y reemplazo temporal)
 
-La NOM-154-SCFI-2005, numeral 1, se ocupa del servicio de mantenimiento y recarga de extintores portátiles. La NOM-002-STPS-2010, numeral 7.18, pág. 10, aborda el mantenimiento de los equipos en centros de trabajo y establece que se proporcione al menos una vez por año. Mientras reciben mantenimiento, prevé reemplazos en la misma ubicación de al menos el mismo tipo y capacidad. Ambas referencias le sirven al responsable de compras en momentos distintos: programar la cobertura del inmueble y documentar el servicio que recibe del taller.
+La NOM-154-SCFI-2005, numeral 1, se ocupa del servicio de mantenimiento y recarga de extintores portátiles.
+
+La NOM-002-STPS-2010, numeral 7.18, pág. 10, aborda el mantenimiento de los equipos en centros de trabajo y establece que se proporcione al menos una vez por año. Mientras reciben mantenimiento, prevé reemplazos en la misma ubicación de al menos el mismo tipo y capacidad. Ambas referencias le sirven al responsable de compras en momentos distintos: programar la cobertura del inmueble y documentar el servicio que recibe del taller.
 
 En la salida del equipo conviene guardar una relación que distinga el identificador de la unidad y el identificador del punto. El primero acompaña al cilindro. El segundo puede permanecer en el muro o en el plano aunque se coloque un equipo temporal. Si el personal usa indistintamente ambos identificadores, al terminar el servicio podría registrarse como devuelta una unidad que todavía sigue en el taller. Anota juntos los dos datos y conserva un espacio para registrar el equipo de reemplazo.
 

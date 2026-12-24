@@ -12,19 +12,23 @@ interface Props {
 }
 const { entrada, disponibles, canonical, nodos } = Astro.props
 const producto = fichas.find(f => f.ruta === entrada.ruta)
+const faqPrimero = entrada.ruta === '/preguntas-frecuentes'
+const vinculos = {ruta:entrada.ruta, titulo:producto && producto.secciones[4] + ' · ' + producto.tipo, enlaces:producto?.enlaces ?? entrada.preview?.enlaces}
 const instalacion = '/servicios/instalacion-de-sistemas'
 const norma = '/normativa-cdmx/nom-154-scfi'
 ---
-<VinculosEditoriales ruta={entrada.ruta} titulo={producto && producto.secciones[4] + " · " + producto.tipo} enlaces={producto?.enlaces ?? entrada.preview?.enlaces}/>
+
+{!faqPrimero && <VinculosEditoriales {...vinculos}/>}
 <Preguntas interior enlace={entrada.ruta === '/deteccion-y-alarma' && disponibles.has(instalacion)
-  ? { frase: 'instalación de sistemas contra incendio', ruta: instalacion } : undefined} titulo={entrada.preview?.secciones.at(-1) + (producto ? " · " + producto.tipo : "")} faqId={canonical + "#faq"} nodos={nodos} editorial={entrada.preview?.faq}>
+  ? { frase: 'instalación de sistemas contra incendio', ruta: instalacion } : undefined} titulo={entrada.preview?.secciones.at(-1)} faqId={canonical + "#faq"} nodos={nodos} editorial={entrada.preview?.faq}>
   {entrada.ruta === norma && <ul>
     <li>Comprueba el número y la vigencia del dictamen del prestador.</li>
     <li>Coteja el número del dictamen con la etiqueta y revisa el mes y el año del servicio.</li>
     <li>Revisa el collarín cuando el extintor sea de polvo químico seco de presión contenida con manómetro.</li>
   </ul>}
   <aside slot="contacto" class="resumen tarjeta-faq">{(producto || entrada.ruta.startsWith('/servicios/')) ? <><strong>{producto ? 'Resumen técnico' : 'Resumen de consulta'}</strong>
-    <ul>{(producto?.badges ?? consulta.datos).map(d => <li>{d}</li>)}</ul></> : <strong>{consulta.titulo}</strong>}
+    <ul>{(producto?.badges ?? consulta.datos).map(d => <li>{d}</li>)}</ul></> : <><strong>{consulta.titulo}</strong><ul>{consulta.datos.map(d => <li>{d}</li>)}</ul></>}
     <a class="btn primario" href="/cotizar">{consulta.preparar}</a>
   </aside>
 </Preguntas>
+{faqPrimero && <VinculosEditoriales {...vinculos}/>}

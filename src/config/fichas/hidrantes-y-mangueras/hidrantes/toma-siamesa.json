@@ -158,6 +158,6 @@
     "src": "catalogo/toma-siamesa"
   },
   "publicable": true,
-  "actualizacion": "2026-12-23",
-  "definicion": "La toma siamesa ofrece al servicio de bomberos un punto de alimentación exterior para la red contra incendio del inmueble."
+  "actualizacion": "2026-12-24",
+  "definicion": "La toma siamesa es una conexión en Y para inyectar agua a la red fija contra incendio del inmueble. Se ubica en fachadas de edificios, plazas, hospitales y naves, accesible y visible."
 }

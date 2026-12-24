@@ -31,5 +31,5 @@ export function pliegue(e: Entrada, servicioFicha?: string) {
     const nombre = FAMILIAS_PORTADA.find(f => f.href === raiz)?.title.replace(/ en CDMX$/, '');
     cta1 = ['Fichas técnicas de ' + (e.ruta === raiz ? nombre : e.preview?.modulos[0].replace(/ en CDMX$/, '')), '#fichas'];
   }
-  return {entradilla:e.contenido, descRight:[], cta1, cta2};
+  return {entradilla:e.contenido, descRight:e.preview?.heroDerecho ?? [], cta1, cta2};
 }

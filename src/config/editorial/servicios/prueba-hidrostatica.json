@@ -91,16 +91,20 @@
           "La prueba hidrostática es un servicio para cilindros de extintores. Identifica la unidad para la que solicitas la prueba. Pregunta al prestador cómo evalúa la integridad del cilindro bajo presión hidráulica y cómo identifica el resultado de esa unidad."
         ],
         [
-          "Conforme a la referencia de la NOM-154-SCFI-2005, cuando un cilindro no cuenta con marca clara de la fecha de prueba hidrostática corresponde efectuar la prueba y colocar una placa permanente."
+          "Conforme a la referencia de la NOM-154-SCFI-2005, cuando un cilindro no cuenta con marca clara de la fecha de prueba hidrostática corresponde efectuar la prueba y colocar una placa permanente.",
+          "Localiza en cada cilindro la marca o placa con la fecha de la última prueba y anótala. Si no la encuentras o no se lee, señálalo en la solicitud: es el caso que describe la referencia."
         ],
         [
-          "Los responsables de extintores en oficinas, comercios y otros inmuebles pueden preparar la solicitud por cilindro."
+          "Los responsables de extintores en oficinas, comercios y otros inmuebles pueden preparar la solicitud por cilindro.",
+          "Una relación con el número de cada cilindro, su agente y su ubicación en el inmueble permite enviar las unidades por tandas y no dejar un área sin extintor mientras dura el servicio."
         ],
         [
-          "Identifica el cilindro por sus marcas y reúne los antecedentes de pruebas disponibles."
+          "Identifica el cilindro por sus marcas y reúne los antecedentes de pruebas disponibles.",
+          "Fotografía las marcas de cada unidad antes de entregarla. Sirve para cotejar al recibirla y deja constancia del estado en que salió del inmueble."
         ],
         [
-          "Pide el reporte del resultado asociado a la identificación del cilindro."
+          "Pide el reporte del resultado asociado a la identificación del cilindro.",
+          "Pregunta qué ocurre con un cilindro que no aprueba y pide que el reporte lo diga de forma expresa. Conserva los reportes con el historial de cada unidad."
         ]
       ],
       "referencias": [
@@ -110,7 +114,11 @@
     "foto": {
       "direccion": "catalogo",
       "nombre": "prueba-hidrostatica"
-    }
+    },
+    "heroDerecho": [
+      "Sirve a responsables de extintores que encuentran un cilindro sin fecha de prueba legible o que quieren ordenar el historial de sus unidades.",
+      "Esta página explica en qué consiste la prueba, qué referencia de la NOM-154-SCFI-2005 se cita y qué reporte pedir."
+    ]
   },
   "variantesDescripcion": [
     [
@@ -119,5 +127,5 @@
     [],
     []
   ],
-  "actualizacion": "2026-12-22"
+  "actualizacion": "2026-12-24"
 }

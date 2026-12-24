@@ -5,7 +5,7 @@
   "preview": {
     "fuente": "SEO-BOMBEROCDMX-F1-L5 · DATOS-BOMBEROCDMX-F1-L5",
     "h1": "Mantenimiento de equipos SCBA en CDMX",
-    "resumen": "Bombero CDMX ofrece mantenimiento SCBA en la Ciudad de México.",
+    "resumen": "Mantenimiento para los equipos de respiración autónoma de una brigada en la Ciudad de México. Antes de enviarlos, reúne marca, modelo e historial; al recibirlos, pide un reporte por equipo.",
     "modulos": [
       "Mantenimiento SCBA CDMX",
       "Equipos Autónomos",
@@ -88,20 +88,24 @@
       ],
       "parrafos": [
         [
-          "El mantenimiento atiende el estado de los equipos de respiración autónoma de la brigada."
+          "El mantenimiento atiende el estado de los equipos de respiración autónoma de la brigada.",
+          "El manual del fabricante indica qué revisiones corresponden a cada modelo y quién puede hacerlas. Tenlo presente al comparar propuestas: el alcance ofrecido debe corresponder a ese manual."
         ],
         [
-          "Identifica en el manual el cilindro, el arnés y la máscara. Pregunta qué componentes incluye la propuesta de revisión para tu modelo."
+          "Identifica en el manual el cilindro, el arnés y la máscara. Pregunta qué componentes incluye la propuesta de revisión para tu modelo.",
+          "Si la brigada tiene equipos de más de un modelo, sepáralos antes de pedir la propuesta. Cada modelo tiene su manual y sus refacciones, y una propuesta única puede ocultar esas diferencias."
         ],
         [
-          "La NFPA 1981 es una referencia temática para equipos de respiración autónoma de circuito abierto de servicios de emergencia."
+          "La NFPA 1981 es una referencia temática para equipos de respiración autónoma de circuito abierto de servicios de emergencia.",
+          "Pregunta si el prestador trabaja con el manual del fabricante de tu modelo y pide que el reporte lo indique. La referencia describe el tema; el procedimiento concreto está en ese manual."
         ],
         [
           "Reúne marca, modelo, identificación e historial de servicio del equipo.",
-          "Reúne marca, modelo e historial de servicio, y pide un reporte por equipo."
+          "Numera cada equipo y sus componentes antes del envío y conserva una lista firmada de lo que entregas. Así compruebas que regresa el mismo cilindro, el mismo arnés y la misma máscara."
         ],
         [
-          "Pide un reporte que identifique cada equipo y describa las intervenciones realizadas."
+          "Pide un reporte que identifique cada equipo y describa las intervenciones realizadas.",
+          "Archiva cada reporte con el historial del equipo. Ese expediente es lo que consulta el siguiente prestador y lo que permite decidir, con datos, cuándo retirar un equipo del servicio."
         ]
       ],
       "referencias": [
@@ -111,7 +115,11 @@
     "foto": {
       "direccion": "catalogo",
       "nombre": "mantenimiento-scba"
-    }
+    },
+    "heroDerecho": [
+      "Sirve a brigadas industriales y cuerpos de emergencia que necesitan saber en qué estado está cada equipo y qué se le hizo en la última revisión.",
+      "Esta página explica qué componentes se identifican, qué referencia temática se menciona y qué reporte solicitar al terminar."
+    ]
   },
   "variantesDescripcion": [
     [
@@ -120,5 +128,5 @@
     [],
     []
   ],
-  "actualizacion": "2026-12-22"
+  "actualizacion": "2026-12-24"
 }

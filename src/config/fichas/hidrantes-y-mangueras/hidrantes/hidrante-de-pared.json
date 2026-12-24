@@ -158,6 +158,6 @@
     "src": "catalogo/hidrante-de-pared"
   },
   "publicable": true,
-  "actualizacion": "2026-12-23",
-  "definicion": "El hidrante de pared ofrece un punto de conexión de manguera para inmuebles con red hidráulica contra incendio."
+  "actualizacion": "2026-12-24",
+  "definicion": "El hidrante de pared es la válvula angular de toma de la red hidráulica contra incendio. Se instala en edificios, estacionamientos, bodegas y naves."
 }

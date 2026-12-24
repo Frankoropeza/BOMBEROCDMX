@@ -144,7 +144,7 @@
     "src": "catalogo/senal-ruta-de-evacuacion"
   },
   "publicable": true,
-  "actualizacion": "2026-12-23",
+  "actualizacion": "2026-12-24",
   "variantesDescripcion": [
     [
       "Señal de ruta de evacuación"
@@ -152,5 +152,5 @@
     [],
     []
   ],
-  "definicion": "La señal fotoluminiscente de ruta indica la dirección de evacuación."
+  "definicion": "La señal fotoluminiscente de ruta de evacuación es una señal informativa verde que marca la ruta de evacuación. Se coloca en pasillos, escaleras y salidas."
 }

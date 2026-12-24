@@ -3,7 +3,7 @@ title: "Cómo leer la etiqueta y el collarín de verificación de un extintor (N
 tripleta: ["Etiqueta de Extintor", "Collarín NOM-154", "Bombero CDMX"]
 description: "Etiqueta de extintor y collarín según la NOM-154: campos obligatorios, cuándo aplica el collarín y vigencia del servicio, explicados por Bombero CDMX."
 variantesDescripcion: [[], ["collarín según la NOM-154"], []]
-actualizacion: "2026-12-23"
+actualizacion: "2026-12-24"
 relatedServices: ["/servicios/recarga-y-mantenimiento-de-extintores", "/servicios/prueba-hidrostatica"]
 fecha: "2026-12-23"
 grupo: "Extintores"

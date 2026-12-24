@@ -144,6 +144,6 @@
     "src": "catalogo/detector-humo-ionico"
   },
   "publicable": true,
-  "actualizacion": "2026-12-23",
-  "definicion": "Detectores iónicos para un proyecto de detección de humo."
+  "actualizacion": "2026-12-24",
+  "definicion": "El detector de humo iónico es un detector puntual de humo para áreas cerradas. Su ubicación depende del análisis de detección, la altura del techo y los cambios de aire del recinto."
 }

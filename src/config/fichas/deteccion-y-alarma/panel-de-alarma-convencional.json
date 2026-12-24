@@ -129,6 +129,9 @@
     "src": "catalogo/panel-alarma-convencional"
   },
   "publicable": true,
-  "actualizacion": "2026-12-23",
-  "definicion": "Un panel convencional identifica por zona las señales de alarma."
+  "actualizacion": "2026-12-24",
+  "definicion": "El panel de alarma convencional es la central que recibe las señales del sistema y las identifica por zona. Se usa en comercios, escuelas, oficinas y condominios medianos.",
+  "heroDerecho": [
+    "Antes de cotizar, lista las áreas o niveles que quieres identificar por separado y los dispositivos que ya están instalados."
+  ]
 }

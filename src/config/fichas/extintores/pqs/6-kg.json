@@ -163,6 +163,7 @@
       "guía de mantenimiento y etiqueta NOM-154-SCFI"
     ]
   ],
-  "actualizacion": "2026-12-23",
-  "definicion": "El extintor PQS 6 kg de polvo químico portátil."
+  "actualizacion": "2026-12-24",
+  "definicion": "El extintor PQS de 6 kg es un portátil de polvo químico seco, para fuegos clase A, B y C o B y C según el polvo. Se usa en comercios, pasillos y condominios.",
+  "aplicacionesSoloEnCuerpo": true
 }

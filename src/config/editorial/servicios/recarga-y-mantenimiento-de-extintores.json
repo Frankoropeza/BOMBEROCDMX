@@ -75,7 +75,11 @@
     "foto": {
       "direccion": "catalogo",
       "nombre": "recarga-extintores"
-    }
+    },
+    "heroDerecho": [
+      "Sirve a responsables de extintores que van a contratar la recarga y quieren saber qué revisar en el equipo que reciben de vuelta.",
+      "Esta página resume lo que la NOM-154-SCFI-2005 pide al prestador del servicio: etiqueta, collarín y dictamen."
+    ]
   },
   "variantesDescripcion": [
     [
@@ -84,5 +88,5 @@
     [],
     []
   ],
-  "actualizacion": "2026-12-22"
+  "actualizacion": "2026-12-24"
 }

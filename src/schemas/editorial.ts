@@ -41,6 +41,7 @@ export const pagina = z
       bloques: z.array(z.object({ texto, continuacion: z.array(texto).optional(), rutas: z.array(ruta).optional(), cita: z.object({ titulo: texto, url: z.httpUrl() }).strict().optional() }).strict()).length(5).optional(),
       foto: z.object({ direccion: texto, nombre: texto }).strict().optional(),
       resumen: texto,
+      heroDerecho: z.array(texto).min(1).max(2).optional(),
       h1: texto,
       modulos: z.tuple([texto, texto, texto]),
       descripcion: texto.min(110).max(155),

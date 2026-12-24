@@ -88,19 +88,24 @@
       ],
       "parrafos": [
         [
-          "La capacitación toma referencias NFPA como material de estudio para el personal de la organización."
+          "La capacitación toma referencias NFPA como material de estudio para el personal de la organización.",
+          "Tomar una norma como material de estudio significa leerla y discutirla con el grupo. No equivale a una certificación ni acredita al personal ante un tercero; si necesitas eso, pregúntalo de forma expresa antes de contratar."
         ],
         [
-          "Describe las funciones del personal de seguridad o de la brigada para definir los objetivos del grupo."
+          "Describe las funciones del personal de seguridad o de la brigada para definir los objetivos del grupo.",
+          "Agrupa a los participantes por función. Quien opera equipo necesita temas distintos de quien coordina o administra, y mezclar ambos perfiles alarga la sesión sin provecho para ninguno."
         ],
         [
-          "Si el grupo utiliza cascos, trajes estructurales o equipos SCBA, indica qué modelos tiene y qué temas necesita estudiar."
+          "Si el grupo utiliza cascos, trajes estructurales o equipos SCBA, indica qué modelos tiene y qué temas necesita estudiar.",
+          "Ten a la mano los manuales del fabricante de esos modelos. El manual indica el uso y el cuidado de cada equipo, y es el documento con el que se contrasta lo que se estudia en la sesión."
         ],
         [
-          "La NFPA 1971 sirve como referencia temática para equipo de protección estructural y la NFPA 1981 para equipos SCBA."
+          "La NFPA 1971 sirve como referencia temática para equipo de protección estructural y la NFPA 1981 para equipos SCBA.",
+          "Las normas NFPA se publican por edición. Pregunta con qué edición se preparó el temario y pide que quede escrita en la relación de referencias."
         ],
         [
-          "Describe las funciones del grupo y los temas que necesita estudiar."
+          "Describe las funciones del grupo y los temas que necesita estudiar.",
+          "Define también la duración disponible y el lugar. Con el número de participantes y sus funciones, eso basta para pedir una propuesta de temario y compararla con otras."
         ]
       ],
       "referencias": [
@@ -111,12 +116,16 @@
     "foto": {
       "direccion": "catalogo",
       "nombre": "capacitacion-nfpa"
-    }
+    },
+    "heroDerecho": [
+      "Sirve a brigadas y personal de seguridad que ya operan equipo de protección estructural o respiración autónoma y quieren estudiar los documentos que lo describen.",
+      "Esta página explica el enfoque, las dos referencias que se usan como tema de estudio y qué definir antes de organizar la sesión."
+    ]
   },
   "variantesDescripcion": [
     [],
     [],
     []
   ],
-  "actualizacion": "2026-12-22"
+  "actualizacion": "2026-12-24"
 }

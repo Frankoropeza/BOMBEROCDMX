@@ -24,6 +24,6 @@ const grupos = [
 {grupos.map(([grupo, titulo],i) => <section id={anclasGuias[i]}><h2>{titulo}</h2>
   <ul class="reticula rejilla tarjetas-servicios">{ordenados.filter(g => g.grupo === grupo).map(g => <li class="tarjeta">
     <figure><Foto direccion="catalogo" nombre={g.heroImage} sizes="(max-width:600px) 90vw, 32vw"/></figure>
-    <strong><a href={g.ruta}>{g.title}</a></strong><p>{g.pregunta}</p>
+    <div><strong><a href={g.ruta}>{g.title}</a></strong><p>{g.pregunta}</p></div>
   </li>)}</ul>
 </section>)}

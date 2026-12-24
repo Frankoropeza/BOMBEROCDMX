@@ -128,6 +128,9 @@
     "src": "catalogo/sirena-con-estrobo"
   },
   "publicable": true,
-  "actualizacion": "2026-12-23",
-  "definicion": "La sirena con estrobo ofrece aviso audible y visual para recintos donde el proyecto de alarma contempla ambos medios de notificación."
+  "actualizacion": "2026-12-24",
+  "definicion": "La sirena con estrobo es un dispositivo de notificación que avisa de la alarma con sonido y con luz. Se usa en pasillos, áreas con ruido y espacios con público.",
+  "heroDerecho": [
+    "Para cotizar, señala las áreas con ruido ambiental y los espacios donde el aviso debe verse además de oírse."
+  ]
 }

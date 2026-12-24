@@ -22,9 +22,9 @@ import CategoryCard from './CategoryCard.astro'
       blurb:servicios.find(s => s.ruta === card.href)?.preview?.servicio?.alcance ?? card.blurb}} nivel="h4"/></li>)}
   </ul></div>)}
   <div class="comparativa-servicios">
-  {servicios.map(s => s.preview?.servicio && <article class="detalle-servicio">
-    <div><h3>{s.consulta}</h3><p>{s.preview.servicio.preparacion}</p></div>
-    <div><p>{s.preview.servicio.documento}</p><a href={s.ruta}>{s.consulta}</a></div>
+  {servicios.map(s => <article class="detalle-servicio">
+    <div><h3>{s.consulta}</h3><p>{s.preview?.servicio?.preparacion ?? s.contenido}</p></div>
+    <div>{s.preview?.servicio?.documento && <p>{s.preview.servicio.documento}</p>}<a href={s.ruta}>{s.consulta}</a></div>
   </article>)}
   </div>
 </section>}

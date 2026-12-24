@@ -2,7 +2,7 @@
 title: "Prueba hidrostática de extintores: cuándo toca y qué pedir al taller (NOM-154)"
 tripleta: ["Prueba Hidrostática", "Cuándo Toca", "Bombero CDMX"]
 description: "Prueba hidrostática de extintores: cuándo toca según el numeral 5.6 de la NOM-154 y qué pedir al taller. Guía de Bombero CDMX con fuentes oficiales."
-actualizacion: "2026-12-23"
+actualizacion: "2026-12-24"
 relatedServices: ["/servicios/prueba-hidrostatica", "/servicios/recarga-y-mantenimiento-de-extintores"]
 fecha: "2026-12-23"
 grupo: "Extintores"

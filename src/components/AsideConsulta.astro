@@ -3,9 +3,9 @@ interface Props { resumen?: string[]; guia: boolean; titulos: string[]; encabeza
 const { guia, resumen, titulos, encabezados = [], normaEspecial, relacionado } = Astro.props
 ---
 <aside class="lateral">
-  {resumen && <nav class="tarjeta" aria-label="En esta página"><details class="toc-card"><summary>En esta página</summary><ul>{titulos.map((t,i) => <li><a href={i === 5 ? "#preguntas" : "#seccion-" + (i+1)}>{t}</a></li>)}</ul></details></nav>}
+  {resumen && <nav class="tarjeta" aria-label="En esta página"><details class="toc-card" open><summary>En esta página</summary><ul>{titulos.map((t,i) => <li><a href={i === 5 ? "#preguntas" : "#seccion-" + (i+1)}>{t}</a></li>)}</ul></details></nav>}
   {guia ? <>
-    <nav class="tarjeta" aria-label="En esta página"><details class="toc-card"><summary>En esta página</summary><ul>
+    <nav class="tarjeta" aria-label="En esta página"><details class="toc-card" open><summary>En esta página</summary><ul>
       {titulos.slice(0,5).map((titulo,i) => <li><a href={'#seccion-' + (i+1)}>{titulo}</a></li>)}
       {normaEspecial && <li><a href="#fuentes">Fuentes</a></li>}
       {encabezados.map(({ slug, text }) => <li><a href={'#' + slug}>{text}</a></li>)}

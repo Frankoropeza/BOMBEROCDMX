@@ -5,7 +5,7 @@
   "preview": {
     "fuente": "SEO-BOMBEROCDMX-F1-L5 · DATOS-BOMBEROCDMX-F1-L5",
     "h1": "Capacitación de brigadas contra incendio en CDMX",
-    "resumen": "Bombero CDMX ofrece capacitación de brigadas en la Ciudad de México.",
+    "resumen": "Capacitación para la brigada interna de un centro de trabajo en la Ciudad de México. Antes de programarla, define turnos, funciones y equipo de práctica; al terminar, pide el temario y la relación de actividades.",
     "modulos": [
       "Capacitación de Brigadas",
       "Prevención CDMX",
@@ -88,20 +88,25 @@
       ],
       "parrafos": [
         [
-          "La capacitación prepara a los integrantes de la brigada para las funciones que les asigna su organización."
+          "La capacitación prepara a los integrantes de la brigada para las funciones que les asigna su organización.",
+          "Antes de pedir la sesión, escribe qué se espera de cada integrante: quién da la alarma, quién guía la evacuación y quién usa el equipo. Ese reparto lo decide la organización; la capacitación trabaja sobre él."
         ],
         [
-          "El numeral 9.1 trata de los criterios para determinar el número de integrantes de la brigada. El 11.1 aborda la capacitación para prevenir incendios según los riesgos del centro de trabajo."
+          "El numeral 9.1 trata de los criterios para determinar el número de integrantes de la brigada. El 11.1 aborda la capacitación para prevenir incendios según los riesgos del centro de trabajo.",
+          "Lee ambos numerales en el texto de la norma antes de la sesión y anota las dudas sobre tu centro de trabajo. La referencia orienta el temario; no sustituye la lectura de la norma ni el análisis propio del inmueble."
         ],
         [
-          "Identifica los turnos, las áreas de trabajo y las personas que integran la brigada del inmueble."
+          "Identifica los turnos, las áreas de trabajo y las personas que integran la brigada del inmueble.",
+          "Si el inmueble opera en varios turnos, revisa que cada uno tenga integrantes de la brigada. Una lista por turno y por área deja ver los huecos antes de definir a quién se convoca."
         ],
         [
-          "Para organizar el programa describe los turnos laborales, el número de participantes, las tareas previstas y el equipo disponible para las prácticas."
+          "Para organizar el programa describe los turnos laborales, el número de participantes, las tareas previstas y el equipo disponible para las prácticas.",
+          "Indica también si el grupo ya practicó con extintores o si será su primera vez, y si el inmueble dispone de un espacio abierto para las prácticas. Con esos datos se ajusta el orden de los temas."
         ],
         [
           "Describe los turnos, las funciones del grupo y el equipo disponible para las actividades.",
-          "Pide el temario trabajado y la relación de actividades realizadas por el grupo."
+          "Pide el temario trabajado y la relación de actividades realizadas por el grupo.",
+          "Guarda el temario y la relación de actividades junto con la lista de asistentes. Es el registro que permite saber, meses después, quién recibió qué tema y a quién falta convocar."
         ]
       ],
       "referencias": [
@@ -111,7 +116,11 @@
     "foto": {
       "direccion": "catalogo",
       "nombre": "capacitacion-de-brigadas"
-    }
+    },
+    "heroDerecho": [
+      "Sirve cuando la brigada es nueva, cuando cambió el personal o cuando la organización quiere repasar las funciones que ya tiene asignadas.",
+      "Esta página reúne la referencia de la NOM-002-STPS-2010 sobre brigadas y capacitación, y lo que conviene preparar antes de fijar una fecha."
+    ]
   },
   "variantesDescripcion": [
     [],
@@ -120,5 +129,5 @@
     ],
     []
   ],
-  "actualizacion": "2026-12-22"
+  "actualizacion": "2026-12-24"
 }

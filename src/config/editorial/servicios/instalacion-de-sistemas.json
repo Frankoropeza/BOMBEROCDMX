@@ -88,19 +88,24 @@
       ],
       "parrafos": [
         [
-          "La instalación relaciona los componentes del sistema contra incendio con las áreas que requieren atención."
+          "La instalación relaciona los componentes del sistema contra incendio con las áreas que requieren atención.",
+          "La instalación parte de un proyecto que define qué se coloca y dónde. Si aún no existe, lo primero es pedirlo: instalar sin él deja sin respaldo la ubicación de cada componente."
         ],
         [
-          "Señala en el plano dónde están los dispositivos existentes y distingue los componentes que contempla el proyecto."
+          "Señala en el plano dónde están los dispositivos existentes y distingue los componentes que contempla el proyecto.",
+          "Anota junto a cada dispositivo existente su marca y modelo. Saber qué hay instalado permite preguntar si los componentes nuevos son compatibles con el panel o con la red actuales."
         ],
         [
-          "La NOM-002-STPS-2010 trata la prevención y protección contra incendios en centros de trabajo. La NFPA 72 es una referencia temática para detección y alarma."
+          "La NOM-002-STPS-2010 trata la prevención y protección contra incendios en centros de trabajo. La NFPA 72 es una referencia temática para detección y alarma.",
+          "Pregunta en qué documentos se apoya el proyecto y pide que queden citados con su edición. Las referencias orientan el diseño; el cumplimiento se revisa contra el texto vigente de cada norma."
         ],
         [
-          "Reúne los planos disponibles e identifica paneles, dispositivos existentes y áreas del proyecto."
+          "Reúne los planos disponibles e identifica paneles, dispositivos existentes y áreas del proyecto.",
+          "Indica los horarios en que se puede trabajar, las áreas con acceso restringido y quién acompañará la visita. Esos datos ordenan el recorrido y evitan una segunda visita por un área cerrada."
         ],
         [
-          "Solicita la relación de componentes instalados, su ubicación y los manuales correspondientes."
+          "Solicita la relación de componentes instalados, su ubicación y los manuales correspondientes.",
+          "Pide también que la entrega incluya una demostración del funcionamiento ante el responsable del inmueble, y guarda la relación de componentes junto con los planos actualizados."
         ]
       ],
       "referencias": [
@@ -111,7 +116,11 @@
     "foto": {
       "direccion": "catalogo",
       "nombre": "instalacion-de-sistemas"
-    }
+    },
+    "heroDerecho": [
+      "Sirve cuando un inmueble incorpora detección, alarma o red hidráulica, o cuando amplía un sistema que ya existe y hay que integrar lo nuevo con lo instalado.",
+      "Esta página explica qué abarca la instalación, qué referencias técnicas se mencionan y qué documentación pedir al recibirla."
+    ]
   },
   "variantesDescripcion": [
     [
@@ -122,5 +131,5 @@
     ],
     []
   ],
-  "actualizacion": "2026-12-22"
+  "actualizacion": "2026-12-24"
 }

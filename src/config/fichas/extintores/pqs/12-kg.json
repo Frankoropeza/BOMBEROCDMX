@@ -159,7 +159,7 @@
   },
   "publicable": true,
   "fuente": "DATOS-BOMBEROCDMX-F2-L6",
-  "actualizacion": "2026-12-23",
+  "actualizacion": "2026-12-24",
   "variantesDescripcion": [
     [],
     [
@@ -167,5 +167,5 @@
     ],
     []
   ],
-  "definicion": "Extintor PQS 12 kg, portátil de gran carga."
+  "definicion": "El extintor PQS de 12 kg es un portátil de polvo químico seco de gran carga, para fuegos clase A, B y C o B y C según el polvo. Se usa en bodegas, patios techados y áreas amplias."
 }

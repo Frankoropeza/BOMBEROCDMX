@@ -119,6 +119,9 @@
   },
   "publicable": true,
   "fuente": "DATOS-BOMBEROCDMX-F2-L6",
-  "actualizacion": "2026-12-23",
-  "definicion": "El gabinete de manguera con toma hidrante para red contra incendio."
+  "actualizacion": "2026-12-24",
+  "definicion": "El gabinete de manguera es el gabinete equipado de la red hidráulica contra incendio. Se instala en edificios, estacionamientos, bodegas y naves, señalizado en rojo.",
+  "heroDerecho": [
+    "Antes de cotizar, indica dónde están las tomas de la red y qué manguera y accesorios debe alojar cada gabinete."
+  ]
 }

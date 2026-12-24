@@ -119,6 +119,9 @@
   },
   "publicable": true,
   "fuente": "DATOS-BOMBEROCDMX-F2-L6",
-  "actualizacion": "2026-12-23",
-  "definicion": "El botiquín de brigada para atención inicial en centros de trabajo en CDMX."
+  "actualizacion": "2026-12-24",
+  "definicion": "El botiquín de brigada es un botiquín portátil o mural de primeros auxilios. Se usa en oficinas, escuelas, comercios y plantas, y se señaliza en verde conforme a la NOM-003.",
+  "heroDerecho": [
+    "Antes de cotizar, define cuántas personas atiende la brigada y si el botiquín irá fijo en un muro o se llevará al punto de la emergencia."
+  ]
 }

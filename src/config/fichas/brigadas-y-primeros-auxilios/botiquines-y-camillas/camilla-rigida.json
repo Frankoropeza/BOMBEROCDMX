@@ -119,6 +119,9 @@
   },
   "publicable": true,
   "fuente": "DATOS-BOMBEROCDMX-F2-L6",
-  "actualizacion": "2026-12-23",
-  "definicion": "La camilla rígida para traslado de brigada en emergencias."
+  "actualizacion": "2026-12-24",
+  "definicion": "La camilla rígida es una tabla espinal rígida con correas. La usan brigadas de emergencia en escuelas, corporativos y naves, y se identifica en verde como equipo de auxilio.",
+  "heroDerecho": [
+    "Para cotizar, revisa dónde se guardará la camilla y si el recorrido hasta la salida permite maniobrarla."
+  ]
 }

@@ -108,6 +108,9 @@
   },
   "publicable": true,
   "fuente": "DATOS-BOMBEROCDMX-F2-L6",
-  "actualizacion": "2026-12-23",
-  "definicion": "El equipo SCBA de aire comprimido para bomberos y brigadas."
+  "actualizacion": "2026-12-24",
+  "definicion": "El equipo SCBA es un equipo de respiración autónoma de aire comprimido. Lo usan bomberos y brigadas industriales, también en espacios confinados; la norma de referencia es la NFPA 1981, que se confirma en la ficha del fabricante.",
+  "heroDerecho": [
+    "Antes de cotizar, define cuántos integrantes de la brigada usarán el equipo y pide la ficha del fabricante del modelo propuesto."
+  ]
 }

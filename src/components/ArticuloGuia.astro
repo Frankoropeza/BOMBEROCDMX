@@ -12,7 +12,7 @@ const fecha = guia.data.actualizacion;
 ---
 <div class="con-lateral cuerpo-guia">
   <aside class="tarjeta indice-guia" aria-label="Índice del artículo">
-    <details class="toc-card"><summary>En esta guía</summary>
+    <details class="toc-card" open><summary>En esta guía</summary>
     <ul>{headings.filter(h => h.depth === 2).map(h => <li><a href={'#'+h.slug}>{h.text}</a></li>)}
       <li><a href="#preguntas">{guia.data.faqTitulo}</a></li></ul></details>
   </aside>

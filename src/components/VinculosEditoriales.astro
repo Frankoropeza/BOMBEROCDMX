@@ -1,7 +1,8 @@
 ---
 import { bloquesEditoriales } from '../lib/relaciones'
 interface Props { ruta: string; titulo?: string; enlaces?: string[][] }
+const inicial = (s: string) => s.charAt(0).toLocaleUpperCase('es-MX') + s.slice(1)
 const bloques = bloquesEditoriales(Astro.props.ruta)
 ---
-{(Astro.props.enlaces?.length || bloques.length > 0) && <section class="section vinculos"><div class="container">{Astro.props.titulo && <h2 id="seccion-5">{Astro.props.titulo}</h2>}{Astro.props.enlaces && <ul class="relacionados-grid">{Astro.props.enlaces.map(([ruta,texto]) => <li><a href={ruta}>{texto}</a></li>)}</ul>}{bloques.map(b => <section class="relacionados" aria-label={b.titulo}><strong>{b.titulo}</strong>
-  <ul class="relacionados-grid">{b.enlaces.map(e => <li><a href={e.ruta}>{e.texto}</a></li>)}</ul></section>)}</div></section>}
+{(Astro.props.enlaces?.length || bloques.length > 0) && <section class="section vinculos"><div class="container">{Astro.props.titulo && <h2 id="seccion-5">{Astro.props.titulo}</h2>}{Astro.props.enlaces && <ul class="relacionados-grid">{Astro.props.enlaces.map(([ruta,texto]) => <li><a href={ruta}>{inicial(texto)}</a></li>)}</ul>}{bloques.map(b => <section class="relacionados" aria-label={b.titulo}><strong>{b.titulo}</strong>
+  <ul class="relacionados-grid">{b.enlaces.map(e => <li><a href={e.ruta}>{e.texto && inicial(e.texto)}</a></li>)}</ul></section>)}</div></section>}

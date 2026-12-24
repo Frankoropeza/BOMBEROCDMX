@@ -88,19 +88,24 @@
       ],
       "parrafos": [
         [
-          "La asesoría ayuda a comparar opciones de equipo para las áreas de un inmueble."
+          "La asesoría ayuda a comparar opciones de equipo para las áreas de un inmueble.",
+          "Una consulta útil parte de una pregunta concreta: qué área preocupa, qué actividad se realiza ahí y qué equipo existe hoy. Con eso la conversación se centra en opciones comparables y no en un catálogo completo."
         ],
         [
-          "La asesoría puede ayudar a responsables de oficinas, escuelas y comercios a plantear sus necesidades de equipo."
+          "La asesoría puede ayudar a responsables de oficinas, escuelas y comercios a plantear sus necesidades de equipo.",
+          "También la plantean administradores de condominios, restaurantes y naves que recibieron equipo de una administración anterior y necesitan saber qué tienen antes de decidir qué reponer."
         ],
         [
-          "Compara las familias del catálogo según el uso de cada área. Identifica los modelos sobre los que necesitas orientación."
+          "Compara las familias del catálogo según el uso de cada área. Identifica los modelos sobre los que necesitas orientación.",
+          "Anota junto a cada área la familia que te interesa —extintores, detección, hidrantes o señalización— y las dudas que quedaron abiertas. Esa lista evita repetir la consulta por cada modelo."
         ],
         [
-          "Describe el uso de cada área y el equipo disponible."
+          "Describe el uso de cada área y el equipo disponible.",
+          "Un croquis sencillo con el nombre de cada área, una foto de las etiquetas del equipo instalado y la fecha de su último servicio son un buen punto de partida para la primera revisión."
         ],
         [
-          "Pide la relación de opciones revisadas y los criterios para compararlas."
+          "Pide la relación de opciones revisadas y los criterios para compararlas.",
+          "Acuerda desde el inicio que el entregable quede por escrito y separado por área. Así puedes compartirlo con quien autoriza la compra y retomarlo cuando cambie el uso de un espacio."
         ]
       ],
       "referencias": [
@@ -110,12 +115,16 @@
     "foto": {
       "direccion": "catalogo",
       "nombre": "asesoria-tecnica"
-    }
+    },
+    "heroDerecho": [
+      "Sirve cuando todavía no sabes qué familia de equipo corresponde a cada zona, o cuando tienes varias propuestas y ninguna base común para compararlas.",
+      "Esta página explica cómo plantear la consulta, qué datos del inmueble reunir y qué documento conviene acordar al cierre."
+    ]
   },
   "variantesDescripcion": [
     [],
     [],
     []
   ],
-  "actualizacion": "2026-12-22"
+  "actualizacion": "2026-12-24"
 }

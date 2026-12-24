@@ -128,6 +128,9 @@
     "src": "catalogo/estacion-manual-alarma"
   },
   "publicable": true,
-  "actualizacion": "2026-12-23",
-  "definicion": "La estación manual permite a los ocupantes de un inmueble avisar de un incendio mediante el sistema de alarma instalado."
+  "actualizacion": "2026-12-24",
+  "definicion": "La estación manual de alarma es el dispositivo con el que una persona activa la alarma contra incendio. Se coloca en accesos, pasillos y salidas de evacuación, con acceso libre y color rojo.",
+  "heroDerecho": [
+    "Para cotizar, cuenta las salidas y los accesos del inmueble e indica a qué panel se conectarán las estaciones."
+  ]
 }

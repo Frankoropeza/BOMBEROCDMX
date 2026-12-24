@@ -108,7 +108,7 @@
   },
   "publicable": true,
   "fuente": "DATOS-BOMBEROCDMX-F2-L6",
-  "actualizacion": "2026-12-23",
+  "actualizacion": "2026-12-24",
   "variantesDescripcion": [
     [],
     [
@@ -116,5 +116,8 @@
     ],
     []
   ],
-  "definicion": "Casco estructural para protección de cabeza del bombero."
+  "definicion": "El casco estructural es el casco de combate de incendios de bomberos y brigadas industriales. La norma de referencia es la NFPA 1971, que se confirma en la ficha del fabricante.",
+  "heroDerecho": [
+    "Para cotizar, reúne las tallas de la brigada y solicita la ficha del fabricante del modelo que te propongan."
+  ]
 }

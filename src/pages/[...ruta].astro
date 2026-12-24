@@ -154,7 +154,7 @@ if (ficha) {
     </ul></aside>}
     {servicio.familias.filter(([r]) => disponibles.has(r) && !relacionados.some(([destino]) => destino === r)).map(([r,nombre]) => <p><a href={r}>{nombre}</a></p>)}
   </article>}
-  {asociados.length > 0 && <section><h2>Servicios para este equipo</h2><ul>
+  {asociados.length > 0 && <section><h2>Servicios para este equipo</h2><ul class="relacionados-grid">
     {asociados.map(p => <li><a href={p.ruta}>{p.consulta}</a></li>)}
   </ul></section>}
   {entrada.ruta === '/extintores' && <article class="lectura">
@@ -169,7 +169,7 @@ if (ficha) {
   {Ampliacion && <article class="lectura"><Ampliacion/></article>}
   {entrada.ruta === '/contacto' && <article class="lectura contacto-interior">
     <ul class="reticula rejilla canales">{[['/catalogo','Catálogo de equipo'],['/servicios','Servicios técnicos'],['/normativa-cdmx','Normativa contra incendios']].map(([r,n]) =>
-      <li><a href={r}>{n}</a>{r === '/normativa-cdmx' && <> · <a href="/guias">Guías de decisión</a></>}</li>)}</ul>
+      <li><a href={r}>{n}</a>{r === '/normativa-cdmx' && <><a href="/guias">Guías de decisión</a></>}</li>)}</ul>
     <section><h2>{h2[0]}</h2><p>La guía de cotización por equipo y servicio reúne los datos para describir tu solicitud.</p></section>
     <section><h2>{h2[1]}</h2><p>Identifica el tipo de inmueble, la cantidad aproximada de equipos y el servicio que necesitas.</p></section>
     <section><h2>{h2[2]}</h2><p>La atención de Bombero CDMX se concentra en inmuebles y proyectos de la Ciudad de México.</p></section>

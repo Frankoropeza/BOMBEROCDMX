@@ -14,7 +14,7 @@ const editoriales = fichas.filter(f => f.publicable).map(f => ({
   actualizacion: f.actualizacion, variantesDescripcion: f.variantesDescripcion,
   ruta: f.ruta, consulta: f.tipo, estado: "aprobada",
   preview: {
-    fuente: f.fuente ?? "DATOS-BOMBEROCDMX-F2-L5", h1: f.h1, resumen: f.definicion,
+    fuente: f.fuente ?? "DATOS-BOMBEROCDMX-F2-L5", h1: f.h1, heroDerecho: f.heroDerecho, resumen: f.definicion,
     modulos: f.modulos, descripcion: f.descripcion, secciones: f.secciones,
     enlaces: f.enlaces, faq: f.faq,
     foto: f.imagen ? { direccion: "catalogo", nombre: f.imagen.src.split("/")[1] } : undefined,
