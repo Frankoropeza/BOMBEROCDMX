@@ -16,7 +16,7 @@ const pasajes = guia.pasajes.map(id => citas.pasajes[id])
 const fuenteDe = (clave: string) => citas.fuentes[clave as keyof typeof citas.fuentes]
 const fuentes = [...new Set(pasajes.map(p => p.fuente))].map(fuenteDe)
 ---
-<aside aria-label="En corto"><strong>En corto</strong><p>{guia.corto}</p></aside>
+<aside class="cita-normativa" aria-label="En corto"><strong>En corto</strong><p>{guia.corto}</p></aside>
 <div class="tabla-desplazable" role="region" aria-label="Pasajes del texto consultado por tema" tabindex="0">
 <table id="pasajes" class:list={[{ "con-aplicacion": incluirAplicacion }]}>
   <caption>Pasajes del texto consultado por tema</caption>

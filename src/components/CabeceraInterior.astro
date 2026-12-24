@@ -1,43 +1,21 @@
 ---
-import { kicker } from '../config/plantillas'
-import { NAV } from "../config/site"
-import { consulta, etiquetasCortas } from '../config/interiores'
 import type { Entrada } from '../lib/rutas'
-import Icono from './Icono.astro'
-import { tamanosInterior } from '../lib/imagenes'
-import Foto from './Foto.astro'
-interface Props {
-  entrada: Entrada
-  secundario: string[]
-  badges?: string[]
-  guia: boolean
-}
-const { entrada, secundario, guia, badges } = Astro.props
-const nombres = new Map<string,string>(NAV.flatMap(n => [[n.href,n.label] as [string,string], ...n.children.map(c => [c.href,c.text] as [string,string])]))
-const corto = etiquetasCortas[secundario[0]] ?? nombres.get(secundario[0]) ?? secundario[1]
-const etiquetaSecundaria = corto.charAt(0).toLocaleUpperCase('es-MX') + corto.slice(1)
-const contacto = entrada.ruta === '/contacto'
-const foto = entrada.preview?.foto
-const etiqueta = kicker(entrada.ruta, !!badges)
-const cotizar = entrada.ruta === '/cotizar'
+import { pliegue } from '../lib/pliegue'
+import { kicker } from '../config/plantillas'
+interface Props { entrada:Entrada; badges?:string[]; contenido:ReturnType<typeof pliegue> }
+const {entrada,badges,contenido} = Astro.props
+const derecha = await Astro.slots.render('default')
+const conDerecha = contenido.descRight.length > 0 || !!derecha.trim()
+const Cabecera = badges ? 'header' : 'section'
 ---
-<section class:list={['cabecera-interior', {'sin-foto': !foto}]}>
-  <div class="hero-dividido">
-    <div><span class="etiqueta"><Icono ruta={entrada.ruta}/>{etiqueta}</span><h1>{entrada.consulta}</h1>{badges && <ul class="datos-equipo">{badges.map(t => <li>{t}</li>)}</ul>}<p class="intro">{entrada.contenido}</p>
-      <div class="acciones">
-        {guia ? <a class="btn primario" href="#pasajes">Tabla de pasajes normativos</a>
-          : cotizar ? <a class="btn primario" href="#preparacion">Datos para la cotización</a>
-          : <a class="btn primario" href="/cotizar">{consulta.preparar}</a>}
-        {!contacto && <a class="btn secundario" href={secundario[0]}>{etiquetaSecundaria}</a>}
-      </div>
+<Cabecera class:list={['cabecera-interior', {ficha:badges,'una-columna':!conDerecha}]}>
+  <div class="container hero-dividido">
+    <div><span class="etiqueta">{kicker(entrada.ruta,!!badges)}</span><h1>{entrada.consulta}</h1>
+      {badges && <ul class="datos-equipo">{badges.map(t => <li>{t}</li>)}</ul>}
+      <p class="intro">{contenido.entradilla}</p>
+      <div class="acciones"><a class="btn primario" id={entrada.ruta === "/contacto" ? "solicitud" : undefined} href={contenido.cta1[1]}>{contenido.cta1[0]}</a>
+        <a class="btn secundario" href={contenido.cta2[1]}>{contenido.cta2[0]}</a></div>
     </div>
-    {foto ? <figure class="foto-interior"><Foto {...foto} prioritaria sizes={tamanosInterior}/><figcaption>{consulta.ilustracion}</figcaption></figure>
-      : badges ? <aside class="tarjeta"><p>{consulta.sinFoto}</p></aside>
-      : !contacto && <aside class="tarjeta"><strong>{consulta.titulo}</strong><p>{consulta.resumen}</p><a href="/cotizar">{consulta.guia}</a></aside>}
+    {conDerecha && <div class="hero__right">{contenido.descRight.map(p => <p>{p}</p>)}<Fragment set:html={derecha}/></div>}
   </div>
-</section>
-<style>
-.datos-equipo { display:flex; flex-wrap:wrap; gap:8px; list-style:none; padding:0 }
-.datos-equipo li { padding:5px 9px; border:1px solid var(--dark-muted); border-radius:4px; font-size:.875rem }
-.cabecera-interior:has(.datos-equipo) .foto-interior :global(img) { aspect-ratio:4/3; object-fit:contain; background:var(--c-surface) }
-</style>
+</Cabecera>

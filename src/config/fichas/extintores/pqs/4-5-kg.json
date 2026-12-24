@@ -110,10 +110,7 @@
     ]
   ],
   "imagen": {
-    "src": "catalogo/extintor-pqs-4-5-kg",
-    "alt": "Extintor portátil de polvo químico seco 4.5 kg rojo con manómetro en zona verde, manguera negra y boquilla sobre fondo neutro de estudio",
-    "origen": "ia",
-    "licencia": "render-propio"
+    "src": "catalogo/extintor-pqs-4-5-kg"
   },
   "solucion": "/soluciones/oficinas-y-corporativos",
   "servicio": "/servicios/recarga-y-mantenimiento-de-extintores",

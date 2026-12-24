@@ -155,10 +155,7 @@
     ]
   ],
   "imagen": {
-    "src": "catalogo/extintor-agente-limpio-9-kg",
-    "alt": "Extintor portátil de agente limpio de 9 kg en cilindro metálico cepillado con franja roja, manómetro en zona verde y manguera con boquilla negra",
-    "origen": "ia",
-    "licencia": "render-propio"
+    "src": "catalogo/extintor-agente-limpio-9-kg"
   },
   "publicable": true,
   "fuente": "DATOS-BOMBEROCDMX-F2-L6",

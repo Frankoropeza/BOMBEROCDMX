@@ -80,10 +80,7 @@
     ]
   ],
   "imagen": {
-    "src": "catalogo/detector-humo-fotoelectrico",
-    "alt": "Detector de humo fotoeléctrico circular blanco mate visto desde abajo con rejilla perimetral de entrada de humo y pequeño indicador LED",
-    "origen": "ia",
-    "licencia": "render-propio"
+    "src": "catalogo/detector-humo-fotoelectrico"
   },
   "solucion": "/soluciones/oficinas-y-corporativos",
   "servicio": "/servicios/instalacion-de-sistemas",

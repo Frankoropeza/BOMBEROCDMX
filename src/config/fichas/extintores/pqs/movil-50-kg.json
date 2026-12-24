@@ -120,10 +120,7 @@
     ]
   ],
   "imagen": {
-    "src": "catalogo/extintor-pqs-movil-50-kg",
-    "alt": "Extintor móvil de polvo químico seco de 50 kg montado sobre carro metálico con dos ruedas, manómetro y manguera enrollada con pistola de descarga",
-    "origen": "ia",
-    "licencia": "render-propio"
+    "src": "catalogo/extintor-pqs-movil-50-kg"
   },
   "solucion": "/soluciones/industria-y-bodegas",
   "servicio": "/servicios/recarga-y-mantenimiento-de-extintores",

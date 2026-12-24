@@ -155,10 +155,7 @@
     ]
   ],
   "imagen": {
-    "src": "catalogo/extintor-pqs-2-3-kg",
-    "alt": "Extintor portátil compacto de polvo químico seco 2.3 kg Tipo I rojo con boquilla directa negra y manómetro en zona verde sobre fondo neutro",
-    "origen": "ia",
-    "licencia": "render-propio"
+    "src": "catalogo/extintor-pqs-2-3-kg"
   },
   "publicable": true,
   "fuente": "DATOS-BOMBEROCDMX-F2-L6",

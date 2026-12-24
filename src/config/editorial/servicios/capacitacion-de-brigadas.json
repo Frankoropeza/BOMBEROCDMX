@@ -5,7 +5,7 @@
   "preview": {
     "fuente": "SEO-BOMBEROCDMX-F1-L5 · DATOS-BOMBEROCDMX-F1-L5",
     "h1": "Capacitación de brigadas contra incendio en CDMX",
-    "resumen": "La capacitación prepara a los integrantes de la brigada para las funciones que les asigna su organización. Describe turnos, funciones y equipo disponible, y pide el temario trabajado.",
+    "resumen": "Bombero CDMX ofrece capacitación de brigadas en la Ciudad de México.",
     "modulos": [
       "Capacitación de Brigadas",
       "Prevención CDMX",
@@ -87,11 +87,22 @@
         ]
       ],
       "parrafos": [
-        "La capacitación prepara a los integrantes de la brigada para las funciones que les asigna su organización.",
-        "El numeral 9.1 trata de los criterios para determinar el número de integrantes de la brigada. El 11.1 aborda la capacitación para prevenir incendios según los riesgos del centro de trabajo.",
-        "Identifica los turnos, las áreas de trabajo y las personas que integran la brigada del inmueble.",
-        "Propón los temas que correspondan a las funciones del grupo, como prevención de incendios, evacuación o primeros auxilios.",
-        "Describe los turnos, las funciones del grupo y el equipo disponible para las actividades."
+        [
+          "La capacitación prepara a los integrantes de la brigada para las funciones que les asigna su organización."
+        ],
+        [
+          "El numeral 9.1 trata de los criterios para determinar el número de integrantes de la brigada. El 11.1 aborda la capacitación para prevenir incendios según los riesgos del centro de trabajo."
+        ],
+        [
+          "Identifica los turnos, las áreas de trabajo y las personas que integran la brigada del inmueble."
+        ],
+        [
+          "Para organizar el programa describe los turnos laborales, el número de participantes, las tareas previstas y el equipo disponible para las prácticas."
+        ],
+        [
+          "Describe los turnos, las funciones del grupo y el equipo disponible para las actividades.",
+          "Pide el temario trabajado y la relación de actividades realizadas por el grupo."
+        ]
       ],
       "referencias": [
         "NOM-002-STPS-2010"

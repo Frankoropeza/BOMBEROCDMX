@@ -87,11 +87,21 @@
         ]
       ],
       "parrafos": [
-        "La instalación relaciona los componentes del sistema contra incendio con las áreas que requieren atención.",
-        "Señala en el plano dónde están los dispositivos existentes y distingue los componentes que contempla el proyecto.",
-        "La NOM-002-STPS-2010 trata la prevención y protección contra incendios en centros de trabajo. La NFPA 72 es una referencia temática para detección y alarma.",
-        "Reúne los planos disponibles e identifica paneles, dispositivos existentes y áreas del proyecto.",
-        "Solicita la relación de componentes instalados, su ubicación y los manuales correspondientes."
+        [
+          "La instalación relaciona los componentes del sistema contra incendio con las áreas que requieren atención."
+        ],
+        [
+          "Señala en el plano dónde están los dispositivos existentes y distingue los componentes que contempla el proyecto."
+        ],
+        [
+          "La NOM-002-STPS-2010 trata la prevención y protección contra incendios en centros de trabajo. La NFPA 72 es una referencia temática para detección y alarma."
+        ],
+        [
+          "Reúne los planos disponibles e identifica paneles, dispositivos existentes y áreas del proyecto."
+        ],
+        [
+          "Solicita la relación de componentes instalados, su ubicación y los manuales correspondientes."
+        ]
       ],
       "referencias": [
         "NOM-002-STPS-2010",

@@ -76,11 +76,21 @@
       "aplicacion": "En oficinas o bodegas, identifica las áreas que requieren detección y aquellas donde debe percibirse el aviso.",
       "cotizacion": "Si ya existe un panel, incluye su modelo para que el proveedor documente la compatibilidad de los dispositivos.",
       "parrafos": [
-        "Un sistema reúne dispositivos que detectan, un panel que recibe señales y equipos que avisan a los ocupantes.",
-        "El detector de humo responde a partículas de humo. El térmico responde a cambios de temperatura según su diseño.",
-        "Un panel convencional señala una zona. Un sistema direccionable puede identificar el dispositivo que originó la señal.",
-        "Las estaciones permiten iniciar el aviso manualmente. Las sirenas y los estrobos emiten señales audibles y visibles.",
-        "Pide la ficha de cada componente y el documento que describe su compatibilidad con el panel."
+        [
+          "Un sistema reúne dispositivos que detectan, un panel que recibe señales y equipos que avisan a los ocupantes."
+        ],
+        [
+          "El detector de humo responde a partículas de humo. El térmico responde a cambios de temperatura según su diseño."
+        ],
+        [
+          "Un panel convencional señala una zona. Un sistema direccionable puede identificar el dispositivo que originó la señal."
+        ],
+        [
+          "Las estaciones permiten iniciar el aviso manualmente. Las sirenas y los estrobos emiten señales audibles y visibles."
+        ],
+        [
+          "Pide la ficha de cada componente y el documento que describe su compatibilidad con el panel."
+        ]
       ],
       "normas": [
         "NOM-002-STPS-2010",

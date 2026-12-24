@@ -5,7 +5,7 @@
   "preview": {
     "fuente": "SEO-BOMBEROCDMX-F1-L5 · DATOS-BOMBEROCDMX-F1-L5",
     "h1": "Mantenimiento de equipos SCBA en CDMX",
-    "resumen": "El mantenimiento atiende el estado de los equipos de respiración autónoma de la brigada. Reúne marca, modelo e historial de servicio, y pide un reporte por equipo.",
+    "resumen": "Bombero CDMX ofrece mantenimiento SCBA en la Ciudad de México.",
     "modulos": [
       "Mantenimiento SCBA CDMX",
       "Equipos Autónomos",
@@ -87,11 +87,22 @@
         ]
       ],
       "parrafos": [
-        "El mantenimiento atiende el estado de los equipos de respiración autónoma de la brigada.",
-        "Identifica en el manual el cilindro, el arnés y la máscara. Pregunta qué componentes incluye la propuesta de revisión para tu modelo.",
-        "La NFPA 1981 es una referencia temática para equipos de respiración autónoma de circuito abierto de servicios de emergencia.",
-        "Reúne marca, modelo, identificación e historial de servicio del equipo.",
-        "Pide un reporte que identifique cada equipo y describa las intervenciones realizadas."
+        [
+          "El mantenimiento atiende el estado de los equipos de respiración autónoma de la brigada."
+        ],
+        [
+          "Identifica en el manual el cilindro, el arnés y la máscara. Pregunta qué componentes incluye la propuesta de revisión para tu modelo."
+        ],
+        [
+          "La NFPA 1981 es una referencia temática para equipos de respiración autónoma de circuito abierto de servicios de emergencia."
+        ],
+        [
+          "Reúne marca, modelo, identificación e historial de servicio del equipo.",
+          "Reúne marca, modelo e historial de servicio, y pide un reporte por equipo."
+        ],
+        [
+          "Pide un reporte que identifique cada equipo y describa las intervenciones realizadas."
+        ]
       ],
       "referencias": [
         "NFPA 1981"

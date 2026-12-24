@@ -1,7 +1,7 @@
 ---
 import { gruposRequerimiento } from '../config/requerimiento'
 ---
-<section data-hoja><h2>Hoja de requerimiento</h2><p>Marca las partidas de tu inmueble para preparar la lista.</p>
+<section id="hoja" data-hoja><h2>Hoja de requerimiento</h2><p>Marca las partidas de tu inmueble para preparar la lista.</p>
   {gruposRequerimiento.map(g => <fieldset><legend>{g.nombre}</legend>{g.partidas.map(p => <label><input type="checkbox" value={p}/> {p}</label>)}</fieldset>)}
   <div data-acciones hidden><button class="btn primario" type="button" data-copiar>Copiar lista de requerimiento</button>
     <button class="btn secundario" type="button" data-imprimir>Imprimir o guardar PDF</button></div>

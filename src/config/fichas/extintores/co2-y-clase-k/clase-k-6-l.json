@@ -110,10 +110,7 @@
     ]
   ],
   "imagen": {
-    "src": "catalogo/extintor-clase-k-6-l",
-    "alt": "Extintor portátil Clase K de 6 litros en cilindro de acero inoxidable cepillado con manómetro y lanza metálica fina para cocina comercial",
-    "origen": "ia",
-    "licencia": "render-propio"
+    "src": "catalogo/extintor-clase-k-6-l"
   },
   "solucion": "/soluciones/restaurantes-y-cocinas",
   "servicio": "/servicios/recarga-y-mantenimiento-de-extintores",

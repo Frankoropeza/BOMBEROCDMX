@@ -76,11 +76,22 @@
       "aplicacion": "Identifica una condición segura conforme a la tabla 1 de la NOM-003 (pág. 18).",
       "cotizacion": "Fotografía ambas aproximaciones y marca el sentido de circulación de cada una para solicitar la flecha correspondiente.",
       "parrafos": [
-        "Recorre el trayecto desde el punto de partida y señala en qué lugar necesita orientación una persona que llega por primera vez.",
-        "Dibuja cada giro en un croquis y anota qué flecha se leería desde el sentido de aproximación.",
-        "Registra la distancia desde la que se consultará el señalamiento para revisar sus dimensiones.",
-        "Observa si una puerta abierta o un mueble oculta la señal desde el pasillo y documenta el punto en una fotografía.",
-        "Agrupa las piezas por orientación, lugar de montaje y distancia de observación para preparar la solicitud."
+        [
+          "Recorre el trayecto desde el punto de partida y señala en qué lugar necesita orientación una persona que llega por primera vez.",
+          "Señales fotoluminiscentes conforme a la NOM-003 en CDMX: contraste amarillo verdoso, tamaños por distancia y rutas de evacuación, en Bombero CDMX."
+        ],
+        [
+          "Dibuja cada giro en un croquis y anota qué flecha se leería desde el sentido de aproximación."
+        ],
+        [
+          "Registra la distancia desde la que se consultará el señalamiento para revisar sus dimensiones."
+        ],
+        [
+          "Observa si una puerta abierta o un mueble oculta la señal desde el pasillo y documenta el punto en una fotografía."
+        ],
+        [
+          "Agrupa las piezas por orientación, lugar de montaje y distancia de observación para preparar la solicitud."
+        ]
       ],
       "normas": [
         "NOM-003-SEGOB-2011"
@@ -88,7 +99,7 @@
     },
     "foto": {
       "direccion": "catalogo",
-      "nombre": "senalizacion-proteccion-civil"
+      "nombre": "senales-fotoluminiscentes"
     }
   },
   "actualizacion": "2026-12-23",

@@ -104,10 +104,7 @@
     ]
   ],
   "imagen": {
-    "src": "catalogo/equipo-scba",
-    "alt": "Equipo de respiración autónoma SCBA completo con arnés dorsal negro, cilindro compuesto amarillo sin etiquetas, manómetro analógico y máscara panorámica",
-    "origen": "ia",
-    "licencia": "render-propio"
+    "src": "catalogo/equipo-scba"
   },
   "publicable": true,
   "fuente": "DATOS-BOMBEROCDMX-F2-L6",

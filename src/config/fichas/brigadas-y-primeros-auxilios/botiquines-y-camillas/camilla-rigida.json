@@ -115,10 +115,7 @@
     ]
   ],
   "imagen": {
-    "src": "catalogo/camilla-rigida",
-    "alt": "Camilla rígida tipo tabla espinal de polietileno naranja con aberturas perimetrales de agarre y tres correas negras con hebillas sobre fondo neutro",
-    "origen": "ia",
-    "licencia": "render-propio"
+    "src": "catalogo/camilla-rigida"
   },
   "publicable": true,
   "fuente": "DATOS-BOMBEROCDMX-F2-L6",

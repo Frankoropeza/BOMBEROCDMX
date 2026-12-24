@@ -115,10 +115,7 @@
     ]
   ],
   "imagen": {
-    "src": "catalogo/botiquin-de-brigada",
-    "alt": "Botiquín rígido rojo y blanco para brigada de primeros auxilios abierto con gasas estériles, vendas elásticas, tijeras de trauma y guantes de nitrilo",
-    "origen": "ia",
-    "licencia": "render-propio"
+    "src": "catalogo/botiquin-de-brigada"
   },
   "publicable": true,
   "fuente": "DATOS-BOMBEROCDMX-F2-L6",

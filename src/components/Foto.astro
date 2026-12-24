@@ -11,6 +11,7 @@ interface Props {
 }
 
 const { direccion, nombre, sizes, prioritaria = false } = Astro.props
+const retratos = new Set(['recarga-extintores','servicios','asesoria-tecnica','mantenimiento-scba','capacitacion-nfpa','post-venta','prueba-hidrostatica','instalacion-de-sistemas','capacitacion-de-brigadas','programa-interno-proteccion-civil','equipo-para-bomberos','brigadas-y-primeros-auxilios','guia-inspeccion-proteccion-civil','guia-brigadas-capacitacion','cobertura-cdmx'])
 const foto = imagen(direccion, nombre)
 const prioridadAlta = !Astro.props.diferida && (prioritaria || nombre === 'hero')
 const variantes = variantesFoto(foto.src, prioridadAlta)
@@ -26,6 +27,8 @@ const fetchpriority = prioridadAlta ? 'high' : 'auto'
   decoding="async"
   {loading}
   {fetchpriority}
+  data-retrato={retratos.has(nombre) || undefined}
+  data-foto={direccion + "/" + nombre}
   data-origen={foto.origen}
   data-licencia={foto.licencia}
 />

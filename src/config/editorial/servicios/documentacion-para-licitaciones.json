@@ -87,11 +87,21 @@
         ]
       ],
       "parrafos": [
-        "El servicio ayuda a organizar la información del equipo que pide una convocatoria.",
-        "Las áreas de compras pueden utilizar las partidas de la convocatoria para ordenar los documentos que necesitan de cada modelo.",
-        "Relaciona cada partida con una ficha del fabricante. Comprueba que el modelo del manual coincida con el de la propuesta.",
-        "Comparte las bases, los anexos técnicos y las partidas que necesitas documentar.",
-        "Pide una relación de documentos por partida para identificar qué anexos faltan."
+        [
+          "El servicio ayuda a organizar la información del equipo que pide una convocatoria."
+        ],
+        [
+          "Las áreas de compras pueden utilizar las partidas de la convocatoria para ordenar los documentos que necesitan de cada modelo."
+        ],
+        [
+          "Relaciona cada partida con una ficha del fabricante. Comprueba que el modelo del manual coincida con el de la propuesta."
+        ],
+        [
+          "Comparte las bases, los anexos técnicos y las partidas que necesitas documentar."
+        ],
+        [
+          "Pide una relación de documentos por partida para identificar qué anexos faltan."
+        ]
       ],
       "referencias": []
     },

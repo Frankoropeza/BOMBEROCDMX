@@ -76,11 +76,21 @@
       "aplicacion": "Si una brigada industrial ya cuenta con equipos respiratorios, identifica sus modelos y componentes.",
       "cotizacion": "Pide el desglose de mascarilla, cilindro y arnés y las combinaciones previstas por el fabricante.",
       "parrafos": [
-        "Un SCBA suministra aire respirable desde un cilindro que lleva el usuario.",
-        "El arnés sostiene el cilindro y el regulador suministra aire a la máscara.",
-        "El equipo está destinado a personal entrenado que interviene en atmósferas peligrosas.",
-        "La referencia trata de equipos respiratorios autónomos de circuito abierto para servicios de emergencia.",
-        "Solicita el manual de inspección y las referencias del cilindro, la máscara y el regulador."
+        [
+          "Un SCBA suministra aire respirable desde un cilindro que lleva el usuario."
+        ],
+        [
+          "El arnés sostiene el cilindro y el regulador suministra aire a la máscara."
+        ],
+        [
+          "El equipo está destinado a personal entrenado que interviene en atmósferas peligrosas."
+        ],
+        [
+          "La referencia trata de equipos respiratorios autónomos de circuito abierto para servicios de emergencia."
+        ],
+        [
+          "Solicita el manual de inspección y las referencias del cilindro, la máscara y el regulador."
+        ]
       ],
       "normas": [
         "NFPA 1981"

@@ -1,0 +1,164 @@
+{
+  "/catalogo": {
+    "entradilla": "Seis familias de equipo y treinta fichas técnicas para inmuebles, brigadas y bomberos de la Ciudad de México, ordenadas por función.",
+    "descRight": [
+      "El catálogo separa el equipo que protege un inmueble —extintores, detección, hidrantes y señalización— del equipo de protección personal para bomberos y brigadas.",
+      "Cada ficha cita la norma de referencia, resume las aplicaciones por inmueble y lista lo que conviene pedir al fabricante antes de comprar."
+    ],
+    "cta1": [
+      "Familias de equipo contra incendio",
+      "#familias"
+    ],
+    "cta2": [
+      "Preparar cotización",
+      "/cotizar"
+    ]
+  },
+  "/servicios": {
+    "entradilla": "Diez servicios técnicos contra incendio para inmuebles y brigadas de la Ciudad de México. Cada página explica el alcance, qué preparar y qué documento pedir al terminar.",
+    "descRight": [
+      "Los servicios cubren el ciclo del equipo: recarga y mantenimiento de extintores, prueba hidrostática, instalación de sistemas, mantenimiento de SCBA y post-venta.",
+      "También hay apoyo para el Programa Interno de Protección Civil, capacitación de brigadas, asesoría técnica y documentación para licitaciones."
+    ],
+    "cta1": [
+      "Servicios técnicos contra incendio",
+      "#servicios"
+    ],
+    "cta2": [
+      "Preparar cotización",
+      "/cotizar"
+    ]
+  },
+  "/normativa-cdmx": {
+    "entradilla": "Dos leyes de la Ciudad de México y tres normas oficiales mexicanas, explicadas con cita al artículo o numeral y enlace a la fuente oficial.",
+    "descRight": [
+      "Las páginas de leyes locales tratan el Programa Interno de Protección Civil y las obligaciones de los establecimientos mercantiles.",
+      "Las de NOM tratan prevención de incendios en centros de trabajo (NOM-002), señales y avisos (NOM-003) y mantenimiento de extintores (NOM-154)."
+    ],
+    "cta1": [
+      "Leyes y NOMs contra incendio",
+      "#normas"
+    ],
+    "cta2": [
+      "Preparar cotización",
+      "/cotizar"
+    ]
+  },
+  "/soluciones": {
+    "entradilla": "Elige el uso del inmueble para organizar el inventario, identificar el equipo y preparar una consulta con el servicio correspondiente.",
+    "descRight": [
+      "Cada solución reúne en una página el equipo, la señalización y los servicios que suele revisar un tipo de inmueble en la Ciudad de México.",
+      "Hay cinco giros: oficinas y corporativos, restaurantes y cocinas, condominios y edificios, industria y bodegas, escuelas y guarderías."
+    ],
+    "cta1": [
+      "Soluciones por tipo de inmueble",
+      "#giros"
+    ],
+    "cta2": [
+      "Preparar cotización",
+      "/cotizar"
+    ]
+  },
+  "/guias": {
+    "entradilla": "Diez guías de decisión sobre extintores, protección civil y brigadas en la Ciudad de México, cada una con sus fuentes oficiales.",
+    "descRight": [
+      "Estas guías reúnen referencias del DOF y de la legislación de la Ciudad de México, con el numeral o artículo de cada cita.",
+      "La revisión del responsable de seguridad y el dictamen de la autoridad corresponden a cada inmueble."
+    ],
+    "cta1": [
+      "Guías de decisión contra incendio",
+      "#guias"
+    ],
+    "cta2": [
+      "Preparar cotización",
+      "/cotizar"
+    ]
+  },
+  "/cotizar": {
+    "entradilla": "Prepara una lista por área del inmueble. Así podrás distinguir qué equipo necesitas, cuántas piezas son y qué servicio quieres solicitar.",
+    "descRight": [
+      "La hoja de requerimiento reúne en casillas las familias del catálogo, los diez servicios y los documentos del inmueble.",
+      "Marca lo que aplica y copia o imprime la lista. Nada se envía ni se guarda: la hoja funciona en tu navegador."
+    ],
+    "cta1": [
+      "Hoja de requerimiento",
+      "#hoja"
+    ],
+    "cta2": [
+      "Catálogo de equipo",
+      "/catalogo"
+    ]
+  },
+  "/contacto": {
+    "entradilla": "Identifica el equipo, el servicio y las características de tu inmueble en la Ciudad de México antes de solicitar una cotización.",
+    "descRight": [
+      "Bombero CDMX organiza la consulta en tres rutas: adquisición de equipo, servicios técnicos y cumplimiento normativo.",
+      "La hoja de requerimiento te deja lista la relación de equipo y servicios por área para compartirla con tu proveedor."
+    ],
+    "cta1": [
+      "Preparar cotización",
+      "/cotizar"
+    ],
+    "cta2": [
+      "Catálogo de equipo",
+      "/catalogo"
+    ]
+  },
+  "/nosotros": {
+    "entradilla": "Bombero CDMX reúne información sobre equipo contra incendio, servicios técnicos y normativa para inmuebles de la Ciudad de México.",
+    "descRight": [
+      "El portal publica seis familias de equipo con treinta fichas técnicas, diez servicios, cinco páginas de normativa y diez guías de decisión.",
+      "Cada dato técnico o normativo lleva su fuente oficial enlazada; lo que depende del fabricante o de la autoridad se indica como tal."
+    ],
+    "cta1": [
+      "Preparar cotización",
+      "/cotizar"
+    ],
+    "cta2": [
+      "Método editorial de Bombero CDMX",
+      "#como-trabajamos"
+    ]
+  },
+  "/cobertura-cdmx": {
+    "entradilla": "Las páginas de Bombero CDMX se enfocan en proyectos e inmuebles de la Ciudad de México. Puedes empezar por el uso del espacio o por el equipo que buscas.",
+    "descRight": [
+      "El contenido toma como marco la legislación de la Ciudad de México y las normas oficiales mexicanas aplicables a sus inmuebles.",
+      "La lista de las 16 alcaldías sigue el texto de la Constitución local."
+    ],
+    "cta1": [
+      "Preparar cotización",
+      "/cotizar"
+    ],
+    "cta2": [
+      "Alcaldías de la Ciudad de México",
+      "#alcaldias"
+    ]
+  },
+  "/preguntas-frecuentes": {
+    "entradilla": "Estas respuestas reúnen consultas del catálogo y de las guías. Cada tema enlaza a la página que desarrolla la respuesta.",
+    "descRight": [
+      "Las preguntas se agrupan por extintores, servicios técnicos, normativa local y soluciones por tipo de inmueble.",
+      "Las respuestas citan la norma cuando existe; lo que decide el fabricante o la autoridad se señala en cada caso."
+    ],
+    "cta1": [
+      "Preguntas frecuentes contra incendio",
+      "#preguntas"
+    ],
+    "cta2": [
+      "Preparar cotización",
+      "/cotizar"
+    ]
+  },
+  "/404": {
+    "titulo": "Esta página no existe",
+    "desc": "La dirección cambió o tiene un error. Desde aquí puedes volver al catálogo, a los servicios o a las guías de Bombero CDMX.",
+    "cta1": [
+      "Catálogo de equipo contra incendio",
+      "/catalogo"
+    ],
+    "cta2": [
+      "Inicio de Bombero CDMX",
+      "/"
+    ]
+  }
+}

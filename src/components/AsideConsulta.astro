@@ -1,21 +1,17 @@
 ---
-import { consulta } from '../config/interiores'
-import Icono from './Icono.astro'
 interface Props { resumen?: string[]; guia: boolean; titulos: string[]; encabezados?: { slug: string; text: string }[]; normaEspecial: boolean; relacionado: string[] }
 const { guia, resumen, titulos, encabezados = [], normaEspecial, relacionado } = Astro.props
 ---
 <aside class="lateral">
-  {resumen && <nav class="tarjeta" aria-label="En esta página"><strong>En esta página</strong><ul>{titulos.map((t,i) => <li><a href={i === 5 ? "#preguntas" : "#seccion-" + (i+1)}>{t}</a></li>)}</ul></nav>}
+  {resumen && <nav class="tarjeta" aria-label="En esta página"><details class="toc-card"><summary>En esta página</summary><ul>{titulos.map((t,i) => <li><a href={i === 5 ? "#preguntas" : "#seccion-" + (i+1)}>{t}</a></li>)}</ul></details></nav>}
   {guia ? <>
-    <nav class="tarjeta" aria-label="En esta página"><strong>En esta página</strong><ul>
+    <nav class="tarjeta" aria-label="En esta página"><details class="toc-card"><summary>En esta página</summary><ul>
       {titulos.slice(0,5).map((titulo,i) => <li><a href={'#seccion-' + (i+1)}>{titulo}</a></li>)}
       {normaEspecial && <li><a href="#fuentes">Fuentes</a></li>}
       {encabezados.map(({ slug, text }) => <li><a href={'#' + slug}>{text}</a></li>)}
       <li><a href="#preguntas">{titulos[5]}</a></li>
-    </ul></nav>
+    </ul></details></nav>
     <div class="tarjeta tarjeta-fuentes"><strong>Fuentes verificadas</strong><a href="#fuentes">Fuentes del documento</a></div>
-  </> : <section class="tarjeta"><strong>{resumen ? 'Resumen técnico' : 'Resumen de consulta'}</strong><ul class="resumen">
-    {(resumen ?? consulta.datos).map(texto => <li><Icono nombre="util-verificacion"/>{texto}</li>)}
-  </ul><a class="btn primario" href="/cotizar">{consulta.preparar}</a></section>}
+  </> : null}
   <a href={relacionado[0]}>{relacionado[1]}</a>
 </aside>

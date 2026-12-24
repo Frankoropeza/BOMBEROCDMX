@@ -1,5 +1,7 @@
 import { z } from "astro/zod";
-import { fuente, imagenDocumentada, ruta, variantes } from "./editorial.ts";
+import { fuente, ruta, variantes } from "./editorial.ts";
+
+import fotos from "../config/imagenes.json" with { type: "json" };
 
 const texto = z.string().trim().min(1);
 export const especificacion = z.object({
@@ -34,6 +36,6 @@ export const ficha = z.object({
   mantenimiento: texto,
   normas: z.array(z.object({ id: texto, texto, url: z.httpUrl() }).strict()),
   faq: z.array(z.tuple([texto, texto])).length(8),
-  imagen: imagenDocumentada.extend({ src: texto }).strict().nullable(),
+  imagen: z.object({ src: texto.refine(clave => Object.hasOwn(fotos, clave), "Imagen sin registro de procedencia") }).strict().nullable(),
   publicable: z.boolean(),
 }).strict().refine(f => f.ruta.slice(0, f.ruta.lastIndexOf("/")) === f.familiaPadre, "La ficha requiere su padre inmediato");

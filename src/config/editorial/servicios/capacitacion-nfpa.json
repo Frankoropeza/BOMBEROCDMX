@@ -87,11 +87,21 @@
         ]
       ],
       "parrafos": [
-        "La capacitación toma referencias NFPA como material de estudio para el personal de la organización.",
-        "Describe las funciones del personal de seguridad o de la brigada para definir los objetivos del grupo.",
-        "Si el grupo utiliza cascos, trajes estructurales o equipos SCBA, indica qué modelos tiene y qué temas necesita estudiar.",
-        "La NFPA 1971 sirve como referencia temática para equipo de protección estructural y la NFPA 1981 para equipos SCBA.",
-        "Describe las funciones del grupo y los temas que necesita estudiar."
+        [
+          "La capacitación toma referencias NFPA como material de estudio para el personal de la organización."
+        ],
+        [
+          "Describe las funciones del personal de seguridad o de la brigada para definir los objetivos del grupo."
+        ],
+        [
+          "Si el grupo utiliza cascos, trajes estructurales o equipos SCBA, indica qué modelos tiene y qué temas necesita estudiar."
+        ],
+        [
+          "La NFPA 1971 sirve como referencia temática para equipo de protección estructural y la NFPA 1981 para equipos SCBA."
+        ],
+        [
+          "Describe las funciones del grupo y los temas que necesita estudiar."
+        ]
       ],
       "referencias": [
         "NFPA 1971",

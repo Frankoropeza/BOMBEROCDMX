@@ -108,7 +108,7 @@ export const DETALLE_SERVICIOS = [
     tagline: "Evaluación de integridad bajo presión hidráulica con identificación de cada recipiente.",
     body: [
       "La prueba hidrostática evalúa el recipiente del extintor sometiéndolo a presión hidráulica para comprobar su integridad estructural. La preparación empieza por identificar cada cilindro mediante sus marcas visibles y reunir los antecedentes de pruebas anteriores disponibles en el inmueble.",
-      "Conforme a la referencia de la NOM-154-SCFI-2005, cuando un cilindro no cuenta con marca clara de la fecha de prueba hidrostática corresponde efectuar la prueba y colocar una placa permanente. Al recibir la unidad, solicita el reporte del resultado asociado a su identificación.",
+      "Al recibir la unidad, solicita el reporte del resultado asociado a su identificación.",
     ],
     points: [
       "Identificación del recipiente por marcas de fabricación e historial disponible.",

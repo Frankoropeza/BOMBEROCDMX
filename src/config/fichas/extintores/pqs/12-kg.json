@@ -155,10 +155,7 @@
     ]
   ],
   "imagen": {
-    "src": "catalogo/extintor-pqs-12-kg",
-    "alt": "Extintor portátil de polvo químico seco de 12 kg rojo de gran capacidad con cinturón sujetador, manómetro en verde y manguera con boquilla negra",
-    "origen": "ia",
-    "licencia": "render-propio"
+    "src": "catalogo/extintor-pqs-12-kg"
   },
   "publicable": true,
   "fuente": "DATOS-BOMBEROCDMX-F2-L6",

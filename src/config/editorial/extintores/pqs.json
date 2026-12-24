@@ -76,11 +76,21 @@
       "aplicacion": "Para oficinas o talleres, describe los materiales presentes en el área donde se ubicará el extintor.",
       "cotizacion": "Pide que la propuesta identifique el agente y la clasificación indicada en la etiqueta del modelo.",
       "parrafos": [
-        "PQS es la abreviatura de polvo químico seco. La formulación determina las aplicaciones del modelo.",
-        "En modelos identificados como ABC, la etiqueta distingue sólidos combustibles, líquidos inflamables y equipo eléctrico energizado.",
-        "Puede encontrarse en oficinas, talleres, comercios y estacionamientos según los riesgos del área.",
-        "Para identificar el servicio anterior, revisa la etiqueta. La guía de mantenimiento explica el alcance del collarín en equipos PQS de presión contenida con manómetro.",
-        "Pide la referencia del modelo, la ficha del agente y las instrucciones del fabricante."
+        [
+          "PQS es la abreviatura de polvo químico seco. La formulación determina las aplicaciones del modelo."
+        ],
+        [
+          "En modelos identificados como ABC, la etiqueta distingue sólidos combustibles, líquidos inflamables y equipo eléctrico energizado."
+        ],
+        [
+          "Puede encontrarse en oficinas, talleres, comercios y estacionamientos según los riesgos del área."
+        ],
+        [
+          "Para identificar el servicio anterior, revisa la etiqueta. La guía de mantenimiento explica el alcance del collarín en equipos PQS de presión contenida con manómetro."
+        ],
+        [
+          "Pide la referencia del modelo, la ficha del agente y las instrucciones del fabricante."
+        ]
       ],
       "normas": [
         "NOM-154-SCFI-2005",

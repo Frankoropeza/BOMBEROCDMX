@@ -9,9 +9,6 @@ header .btn[aria-current="page"] { text-decoration: none; box-shadow: inset 0 0 
 .nav-movil .cerrar-menu,.nav-movil[open] .abrir-menu { display: none }
 .nav-movil[open] .cerrar-menu { display: inline }
 .enlaces-moviles { display: flex; flex-wrap: wrap; gap: .75rem; border-top: 1px solid var(--border) }
-.interior :is(.rejilla,.tarjetas-servicios,.familias.catalogo) { grid-template-columns: repeat(auto-fit,minmax(min(100%,16rem),1fr)) }
-.interior :is(.rejilla,.tarjetas-servicios,.familias.catalogo) :is(h3 a,li > a:first-of-type) { color: var(--c-ink); text-decoration: none }
-.interior :is(.rejilla,.tarjetas-servicios,.familias.catalogo) a:hover { text-decoration: underline }
 .lateral nav ul,.indice-guia ul { list-style: none; padding: 0 }
 .lateral .resumen { border: 0; background: none }
 .lateral .btn { width: 100% }
@@ -19,18 +16,10 @@ header .btn[aria-current="page"] { text-decoration: none; box-shadow: inset 0 0 
 [data-hoja] label { display: block; padding-block: .5rem }
 [data-hoja] [role=status] { white-space: pre-line }
 .tabla-desplazable:focus-visible { outline: var(--focus-ring); outline-offset: 2px }
-@media (min-width:768px) {
-  .interior .familias.catalogo { grid-template-columns: repeat(3,minmax(0,1fr)) }
-  .interior .tarjetas-servicios:has(> :nth-child(10):last-child) { grid-template-columns: repeat(2,minmax(0,1fr)) }
-}
-@media (min-width:1280px) {
-  .interior :is(.rejilla,.tarjetas-servicios):has(> :nth-child(5):last-child),
-  .interior .tarjetas-servicios:has(> :nth-child(10):last-child) { grid-template-columns: repeat(5,minmax(0,1fr)) }
-}
 @media (max-width:768px) {
-  .faq__q,.lateral a,.indice-guia a,.relacionados a,.migas a,footer a,.interior nav a { display: inline-flex; min-height: 44px; align-items: center }
+  .faq__q,.lateral a,.indice-guia a,.relacionados a,.migas a,footer a,.cuerpo-interior nav a { display: inline-flex; min-height: 44px; align-items: center }
   .faq__q { display: list-item; padding-block: .625rem }
-  .cuerpo-ficha :is(th,td,li),.portada main p:not(.kicker,.rotulo-foto) { font-size: max(1rem,1em) }
+  .cuerpo-ficha :is(th,td,li),.portada main p:not(.kicker) { font-size: max(1rem,1em) }
 }
 @media (max-width:640px) {
   .tabla-desplazable {

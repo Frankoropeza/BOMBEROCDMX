@@ -141,10 +141,7 @@
     ]
   ],
   "imagen": {
-    "src": "catalogo/senal-ruta-de-evacuacion",
-    "alt": "Señal rígida rectangular verde con pictograma fotoluminiscente amarillo verdoso de persona corriendo hacia puerta y flecha direccional sin letras",
-    "origen": "ia",
-    "licencia": "render-propio"
+    "src": "catalogo/senal-ruta-de-evacuacion"
   },
   "publicable": true,
   "actualizacion": "2026-12-23",

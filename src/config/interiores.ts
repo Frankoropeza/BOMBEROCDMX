@@ -7,7 +7,6 @@ export const agentes = [
 
 export const consulta = {
   preparar: "Preparar cotización",
-  ilustracion: "Imagen ilustrativa generada con IA.",
   datos: ["Tipo de inmueble", "Equipo o servicio requerido", "Cantidad aproximada"],
   sinFoto: "Fotografía del equipo pendiente.",
   titulo: "Datos para preparar tu consulta",
@@ -22,4 +21,15 @@ export const etiquetasCortas: Record<string,string> = {
   '/servicios/instalacion-de-sistemas': 'Instalación de sistemas',
   '/servicios/capacitacion-de-brigadas': 'Capacitación de brigadas',
   '/normativa-cdmx/establecimientos-mercantiles-cdmx': 'Establecimientos mercantiles',
+};
+
+export const girosPliegue: Record<string,string> = {
+  'restaurantes-y-cocinas':'cocinas', 'oficinas-y-corporativos':'oficinas', 'condominios-y-edificios':'edificios',
+  'industria-y-bodegas':'industria', 'escuelas-y-guarderias':'escuelas',
+};
+export const temasPreparacion: Record<string,string> = {
+  'recarga-y-mantenimiento-de-extintores': 'recarga', 'instalacion-de-sistemas': 'instalación',
+  'capacitacion-de-brigadas': 'brigadas', 'capacitacion-nfpa': 'el curso NFPA',
+  'prueba-hidrostatica': 'la prueba', 'asesoria-tecnica': 'asesoría', 'documentacion-para-licitaciones': 'la licitación',
+  'mantenimiento-scba': 'SCBA', 'post-venta': 'post-venta', 'programa-interno-proteccion-civil': 'el programa',
 };

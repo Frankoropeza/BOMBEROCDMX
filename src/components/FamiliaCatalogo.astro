@@ -1,10 +1,11 @@
 ---
+import CategoryCard from './CategoryCard.astro'
 import Icono from './Icono.astro'
 import normas from '../config/normas-catalogo.json'
-import { nombreFicha as nombre } from '../lib/rutas'
+import { fichas as equipos, nombreFicha as nombre } from '../lib/rutas'
 import type { Entrada } from '../lib/rutas'
-interface Props { entrada: Entrada; paginas: Entrada[] }
-const { entrada, paginas } = Astro.props
+interface Props { entrada: Entrada; paginas: Entrada[]; tarjetas?:boolean }
+const { entrada, paginas, tarjetas } = Astro.props
 const catalogo = '/catalogo'
 const indice = entrada.ruta === catalogo
 const fichas = paginas.filter(p => p.ruta === '/extintores' || p.preview?.familia)
@@ -14,23 +15,25 @@ const subfamilias = hijos(entrada.ruta)
 const ficha = entrada.preview?.familia
 const titulos = entrada.preview?.secciones ?? []
 ---
-{subfamilias.length > 0 && <section aria-label="Tipos de equipo">
-  <ul class="rejilla">{subfamilias.map(h => <li>
-    <Icono ruta={h.ruta}/><a href={h.ruta}>{nombre(h)}</a>
-    {h.preview?.familia && <p>{h.preview.familia.aplicacion}</p>}
+{tarjetas && subfamilias.length > 0 && <section aria-label="Tipos de equipo"><h2>{entrada.preview?.modulos[0]}</h2>
+  <ul class="reticula rejilla">{subfamilias.map(h => <li>
+    {h.preview?.foto && <CategoryCard nivel="strong" card={{href:h.ruta,title:nombre(h),blurb:h.preview.familia?.aplicacion,links:equipos.filter(f => f.familiaPadre === h.ruta).map(f => ({text:f.tipo,href:f.ruta})),foto:h.preview.foto.direccion+'/'+h.preview.foto.nombre}}/>}
   </li>)}</ul>
 </section>}
-{ficha && <article class="lectura">
-  {ficha.parrafos.map((parrafo, i) => <section>
-    <h2>{titulos[i]}</h2><p>{parrafo}</p>
-    {i === 0 && <p>{ficha.aplicacion}</p>}
-    {i === 0 && indice && <section aria-label="Familias de equipo"><div class="familias catalogo">
-  {familias.map(f => <article><Icono ruta={f.ruta}/><h3><a href={f.ruta}>{nombre(f)}</a></h3><p>{f.contenido}</p>
+    {tarjetas && indice && <section aria-label="Familias de equipo"><h2>{titulos[0]}</h2><div class="reticula familias catalogo">
+  {familias.map(f => <article>{f.preview?.foto && <CategoryCard nivel="strong" card={{href:f.ruta,title:nombre(f),blurb:f.contenido,foto:f.preview.foto.direccion+'/'+f.preview.foto.nombre}}/>}
     {hijos(f.ruta).length > 0 && <ul>{hijos(f.ruta).map(h => <li><Icono ruta={h.ruta}/><a href={h.ruta}>{nombre(h)}</a></li>)}</ul>}
   </article>)}
 </div></section>}
+{!tarjetas && ficha && <article class="lectura">
+  {ficha.parrafos.map((parrafo, i) => <section>
+    {(!indice || i > 0) && <h2>{titulos[i]}</h2>}{parrafo.map(p => <p>{p}</p>)}
+    {i === 0 && (entrada.preview?.faq?.some(([,a]) => a.includes(ficha.aplicacion))
+      ? <ul>{entrada.preview.enlaces.map(([ruta,texto]) => <li><a href={ruta}>{texto}</a></li>)}</ul>
+      : <p>{ficha.aplicacion}</p>)}
+
     {i === 4 && <>
-      <p>{ficha.cotizacion}</p>
+      {!entrada.preview?.faq?.some(([,a]) => a.includes(ficha.cotizacion)) && <p>{ficha.cotizacion}</p>}
       <ul>
         <li>Comprueba que la ficha técnica identifique el modelo cotizado. Contrasta la referencia del documento con la de cada pieza de la propuesta.</li>
         <li>Solicita las instrucciones de uso y cuidado correspondientes a la referencia que aparece en la propuesta.</li>

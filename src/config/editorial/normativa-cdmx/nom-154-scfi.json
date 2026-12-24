@@ -71,7 +71,11 @@
         "/contacto",
         "contacto para asesoría técnica sobre extintores en CDMX"
       ]
-    ]
+    ],
+    "foto": {
+      "direccion": "catalogo",
+      "nombre": "nom-154-scfi"
+    }
   },
   "variantesDescripcion": [
     [],

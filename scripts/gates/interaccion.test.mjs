@@ -12,7 +12,7 @@ test('la hoja de requerimiento funciona como lista local imprimible', () => {
   assert.equal(raiz.querySelector('form, textarea, select, input:not([type=checkbox])'), null);
   assert.ok(hoja.querySelector('[data-acciones][hidden] [data-imprimir]'));
   assert.ok(hoja.querySelector('[data-acciones][hidden] [data-copiar]'));
-  assert.equal(pagina('/contacto').querySelectorAll('main a[href="/cotizar"]').length, 1);
+  assert.equal(pagina('/contacto').querySelectorAll('.cabecera-interior a[href="/cotizar"]').length, 1);
   assert.equal(pagina('/servicios').querySelector('main a[href="/servicios"]'), null);
 });
 

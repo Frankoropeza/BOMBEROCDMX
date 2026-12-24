@@ -76,11 +76,21 @@
       "aplicacion": "Si el inmueble alberga equipos sensibles, describe el espacio y los materiales al solicitar opciones.",
       "cotizacion": "Pide el nombre del agente, sus aplicaciones y las limitaciones indicadas por el fabricante.",
       "parrafos": [
-        "El agente limpio se evapora sin dejar polvo después de la descarga. Consulta las limitaciones del modelo.",
-        "Para equipos sensibles, compara el residuo del agente y las aplicaciones descritas por el fabricante.",
-        "Los cuartos de servidores y las salas de control son ejemplos de espacios donde se evalúan estos equipos.",
-        "La referencia del DOF trata del servicio de mantenimiento y recarga de extintores portátiles.",
-        "Identifica el agente exacto y solicita las clases de fuego previstas en la ficha del extintor."
+        [
+          "El agente limpio se evapora sin dejar polvo después de la descarga. Consulta las limitaciones del modelo."
+        ],
+        [
+          "Para equipos sensibles, compara el residuo del agente y las aplicaciones descritas por el fabricante."
+        ],
+        [
+          "Los cuartos de servidores y las salas de control son ejemplos de espacios donde se evalúan estos equipos."
+        ],
+        [
+          "La referencia del DOF trata del servicio de mantenimiento y recarga de extintores portátiles."
+        ],
+        [
+          "Identifica el agente exacto y solicita las clases de fuego previstas en la ficha del extintor."
+        ]
       ],
       "normas": [
         "NFPA 10",

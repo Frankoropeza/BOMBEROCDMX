@@ -1,17 +1,17 @@
 ---
 import Foto from './Foto.astro'
 interface Props {
-  card: { title:string; href:string; badge:string; blurb:string; cta:string; foto:string; links?: {text:string;href:string}[] }
-  nivel?: 'h3'|'h4'
+  card: { title:string; href:string; badge?:string; blurb?:string; cta?:string; foto:string; links?: {text:string;href:string}[] }
+  nivel?: 'h3'|'h4'|'strong'
 }
 const {card, nivel:Titulo = 'h3'} = Astro.props
 const [direccion,nombre] = card.foto.split('/')
 ---
 <article class="category-card">
   <Foto {direccion} {nombre} sizes="(max-width:640px) 94vw, (max-width:1024px) 45vw, 27vw"/>
-  <div class="card-body"><span class="kicker">{card.badge}</span>
-    <Titulo><a href={card.href}>{card.title}</a></Titulo><p>{card.blurb}</p>
+  <div class="card-body">{card.badge && <span class="kicker">{card.badge}</span>}
+    <Titulo><a href={card.href}>{card.title}</a></Titulo>{card.blurb && <p>{card.blurb}</p>}
     {card.links && <ul>{card.links.map(l => <li><a href={l.href}>{l.text}</a></li>)}</ul>}
-    <a class="btn primario card-link" href={card.href}>{card.cta}</a>
+    {card.cta && <a class="btn primario card-link" href={card.href}>{card.cta}</a>}
   </div>
 </article>

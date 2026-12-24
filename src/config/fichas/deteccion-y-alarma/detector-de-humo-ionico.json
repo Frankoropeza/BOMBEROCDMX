@@ -141,10 +141,7 @@
     ]
   ],
   "imagen": {
-    "src": "catalogo/detector-humo-ionico",
-    "alt": "Detector de humo redondo blanco mate con base de perfil bajo, rejillas concéntricas perimetrales y pequeño indicador LED rojo sobre fondo neutro",
-    "origen": "ia",
-    "licencia": "render-propio"
+    "src": "catalogo/detector-humo-ionico"
   },
   "publicable": true,
   "actualizacion": "2026-12-23",

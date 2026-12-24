@@ -5,7 +5,7 @@
   "preview": {
     "fuente": "SEO-BOMBEROCDMX-F1-L5 · DATOS-BOMBEROCDMX-F1-L5",
     "h1": "Servicio post-venta para equipo contra incendio en CDMX",
-    "resumen": "El seguimiento posterior a la compra permite plantear dudas sobre un equipo identificado. Reúne modelo, comprobante de compra y la consulta, y solicita la respuesta por escrito.",
+    "resumen": "Bombero CDMX ofrece post-venta en la Ciudad de México.",
     "modulos": [
       "Servicio Post-Venta CDMX",
       "Soporte de Equipo",
@@ -87,11 +87,22 @@
         ]
       ],
       "parrafos": [
-        "El seguimiento posterior a la compra permite plantear dudas sobre un equipo identificado.",
-        "Describe quién utiliza el equipo y qué duda necesita resolver el responsable del inmueble o la brigada.",
-        "Indica si tu consulta se refiere al cuidado del equipo, a una pieza identificada en el manual o al servicio de recarga.",
-        "Reúne el modelo, el comprobante de compra y una descripción de la consulta.",
-        "Conserva las condiciones escritas de cobertura junto con el comprobante de compra y el manual del modelo."
+        [
+          "El seguimiento posterior a la compra permite plantear dudas sobre un equipo identificado."
+        ],
+        [
+          "Describe quién utiliza el equipo y qué duda necesita resolver el responsable del inmueble o la brigada."
+        ],
+        [
+          "Indica si tu consulta se refiere al cuidado del equipo, a una pieza identificada en el manual o al servicio de recarga."
+        ],
+        [
+          "Reúne el modelo, el comprobante de compra y una descripción de la consulta."
+        ],
+        [
+          "Conserva las condiciones escritas de cobertura junto con el comprobante de compra y el manual del modelo.",
+          "Reúne modelo, comprobante de compra y la consulta, y solicita la respuesta por escrito."
+        ]
       ],
       "referencias": []
     },

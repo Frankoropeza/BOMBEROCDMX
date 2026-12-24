@@ -76,11 +76,21 @@
       "aplicacion": "Puedes especificar el tramo, los coples y la boquilla por separado para identificar qué partes se conservarán.",
       "cotizacion": "Identifica la manguera que permanecerá en servicio y comparte la referencia de su conexión junto con el patrón de descarga requerido.",
       "parrafos": [
-        "La identificación del modelo permite pedir la longitud y el diámetro según ficha del fabricante.",
-        "Anota el tipo de acople de la válvula existente y conserva una fotografía de la unión para la consulta.",
-        "Al solicitar un pitón chorro niebla, documenta la conexión del lado de descarga y pide que se confirme la compatibilidad entre las dos piezas.",
-        "Mide el espacio útil del gabinete para revisar cómo quedará alojada la manguera junto con sus accesorios.",
-        "Desglosa la manguera, los acoples y el pitón en la solicitud para distinguir las piezas nuevas de las que deseas conservar."
+        [
+          "La identificación del modelo permite pedir la longitud y el diámetro según ficha del fabricante."
+        ],
+        [
+          "Anota el tipo de acople de la válvula existente y conserva una fotografía de la unión para la consulta."
+        ],
+        [
+          "Al solicitar un pitón chorro niebla, documenta la conexión del lado de descarga y pide que se confirme la compatibilidad entre las dos piezas."
+        ],
+        [
+          "Mide el espacio útil del gabinete para revisar cómo quedará alojada la manguera junto con sus accesorios."
+        ],
+        [
+          "Desglosa la manguera, los acoples y el pitón en la solicitud para distinguir las piezas nuevas de las que deseas conservar."
+        ]
       ],
       "normas": [
         "NOM-002-STPS-2010"
@@ -88,7 +98,7 @@
     },
     "foto": {
       "direccion": "catalogo",
-      "nombre": "hidrantes-y-mangueras"
+      "nombre": "mangueras"
     }
   },
   "actualizacion": "2026-12-23"

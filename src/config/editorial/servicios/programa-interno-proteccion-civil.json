@@ -91,11 +91,21 @@
         ]
       ],
       "parrafos": [
-        "El programa reúne información del inmueble y de la organización de sus responsables ante una emergencia.",
-        "Consulta la ficha oficial de registro y el marco normativo de la SGIRPC para revisar la Ley de Gestión Integral de Riesgos y Protección Civil de la Ciudad de México y su Reglamento.",
-        "La orientación puede ser útil para responsables de inmuebles que necesitan organizar la información sobre sus áreas y equipos.",
-        "Separa en el inventario los extintores, la señalización y el equipo de brigadas para poder localizarlos por área.",
-        "Reúne planos, usos de las áreas y la distribución de funciones entre las brigadas."
+        [
+          "El programa reúne información del inmueble y de la organización de sus responsables ante una emergencia."
+        ],
+        [
+          "Consulta la ficha oficial de registro y el marco normativo de la SGIRPC para revisar la Ley de Gestión Integral de Riesgos y Protección Civil de la Ciudad de México y su Reglamento."
+        ],
+        [
+          "La orientación puede ser útil para responsables de inmuebles que necesitan organizar la información sobre sus áreas y equipos."
+        ],
+        [
+          "Separa en el inventario los extintores, la señalización y el equipo de brigadas para poder localizarlos por área."
+        ],
+        [
+          "Reúne planos, usos de las áreas y la distribución de funciones entre las brigadas."
+        ]
       ],
       "referencias": [
         "Registro PIPC",

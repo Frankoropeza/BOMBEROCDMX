@@ -1,8 +1,10 @@
 ## Clasificación orientativa de detectores en la NOM-002-STPS-2010
 
+La Guía de Referencia IV de la NOM-002-STPS-2010, apartado IV.1, pág. 38, clasifica los detectores por el fenómeno que reconocen. Es orientativa y no obligatoria.
+
 ### Detectores de humo y de calor
 
-La Guía de Referencia IV de la NOM-002-STPS-2010, apartado IV.1, pág. 38, clasifica los detectores por el fenómeno que reconocen. Es orientativa y no obligatoria. Si en una cocina se acumula vapor al abrir el lavavajillas, describe esa condición al solicitar la selección del detector. En un archivo cerrado la pregunta puede ser distinta: qué indicio del incendio se espera reconocer y qué condiciones de ventilación podrían modificar su llegada al punto de detección.
+Si en una cocina se acumula vapor al abrir el lavavajillas, describe esa condición al solicitar la selección del detector. En un archivo cerrado la pregunta puede ser distinta: qué indicio del incendio se espera reconocer y qué condiciones de ventilación podrían modificar su llegada al punto de detección.
 
 ### Gases de combustión, flama y detección especial
 

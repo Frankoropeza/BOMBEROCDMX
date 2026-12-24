@@ -76,11 +76,21 @@
       "aplicacion": "En un inmueble con hidrantes, registra la ubicación y el espacio destinado al gabinete.",
       "cotizacion": "Indica qué piezas debe alojar y pide las dimensiones de montaje en la ficha del fabricante.",
       "parrafos": [
-        "El gabinete resguarda los componentes de la estación junto al punto de conexión.",
-        "El de sobreponer se fija sobre el muro. El de empotrar ocupa un nicho previsto en el edificio.",
-        "La puerta transparente permite identificar el equipo desde el pasillo. Revisa material, acabado y sentido de apertura.",
-        "La distribución interior depende de la manguera, la válvula y los accesorios que alojará.",
-        "Indica el tipo de montaje y compara las dimensiones útiles del gabinete con las del conjunto."
+        [
+          "El gabinete resguarda los componentes de la estación junto al punto de conexión."
+        ],
+        [
+          "El de sobreponer se fija sobre el muro. El de empotrar ocupa un nicho previsto en el edificio."
+        ],
+        [
+          "La puerta transparente permite identificar el equipo desde el pasillo. Revisa material, acabado y sentido de apertura."
+        ],
+        [
+          "La distribución interior depende de la manguera, la válvula y los accesorios que alojará."
+        ],
+        [
+          "Indica el tipo de montaje y compara las dimensiones útiles del gabinete con las del conjunto."
+        ]
       ],
       "normas": [
         "NOM-002-STPS-2010"

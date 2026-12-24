@@ -76,11 +76,21 @@
       "aplicacion": "En oficinas y comercios, ubica los cambios de dirección y las salidas que deben poder reconocerse.",
       "cotizacion": "Distingue las señales de las luminarias e indica el lugar previsto para cada pieza.",
       "parrafos": [
-        "Las señales ayudan a ubicar salidas, puntos de reunión y equipos desde las áreas de circulación.",
-        "Una señal de evacuación indica el recorrido o la salida. Otras señalan el equipo contra incendio o advierten de un riesgo.",
-        "El texto del DOF se refiere a los colores, las formas y los símbolos de las señales y avisos para protección civil.",
-        "La señal fotoluminiscente identifica el recorrido y la lámpara aporta luz cuando se interrumpe el alumbrado.",
-        "Especifica el pictograma, el material y el lugar donde se colocará cada señal."
+        [
+          "Las señales ayudan a ubicar salidas, puntos de reunión y equipos desde las áreas de circulación."
+        ],
+        [
+          "Una señal de evacuación indica el recorrido o la salida. Otras señalan el equipo contra incendio o advierten de un riesgo."
+        ],
+        [
+          "El texto del DOF se refiere a los colores, las formas y los símbolos de las señales y avisos para protección civil."
+        ],
+        [
+          "La señal fotoluminiscente identifica el recorrido y la lámpara aporta luz cuando se interrumpe el alumbrado."
+        ],
+        [
+          "Especifica el pictograma, el material y el lugar donde se colocará cada señal."
+        ]
       ],
       "normas": [
         "NOM-003-SEGOB-2011"

@@ -110,10 +110,7 @@
     ]
   ],
   "imagen": {
-    "src": "catalogo/detector-termico",
-    "alt": "Detector térmico de calor blanco mate con jaula protectora abierta en la base mostrando el elemento sensor metálico central sobre fondo neutro",
-    "origen": "ia",
-    "licencia": "render-propio"
+    "src": "catalogo/detector-termico"
   },
   "publicable": true,
   "actualizacion": "2026-12-23",

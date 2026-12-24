@@ -35,7 +35,7 @@ const nodos = nodosPagina('/', meta, {lista, encabezado:entrada.consulta})
   <ProcessSteps/>
   <CoberturaSeccion/>
   <ContenidoSeo/>
-  <section data-modulo="guias" class="section"><div class="container"><SectionHeading modulo="guias" conFoto/><a href="/guias">Guías de decisión en CDMX</a>
+  <section data-modulo="guias" class="section"><div class="container"><SectionHeading modulo="guias"/><a href="/guias">Guías de decisión en CDMX</a>
     <ul class="reticula">{GUIAS_PORTADA.map(card => <li><CategoryCard {card}/></li>)}</ul>
   </div></section>
   <FAQWithContact editorial={entrada.preview?.faq} titulo={h2.at(-1)} faqId={meta.canonical + '#faq'} {nodos}/>

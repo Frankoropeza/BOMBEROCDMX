@@ -76,11 +76,21 @@
       "aplicacion": "En escuelas y centros de trabajo, identifica dónde se guardará el botiquín y por dónde pasaría la camilla.",
       "cotizacion": "Pide la lista de insumos y las dimensiones de la camilla para el espacio disponible.",
       "parrafos": [
-        "El botiquín mantiene juntos los insumos de atención inicial de la brigada.",
-        "El gabinete se instala en un punto fijo. La maleta permite llevar el material hasta el área de atención.",
-        "La ficha de la camilla indica qué correas y accesorios de sujeción corresponden al modelo.",
-        "Identifica el punto de resguardo y conserva el inventario con las fechas marcadas en los insumos.",
-        "Pide el listado del botiquín y la referencia de los accesorios incluidos con la camilla."
+        [
+          "El botiquín mantiene juntos los insumos de atención inicial de la brigada."
+        ],
+        [
+          "El gabinete se instala en un punto fijo. La maleta permite llevar el material hasta el área de atención."
+        ],
+        [
+          "La ficha de la camilla indica qué correas y accesorios de sujeción corresponden al modelo."
+        ],
+        [
+          "Identifica el punto de resguardo y conserva el inventario con las fechas marcadas en los insumos."
+        ],
+        [
+          "Pide el listado del botiquín y la referencia de los accesorios incluidos con la camilla."
+        ]
       ],
       "normas": [
         "NOM-002-STPS-2010"

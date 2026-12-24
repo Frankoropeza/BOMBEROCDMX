@@ -155,10 +155,7 @@
     ]
   ],
   "imagen": {
-    "src": "catalogo/extintor-co2-movil",
-    "alt": "Extintor móvil de bióxido de carbono CO2 rojo sobre carro metálico negro con dos ruedas, válvula sin manómetro, manguera enrollada y bocina negra",
-    "origen": "ia",
-    "licencia": "render-propio"
+    "src": "catalogo/extintor-co2-movil"
   },
   "publicable": true,
   "fuente": "DATOS-BOMBEROCDMX-F2-L6",

@@ -1,8 +1,10 @@
 ## Reglas de extintores en el numeral 7.17 y Tabla 1
 
+La pregunta sobre cuántos extintores comprar empieza con la clasificación del área del centro de trabajo.
+
 ### Superficie del área y grado de riesgo
 
-La pregunta sobre cuántos extintores comprar empieza con la clasificación del área del centro de trabajo. El numeral 7.17 b) de la NOM-002-STPS-2010, pág. 10, señala al menos un extintor por cada 300 m² de superficie o fracción cuando el riesgo es ordinario. El inciso c) indica al menos uno por cada 200 m² o fracción para riesgo alto. Identifica en el plano el área a la que corresponde la clasificación. Si una ampliación cambió el almacén o dividió el piso con muros, conserva esa diferencia a la vista durante la consulta.
+El numeral 7.17 b) de la NOM-002-STPS-2010, pág. 10, señala al menos un extintor por cada 300 m² de superficie o fracción cuando el riesgo es ordinario. El inciso c) indica al menos uno por cada 200 m² o fracción para riesgo alto. Identifica en el plano el área a la que corresponde la clasificación. Si una ampliación cambió el almacén o dividió el piso con muros, conserva esa diferencia a la vista durante la consulta.
 
 ### Distancia de recorrido y altura de colocación
 

@@ -69,7 +69,11 @@
         "¿Dónde están las referencias sobre la prueba del cilindro?",
         "La guía de prueba hidrostática distingue los intervalos de la tabla orientativa y los supuestos de mantenimiento de la NOM-154."
       ]
-    ]
+    ],
+    "foto": {
+      "direccion": "catalogo",
+      "nombre": "guia-extintor-clase-k-cocinas"
+    }
   },
   "actualizacion": "2026-12-23",
   "variantesDescripcion": [

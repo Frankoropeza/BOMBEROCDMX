@@ -125,10 +125,7 @@
     ]
   ],
   "imagen": {
-    "src": "catalogo/estacion-manual-alarma",
-    "alt": "Estación manual de alarma contra incendio cuadrada roja brillante con palanca central blanca en T sobre fondo neutro sin textos ni logotipos",
-    "origen": "ia",
-    "licencia": "render-propio"
+    "src": "catalogo/estacion-manual-alarma"
   },
   "publicable": true,
   "actualizacion": "2026-12-23",

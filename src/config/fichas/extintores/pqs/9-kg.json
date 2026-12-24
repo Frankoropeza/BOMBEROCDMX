@@ -110,10 +110,7 @@
     ]
   ],
   "imagen": {
-    "src": "catalogo/extintor-pqs-9-kg",
-    "alt": "Extintor portátil de polvo químico seco 9 kg de mayor diámetro en acero rojo liso con manómetro, válvula y manguera negra sobre fondo neutro",
-    "origen": "ia",
-    "licencia": "render-propio"
+    "src": "catalogo/extintor-pqs-9-kg"
   },
   "solucion": "/soluciones/industria-y-bodegas",
   "servicio": "/servicios/recarga-y-mantenimiento-de-extintores",

@@ -76,11 +76,21 @@
       "aplicacion": "Distingue el equipo destinado al inmueble del que llevará una brigada o un bombero.",
       "cotizacion": "Separa los equipos por área y función para identificar cada modelo en la propuesta.",
       "parrafos": [
-        "Elige la familia según la función del equipo y el espacio del inmueble.",
-        "La etiqueta del extintor indica el agente y las clases de fuego del modelo.",
-        "Los trajes y cascos protegen al personal. Los equipos de respiración autónoma forman una subfamilia propia.",
-        "La detección identifica indicios de incendio, las señales orientan la evacuación y los hidrantes conectan las mangueras a la red de agua.",
-        "Los chalecos identifican a los brigadistas. Los botiquines reúnen insumos y las camillas sirven para el traslado."
+        [
+          "Elige la familia según la función del equipo y el espacio del inmueble."
+        ],
+        [
+          "La etiqueta del extintor indica el agente y las clases de fuego del modelo."
+        ],
+        [
+          "Los trajes y cascos protegen al personal. Los equipos de respiración autónoma forman una subfamilia propia."
+        ],
+        [
+          "La detección identifica indicios de incendio, las señales orientan la evacuación y los hidrantes conectan las mangueras a la red de agua."
+        ],
+        [
+          "Los chalecos identifican a los brigadistas. Los botiquines reúnen insumos y las camillas sirven para el traslado."
+        ]
       ],
       "normas": [
         "NOM-002-STPS-2010"

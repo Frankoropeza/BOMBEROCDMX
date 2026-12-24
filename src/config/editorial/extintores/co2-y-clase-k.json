@@ -76,11 +76,21 @@
       "aplicacion": "Al describir un restaurante, distingue el área de cocción de los espacios con equipo eléctrico.",
       "cotizacion": "Solicita el agente y las clases de fuego indicadas para cada modelo propuesto.",
       "parrafos": [
-        "CO₂ identifica el agente. La clase K identifica el tipo de fuego asociado a aceites y grasas de cocina.",
-        "En un modelo de dióxido de carbono revisa las clases indicadas en la etiqueta y las aplicaciones de su ficha técnica.",
-        "En restaurantes y comedores, identifica los equipos de cocción que utilizan grasas o aceites antes de comparar modelos.",
-        "El extintor de CO₂ se reconoce por su corneta difusora. En ambos equipos confirma el agente y la clasificación en la etiqueta.",
-        "Describe por separado los riesgos del área de cocina y del área con equipo eléctrico."
+        [
+          "CO₂ identifica el agente. La clase K identifica el tipo de fuego asociado a aceites y grasas de cocina."
+        ],
+        [
+          "En un modelo de dióxido de carbono revisa las clases indicadas en la etiqueta y las aplicaciones de su ficha técnica."
+        ],
+        [
+          "En restaurantes y comedores, identifica los equipos de cocción que utilizan grasas o aceites antes de comparar modelos."
+        ],
+        [
+          "El extintor de CO₂ se reconoce por su corneta difusora. En ambos equipos confirma el agente y la clasificación en la etiqueta."
+        ],
+        [
+          "Describe por separado los riesgos del área de cocina y del área con equipo eléctrico."
+        ]
       ],
       "normas": [
         "NFPA 10",

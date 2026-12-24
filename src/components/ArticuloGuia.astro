@@ -12,9 +12,9 @@ const fecha = guia.data.actualizacion;
 ---
 <div class="con-lateral cuerpo-guia">
   <aside class="tarjeta indice-guia" aria-label="Índice del artículo">
-    <strong>En esta guía</strong>
+    <details class="toc-card"><summary>En esta guía</summary>
     <ul>{headings.filter(h => h.depth === 2).map(h => <li><a href={'#'+h.slug}>{h.text}</a></li>)}
-      <li><a href="#preguntas">{guia.data.faqTitulo}</a></li></ul>
+      <li><a href="#preguntas">{guia.data.faqTitulo}</a></li></ul></details>
   </aside>
   <article class="principal lectura prosa prosa--medida">
     <p><time datetime={fecha}>Actualizada el {new Intl.DateTimeFormat("es-MX", {dateStyle:"long", timeZone:"UTC"}).format(new Date(fecha))}</time></p>

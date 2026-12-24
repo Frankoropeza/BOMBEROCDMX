@@ -120,10 +120,7 @@
     ]
   ],
   "imagen": {
-    "src": "catalogo/extintor-co2-9-kg",
-    "alt": "Extintor portátil de bióxido de carbono CO2 de 9 kg en cilindro rojo alto sin manómetro con válvula de latón y bocina negra acanalada",
-    "origen": "ia",
-    "licencia": "render-propio"
+    "src": "catalogo/extintor-co2-9-kg"
   },
   "solucion": "/soluciones/industria-y-bodegas",
   "servicio": "/servicios/recarga-y-mantenimiento-de-extintores",

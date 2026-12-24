@@ -120,10 +120,7 @@
     ]
   ],
   "imagen": {
-    "src": "catalogo/extintor-co2-4-5-kg",
-    "alt": "Extintor portátil de bióxido de carbono CO2 de 4.5 kg en cilindro rojo sin manómetro con válvula de latón y bocina cónica negra sobre fondo neutro",
-    "origen": "ia",
-    "licencia": "render-propio"
+    "src": "catalogo/extintor-co2-4-5-kg"
   },
   "solucion": "/soluciones/oficinas-y-corporativos",
   "servicio": "/servicios/recarga-y-mantenimiento-de-extintores",

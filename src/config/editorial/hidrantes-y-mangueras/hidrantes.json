@@ -76,11 +76,21 @@
       "aplicacion": "El primero permite conectar la manguera de la estación. La siamesa ofrece una conexión exterior para el servicio de bomberos.",
       "cotizacion": "Comprueba si hay materiales u objetos que interfieran con el acceso al equipo, conforme a la NOM-002, numeral 7.14 (pág. 9).",
       "parrafos": [
-        "Ubica la conexión en el plano y señala si está dentro del inmueble o en el exterior.",
-        "Para identificar un hidrante de pared, registra el punto donde se conecta la manguera y cómo se accede al gabinete.",
-        "La Guía de Referencia V de la NOM-002-STPS-2010, orientativa, recomienda una siamesa visible y accesible para bomberos, conectada a la red hidráulica.",
-        "Recupera la identificación de la válvula y del acople. La compatibilidad debe revisarse según ficha del fabricante.",
-        "Envía una fotografía del punto de conexión y distingue la pieza por sustituir de los accesorios que se conservarán."
+        [
+          "Ubica la conexión en el plano y señala si está dentro del inmueble o en el exterior."
+        ],
+        [
+          "Para identificar un hidrante de pared, registra el punto donde se conecta la manguera y cómo se accede al gabinete."
+        ],
+        [
+          "La Guía de Referencia V de la NOM-002-STPS-2010, orientativa, recomienda una siamesa visible y accesible para bomberos, conectada a la red hidráulica."
+        ],
+        [
+          "Recupera la identificación de la válvula y del acople. La compatibilidad debe revisarse según ficha del fabricante."
+        ],
+        [
+          "Envía una fotografía del punto de conexión y distingue la pieza por sustituir de los accesorios que se conservarán."
+        ]
       ],
       "normas": [
         "NOM-002-STPS-2010"
@@ -88,7 +98,7 @@
     },
     "foto": {
       "direccion": "catalogo",
-      "nombre": "hidrantes-y-mangueras"
+      "nombre": "hidrantes"
     }
   },
   "actualizacion": "2026-12-23",

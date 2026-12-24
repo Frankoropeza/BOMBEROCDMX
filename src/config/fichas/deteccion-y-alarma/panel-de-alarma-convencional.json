@@ -126,10 +126,7 @@
     ]
   ],
   "imagen": {
-    "src": "catalogo/panel-alarma-convencional",
-    "alt": "Panel de control de alarma contra incendio metálico rojo de pared con puerta cerrada, cerradura de llave y mirilla con indicadores luminosos",
-    "origen": "ia",
-    "licencia": "render-propio"
+    "src": "catalogo/panel-alarma-convencional"
   },
   "publicable": true,
   "actualizacion": "2026-12-23",

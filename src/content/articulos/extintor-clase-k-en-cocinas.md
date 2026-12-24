@@ -9,7 +9,7 @@ grupo: "Extintores"
 pregunta: "¿Cuándo hace falta un extintor clase K, dónde va y qué más debe haber en una cocina?"
 apertura: "La Tabla VII.1 de la NOM-002-STPS-2010 (pág. 49, orientativa) asocia el agente químico húmedo a fuegos clase K (aceites y grasas de cocina), y la Tabla 1 del numeral 7.17 d) (pág. 10) fija una distancia máxima de recorrido de 10 m tanto en riesgo ordinario como en riesgo alto."
 heroImage: "guia-extintor-clase-k-cocinas"
-alt: "Cocina industrial limpia de acero inoxidable con freidoras y campana junto a un extintor rojo liso montado en muro al lado de la puerta de salida"
+alt: "Cocina comercial limpia de acero inoxidable con freidoras y campana frente a un extintor clase K de acero inoxidable satinado con manómetro en verde y lanza metálica delgada montado junto a la puerta de salida"
 faqTitulo: "Preguntas frecuentes sobre extintores en cocinas comerciales"
 fuentes:
   - titulo: "NOM-002-STPS-2010 · 7.14, pág. 9; 7.17 b), c), d) Tabla 1, f) y 7.18, pág. 10; Guía VII Tabla VII.1 (orientativa), pág. 49"

@@ -10,7 +10,7 @@ const {direccion} = Astro.props
   <section class="wrap bloque"><p class="kicker">Catálogo</p><h2 id="catalogo">Familias de equipo</h2><div class="fichas">{familiasMuestra.map((f,i) => <article><Foto direccion={direccion} nombre={'fam-'+(i+1)} sizes="(max-width: 620px) 92vw, (max-width: 900px) 46vw, 25vw"/><h3><a href={'#'+f.id}>{f.nombre}</a></h3></article>)}</div></section>
 ) : (
   <section data-modulo="familias" class="section"><div class="container">
-    <SectionHeading modulo="familias" conFoto/>
+    <SectionHeading modulo="familias"/>
     <ul class="reticula">{FAMILIAS_PORTADA.map(card => <li><CategoryCard {card}/></li>)}</ul>
   </div></section>
 )}

@@ -1,4 +1,5 @@
 import assert from 'node:assert/strict';
+import { comprobarImagenes } from './gates/imagenes.mjs';
 import { comprobarCascada } from './gates/cascada.mjs';
 import { cargarPaginas } from './gates/lib.mjs';
 import { familias } from '../src/config/catalogo.ts';
@@ -36,10 +37,7 @@ assert.equal(fotos.length, 59);
 assert.equal(new Set(fotos.map(f => f.getAttribute('src'))).size, 59);
 assert.ok(fotos.every(f => f.getAttribute('loading') === 'lazy' && f.getAttribute('decoding') === 'async'));
 assert.ok(bloques.familias.querySelector('img'));
-for (const modulo of hijos) {
-  const rotulos = modulo.querySelectorAll('.rotulo-foto').map(el => el.text.trim());
-  assert.deepEqual(rotulos, modulo.querySelector('img') ? ['Imagen ilustrativa generada con IA.'] : []);
-}
+for (const p of paginas) comprobarImagenes(p.raiz, p.ruta);
 for (const enlace of raiz.querySelectorAll('.secbtn')) {
   assert.ok(enlace.querySelector('.secbtn__top')?.text.trim() && enlace.querySelector('small')?.text.trim());
   assert.equal(enlace.hasAttribute('aria-label'), false, 'La franja toma el nombre de su texto visible');

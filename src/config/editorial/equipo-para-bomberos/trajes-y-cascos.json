@@ -76,11 +76,21 @@
       "aplicacion": "Al equipar al personal de una estación, registra las tallas y las prendas que se usarán en conjunto.",
       "cotizacion": "Solicita la guía de tallas y el detalle de las piezas incluidas en cada conjunto.",
       "parrafos": [
-        "El conjunto estructural incluye chaquetón y pantalón. La ficha del modelo identifica las capas y sus materiales.",
-        "Compara el sistema de ajuste del casco y las opciones de visera o protector facial.",
-        "Revisa las tallas de guantes, botas y capucha y cómo se combinan con las otras prendas.",
-        "La referencia describe conjuntos de protección para combate de incendios estructurales y de aproximación.",
-        "Solicita materiales, tallas e instrucciones de limpieza y cuidado de las prendas."
+        [
+          "El conjunto estructural incluye chaquetón y pantalón. La ficha del modelo identifica las capas y sus materiales."
+        ],
+        [
+          "Compara el sistema de ajuste del casco y las opciones de visera o protector facial."
+        ],
+        [
+          "Revisa las tallas de guantes, botas y capucha y cómo se combinan con las otras prendas."
+        ],
+        [
+          "La referencia describe conjuntos de protección para combate de incendios estructurales y de aproximación."
+        ],
+        [
+          "Solicita materiales, tallas e instrucciones de limpieza y cuidado de las prendas."
+        ]
       ],
       "normas": [
         "NFPA 1971"

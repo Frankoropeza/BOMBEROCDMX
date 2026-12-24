@@ -76,11 +76,21 @@
       "aplicacion": "Identifica los pasillos, escaleras y salidas donde se prevé instalar las luminarias.",
       "cotizacion": "Solicita las condiciones de montaje, alimentación y autonomía documentadas para el modelo.",
       "parrafos": [
-        "La iluminación de emergencia da luz al recorrido cuando falla el alumbrado habitual.",
-        "Identifica los cambios de nivel y los tramos que comunican con las salidas del inmueble.",
-        "El señalamiento identifica la dirección o el destino. La luminaria ayuda a distinguir el camino.",
-        "Consulta las instrucciones del fabricante para la revisión de la batería y las pruebas de funcionamiento del modelo.",
-        "Solicita la ficha de montaje y las características de alimentación y autonomía del modelo."
+        [
+          "La iluminación de emergencia da luz al recorrido cuando falla el alumbrado habitual."
+        ],
+        [
+          "Identifica los cambios de nivel y los tramos que comunican con las salidas del inmueble."
+        ],
+        [
+          "El señalamiento identifica la dirección o el destino. La luminaria ayuda a distinguir el camino."
+        ],
+        [
+          "Consulta las instrucciones del fabricante para la revisión de la batería y las pruebas de funcionamiento del modelo."
+        ],
+        [
+          "Solicita la ficha de montaje y las características de alimentación y autonomía del modelo."
+        ]
       ],
       "normas": [
         "NOM-002-STPS-2010",

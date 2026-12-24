@@ -110,10 +110,7 @@
     ]
   ],
   "imagen": {
-    "src": "catalogo/extintor-agente-limpio-4-5-kg",
-    "alt": "Extintor portátil de agente limpio de 4.5 kg en cilindro metálico gris plata con franja roja, manómetro en zona verde y manguera con boquilla negra",
-    "origen": "ia",
-    "licencia": "render-propio"
+    "src": "catalogo/extintor-agente-limpio-4-5-kg"
   },
   "solucion": "/soluciones/oficinas-y-corporativos",
   "servicio": "/servicios/recarga-y-mantenimiento-de-extintores",

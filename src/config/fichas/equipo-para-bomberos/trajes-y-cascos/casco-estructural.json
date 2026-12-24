@@ -104,10 +104,7 @@
     ]
   ],
   "imagen": {
-    "src": "catalogo/casco-estructural",
-    "alt": "Casco estructural amarillo mate para bombero con visera transparente abatible, barboquejo y cubrenuca negro sin escudo frontal sobre fondo neutro",
-    "origen": "ia",
-    "licencia": "render-propio"
+    "src": "catalogo/casco-estructural"
   },
   "publicable": true,
   "fuente": "DATOS-BOMBEROCDMX-F2-L6",

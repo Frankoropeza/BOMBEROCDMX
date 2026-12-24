@@ -110,10 +110,7 @@
     ]
   ],
   "imagen": {
-    "src": "catalogo/gabinete-para-extintor",
-    "alt": "Gabinete metálico rojo para extintor de pared con puerta de cristal transparente, bisagras laterales y manija cromada sobre fondo neutro de estudio",
-    "origen": "ia",
-    "licencia": "render-propio"
+    "src": "catalogo/gabinete-para-extintor"
   },
   "publicable": true,
   "fuente": "DATOS-BOMBEROCDMX-F2-L6",

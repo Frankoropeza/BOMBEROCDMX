@@ -76,11 +76,21 @@
       "aplicacion": "Al equipar una estación, distingue las prendas personales de los conjuntos respiratorios.",
       "cotizacion": "Indica las prendas, tallas y equipos respiratorios que deseas comparar.",
       "parrafos": [
-        "El EPP reúne prendas y accesorios que se seleccionan para la tarea del bombero.",
-        "Al comparar un conjunto, identifica el chaquetón, el pantalón, el casco y las piezas que se cotizan por separado.",
-        "El equipo respiratorio reúne cilindro, arnés, regulador y máscara. Revisa qué piezas forman el conjunto propuesto.",
-        "Las referencias distinguen los conjuntos de protección estructural de los equipos de respiración autónoma.",
-        "Pide las fichas de las prendas y de los accesorios junto con la guía de tallas."
+        [
+          "El EPP reúne prendas y accesorios que se seleccionan para la tarea del bombero."
+        ],
+        [
+          "Al comparar un conjunto, identifica el chaquetón, el pantalón, el casco y las piezas que se cotizan por separado."
+        ],
+        [
+          "El equipo respiratorio reúne cilindro, arnés, regulador y máscara. Revisa qué piezas forman el conjunto propuesto."
+        ],
+        [
+          "Las referencias distinguen los conjuntos de protección estructural de los equipos de respiración autónoma."
+        ],
+        [
+          "Pide las fichas de las prendas y de los accesorios junto con la guía de tallas."
+        ]
       ],
       "normas": [
         "NFPA 1971",

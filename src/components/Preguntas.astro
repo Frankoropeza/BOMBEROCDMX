@@ -2,6 +2,7 @@
 import { preguntas } from '../config/catalogo'
 import { grafo, serializeJsonLd } from '../lib/seo'
 interface Props {
+  interior?: boolean
   portada?: boolean
   enlace?: { frase: string; ruta: string }
   faqId?: string
@@ -22,12 +23,12 @@ const schema = nodos
   : { '@context': 'https://schema.org', ...faq }
 ---
 <section data-modulo="faq" data-fwc-modulo class="preguntas">
-  <div class:list={[portada ? "container" : "wrap bloque"]}>
+  <div class:list={[portada || Astro.props.interior ? "container" : "wrap bloque"]}>
     <slot name="heading"/>{!portada && <h2 id="preguntas">{titulo}</h2>}
-    <div class:list={[{"dos-columnas":portada}]}><div>
+    <div class:list={[{"dos-columnas":portada || Astro.props.interior}]}><div>
       {portada && <p>8 preguntas frecuentes · Toca una pregunta para abrir la respuesta</p>}
       <slot/>
-      {visibles.map(([q,a],i) => <details open={portada && i === 0} class="faq__item">
+      {visibles.map(([q,a],i) => <details id={'faq-' + (i+1)} open={(portada || Astro.props.interior) && i === 0} class="faq__item">
         <summary class="faq__q">{q}</summary>
         <div class="faq__a">{enlace && a.includes(enlace.frase)
           ? <>{a.slice(0,a.indexOf(enlace.frase))}<a href={enlace.ruta}>{enlace.frase}</a>{a.slice(a.indexOf(enlace.frase)+enlace.frase.length)}</>

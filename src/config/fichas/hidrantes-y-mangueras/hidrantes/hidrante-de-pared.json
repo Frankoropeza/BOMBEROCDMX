@@ -155,10 +155,7 @@
     ]
   ],
   "imagen": {
-    "src": "catalogo/hidrante-de-pared",
-    "alt": "Hidrante de pared tipo válvula angular en bronce fundido con volante superior rojo y salida roscada con tapa protectora de latón y cadena",
-    "origen": "ia",
-    "licencia": "render-propio"
+    "src": "catalogo/hidrante-de-pared"
   },
   "publicable": true,
   "actualizacion": "2026-12-23",

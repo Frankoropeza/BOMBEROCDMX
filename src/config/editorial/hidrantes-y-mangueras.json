@@ -76,11 +76,21 @@
       "aplicacion": "Para una bodega o un edificio con red de agua contra incendio, identifica el punto de conexión existente.",
       "cotizacion": "Describe las conexiones, la manguera y sus accesorios para pedir una propuesta compatible.",
       "parrafos": [
-        "La estación reúne el punto de conexión, una válvula y la manguera con sus accesorios.",
-        "La manguera conduce el agua. Los acoples unen las piezas y la boquilla dirige la salida.",
-        "La válvula angular conecta la manguera a la red. Identifica las conexiones existentes antes de comparar accesorios.",
-        "El gabinete reúne la manguera y sus accesorios junto al punto de conexión.",
-        "Pide la ficha de la manguera, las conexiones y la boquilla para comparar el conjunto."
+        [
+          "La estación reúne el punto de conexión, una válvula y la manguera con sus accesorios."
+        ],
+        [
+          "La manguera conduce el agua. Los acoples unen las piezas y la boquilla dirige la salida."
+        ],
+        [
+          "La válvula angular conecta la manguera a la red. Identifica las conexiones existentes antes de comparar accesorios."
+        ],
+        [
+          "El gabinete reúne la manguera y sus accesorios junto al punto de conexión."
+        ],
+        [
+          "Pide la ficha de la manguera, las conexiones y la boquilla para comparar el conjunto."
+        ]
       ],
       "normas": [
         "NOM-002-STPS-2010"

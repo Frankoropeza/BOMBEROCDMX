@@ -76,11 +76,21 @@
       "aplicacion": "En un centro de trabajo, identifica el puesto de primeros auxilios y el espacio de resguardo del equipo.",
       "cotizacion": "Pide el desglose del botiquín y los accesorios incluidos con la camilla.",
       "parrafos": [
-        "Los chalecos permiten reconocer al personal de la brigada. El resto del equipo depende de la función asignada.",
-        "Identifica por separado los artículos para evacuación, atención inicial y respuesta contra incendio.",
-        "El botiquín reúne material de curación y la camilla forma parte del equipo de traslado.",
-        "La referencia del DOF aborda la prevención y la protección contra incendios en centros de trabajo.",
-        "Describe las funciones de la brigada y pide el contenido de cada conjunto por escrito."
+        [
+          "Los chalecos permiten reconocer al personal de la brigada. El resto del equipo depende de la función asignada."
+        ],
+        [
+          "Identifica por separado los artículos para evacuación, atención inicial y respuesta contra incendio."
+        ],
+        [
+          "El botiquín reúne material de curación y la camilla forma parte del equipo de traslado."
+        ],
+        [
+          "La referencia del DOF aborda la prevención y la protección contra incendios en centros de trabajo."
+        ],
+        [
+          "Describe las funciones de la brigada y pide el contenido de cada conjunto por escrito."
+        ]
       ],
       "normas": [
         "NOM-002-STPS-2010"

@@ -120,10 +120,7 @@
     ]
   ],
   "imagen": {
-    "src": "catalogo/extintor-pqs-6-kg",
-    "alt": "Extintor portátil de polvo químico seco 6 kg con cilindro rojo esbelto, cinturón sujetador, manómetro y manguera con boquilla sobre fondo neutro",
-    "origen": "ia",
-    "licencia": "render-propio"
+    "src": "catalogo/extintor-pqs-6-kg"
   },
   "solucion": "/soluciones/condominios-y-edificios",
   "servicio": "/servicios/recarga-y-mantenimiento-de-extintores",

@@ -87,11 +87,21 @@
         ]
       ],
       "parrafos": [
-        "La prueba hidrostática es un servicio para cilindros de extintores. Identifica la unidad para la que solicitas la prueba. Pregunta al prestador cómo evalúa la integridad del cilindro bajo presión hidráulica y cómo identifica el resultado de esa unidad.",
-        "Indica que si los equipos no cuentan con una marca clara de la fecha de la prueba hidrostática, el prestador del servicio debe efectuar la prueba al cilindro y colocar una placa permanente.",
-        "Los responsables de extintores en oficinas, comercios y otros inmuebles pueden preparar la solicitud por cilindro.",
-        "Identifica el cilindro por sus marcas y reúne los antecedentes de pruebas disponibles.",
-        "Pide el reporte del resultado asociado a la identificación del cilindro."
+        [
+          "La prueba hidrostática es un servicio para cilindros de extintores. Identifica la unidad para la que solicitas la prueba. Pregunta al prestador cómo evalúa la integridad del cilindro bajo presión hidráulica y cómo identifica el resultado de esa unidad."
+        ],
+        [
+          "Conforme a la referencia de la NOM-154-SCFI-2005, cuando un cilindro no cuenta con marca clara de la fecha de prueba hidrostática corresponde efectuar la prueba y colocar una placa permanente."
+        ],
+        [
+          "Los responsables de extintores en oficinas, comercios y otros inmuebles pueden preparar la solicitud por cilindro."
+        ],
+        [
+          "Identifica el cilindro por sus marcas y reúne los antecedentes de pruebas disponibles."
+        ],
+        [
+          "Pide el reporte del resultado asociado a la identificación del cilindro."
+        ]
       ],
       "referencias": [
         "NOM-154-SCFI-2005"

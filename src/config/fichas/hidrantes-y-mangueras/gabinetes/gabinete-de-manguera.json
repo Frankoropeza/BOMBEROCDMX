@@ -115,10 +115,7 @@
     ]
   ],
   "imagen": {
-    "src": "catalogo/gabinete-de-manguera",
-    "alt": "Gabinete metálico rojo contra incendio con puerta de vidrio mostrando válvula angular de bronce, manguera blanca plegada en bastidor y boquilla metálica",
-    "origen": "ia",
-    "licencia": "render-propio"
+    "src": "catalogo/gabinete-de-manguera"
   },
   "publicable": true,
   "fuente": "DATOS-BOMBEROCDMX-F2-L6",

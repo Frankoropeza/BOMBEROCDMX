@@ -155,10 +155,7 @@
     ]
   ],
   "imagen": {
-    "src": "catalogo/toma-siamesa",
-    "alt": "Toma siamesa contra incendio de bronce en forma de Y con dos bocas roscadas, tapas metálicas protectoras con cadenas y salida inferior única",
-    "origen": "ia",
-    "licencia": "render-propio"
+    "src": "catalogo/toma-siamesa"
   },
   "publicable": true,
   "actualizacion": "2026-12-23",

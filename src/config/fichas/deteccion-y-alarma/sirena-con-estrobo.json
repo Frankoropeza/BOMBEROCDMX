@@ -125,10 +125,7 @@
     ]
   ],
   "imagen": {
-    "src": "catalogo/sirena-con-estrobo",
-    "alt": "Sirena con estrobo contra incendio roja de montaje mural con rejilla acústica inferior y domo estroboscópico transparente superior sin marcas",
-    "origen": "ia",
-    "licencia": "render-propio"
+    "src": "catalogo/sirena-con-estrobo"
   },
   "publicable": true,
   "actualizacion": "2026-12-23",

@@ -17,6 +17,6 @@ export const GET: APIRoute = async ({ params }) => {
     throw new Error("Foto social sin ruta de origen válida");
   const carpeta = direccion === "catalogo" ? direccion : `referencia/${direccion}`;
   const bytes = await sharp(resolve("src/assets", carpeta, nombre + ".webp"))
-    .resize(1200, 630, { fit: "cover" }).jpeg({ quality: 85 }).toBuffer();
+    .resize(1200, 630, { fit: "cover" }).jpeg({ quality: 68, mozjpeg: true, progressive: true }).toBuffer();
   return new Response(new Uint8Array(bytes), { headers: { "Content-Type": "image/jpeg" } });
 };

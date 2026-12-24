@@ -1,7 +1,7 @@
 ---
 import { articulos } from "../lib/articulos";
-import { consulta } from "../config/interiores";
 import Foto from "./Foto.astro";
+import { anclasGuias } from "../lib/menu-interior";
 const orden = [
   "/guias/pqs-co2-o-agente-limpio",
   "/guias/cuantos-extintores-necesita-un-local",
@@ -21,10 +21,9 @@ const grupos = [
   ["Brigadas", "Brigadas y capacitación"],
 ];
 ---
-{grupos.map(([grupo, titulo]) => <section><h2>{titulo}</h2>
-  <ul class="rejilla tarjetas-servicios">{ordenados.filter(g => g.grupo === grupo).map(g => <li class="tarjeta">
+{grupos.map(([grupo, titulo],i) => <section id={anclasGuias[i]}><h2>{titulo}</h2>
+  <ul class="reticula rejilla tarjetas-servicios">{ordenados.filter(g => g.grupo === grupo).map(g => <li class="tarjeta">
     <figure><Foto direccion="catalogo" nombre={g.heroImage} sizes="(max-width:600px) 90vw, 32vw"/></figure>
-    <h3><a href={g.ruta}>{g.title}</a></h3><p>{g.pregunta}</p>
+    <strong><a href={g.ruta}>{g.title}</a></strong><p>{g.pregunta}</p>
   </li>)}</ul>
-  <p class="rotulo-foto">{consulta.ilustracion}</p>
 </section>)}

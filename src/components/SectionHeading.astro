@@ -1,11 +1,9 @@
 ---
-import { consulta } from '../config/interiores'
 import { ENCABEZADOS } from '../config/encabezados-portada'
-interface Props { modulo: keyof typeof ENCABEZADOS; conFoto?: boolean }
+interface Props { modulo: keyof typeof ENCABEZADOS }
 const { eyebrow,title,titleAccent,desc,body } = ENCABEZADOS[Astro.props.modulo]
 ---
 <div class="section-heading section-heading--duo">
   <div><p class="kicker">{eyebrow}</p><h2>{title} <span>{titleAccent}</span></h2><p>{desc}</p></div>
   <div>{body.map(texto => <p>{texto}</p>)}</div>
 </div>
-{Astro.props.conFoto && <p class="rotulo-foto">{consulta.ilustracion}</p>}

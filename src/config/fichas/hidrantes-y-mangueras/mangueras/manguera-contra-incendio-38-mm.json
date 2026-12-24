@@ -126,10 +126,7 @@
     ]
   ],
   "imagen": {
-    "src": "catalogo/manguera-contra-incendio-38-mm",
-    "alt": "Manguera contra incendio plana blanca tejida enrollada en espiral con coples metálicos roscados macho y hembra visibles sobre fondo neutro",
-    "origen": "ia",
-    "licencia": "render-propio"
+    "src": "catalogo/manguera-contra-incendio-38-mm"
   },
   "publicable": true,
   "actualizacion": "2026-12-23",

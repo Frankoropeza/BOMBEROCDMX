@@ -85,10 +85,7 @@
     ]
   ],
   "imagen": {
-    "src": "catalogo/lampara-led-dos-faros",
-    "alt": "Lámpara de emergencia LED blanca de dos faros superiores orientables montada sobre muro neutro claro sin logotipos ni textos visibles",
-    "origen": "ia",
-    "licencia": "render-propio"
+    "src": "catalogo/lampara-led-dos-faros"
   },
   "solucion": "/soluciones/escuelas-y-guarderias",
   "servicio": "/servicios/instalacion-de-sistemas",

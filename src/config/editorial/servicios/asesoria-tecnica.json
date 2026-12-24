@@ -87,11 +87,21 @@
         ]
       ],
       "parrafos": [
-        "La asesoría ayuda a comparar opciones de equipo para las áreas de un inmueble.",
-        "La asesoría puede ayudar a responsables de oficinas, escuelas y comercios a plantear sus necesidades de equipo.",
-        "Compara las familias del catálogo según el uso de cada área. Identifica los modelos sobre los que necesitas orientación.",
-        "Describe el uso de cada área y el equipo disponible.",
-        "Pide la relación de opciones revisadas y los criterios para compararlas."
+        [
+          "La asesoría ayuda a comparar opciones de equipo para las áreas de un inmueble."
+        ],
+        [
+          "La asesoría puede ayudar a responsables de oficinas, escuelas y comercios a plantear sus necesidades de equipo."
+        ],
+        [
+          "Compara las familias del catálogo según el uso de cada área. Identifica los modelos sobre los que necesitas orientación."
+        ],
+        [
+          "Describe el uso de cada área y el equipo disponible."
+        ],
+        [
+          "Pide la relación de opciones revisadas y los criterios para compararlas."
+        ]
       ],
       "referencias": [
         "NOM-002-STPS-2010"

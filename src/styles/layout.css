@@ -29,9 +29,8 @@
 .section-heading { padding-bottom: var(--space-fluid-20-32); margin-bottom: var(--space-fluid-24-36); border-bottom: 1px solid var(--c-line) }
 .section-heading h2 { font-size: var(--text-fluid-30-48) }
 .section-heading h2 span { display: block; color: var(--c-primary) }
-.kicker,.rotulo-foto { font: 600 var(--text-xs)/1.5 var(--font-mono); letter-spacing: .06em }
+.kicker { font: 600 var(--text-sm)/1.5 var(--font-mono); letter-spacing: .06em }
 .kicker { text-transform: uppercase; color: var(--c-primary) }
-.rotulo-foto { color: var(--c-muted) }
 .category-card { height: 100%; display: flex; flex-direction: column; background: var(--c-card); border: 1px solid var(--c-line); border-radius: var(--radius-md); overflow: hidden }
 .card-body { padding: var(--space-fluid-16-32); flex: 1; display: flex; flex-direction: column; align-items: stretch }
 .card-body ul { padding-inline-start: 1.2em }

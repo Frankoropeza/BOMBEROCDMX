@@ -2,14 +2,19 @@
 import BaseLayout from '../layouts/BaseLayout.astro'
 import { grafo, nodosPagina, serializeJsonLd } from '../lib/seo'
 import { SITE } from '../config/site'
-import { porRuta } from '../lib/rutas'
+import { error404 } from '../lib/pliegue'
+import { NAV, MENU_COTIZAR } from '../config/site'
+import CTABanner from '../components/CTABanner.astro'
+import SectionMenu from '../components/SectionMenu.astro'
 const ruta = '/404'
 const entrada = {ruta, consulta:'Página no encontrada', estado:'cerrada' as const, draft:false}
 const meta = {title:'Error 404 | Página no encontrada | BOMBERO CDMX', description:'Error 404. Página no encontrada en BOMBERO CDMX.', canonical:new URL(ruta, SITE.url).href}
-const rutas = ['/', '/catalogo', '/servicios', '/guias', '/cotizar']
 ---
 <BaseLayout {entrada} {meta} noindex>
-  <section class="wrap bloque"><h1>{entrada.consulta}</h1><p>La dirección solicitada no está disponible.</p>
-    <ul class="rejilla">{rutas.map(r => <li><a href={r}>{porRuta.get(r)?.consulta}</a></li>)}</ul></section>
+  <section class="e404"><div class="container"><b aria-hidden="true">404</b><h1>{error404.titulo}</h1>
+    <p>{error404.desc}</p><div class="acciones">{[error404.cta1,error404.cta2].map(([text,href],i) => <a class:list={['btn',i?'secundario':'primario']} {href}>{text}</a>)}</div></div></section>
+  <section class="section nav404"><div class="container"><ul class="reticula">{NAV.map(n => <li class="tarjeta"><strong><a href={n.href}>{n.text}</a></strong><p>{n.sub}</p></li>)}</ul></div></section>
+  <CTABanner acciones={[[MENU_COTIZAR.text,MENU_COTIZAR.href],error404.cta1]}/>
+  <SectionMenu items={NAV} cierre interior/>
   <script type="application/ld+json" set:html={serializeJsonLd(grafo(nodosPagina(ruta, meta)))}/>
 </BaseLayout>

@@ -125,10 +125,7 @@
     ]
   ],
   "imagen": {
-    "src": "catalogo/piton-chorro-niebla",
-    "alt": "Pitón regulable tipo chorro-niebla de bronce con empuñadura ergonómica, aro frontal de goma negra y conexión trasera roscada sobre fondo neutro",
-    "origen": "ia",
-    "licencia": "render-propio"
+    "src": "catalogo/piton-chorro-niebla"
   },
   "publicable": true,
   "actualizacion": "2026-12-23",
