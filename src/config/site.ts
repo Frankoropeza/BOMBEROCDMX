@@ -26,7 +26,7 @@ export const NAV = [
     text: "Catálogo de equipo",
     href: "/catalogo",
     sub: "6 familias y 30 fichas",
-    label: "Catálogo",
+    label: "Catálogo", indice: "Catálogo de equipo contra incendio",
     children: [
       {text: "Extintores en CDMX", href: "/extintores"},
       {text: "Equipo para bomberos en CDMX", href: "/equipo-para-bomberos"},
@@ -40,7 +40,7 @@ export const NAV = [
     text: "Servicios técnicos",
     href: "/servicios",
     sub: "10 servicios en CDMX",
-    label: "Servicios",
+    label: "Servicios", indice: "Catálogo de servicios contra incendio",
     children: [
       {text: "Recarga y mantenimiento de extintores", href: "/servicios/recarga-y-mantenimiento-de-extintores"},
       {text: "Prueba hidrostática de extintores", href: "/servicios/prueba-hidrostatica"},
@@ -58,7 +58,7 @@ export const NAV = [
     text: "Normativa CDMX",
     href: "/normativa-cdmx",
     sub: "NOM-002, NOM-154 y leyes",
-    label: "Normativa",
+    label: "Normativa", indice: "Normativa CDMX",
     children: [
       {text: "NOM-002-STPS-2010", href: "/normativa-cdmx/nom-002-stps"},
       {text: "NOM-154-SCFI-2005", href: "/normativa-cdmx/nom-154-scfi"},
@@ -71,7 +71,7 @@ export const NAV = [
     text: "Soluciones por inmueble",
     href: "/soluciones",
     sub: "Oficinas, cocinas y naves",
-    label: "Soluciones",
+    label: "Soluciones", indice: "Soluciones por inmueble",
     children: [
       {text: "Oficinas y corporativos", href: "/soluciones/oficinas-y-corporativos"},
       {text: "Restaurantes y cocinas", href: "/soluciones/restaurantes-y-cocinas"},
@@ -80,12 +80,12 @@ export const NAV = [
       {text: "Escuelas y guarderías", href: "/soluciones/escuelas-y-guarderias"},
     ],
   },
-  {text: "Guías de decisión", href: "/guias", sub: "10 guías paso a paso", label: "Guías", children: []},
+  {text: "Guías de decisión", href: "/guias", sub: "10 guías paso a paso", label: "Guías", indice: "Guías de decisión", children: []},
   {
     text: "Cobertura en CDMX",
     href: "/cobertura-cdmx",
     sub: "16 alcaldías de la capital",
-    label: "Cobertura",
+    label: "Cobertura", indice: "Cobertura en CDMX",
     children: [],
   },
 ];

@@ -6,5 +6,5 @@ const { enlaces, actual } = Astro.props
 <nav aria-label="Navegación principal">{enlaces.map(n => n.children.length ?
   <details name="secciones" class="categorias"><summary>{n.label}</summary><ul>
     {n.children.map(l => <li><a href={l.href} aria-current={actual === l.href ? 'page' : undefined}>{l.text}</a></li>)}
-    <li><a href={n.href}>{n.text}</a></li></ul>
+    <li><a href={n.href}>{n.indice}</a></li></ul>
   </details> : <a href={n.href} aria-current={actual === n.href ? 'page' : undefined}>{n.label}</a>)}</nav>
