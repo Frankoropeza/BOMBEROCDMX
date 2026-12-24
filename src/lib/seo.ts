@@ -67,7 +67,7 @@ export function nodosPagina(ruta: string, meta: { title: string; description: st
     pagina.mainEntity = lista;
     nodos.push({
       "@type": "ItemList", ...lista,
-      ...(ruta === "/" && { name: "Familias de equipo contra incendio" }),
+      ...(ruta === "/" && { name: "Familias de equipo contra incendio en CDMX" }),
       itemListElement: opciones.lista.map(({ ruta, nombre }, i) => ({
         "@type": "ListItem", position: i + 1, name: nombre, url: new URL(ruta, SITE.url).href,
       })),
@@ -88,4 +88,8 @@ export function nodosPagina(ruta: string, meta: { title: string; description: st
     });
   }
   return nodos;
+}
+
+export function grafo(nodos: Record<string, unknown>[]) {
+  return { '@context': 'https://schema.org', '@graph': nodos };
 }

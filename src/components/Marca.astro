@@ -7,4 +7,4 @@ const logos = import.meta.glob<string>('../assets/marca/*/horizontal-*.svg', {
 const ruta = '../assets/marca/' + SITE.conceptoLogo + '/horizontal-' + (oscuro ? 'oscuro' : 'claro') + '.svg'
 if (!logos[ruta]) throw new Error('Falta el logotipo ' + ruta)
 ---
-<a class="marca" href="/" aria-label="Bombero CDMX"><Fragment set:html={logos[ruta]}/></a>
+<a translate="no" class="marca" href="/" aria-label="Bombero CDMX"><Fragment set:html={logos[ruta]}/></a>

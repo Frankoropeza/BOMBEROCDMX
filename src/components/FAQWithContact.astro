@@ -1,0 +1,13 @@
+---
+import { FAQ_COTIZAR as ficha } from '../config/site'
+import SectionHeading from './SectionHeading.astro'
+import Preguntas from './Preguntas.astro'
+type Props = import('astro/types').ComponentProps<typeof Preguntas>
+---
+<Preguntas {...Astro.props} portada>
+  <SectionHeading slot="heading" modulo="faq"/>
+  <aside slot="contacto" class="resumen"><h3>{ficha.title}</h3><p>{ficha.desc}</p>
+    <ul>{ficha.points.map(p => <li>{p}</li>)}</ul>
+    <a class="btn primario" href={ficha.cta.href}>{ficha.cta.text}</a><p><a href={ficha.link.href}>{ficha.link.text}</a></p>
+  </aside>
+</Preguntas>

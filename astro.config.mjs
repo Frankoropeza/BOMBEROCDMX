@@ -5,5 +5,6 @@ export default defineConfig({
   output: "static",
   trailingSlash: "never",
   build: { format: "file", inlineStylesheets: "never" },
+  vite: { build: { assetsInlineLimit: (file) => file.endsWith(".js") ? false : undefined } },
   devToolbar: { enabled: false },
 });

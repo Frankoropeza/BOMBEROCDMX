@@ -1,14 +1,15 @@
 ---
 import { preguntas } from '../config/catalogo'
-import { serializeJsonLd } from '../lib/seo'
+import { grafo, serializeJsonLd } from '../lib/seo'
 interface Props {
+  portada?: boolean
   enlace?: { frase: string; ruta: string }
   faqId?: string
   titulo?: string
   nodos?: Record<string, unknown>[]
   editorial?: [string, string][] | null
 }
-const { faqId, enlace, nodos, editorial, titulo = "Preguntas frecuentes" } = Astro.props
+const { portada = false, faqId, enlace, nodos, editorial, titulo = "Preguntas frecuentes" } = Astro.props
 const visibles = editorial ?? preguntas
 const faq = {
   '@type': 'FAQPage', '@id': faqId,
@@ -17,9 +18,22 @@ const faq = {
   }))
 }
 const schema = nodos
-  ? { '@context': 'https://schema.org', '@graph': [...nodos, faq] }
+  ? grafo([...nodos, faq])
   : { '@context': 'https://schema.org', ...faq }
 ---
-<section data-fwc-modulo class="preguntas"><div class="wrap bloque"><h2 id="preguntas">{titulo}</h2><slot/>{visibles.map(([q,a]) => <details class="faq__item"><summary class="faq__q">{q}</summary><div class="faq__a">{enlace && a.includes(enlace.frase)
-  ? <>{a.slice(0,a.indexOf(enlace.frase))}<a href={enlace.ruta}>{enlace.frase}</a>{a.slice(a.indexOf(enlace.frase)+enlace.frase.length)}</> : a}</div></details>)}</div></section>
-<script type="application/ld+json" set:html={serializeJsonLd(schema)}/>
+<section data-modulo="faq" data-fwc-modulo class="preguntas">
+  <div class:list={[portada ? "container" : "wrap bloque"]}>
+    <slot name="heading"/>{!portada && <h2 id="preguntas">{titulo}</h2>}
+    <div class:list={[{"dos-columnas":portada}]}><div>
+      {portada && <p>8 preguntas frecuentes · Toca una pregunta para abrir la respuesta</p>}
+      <slot/>
+      {visibles.map(([q,a],i) => <details open={portada && i === 0} class="faq__item">
+        <summary class="faq__q">{q}</summary>
+        <div class="faq__a">{enlace && a.includes(enlace.frase)
+          ? <>{a.slice(0,a.indexOf(enlace.frase))}<a href={enlace.ruta}>{enlace.frase}</a>{a.slice(a.indexOf(enlace.frase)+enlace.frase.length)}</>
+          : a}</div>
+      </details>)}
+    </div><slot name="contacto"/></div>
+  </div>
+  <script type="application/ld+json" set:html={serializeJsonLd(schema)}/>
+</section>

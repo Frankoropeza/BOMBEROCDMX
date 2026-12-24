@@ -7,31 +7,20 @@ import fuentes from '../config/normas-catalogo.json'
 import FormularioCotizacion from '../components/FormularioCotizacion.astro'
 import { SITE } from '../config/site'
 import ServiciosSeccion from '../components/ServiciosSeccion.astro'
-import { familias } from '../config/catalogo'
-import MetasSociales from '../components/MetasSociales.astro'
-import { getImage } from 'astro:assets'
-import fuenteCuerpo from '../assets/fuentes/inter-es-400.woff2?url'
-import fuenteControles from '../assets/fuentes/inter-es-600.woff2?url'
-import fuenteDisplay from '../assets/fuentes/barlow-condensed-es-700.woff2?url'
-import { imagen, tamanosInterior, variantesFoto } from '../lib/imagenes'
+import BaseLayout from '../layouts/BaseLayout.astro'
 import { fotoSocial, rutaSocial } from '../lib/foto-social'
 import { buildMeta, nodosPagina } from '../lib/seo'
-import HeaderSitio from '../components/HeaderSitio.astro'
 import CabeceraInterior from '../components/CabeceraInterior.astro'
 import AsideConsulta from '../components/AsideConsulta.astro'
 import Icono from '../components/Icono.astro'
-import IconosMarca from '../components/IconosMarca.astro'
 import FamiliaCatalogo from '../components/FamiliaCatalogo.astro'
-import Foto from '../components/Foto.astro'
 import CierreEditorial from '../components/CierreEditorial.astro'
-import BarraContacto from '../components/BarraContacto.astro'
 import AmpliacionExtintores from "../components/ampliaciones/Extintores.astro"
 import GuiaNormativa from "../components/GuiaNormativa.astro"
 import RequisitosNom from '../components/RequisitosNom.astro'
-import '../styles/sitio.css'
 
 export function getStaticPaths() {
-  return publicables().map(entrada => ({params:{ruta:entrada.ruta.slice(1) || undefined}, props:{entrada}}))
+  return publicables().filter(p => p.ruta !== '/').map(entrada => ({params:{ruta:entrada.ruta.slice(1) || undefined}, props:{entrada}}))
 }
 const { entrada } = Astro.props
 const ampliaciones = import.meta.glob<Pick<import('astro').MarkdownInstance<Record<string, unknown>>, 'Content' | 'getHeadings'>>('../components/ampliaciones/*.md', { eager: true })
@@ -40,7 +29,7 @@ const documento = ampliaciones[`../components/ampliaciones/${claveAmpliacion}.md
 const Ampliacion = documento?.Content
 const meta = buildMeta(entrada.ruta, entrada.modulos!, entrada.descripcion!)
 const ficha = fichas.find(f => f.ruta === entrada.ruta)
-const portada = entrada.ruta === '/'
+
 const recarga = '/servicios/recarga-y-mantenimiento-de-extintores'
 const norma = '/normativa-cdmx/nom-154-scfi'
 const paginas = publicables()
@@ -48,7 +37,6 @@ const fichaCatalogo = entrada.preview?.familia || entrada.ruta === '/extintores'
 const disponibles = new Set(paginas.map(e => e.ruta))
 const h2 = entrada.preview?.secciones ?? []
 const relacionados = (entrada.preview?.enlaces ?? []).filter(([ruta]) => disponibles.has(ruta))
-const institucionales = ['/nosotros', '/cotizar', '/preguntas-frecuentes', '/cobertura-cdmx']
 const cotizar = entrada.ruta === '/cotizar'
 const esArticulo = entrada.ruta.startsWith('/guias/')
 const indice = ['/normativa-cdmx', '/soluciones', '/guias'].includes(entrada.ruta)
@@ -65,7 +53,7 @@ const secundario = ficha ? [ficha.servicio, paginas.find(p => p.ruta === ficha.s
   : entrada.ruta === '/catalogo' ? ['/servicios','Servicios contra incendio'] : ['/catalogo','Catálogo de equipo'])
 const pasos = ['paso-1-inmueble','paso-2-area','paso-3-equipo','paso-4-cantidades','paso-5-documentos']
 const migas: { ruta: string; nombre: string }[] = []
-if (!portada) migas.push({ ruta: '/', nombre: SITE.nombreSocial })
+migas.push({ ruta: '/', nombre: SITE.nombreSocial })
 if ((fichaCatalogo || ficha) && entrada.ruta !== '/catalogo' && disponibles.has('/catalogo'))
   migas.push({ ruta: '/catalogo', nombre: 'Catálogo de equipo' })
 const superior = paginas.find(p => p.ruta !== '/' && p.ruta === entrada.ruta.slice(0, entrada.ruta.lastIndexOf('/')))
@@ -77,13 +65,11 @@ if (superior) {
   const nombre = fichaCatalogo ? nombreFicha(superior) : superior.ruta === '/servicios' ? 'Servicios contra incendio' : superior.consulta
   migas.push({ ruta: superior.ruta, nombre })
 }
-if (!portada) migas.push({ ruta: entrada.ruta, nombre: fichaCatalogo ? nombreFicha(entrada) : entrada.consulta })
+migas.push({ ruta: entrada.ruta, nombre: fichaCatalogo ? nombreFicha(entrada) : entrada.consulta })
 const esFamilia = (p: typeof entrada) => p.ruta !== '/catalogo' && p.ruta.lastIndexOf('/') === 0 && (p.ruta === '/extintores' || !!p.preview?.familia)
 const coleccion = indice || indiceServicios || entrada.ruta === '/catalogo' || esFamilia(entrada)
 const elementos = entrada.ruta === '/catalogo' ? paginas.filter(esFamilia) : paginas.filter(p => p.ruta.startsWith(entrada.ruta + '/'))
-const lista = portada
-  ? familias.filter(f => disponibles.has('/'+f.id)).map(f => ({ ruta: '/'+f.id, nombre: f.nombre }))
-  : coleccion ? elementos.map(p => ({ ruta: p.ruta, nombre: fichaCatalogo ? nombreFicha(p) : p.consulta })) : []
+const lista = coleccion ? elementos.map(p => ({ ruta: p.ruta, nombre: fichaCatalogo ? nombreFicha(p) : p.consulta })) : []
 const nodos = nodosPagina(entrada.ruta, meta, { migas, lista, coleccion, encabezado: entrada.consulta })
 const social = fotoSocial(entrada)
 if (ficha) {
@@ -100,9 +86,6 @@ if (ficha) {
   })
 }
 const hijas = fichas.filter(f => f.familiaPadre === entrada.ruta && disponibles.has(f.ruta))
-const fotoPrioritaria = social && await getImage({
-  ...variantesFoto(imagen(social.direccion, social.nombre).src, true), format: 'avif',
-})
 const agentes = [
   ['Polvo químico seco (PQS)', 'La clasificación depende de la formulación. Un equipo marcado ABC contempla sólidos combustibles, líquidos inflamables y equipo eléctrico energizado.'],
   ['Dióxido de carbono (CO₂)', 'Se usa en equipos clasificados para fuegos B y C. Comprueba las clases indicadas en la etiqueta.'],
@@ -110,36 +93,9 @@ const agentes = [
   ['Agentes limpios', 'La aplicación depende del agente y del modelo. Revisa las clases de fuego indicadas en la etiqueta.'],
 ]
 ---
-<!doctype html>
-<html lang="es-MX"><head>
-  <meta charset="utf-8"/><meta name="viewport" content="width=device-width,initial-scale=1"/>
-  {fotoPrioritaria && <link rel="preload" as="image" type="image/avif" imagesrcset={fotoPrioritaria.srcSet.attribute} imagesizes={portada ? '100vw' : tamanosInterior} fetchpriority="high"/>}
-  {[fuenteDisplay, fuenteCuerpo, fuenteControles].map(href => <link rel="preload" as="font" href={href} type="font/woff2" crossorigin/>)}
-  <MetasSociales {...meta} imagen={rutaSocial(social)} alt={social && imagen(social.direccion, social.nombre).alt} articulo={guia || esArticulo}/>
-  <IconosMarca/><title>{meta.title}</title><meta name="description" content={meta.description}/>
-  <link rel="canonical" href={meta.canonical}/>
-</head><body class:list={[{portada}]}>
-<HeaderSitio actual={entrada.ruta} {paginas}/>
-<main>
-{portada ? <>
-  <section class="hero"><div class="foto-hero"><Foto direccion="d2" nombre="hero" sizes="100vw"/></div>
-    <div class="wrap"><span class="etiqueta"><Icono nombre="util-ubicacion-cdmx"/>Ciudad de México · 16 alcaldías</span><h1>{entrada.consulta}</h1><p>{entrada.contenido}</p><div class="acciones"><a class="btn primario" href="/catalogo">Catálogo de equipo</a><a class="btn secundario" href="/cotizar">Preparar cotización</a></div></div>
-  </section>
-  <section class="wrap bloque"><h2>{h2[0]}</h2><div class="familias">
-    {familias.map((f,i) => <article><Foto direccion="d1" nombre={'fam-' + (i+1)} sizes="(max-width:600px) 92vw, (max-width:900px) 45vw, 22vw"/>
-      <Icono ruta={'/'+f.id}/><h3>{disponibles.has('/'+f.id) ? <a href={'/'+f.id}>{f.nombre}</a> : f.nombre}</h3><p>{f.detalle}</p></article>)}
-  </div>
-    <div class="aplicaciones"><section><h2>{h2[1]}</h2><p>Para un inmueble, distingue la detección de humo y la alarma, la señalización de protección civil y los extintores para las clases de fuego previstas.</p></section>
-    <section><h2>{h2[2]}</h2><p>El equipo para bomberos incluye trajes estructurales, cascos y equipos de respiración autónoma. Las brigadas de primeros auxilios cuentan con otra familia de equipo, como botiquines y camillas.</p></section></div>
-  </section>
-  <section class="panel"><div class="wrap bloque"><h2>{h2[4]}</h2>
-    <p>Qué pedir al prestador y cómo identificar el servicio en la etiqueta.</p>
-    {disponibles.has(norma) && <a href={norma}>Guía de la NOM-154-SCFI-2005</a>}
-  </div></section>
-  <ServiciosSeccion titulo={h2[3]}/>
-  <CierreEditorial {entrada} {relacionados} {disponibles} canonical={meta.canonical} {nodos}/>
-</> : <div class="wrap interior">
-  <CabeceraInterior {entrada} {migas} {guia} {secundario} badges={ficha?.badges}/>
+<BaseLayout {entrada} {migas}>
+<div class="wrap interior">
+  <CabeceraInterior {entrada} {guia} {secundario} badges={ficha?.badges}/>
   <div class:list={[{'con-lateral': guia || esServicio}]}>
   {(guia || esServicio) && <AsideConsulta {guia} titulos={h2} encabezados={guia ? documento?.getHeadings().filter(h => h.depth === 2) : undefined} normaEspecial={entrada.ruta === norma} relacionado={secundario}/>}
   <div class="principal">
@@ -196,9 +152,5 @@ const agentes = [
   </article>}
   <CierreEditorial {entrada} {relacionados} {disponibles} canonical={meta.canonical} {nodos}/>
   </div></div>
-</div>}
-
-</main><footer><div class="wrap">BOMBERO CDMX · Ciudad de México
-  <nav aria-label="Guías e información del sitio">{paginas.filter(p => ['/guias','/normativa-cdmx','/soluciones', ...institucionales].includes(p.ruta)).map(p => <a href={p.ruta}>{p.consulta}</a>)}</nav></div></footer>
-{!cotizar && <BarraContacto/>}
-</body></html>
+</div>
+</BaseLayout>

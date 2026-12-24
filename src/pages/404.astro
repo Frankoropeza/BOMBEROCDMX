@@ -1,6 +1,6 @@
 ---
 import '../styles/sitio.css'
-import { nodosPagina, serializeJsonLd } from '../lib/seo'
+import { grafo, nodosPagina, serializeJsonLd } from '../lib/seo'
 import MetasSociales from '../components/MetasSociales.astro'
 import { esPreview } from '../lib/rutas'
 import IconosMarca from '../components/IconosMarca.astro'
@@ -8,7 +8,7 @@ import BarraContacto from '../components/BarraContacto.astro'
 const title = esPreview ? 'Página no encontrada | BOMBERO CDMX' : 'Error 404 | Página no encontrada | BOMBERO CDMX'
 const description = 'Error 404. Página no encontrada en BOMBERO CDMX.'
 const ruta = '/404'
-const schema = { '@context': 'https://schema.org', '@graph': nodosPagina(ruta, {title, description}) }
+const schema = grafo(nodosPagina(ruta, {title, description}))
 ---
 <!doctype html><html lang="es-MX"><head><meta charset="utf-8"/><meta name="viewport" content="width=device-width"/>{esPreview && <meta name="robots" content="noindex"/>}<IconosMarca/><title>{title}</title>
 <MetasSociales {title} {description}/>

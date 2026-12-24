@@ -1,0 +1,7 @@
+---
+import { RAZONES } from '../config/site'
+import SectionHeading from './SectionHeading.astro'
+---
+<section data-modulo="razones" class="section"><div class="container"><SectionHeading modulo="razones"/>
+  <ul class="reticula">{RAZONES.map(p => <li class="criterio"><h3><a href={p.href}>{p.text}</a></h3><p>{p.desc}</p></li>)}</ul>
+</div></section>

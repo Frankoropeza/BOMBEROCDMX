@@ -11,7 +11,7 @@
     "preview": "astro preview",
     "check:demo": "node scripts/check-demo.mjs",
     "prebuild": "node scripts/prebuild.mjs",
-    "build": "node scripts/check-contrast.mjs && astro check && node scripts/compilar.mjs && node scripts/check-url-shape.mjs",
+    "build": "node scripts/check-demo.mjs && node scripts/escala-fluida.mjs && node scripts/check-contrast.mjs && astro check && node scripts/compilar.mjs && node scripts/check-url-shape.mjs && node scripts/check-a11y.mjs && node scripts/conformance.mjs",
     "postbuild": "node scripts/check-regresiones.mjs && node scripts/check-dist-content.mjs && node scripts/check-links.mjs && node scripts/check-seo.mjs && node scripts/check-anclas.mjs && node scripts/check-faq.mjs && node scripts/check-articulos.mjs && node scripts/check-duplicacion.mjs --strict && node scripts/check-codigo.mjs && node scripts/check-cifras.mjs && node scripts/check-seo-titulos.mjs && node scripts/check-estandares.mjs && node scripts/gates/comprobar.mjs && node scripts/check-redirects.mjs && node --test scripts/gates/contratos.test.mjs && node scripts/build-id.mjs"
   },
   "dependencies": {
@@ -35,7 +35,8 @@
     "yaml": "2.9.1"
   },
   "overrides": {
-    "fast-xml-parser": "^5.12.1"
+    "fast-xml-parser": "^5.12.1",
+    "domutils": "4.1.2"
   },
   "devDependencies": {
     "axe-core": "^4.14.1"

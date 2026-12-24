@@ -5,12 +5,11 @@ import { tamanosInterior } from '../lib/imagenes'
 import Foto from './Foto.astro'
 interface Props {
   entrada: Entrada
-  migas: { ruta: string; nombre: string }[]
   secundario: string[]
   badges?: string[]
   guia: boolean
 }
-const { entrada, migas, secundario, guia, badges } = Astro.props
+const { entrada, secundario, guia, badges } = Astro.props
 const textoSecundario = secundario[0] === '/servicios/recarga-y-mantenimiento-de-extintores' ? 'Recarga de extintores' : secundario[1]
 const etiquetaSecundaria = entrada.ruta.startsWith('/guias/')
   ? textoSecundario.charAt(0).toLocaleUpperCase('es-MX') + textoSecundario.slice(1)
@@ -23,9 +22,6 @@ const etiqueta = badges ? 'Ficha técnica' : guia ? 'Guía normativa' : entrada.
 const cotizar = entrada.ruta === '/cotizar'
 ---
 <section class:list={['cabecera-interior', {'sin-foto': !foto}]}>
-  <nav class="migas" aria-label="Ruta de navegación"><ol>
-    {migas.map((m,i) => i === migas.length - 1 ? <li aria-current="page">{m.nombre}</li> : <li><a href={m.ruta}>{m.nombre}</a></li>)}
-  </ol></nav>
   <div class="hero-dividido">
     <div><span class="etiqueta"><Icono ruta={entrada.ruta}/>{etiqueta} · CDMX</span><h1>{entrada.consulta}</h1>{badges && <ul class="datos-equipo">{badges.map(t => <li>{t}</li>)}</ul>}<p class="intro">{entrada.contenido}</p>
       <div class="acciones">
@@ -42,6 +38,6 @@ const cotizar = entrada.ruta === '/cotizar'
 </section>
 <style>
 .datos-equipo { display:flex; flex-wrap:wrap; gap:8px; list-style:none; padding:0 }
-.datos-equipo li { padding:5px 9px; border:1px solid #cbd5e1; border-radius:4px; font-size:.875rem }
-.cabecera-interior:has(.datos-equipo) .foto-interior :global(img) { aspect-ratio:4/3; object-fit:contain; background:#f8fafc }
+.datos-equipo li { padding:5px 9px; border:1px solid var(--dark-muted); border-radius:4px; font-size:.875rem }
+.cabecera-interior:has(.datos-equipo) .foto-interior :global(img) { aspect-ratio:4/3; object-fit:contain; background:var(--c-surface) }
 </style>

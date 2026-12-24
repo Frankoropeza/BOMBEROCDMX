@@ -1,7 +1,7 @@
 ---
 import BarraContacto from './BarraContacto.astro'
 import { CONTACT } from '../config/site'
-import { numero, tieneNap } from '../lib/contacto'
+import { waUrl, numero, tieneNap } from '../lib/contacto'
 interface Props { contacto?: { razonSocial: string; direccion: string; telefono: string; whatsapp: string; email: string } }
 const { contacto = CONTACT } = Astro.props
 const wa = numero(contacto.whatsapp)
@@ -11,7 +11,7 @@ const correo = /^[^\s@?&#]+@[^\s@?&#]+\.[a-z]{2,}$/i.test(contacto.email) ? cont
   <h2>Solicitud de cotización</h2>
   <BarraContacto contacto={contacto} ubicacion="cotizacion"/>
   {correo && <p><a href={'mailto:' + correo}>Cotización por correo</a></p>}
-  {wa && <form method="get" action={'https://wa.me/' + wa}>
+  {wa && <form method="get" action={waUrl(wa)}>
     <label>Equipo o servicio, cantidades y área del inmueble
       <textarea name="text" required></textarea>
     </label>

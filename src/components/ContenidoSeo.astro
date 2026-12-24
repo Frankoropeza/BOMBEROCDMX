@@ -1,0 +1,17 @@
+---
+import { CONTENIDO_PORTADA as contenido } from '../config/site'
+import SectionHeading from './SectionHeading.astro'
+function partes(texto:string) {
+  return texto.split(/(\[[^\]]+\]\(\/[a-z0-9/-]+\)|\*\*[^*]+\*\*)/g).map(parte => {
+    const enlace = parte.match(/^\[([^\]]+)\]\((\/[a-z0-9/-]+)\)$/)
+    if (enlace) return { texto: enlace[1], href: enlace[2] }
+    return parte.startsWith('**') ? { fuerte: parte.slice(2,-2) } : { texto: parte }
+  })
+}
+---
+<section data-modulo="contenido" class="section"><div class="container"><SectionHeading modulo="contenido"/>
+  <div class="dos-columnas"><div>{contenido.bloques.map(b => <article><h3>{b.title}</h3>
+    <p>{partes(b.body).map(s => s.href ? <a href={s.href}>{s.texto}</a> : s.fuerte ? <strong>{s.fuerte}</strong> : s.texto)}</p>
+  </article>)}</div>
+  <aside class="resumen"><p class="kicker">{contenido.etiqueta}</p><h3>{contenido.titulo}</h3><ul>{contenido.puntos.map(p => <li><strong>{p.title}</strong> — {p.desc}</li>)}</ul><a href={contenido.link.href}>{contenido.link.text}</a></aside></div>
+</div></section>

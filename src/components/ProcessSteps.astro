@@ -1,0 +1,7 @@
+---
+import { PROCESO } from '../config/site'
+import SectionHeading from './SectionHeading.astro'
+---
+<section data-modulo="proceso" class="section"><div class="container"><SectionHeading modulo="proceso"/>
+  <ol class="reticula">{PROCESO.map(p => <li class="criterio"><h3><a href={p.href}>{p.text}</a></h3><p>{p.desc}</p></li>)}</ol>
+</div></section>

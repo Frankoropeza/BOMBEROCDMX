@@ -6,12 +6,13 @@ interface Props {
   direccion: string
   nombre: string
   sizes: string
+  diferida?: boolean
   prioritaria?: boolean
 }
 
 const { direccion, nombre, sizes, prioritaria = false } = Astro.props
 const foto = imagen(direccion, nombre)
-const prioridadAlta = prioritaria || nombre === 'hero'
+const prioridadAlta = !Astro.props.diferida && (prioritaria || nombre === 'hero')
 const variantes = variantesFoto(foto.src, prioridadAlta)
 const loading = prioridadAlta ? 'eager' : 'lazy'
 const fetchpriority = prioridadAlta ? 'high' : 'auto'
@@ -22,6 +23,7 @@ const fetchpriority = prioridadAlta ? 'high' : 'auto'
   formats={['avif']}
   fallbackFormat="webp"
   {sizes}
+  decoding="async"
   {loading}
   {fetchpriority}
   data-origen={foto.origen}

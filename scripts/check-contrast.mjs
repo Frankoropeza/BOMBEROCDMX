@@ -52,7 +52,7 @@ for (const [fg, bg, min] of PARES) {
     fallos++;
   }
 }
-const referencias = readFileSync('src/styles/referencia.css','utf8');
+const referencias = css;
 let paresMuestras = 0;
 for (const d of ['d1','d2','d3']) {
   const bloque = referencias.match(new RegExp('^\\.' + d + '\\s*\\{([^}]+)\\}', 'm'))?.[1] ?? '';

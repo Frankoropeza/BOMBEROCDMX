@@ -1,7 +1,8 @@
 ---
 import { direcciones, esPreview } from '../../lib/rutas'
+import { colorMarca } from '../../lib/color-marca'
 import { SITE } from '../../config/site'
-import { familias } from '../../config/catalogo'
+import { familiasMuestra as familias } from '../../config/catalogo'
 import Foto from '../../components/Foto.astro'
 import CatalogoFichas from '../../components/CatalogoFichas.astro'
 import CatalogoDetalle from '../../components/CatalogoDetalle.astro'
@@ -17,7 +18,7 @@ const titulos = {d1:'Equipo contra incendio',d2:'Equipo para bomberos',d3:'Catá
 const nombre = titulos[direccion]
 ---
 <!doctype html><html lang="es-MX"><head><meta charset="utf-8"/><meta name="viewport" content="width=device-width,initial-scale=1"/>
-<meta name="theme-color" content={direccion === 'd2' ? '#161B22' : direccion === 'd3' ? '#1E293B' : '#FFFFFF'}/><title>{nombre} | Servicios | BOMBERO CDMX</title>
+<meta name="theme-color" content={colorMarca(direccion === 'd2' ? '--dark-surface' : direccion === 'd3' ? '--ref-slate' : '--c-bg')}/><title>{nombre} | Servicios | BOMBERO CDMX</title>
 <meta name="description" content="Equipos y servicios contra incendio de BOMBERO CDMX en la Ciudad de México."/>
 <meta name="robots" content="noindex, follow"/><link rel="canonical" href={new URL(Astro.url.pathname,SITE.url).href}/>
 </head><body class={direccion}>

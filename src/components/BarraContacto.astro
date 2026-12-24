@@ -1,5 +1,5 @@
 ---
-import { numero } from '../lib/contacto'
+import { waUrl, numero } from '../lib/contacto'
 import { CONTACT } from '../config/site'
 interface Props { contacto?: { telefono: string; whatsapp: string }; ubicacion?: "movil" | "cotizacion" }
 const { contacto = CONTACT, ubicacion = "movil" } = Astro.props
@@ -7,7 +7,7 @@ const tel = numero(contacto.telefono)
 const wa = numero(contacto.whatsapp)
 const canales = [
   { href: tel && 'tel:+' + tel, texto: 'Llamar por teléfono' },
-  { href: wa && 'https://wa.me/' + wa, texto: 'Cotizar por WhatsApp' },
+  { href: wa && waUrl(wa), texto: 'Cotizar por WhatsApp' },
 ].filter(canal => canal.href)
 const movil = ubicacion === "movil"
 ---

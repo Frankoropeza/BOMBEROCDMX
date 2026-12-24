@@ -1,4 +1,7 @@
-export const familias = [
+import { FAMILIAS_PORTADA } from './familias-portada.ts';
+export { FAMILIAS_PORTADA };
+
+export const familiasMuestra = [
   {
     nombre: "Extintores",
     id: "extintores",
@@ -22,6 +25,9 @@ export const familias = [
     detalle: "Botiquines y camillas para brigadas de primeros auxilios.",
   },
 ] as const;
+export const familias = FAMILIAS_PORTADA.map(f => ({
+  id: f.href.slice(1), nombre: f.title, detalle: f.blurb,
+}));
 export const servicios = [
   "Asesoría técnica",
   "Mantenimiento SCBA",
@@ -38,7 +44,7 @@ export const preguntas = [
   ["¿Dónde se ofrecen los servicios?", "En la Ciudad de México."],
   [
     "¿Qué familias de equipo incluye el catálogo?",
-    familias.map((f) => f.nombre).join(", ") + ".",
+    familiasMuestra.map((f) => f.nombre).join(", ") + ".",
   ],
   [
     "¿Qué servicios hay para extintores?",

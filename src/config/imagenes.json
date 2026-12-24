@@ -1,332 +1,86 @@
 {
-  "d1/hero": {
-    "alt": "Técnico de seguridad industrial con gafas protectoras revisando la válvula y el manómetro de un extintor rojo montado en muro blanco",
-    "origen": "ia",
-    "licencia": "generada-para-BOMBEROCDMX"
-  },
-  "d1/fam-1": {
-    "alt": "Dos extintores rojos portátiles de distinto tamaño instalados con soporte en muro de concreto claro dentro de un pasillo corporativo",
-    "origen": "ia",
-    "licencia": "generada-para-BOMBEROCDMX"
-  },
-  "d1/fam-2": {
-    "alt": "Bombero profesional ajustando el arnés pectoral de su equipo de respiración autónoma con chaquetón estructural beige y casco rojo liso",
-    "origen": "ia",
-    "licencia": "generada-para-BOMBEROCDMX"
-  },
-  "d1/fam-3": {
-    "alt": "Detector de humo fotoeléctrico blanco minimalista con indicador luminoso verde instalado en el plafón liso de una oficina moderna",
-    "origen": "ia",
-    "licencia": "generada-para-BOMBEROCDMX"
-  },
-  "d1/fam-4": {
-    "alt": "Tres integrantes de brigada con chalecos reflejantes rojos inspeccionando un extintor instalado en muro mientras registran la revisión en tabla",
-    "origen": "ia",
-    "licencia": "generada-para-BOMBEROCDMX"
-  },
-  "d2/hero": {
-    "alt": "Bombero con casco oscuro, máscara panorámica de respiración autónoma y traje estructural con reflejantes en ambiente industrial de alto contraste",
-    "origen": "ia",
-    "licencia": "generada-para-BOMBEROCDMX"
-  },
-  "d2/fam-1": {
-    "alt": "Brigadista con casco rojo liso y guantes de carnaza apuntando la manguera de un extintor portátil durante práctica controlada al atardecer",
-    "origen": "ia",
-    "licencia": "generada-para-BOMBEROCDMX"
-  },
-  "d2/fam-2": {
-    "alt": "Dos bomberos con traje estructural oscuro, cascos lisos y equipos de respiración autónoma operando una manguera presurizada en patio de práctica",
-    "origen": "ia",
-    "licencia": "generada-para-BOMBEROCDMX"
-  },
-  "d2/fam-3": {
-    "alt": "Sirena estroboscópica roja encendida junto a una estación manual de alarma lisa conectadas con tubería metálica sobre muro de concreto",
-    "origen": "ia",
-    "licencia": "generada-para-BOMBEROCDMX"
-  },
-  "d2/fam-4": {
-    "alt": "Tres brigadistas con cascos y chalecos rojos lisos operando en línea una manguera contra incendio con boquilla durante capacitación práctica",
-    "origen": "ia",
-    "licencia": "generada-para-BOMBEROCDMX"
-  },
-  "d3/hero": {
-    "alt": "Supervisor de seguridad industrial con casco blanco y chaleco reflejante revisando un gabinete rojo con manguera enrollada y extintor en bodega moderna",
-    "origen": "ia",
-    "licencia": "generada-para-BOMBEROCDMX"
-  },
-  "d3/fam-1": {
-    "alt": "Tres extintores rojos portátiles de capacidades escalonadas con válvula metálica, manómetro en zona verde y manguera negra sobre fondo gris claro",
-    "origen": "ia",
-    "licencia": "generada-para-BOMBEROCDMX"
-  },
-  "d3/fam-2": {
-    "alt": "Conjunto completo de equipo estructural de bombero ordenado sobre fondo claro: chaquetón, pantalón, casco rojo, guantes, botas y respiración autónoma",
-    "origen": "ia",
-    "licencia": "generada-para-BOMBEROCDMX"
-  },
-  "d3/fam-3": {
-    "alt": "Tres dispositivos de detección y alarma montados en línea sobre muro gris claro: detector de humo blanco, sirena estrobo roja y estación manual",
-    "origen": "ia",
-    "licencia": "generada-para-BOMBEROCDMX"
-  },
-  "d3/fam-4": {
-    "alt": "Instructor y dos brigadistas con chalecos reflejantes rojos y gafas protectoras revisando un botiquín rígido y un extintor sobre mesa de práctica",
-    "origen": "ia",
-    "licencia": "generada-para-BOMBEROCDMX"
-  },
-  "catalogo/extintores": {
-    "alt": "Dos extintores rojos portátiles de distinto tamaño montados en muro gris claro de oficina moderna con manómetro en verde y manguera negra",
-    "origen": "ia",
-    "licencia": "generada-para-BOMBEROCDMX"
-  },
-  "catalogo/recarga-extintores": {
-    "alt": "Técnico con gafas transparentes revisando la válvula metálica y el manómetro de un extintor rojo sobre mesa ordenada de taller luminoso",
-    "origen": "ia",
-    "licencia": "generada-para-BOMBEROCDMX"
-  },
-  "catalogo/extintores-pqs": {
-    "alt": "Extintor portátil rojo de polvo químico seco instalado en soporte de pared blanca con válvula metálica, manómetro en verde y manguera sujeta",
-    "origen": "ia",
-    "licencia": "generada-para-BOMBEROCDMX"
-  },
-  "catalogo/extintores-co2-clase-k": {
-    "alt": "Extintor rojo de bióxido de carbono sin manómetro con corneta difusora negra junto a un extintor plateado liso clase K con lanza metálica",
-    "origen": "ia",
-    "licencia": "generada-para-BOMBEROCDMX"
-  },
-  "catalogo/extintores-agentes-limpios": {
-    "alt": "Extintor portátil de cilindro metálico gris claro con manómetro y manguera montado en columna blanca junto a racks de servidores limpios",
-    "origen": "ia",
-    "licencia": "generada-para-BOMBEROCDMX"
-  },
-  "catalogo/catalogo": {
-    "alt": "Estantería técnica gris clara en sala luminosa con casco rojo liso, botiquín rígido, tres extintores portátiles y manguera enrollada con acoples",
-    "origen": "ia",
-    "licencia": "generada-para-BOMBEROCDMX"
-  },
-  "catalogo/equipo-para-bomberos": {
-    "alt": "Bombero profesional con chaquetón estructural beige de bandas reflejantes y casco rojo liso con visera revisando sus guantes en estación luminosa",
-    "origen": "ia",
-    "licencia": "generada-para-BOMBEROCDMX"
-  },
-  "catalogo/trajes-y-cascos": {
-    "alt": "Casillero metálico ventilado con chaquetón y pantalón estructural beige de bombero, tirantes, casco rojo liso y botas negras con puntera amarilla",
-    "origen": "ia",
-    "licencia": "generada-para-BOMBEROCDMX"
-  },
-  "catalogo/respiracion-autonoma-scba": {
-    "alt": "Equipo de respiración autónoma con cilindro amarillo, arnés negro, manómetro y máscara panorámica conectada con manguera sobre mesa metálica",
-    "origen": "ia",
-    "licencia": "generada-para-BOMBEROCDMX"
-  },
-  "catalogo/deteccion-y-alarma": {
-    "alt": "Pasillo corporativo luminoso con detector de humo blanco instalado en el plafón y estación manual roja junto a sirena estrobo en el muro",
-    "origen": "ia",
-    "licencia": "generada-para-BOMBEROCDMX"
-  },
-  "catalogo/senalizacion-proteccion-civil": {
-    "alt": "Señalamiento verde fotoluminiscente puramente pictográfico con silueta y flecha direccional montado en muro blanco junto a puerta con barra antipánico",
-    "origen": "ia",
-    "licencia": "generada-para-BOMBEROCDMX"
-  },
-  "catalogo/lamparas-de-emergencia": {
-    "alt": "Lámpara de emergencia LED blanca de doble faro direccional encendida en lo alto de un muro gris claro de escalera moderna limpia",
-    "origen": "ia",
-    "licencia": "generada-para-BOMBEROCDMX"
-  },
-  "catalogo/hidrantes-y-mangueras": {
-    "alt": "Manguera contra incendio blanca enrollada con acoples y boquilla regulable de bronce junto a una válvula angular sobre mesa gris clara",
-    "origen": "ia",
-    "licencia": "generada-para-BOMBEROCDMX"
-  },
-  "catalogo/gabinetes": {
-    "alt": "Gabinete metálico rojo liso con puerta de cristal transparente sobre muro de concreto mostrando manguera blanca enrollada y válvula interior de bronce",
-    "origen": "ia",
-    "licencia": "generada-para-BOMBEROCDMX"
-  },
-  "catalogo/brigadas-y-primeros-auxilios": {
-    "alt": "Dos integrantes de brigada con chalecos reflejantes rojos lisos revisando un botiquín rígido rojo abierto y una lista en pasillo luminoso",
-    "origen": "ia",
-    "licencia": "generada-para-BOMBEROCDMX"
-  },
-  "catalogo/botiquines-y-camillas": {
-    "alt": "Camilla rígida naranja de rescate con correas negras e inmovilizador lateral apoyada junto a un botiquín rígido rojo sobre banca gris clara",
-    "origen": "ia",
-    "licencia": "generada-para-BOMBEROCDMX"
-  },
-  "catalogo/servicios": {
-    "alt": "Dos especialistas técnicos con gafas de seguridad revisando un extintor rojo portátil y un plano sobre mesa metálica en sala luminosa",
-    "origen": "ia",
-    "licencia": "generada-para-BOMBEROCDMX"
-  },
-  "catalogo/asesoria-tecnica": {
-    "alt": "Especialista en seguridad industrial con gafas revisando un plano arquitectónico sobre mesa luminosa junto a un casco blanco y extintor rojo",
-    "origen": "ia",
-    "licencia": "generada-para-BOMBEROCDMX"
-  },
-  "catalogo/mantenimiento-scba": {
-    "alt": "Técnico con guantes de nitrilo y gafas revisando la válvula de un equipo de respiración autónoma con cilindro amarillo y máscara panorámica",
-    "origen": "ia",
-    "licencia": "generada-para-BOMBEROCDMX"
-  },
-  "catalogo/capacitacion-nfpa": {
-    "alt": "Instructor técnico en aula luminosa mostrando un casco estructural rojo con visera y un chaquetón con bandas reflejantes a tres participantes",
-    "origen": "ia",
-    "licencia": "generada-para-BOMBEROCDMX"
-  },
-  "catalogo/documentacion-para-licitaciones": {
-    "alt": "Escritorio corporativo ordenado con carpetas técnicas grises y rojas lisas, una carpeta abierta con diagrama técnico y un casco blanco",
-    "origen": "ia",
-    "licencia": "generada-para-BOMBEROCDMX"
-  },
-  "catalogo/post-venta": {
-    "alt": "Técnico de soporte con uniforme azul marino y gafas revisando un detector de humo blanco junto a un extintor rojo sobre banco ordenado",
-    "origen": "ia",
-    "licencia": "generada-para-BOMBEROCDMX"
-  },
-  "catalogo/prueba-hidrostatica": {
-    "alt": "Cilindro rojo de extintor dentro de una jaula metálica de prueba hidrostática conectado a un manómetro analógico observado por un técnico",
-    "origen": "ia",
-    "licencia": "generada-para-BOMBEROCDMX"
-  },
-  "catalogo/instalacion-de-sistemas": {
-    "alt": "Técnico con casco blanco liso y gafas protectoras montando un detector de humo blanco en el plafón de un pasillo corporativo luminoso",
-    "origen": "ia",
-    "licencia": "generada-para-BOMBEROCDMX"
-  },
-  "catalogo/capacitacion-de-brigadas": {
-    "alt": "Instructor y tres brigadistas con chalecos reflejantes rojos lisos practicando la sujeción de un extintor portátil en un patio exterior",
-    "origen": "ia",
-    "licencia": "generada-para-BOMBEROCDMX"
-  },
-  "catalogo/programa-interno-proteccion-civil": {
-    "alt": "Dos especialistas con chalecos neutros y portapapeles en recorrido preventivo junto a puerta antipánico, extintor rojo y señal verde pictográfica",
-    "origen": "ia",
-    "licencia": "generada-para-BOMBEROCDMX"
-  },
-  "catalogo/normativa-cdmx": {
-    "alt": "Carpetas técnicas lisas y portapapeles sobre escritorio luminoso con extintor rojo montado en muro blanco al fondo",
-    "origen": "ia",
-    "licencia": "generada-para-BOMBEROCDMX"
-  },
-  "catalogo/ley-proteccion-civil-cdmx": {
-    "alt": "Pasillo luminoso de edificio corporativo con extintor rojo instalado, señal verde pictográfica de salida y carpeta lisa sobre consola",
-    "origen": "ia",
-    "licencia": "generada-para-BOMBEROCDMX"
-  },
-  "catalogo/establecimientos-mercantiles-cdmx": {
-    "alt": "Acceso interior despejado de local comercial con puerta de barra antipánico, señal verde pictográfica de salida y extintor rojo",
-    "origen": "ia",
-    "licencia": "generada-para-BOMBEROCDMX"
-  },
-  "catalogo/nom-002-stps": {
-    "alt": "Estación contra incendio en centro de trabajo con extintor rojo con manómetro en verde, gabinete metálico liso y detector en techo",
-    "origen": "ia",
-    "licencia": "generada-para-BOMBEROCDMX"
-  },
-  "catalogo/nom-003-segob": {
-    "alt": "Muro interior claro con señal verde pictográfica de ruta de evacuación y señal roja pictográfica de extintor sin texto",
-    "origen": "ia",
-    "licencia": "generada-para-BOMBEROCDMX"
-  },
-  "catalogo/soluciones": {
-    "alt": "Vestíbulo interior moderno y luminoso equipado con extintor rojo montado, lámpara de emergencia LED encendida y señal verde pictográfica",
-    "origen": "ia",
-    "licencia": "generada-para-BOMBEROCDMX"
-  },
-  "catalogo/oficinas-y-corporativos": {
-    "alt": "Pasillo luminoso de oficinas con divisiones de cristal, detector de humo blanco en plafón y extintor rojo instalado en muro",
-    "origen": "ia",
-    "licencia": "generada-para-BOMBEROCDMX"
-  },
-  "catalogo/restaurantes-y-cocinas": {
-    "alt": "Cocina comercial limpia de acero inoxidable con extintor metálico clase K de lanza fina montado en muro de azulejo blanco",
-    "origen": "ia",
-    "licencia": "generada-para-BOMBEROCDMX"
-  },
-  "catalogo/condominios-y-edificios": {
-    "alt": "Área común y estacionamiento techado de edificio residencial con gabinete rojo de manguera contra incendio y extintor en columna",
-    "origen": "ia",
-    "licencia": "generada-para-BOMBEROCDMX"
-  },
-  "catalogo/industria-y-bodegas": {
-    "alt": "Pasillo principal despejado de nave logística luminosa con columna metálica equipada con gabinete rojo de manguera y extintor portátil",
-    "origen": "ia",
-    "licencia": "generada-para-BOMBEROCDMX"
-  },
-  "catalogo/escuelas-y-guarderias": {
-    "alt": "Pasillo escolar vacío y luminoso junto a puerta de aula con extintor rojo en muro, señal verde pictográfica y lámpara de emergencia",
-    "origen": "ia",
-    "licencia": "generada-para-BOMBEROCDMX"
-  },
-  "catalogo/nosotros": {
-    "alt": "Mesa blanca en sala técnica luminosa con extintor rojo con manómetro en verde, casco amarillo de bombero sin escudo y detector de humo",
-    "origen": "ia",
-    "licencia": "generada-para-BOMBEROCDMX"
-  },
-  "catalogo/cotizar": {
-    "alt": "Escritorio de madera clara con plano arquitectónico sin texto, libreta gris lisa, portapapeles en blanco y extintor rojo montado al fondo",
-    "origen": "ia",
-    "licencia": "generada-para-BOMBEROCDMX"
-  },
-  "catalogo/preguntas-frecuentes": {
-    "alt": "Estación de seguridad en muro blanco con extintor rojo en soporte metálico, señal verde pictográfica de salida, botiquín blanco y carpeta lisa",
-    "origen": "ia",
-    "licencia": "generada-para-BOMBEROCDMX"
-  },
-  "catalogo/cobertura-cdmx": {
-    "alt": "Estantería metálica gris en espacio interior luminoso con cuatro extintores rojos idénticos y dos gabinetes metálicos rojos cerrados sin etiquetas",
-    "origen": "ia",
-    "licencia": "generada-para-BOMBEROCDMX"
-  },
-  "catalogo/guia-pqs-co2-agente-limpio": {
-    "alt": "Tres extintores portátiles genéricos alineados sobre piso claro: rojo PQS con manómetro, rojo CO2 con bocina negra sin manómetro y cilindro metálico de agente limpio",
-    "origen": "ia",
-    "licencia": "render-propio"
-  },
-  "catalogo/guia-cuantos-extintores-local": {
-    "alt": "Pasillo comercial moderno y despejado con un extintor rojo liso montado en soporte de muro a altura accesible sin obstrucciones ni textos visibles",
-    "origen": "ia",
-    "licencia": "render-propio"
-  },
-  "catalogo/guia-inspeccion-proteccion-civil": {
-    "alt": "Inspector de seguridad visto de espaldas con chaleco de alta visibilidad sin textos y carpeta revisando el manómetro de un extintor rojo montado en muro",
-    "origen": "ia",
-    "licencia": "render-propio"
-  },
-  "catalogo/guia-pipc-quien-esta-obligado": {
-    "alt": "Escritorio luminoso con plano esquemático de evacuación con flechas verdes y puntos rojos sin textos, carpeta cerrada, casco blanco liso y bolígrafo",
-    "origen": "ia",
-    "licencia": "render-propio"
-  },
-  "catalogo/guia-etiqueta-collarin-extintor": {
-    "alt": "Primer plano técnico de la válvula de bronce, manómetro en zona verde, anillo de seguridad y collarín amarillo liso en el cuello de un extintor rojo",
-    "origen": "ia",
-    "licencia": "render-propio"
-  },
-  "catalogo/guia-brigadas-capacitacion": {
-    "alt": "Tres brigadistas vistos de espaldas con cascos y chalecos de alta visibilidad lisos practicando postura con un extintor rojo en un patio de concreto limpio",
-    "origen": "ia",
-    "licencia": "render-propio"
-  },
-  "catalogo/guia-senalizacion-colores-tamanos": {
-    "alt": "Pasillo de evacuación luminoso con señal verde de ruta con pictograma y flecha sin texto, lámpara LED de dos faros arriba y extintor rojo en muro",
-    "origen": "ia",
-    "licencia": "render-propio"
-  },
-  "catalogo/guia-prueba-hidrostatica-cuando-toca": {
-    "alt": "Taller técnico limpio con banco de prueba hidrostática, manómetros analógicos, mangueras trenzadas y cilindro rojo liso asegurado dentro de jaula metálica",
-    "origen": "ia",
-    "licencia": "render-propio"
-  },
-  "catalogo/guia-rutas-evacuacion-lamparas": {
-    "alt": "Pasillo de evacuación despejado con puerta de emergencia con barra de empuje, señal verde con pictograma y lámpara LED de dos faros encendida",
-    "origen": "ia",
-    "licencia": "render-propio"
-  },
-  "catalogo/guia-extintor-clase-k-cocinas": {
-    "alt": "Cocina industrial limpia de acero inoxidable con freidoras y campana junto a un extintor rojo liso montado en muro al lado de la puerta de salida",
-    "origen": "ia",
-    "licencia": "render-propio"
-  }
+  "d1/hero": {"alt": "Técnico de seguridad industrial con gafas protectoras revisando la válvula y el manómetro de un extintor rojo montado en muro blanco", "origen": "ia", "licencia": "generada-para-BOMBEROCDMX"},
+  "d1/fam-1": {"alt": "Dos extintores rojos portátiles de distinto tamaño instalados con soporte en muro de concreto claro dentro de un pasillo corporativo", "origen": "ia", "licencia": "generada-para-BOMBEROCDMX"},
+  "d1/fam-2": {"alt": "Bombero profesional ajustando el arnés pectoral de su equipo de respiración autónoma con chaquetón estructural beige y casco rojo liso", "origen": "ia", "licencia": "generada-para-BOMBEROCDMX"},
+  "d1/fam-3": {"alt": "Detector de humo fotoeléctrico blanco minimalista con indicador luminoso verde instalado en el plafón liso de una oficina moderna", "origen": "ia", "licencia": "generada-para-BOMBEROCDMX"},
+  "d1/fam-4": {"alt": "Tres integrantes de brigada con chalecos reflejantes rojos inspeccionando un extintor instalado en muro mientras registran la revisión en tabla", "origen": "ia", "licencia": "generada-para-BOMBEROCDMX"},
+  "d2/hero": {"alt": "Bombero con casco oscuro, máscara panorámica de respiración autónoma y traje estructural con reflejantes en ambiente industrial de alto contraste", "origen": "ia", "licencia": "generada-para-BOMBEROCDMX"},
+  "d2/fam-1": {"alt": "Brigadista con casco rojo liso y guantes de carnaza apuntando la manguera de un extintor portátil durante práctica controlada al atardecer", "origen": "ia", "licencia": "generada-para-BOMBEROCDMX"},
+  "d2/fam-2": {"alt": "Dos bomberos con traje estructural oscuro, cascos lisos y equipos de respiración autónoma operando una manguera presurizada en patio de práctica", "origen": "ia", "licencia": "generada-para-BOMBEROCDMX"},
+  "d2/fam-3": {"alt": "Sirena estroboscópica roja encendida junto a una estación manual de alarma lisa conectadas con tubería metálica sobre muro de concreto", "origen": "ia", "licencia": "generada-para-BOMBEROCDMX"},
+  "d2/fam-4": {"alt": "Tres brigadistas con cascos y chalecos rojos lisos operando en línea una manguera contra incendio con boquilla durante capacitación práctica", "origen": "ia", "licencia": "generada-para-BOMBEROCDMX"},
+  "d3/hero": {"alt": "Supervisor de seguridad industrial con casco blanco y chaleco reflejante revisando un gabinete rojo con manguera enrollada y extintor en bodega moderna", "origen": "ia", "licencia": "generada-para-BOMBEROCDMX"},
+  "d3/fam-1": {"alt": "Tres extintores rojos portátiles de capacidades escalonadas con válvula metálica, manómetro en zona verde y manguera negra sobre fondo gris claro", "origen": "ia", "licencia": "generada-para-BOMBEROCDMX"},
+  "d3/fam-2": {"alt": "Conjunto completo de equipo estructural de bombero ordenado sobre fondo claro: chaquetón, pantalón, casco rojo, guantes, botas y respiración autónoma", "origen": "ia", "licencia": "generada-para-BOMBEROCDMX"},
+  "d3/fam-3": {"alt": "Tres dispositivos de detección y alarma montados en línea sobre muro gris claro: detector de humo blanco, sirena estrobo roja y estación manual", "origen": "ia", "licencia": "generada-para-BOMBEROCDMX"},
+  "d3/fam-4": {"alt": "Instructor y dos brigadistas con chalecos reflejantes rojos y gafas protectoras revisando un botiquín rígido y un extintor sobre mesa de práctica", "origen": "ia", "licencia": "generada-para-BOMBEROCDMX"},
+  "catalogo/extintores": {"alt": "Dos extintores rojos portátiles de distinto tamaño montados en muro gris claro de oficina moderna con manómetro en verde y manguera negra", "origen": "ia", "licencia": "generada-para-BOMBEROCDMX"},
+  "catalogo/recarga-extintores": {"alt": "Técnico con gafas transparentes revisando la válvula metálica y el manómetro de un extintor rojo sobre mesa ordenada de taller luminoso", "origen": "ia", "licencia": "generada-para-BOMBEROCDMX"},
+  "catalogo/extintores-pqs": {"alt": "Extintor portátil rojo de polvo químico seco instalado en soporte de pared blanca con válvula metálica, manómetro en verde y manguera sujeta", "origen": "ia", "licencia": "generada-para-BOMBEROCDMX"},
+  "catalogo/extintores-co2-clase-k": {"alt": "Extintor rojo de bióxido de carbono sin manómetro con corneta difusora negra junto a un extintor plateado liso clase K con lanza metálica", "origen": "ia", "licencia": "generada-para-BOMBEROCDMX"},
+  "catalogo/extintores-agentes-limpios": {"alt": "Extintor portátil de cilindro metálico gris claro con manómetro y manguera montado en columna blanca junto a racks de servidores limpios", "origen": "ia", "licencia": "generada-para-BOMBEROCDMX"},
+  "catalogo/catalogo": {"alt": "Estantería técnica gris clara en sala luminosa con casco rojo liso, botiquín rígido, tres extintores portátiles y manguera enrollada con acoples", "origen": "ia", "licencia": "generada-para-BOMBEROCDMX"},
+  "catalogo/equipo-para-bomberos": {"alt": "Bombero profesional con chaquetón estructural beige de bandas reflejantes y casco rojo liso con visera revisando sus guantes en estación luminosa", "origen": "ia", "licencia": "generada-para-BOMBEROCDMX"},
+  "catalogo/trajes-y-cascos": {"alt": "Casillero metálico ventilado con chaquetón y pantalón estructural beige de bombero, tirantes, casco rojo liso y botas negras con puntera amarilla", "origen": "ia", "licencia": "generada-para-BOMBEROCDMX"},
+  "catalogo/respiracion-autonoma-scba": {"alt": "Equipo de respiración autónoma con cilindro amarillo, arnés negro, manómetro y máscara panorámica conectada con manguera sobre mesa metálica", "origen": "ia", "licencia": "generada-para-BOMBEROCDMX"},
+  "catalogo/deteccion-y-alarma": {"alt": "Pasillo corporativo luminoso con detector de humo blanco instalado en el plafón y estación manual roja junto a sirena estrobo en el muro", "origen": "ia", "licencia": "generada-para-BOMBEROCDMX"},
+  "catalogo/senalizacion-proteccion-civil": {"alt": "Señalamiento verde fotoluminiscente puramente pictográfico con silueta y flecha direccional montado en muro blanco junto a puerta con barra antipánico", "origen": "ia", "licencia": "generada-para-BOMBEROCDMX"},
+  "catalogo/lamparas-de-emergencia": {"alt": "Lámpara de emergencia LED blanca de doble faro direccional encendida en lo alto de un muro gris claro de escalera moderna limpia", "origen": "ia", "licencia": "generada-para-BOMBEROCDMX"},
+  "catalogo/hidrantes-y-mangueras": {"alt": "Manguera contra incendio blanca enrollada con acoples y boquilla regulable de bronce junto a una válvula angular sobre mesa gris clara", "origen": "ia", "licencia": "generada-para-BOMBEROCDMX"},
+  "catalogo/gabinetes": {"alt": "Gabinete metálico rojo liso con puerta de cristal transparente sobre muro de concreto mostrando manguera blanca enrollada y válvula interior de bronce", "origen": "ia", "licencia": "generada-para-BOMBEROCDMX"},
+  "catalogo/brigadas-y-primeros-auxilios": {"alt": "Dos integrantes de brigada con chalecos reflejantes rojos lisos revisando un botiquín rígido rojo abierto y una lista en pasillo luminoso", "origen": "ia", "licencia": "generada-para-BOMBEROCDMX"},
+  "catalogo/botiquines-y-camillas": {"alt": "Camilla rígida naranja de rescate con correas negras e inmovilizador lateral apoyada junto a un botiquín rígido rojo sobre banca gris clara", "origen": "ia", "licencia": "generada-para-BOMBEROCDMX"},
+  "catalogo/servicios": {"alt": "Dos especialistas técnicos con gafas de seguridad revisando un extintor rojo portátil y un plano sobre mesa metálica en sala luminosa", "origen": "ia", "licencia": "generada-para-BOMBEROCDMX"},
+  "catalogo/asesoria-tecnica": {"alt": "Especialista en seguridad industrial con gafas revisando un plano arquitectónico sobre mesa luminosa junto a un casco blanco y extintor rojo", "origen": "ia", "licencia": "generada-para-BOMBEROCDMX"},
+  "catalogo/mantenimiento-scba": {"alt": "Técnico con guantes de nitrilo y gafas revisando la válvula de un equipo de respiración autónoma con cilindro amarillo y máscara panorámica", "origen": "ia", "licencia": "generada-para-BOMBEROCDMX"},
+  "catalogo/capacitacion-nfpa": {"alt": "Instructor técnico en aula luminosa mostrando un casco estructural rojo con visera y un chaquetón con bandas reflejantes a tres participantes", "origen": "ia", "licencia": "generada-para-BOMBEROCDMX"},
+  "catalogo/documentacion-para-licitaciones": {"alt": "Escritorio corporativo ordenado con carpetas técnicas grises y rojas lisas, una carpeta abierta con diagrama técnico y un casco blanco", "origen": "ia", "licencia": "generada-para-BOMBEROCDMX"},
+  "catalogo/post-venta": {"alt": "Técnico de soporte con uniforme azul marino y gafas revisando un detector de humo blanco junto a un extintor rojo sobre banco ordenado", "origen": "ia", "licencia": "generada-para-BOMBEROCDMX"},
+  "catalogo/prueba-hidrostatica": {"alt": "Cilindro rojo de extintor dentro de una jaula metálica de prueba hidrostática conectado a un manómetro analógico observado por un técnico", "origen": "ia", "licencia": "generada-para-BOMBEROCDMX"},
+  "catalogo/instalacion-de-sistemas": {"alt": "Técnico con casco blanco liso y gafas protectoras montando un detector de humo blanco en el plafón de un pasillo corporativo luminoso", "origen": "ia", "licencia": "generada-para-BOMBEROCDMX"},
+  "catalogo/capacitacion-de-brigadas": {"alt": "Instructor y tres brigadistas con chalecos reflejantes rojos lisos practicando la sujeción de un extintor portátil en un patio exterior", "origen": "ia", "licencia": "generada-para-BOMBEROCDMX"},
+  "catalogo/programa-interno-proteccion-civil": {"alt": "Dos especialistas con chalecos neutros y portapapeles en recorrido preventivo junto a puerta antipánico, extintor rojo y señal verde pictográfica", "origen": "ia", "licencia": "generada-para-BOMBEROCDMX"},
+  "catalogo/normativa-cdmx": {"alt": "Carpetas técnicas lisas y portapapeles sobre escritorio luminoso con extintor rojo montado en muro blanco al fondo", "origen": "ia", "licencia": "generada-para-BOMBEROCDMX"},
+  "catalogo/ley-proteccion-civil-cdmx": {"alt": "Pasillo luminoso de edificio corporativo con extintor rojo instalado, señal verde pictográfica de salida y carpeta lisa sobre consola", "origen": "ia", "licencia": "generada-para-BOMBEROCDMX"},
+  "catalogo/establecimientos-mercantiles-cdmx": {"alt": "Acceso interior despejado de local comercial con puerta de barra antipánico, señal verde pictográfica de salida y extintor rojo", "origen": "ia", "licencia": "generada-para-BOMBEROCDMX"},
+  "catalogo/nom-002-stps": {"alt": "Estación contra incendio en centro de trabajo con extintor rojo con manómetro en verde, gabinete metálico liso y detector en techo", "origen": "ia", "licencia": "generada-para-BOMBEROCDMX"},
+  "catalogo/nom-003-segob": {"alt": "Muro interior claro con señal verde pictográfica de ruta de evacuación y señal roja pictográfica de extintor sin texto", "origen": "ia", "licencia": "generada-para-BOMBEROCDMX"},
+  "catalogo/soluciones": {"alt": "Vestíbulo interior moderno y luminoso equipado con extintor rojo montado, lámpara de emergencia LED encendida y señal verde pictográfica", "origen": "ia", "licencia": "generada-para-BOMBEROCDMX"},
+  "catalogo/oficinas-y-corporativos": {"alt": "Pasillo luminoso de oficinas con divisiones de cristal, detector de humo blanco en plafón y extintor rojo instalado en muro", "origen": "ia", "licencia": "generada-para-BOMBEROCDMX"},
+  "catalogo/restaurantes-y-cocinas": {"alt": "Cocina comercial limpia de acero inoxidable con extintor metálico clase K de lanza fina montado en muro de azulejo blanco", "origen": "ia", "licencia": "generada-para-BOMBEROCDMX"},
+  "catalogo/condominios-y-edificios": {"alt": "Área común y estacionamiento techado de edificio residencial con gabinete rojo de manguera contra incendio y extintor en columna", "origen": "ia", "licencia": "generada-para-BOMBEROCDMX"},
+  "catalogo/industria-y-bodegas": {"alt": "Pasillo principal despejado de nave logística luminosa con columna metálica equipada con gabinete rojo de manguera y extintor portátil", "origen": "ia", "licencia": "generada-para-BOMBEROCDMX"},
+  "catalogo/escuelas-y-guarderias": {"alt": "Pasillo escolar vacío y luminoso junto a puerta de aula con extintor rojo en muro, señal verde pictográfica y lámpara de emergencia", "origen": "ia", "licencia": "generada-para-BOMBEROCDMX"},
+  "catalogo/nosotros": {"alt": "Mesa blanca en sala técnica luminosa con extintor rojo con manómetro en verde, casco amarillo de bombero sin escudo y detector de humo", "origen": "ia", "licencia": "generada-para-BOMBEROCDMX"},
+  "catalogo/cotizar": {"alt": "Escritorio de madera clara con plano arquitectónico sin texto, libreta gris lisa, portapapeles en blanco y extintor rojo montado al fondo", "origen": "ia", "licencia": "generada-para-BOMBEROCDMX"},
+  "catalogo/preguntas-frecuentes": {"alt": "Estación de seguridad en muro blanco con extintor rojo en soporte metálico, señal verde pictográfica de salida, botiquín blanco y carpeta lisa", "origen": "ia", "licencia": "generada-para-BOMBEROCDMX"},
+  "catalogo/cobertura-cdmx": {"alt": "Estantería metálica gris en espacio interior luminoso con cuatro extintores rojos idénticos y dos gabinetes metálicos rojos cerrados sin etiquetas", "origen": "ia", "licencia": "generada-para-BOMBEROCDMX"},
+  "catalogo/guia-pqs-co2-agente-limpio": {"alt": "Tres extintores portátiles genéricos alineados sobre piso claro: rojo PQS con manómetro, rojo CO2 con bocina negra sin manómetro y cilindro metálico de agente limpio", "origen": "ia", "licencia": "render-propio"},
+  "catalogo/guia-cuantos-extintores-local": {"alt": "Pasillo comercial moderno y despejado con un extintor rojo liso montado en soporte de muro a altura accesible sin obstrucciones ni textos visibles", "origen": "ia", "licencia": "render-propio"},
+  "catalogo/guia-inspeccion-proteccion-civil": {"alt": "Inspector de seguridad visto de espaldas con chaleco de alta visibilidad sin textos y carpeta revisando el manómetro de un extintor rojo montado en muro", "origen": "ia", "licencia": "render-propio"},
+  "catalogo/guia-pipc-quien-esta-obligado": {"alt": "Escritorio luminoso con plano esquemático de evacuación con flechas verdes y puntos rojos sin textos, carpeta cerrada, casco blanco liso y bolígrafo", "origen": "ia", "licencia": "render-propio"},
+  "catalogo/guia-etiqueta-collarin-extintor": {"alt": "Primer plano técnico de la válvula de bronce, manómetro en zona verde, anillo de seguridad y collarín amarillo liso en el cuello de un extintor rojo", "origen": "ia", "licencia": "render-propio"},
+  "catalogo/guia-brigadas-capacitacion": {"alt": "Tres brigadistas vistos de espaldas con cascos y chalecos de alta visibilidad lisos practicando postura con un extintor rojo en un patio de concreto limpio", "origen": "ia", "licencia": "render-propio"},
+  "catalogo/guia-senalizacion-colores-tamanos": {"alt": "Pasillo de evacuación luminoso con señal verde de ruta con pictograma y flecha sin texto, lámpara LED de dos faros arriba y extintor rojo en muro", "origen": "ia", "licencia": "render-propio"},
+  "catalogo/guia-prueba-hidrostatica-cuando-toca": {"alt": "Taller técnico limpio con banco de prueba hidrostática, manómetros analógicos, mangueras trenzadas y cilindro rojo liso asegurado dentro de jaula metálica", "origen": "ia", "licencia": "render-propio"},
+  "catalogo/guia-rutas-evacuacion-lamparas": {"alt": "Pasillo de evacuación despejado con puerta de emergencia con barra de empuje, señal verde con pictograma y lámpara LED de dos faros encendida", "origen": "ia", "licencia": "render-propio"},
+  "catalogo/guia-extintor-clase-k-cocinas": {"alt": "Cocina industrial limpia de acero inoxidable con freidoras y campana junto a un extintor rojo liso montado en muro al lado de la puerta de salida", "origen": "ia", "licencia": "render-propio"},
+  "catalogo/fam-extintores-1": {"alt": "Dos extintores rojos montados en muro de concreto claro: a la izquierda unidad PQS con manómetro en zona verde y manguera, a la derecha unidad de CO2 sin manómetro y con corneta difusora negra", "origen": "ia", "licencia": "generada-para-BOMBEROCDMX"},
+  "catalogo/fam-extintores-2": {"alt": "Extintor metálico de acero inoxidable clase K con manómetro y lanza delgada de rocío montado en muro de azulejo blanco junto a una cocina comercial", "origen": "ia", "licencia": "generada-para-BOMBEROCDMX"},
+  "catalogo/fam-extintores-3": {"alt": "Extintor portátil de agente limpio en cilindro metálico satinado con manómetro y manguera negra instalado en columna blanca frente a racks de servidores", "origen": "ia", "licencia": "generada-para-BOMBEROCDMX"},
+  "catalogo/fam-bomberos-1": {"alt": "Casillero metálico abierto en estación luminosa con conjunto estructural beige de chaquetón y pantalón con bandas reflejantes, casco rojo liso con visera, guantes y botas negras con puntera amarilla", "origen": "ia", "licencia": "generada-para-BOMBEROCDMX"},
+  "catalogo/fam-bomberos-2": {"alt": "Casco estructural rojo liso con visera transparente y cubre-nuca negro colocado sobre banca metálica junto a guantes estructurales de piel y capucha protectora cruda", "origen": "ia", "licencia": "generada-para-BOMBEROCDMX"},
+  "catalogo/fam-bomberos-3": {"alt": "Dos bomberos con trajes estructurales oscuros de franjas reflejantes, cascos rojos lisos con visera y equipos SCBA de cilindro amarillo revisando un acople metálico de manguera en patio exterior", "origen": "ia", "licencia": "generada-para-BOMBEROCDMX"},
+  "catalogo/fam-deteccion-1": {"alt": "Pasillo corporativo luminoso con detector de humo fotoeléctrico blanco en el plafón y estación manual roja junto a sirena estroboscópica roja montadas en el muro", "origen": "ia", "licencia": "generada-para-BOMBEROCDMX"},
+  "catalogo/fam-deteccion-2": {"alt": "Gabinete metálico rojo mate de panel de alarma contra incendio con mirilla oscura, indicadores luminosos verdes y tres tubos conduit galvanizados sobre muro de concreto claro", "origen": "ia", "licencia": "generada-para-BOMBEROCDMX"},
+  "catalogo/fam-deteccion-3": {"alt": "Primer plano de detector térmico redondo blanco con elemento sensor metálico central y ranuras radiales instalado en plafón acústico de pasillo industrial", "origen": "ia", "licencia": "generada-para-BOMBEROCDMX"},
+  "catalogo/fam-senalizacion-1": {"alt": "Descanso de escalera y pasillo de evacuación luminoso con señal verde fotoluminiscente pictográfica de salida, puerta metálica con barra antipánico y lámpara LED de emergencia arriba", "origen": "ia", "licencia": "generada-para-BOMBEROCDMX"},
+  "catalogo/fam-senalizacion-2": {"alt": "Muro blanco de vestíbulo con señal roja cuadrada pictográfica de extintor colocada sobre un extintor rojo montado y señal verde pictográfica de ruta en el muro contiguo", "origen": "ia", "licencia": "generada-para-BOMBEROCDMX"},
+  "catalogo/fam-senalizacion-3": {"alt": "Lámpara de emergencia LED blanca de dos faros direccionales encendidos montada en muro de concreto claro sobre un barandal de acero inoxidable", "origen": "ia", "licencia": "generada-para-BOMBEROCDMX"},
+  "catalogo/fam-hidrantes-1": {"alt": "Gabinete metálico rojo con puerta de cristal transparente montado en columna de concreto mostrando carrete con manguera blanca enrollada, válvula de bronce y pitón regulable", "origen": "ia", "licencia": "generada-para-BOMBEROCDMX"},
+  "catalogo/fam-hidrantes-2": {"alt": "Toma siamesa exterior de bronce cepillado de doble boca con tapones y cadenas conectada a tubería vertical roja sobre fachada de concreto arquitectónico", "origen": "ia", "licencia": "generada-para-BOMBEROCDMX"},
+  "catalogo/fam-hidrantes-3": {"alt": "Estación de hidrante interior con tubería vertical roja y válvula angular de bronce con volante rojo junto a una manguera blanca de 38 mm enrollada y pitón de bronce sobre banca metálica", "origen": "ia", "licencia": "generada-para-BOMBEROCDMX"},
+  "catalogo/fam-brigadas-1": {"alt": "Puesto de primeros auxilios en pasillo luminoso con botiquín rígido rojo abierto mostrando vendajes, gasas y tijeras de trauma junto a camilla rígida naranja con correas negras", "origen": "ia", "licencia": "generada-para-BOMBEROCDMX"},
+  "catalogo/fam-brigadas-2": {"alt": "Dos integrantes de brigada con chalecos reflejantes rojos lisos y cascos blancos revisando las correas negras de una camilla rígida naranja en una sala de capacitación luminosa", "origen": "ia", "licencia": "generada-para-BOMBEROCDMX"},
+  "catalogo/fam-brigadas-3": {"alt": "Estante metálico gris claro con dos chalecos reflejantes rojos doblados, dos cascos blancos lisos, un botiquín rígido rojo cerrado, una linterna LED negra y un silbato metálico", "origen": "ia", "licencia": "generada-para-BOMBEROCDMX"}
 }

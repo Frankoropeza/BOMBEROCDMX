@@ -110,7 +110,7 @@ test("main acepta contacto vacío y rechaza marcadores y NAP no autorizado", asy
 });
 
 test("la barra se renderiza con NAP de prueba y se omite en las páginas sin NAP", async t => {
-  const temporal = await mkdtemp(join(tmpdir(), "bomberocdmx-contacto-"));
+  const temporal = await mkdtemp(join(resolve(".astro"), "bomberocdmx-contacto-"));
   t.after(() => rm(temporal, { recursive: true, force: true }));
   const { build } = await import("astro");
   await build({

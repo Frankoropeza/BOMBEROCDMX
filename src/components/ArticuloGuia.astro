@@ -1,7 +1,7 @@
 ---
 import { getEntry, render } from "astro:content";
 import { execFileSync } from "node:child_process";
-import "../styles/typography.css";
+
 
 interface Props { ruta: string }
 const { ruta } = Astro.props;
@@ -17,7 +17,7 @@ const fecha = execFileSync("git", ["log", "-1", "--format=%cs", "--", "src/conte
     <ul>{headings.filter(h => h.depth === 2).map(h => <li><a href={'#'+h.slug}>{h.text}</a></li>)}
       <li><a href="#preguntas">{guia.data.faqTitulo}</a></li></ul>
   </aside>
-  <article class="principal lectura prosa--medida">
+  <article class="principal lectura prosa prosa--medida">
     <p>Fecha de edición <time datetime={fecha}>{fecha}</time></p>
     <Content/>
   </article>

@@ -1,0 +1,7 @@
+---
+interface Props { migas: { ruta: string; nombre: string }[] }
+const { migas } = Astro.props
+---
+  <nav class="wrap migas" aria-label="Ruta de navegación"><ol>
+    {migas.map((m,i) => i === migas.length - 1 ? <li aria-current="page">{m.nombre}</li> : <li><a href={m.ruta}>{m.nombre}</a></li>)}
+  </ol></nav>

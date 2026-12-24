@@ -9,3 +9,7 @@ export function tieneNap(contacto: Nap) {
   return [contacto.razonSocial, contacto.direccion].every(valor => valor.trim() && !/pendiente/i.test(valor))
     && Boolean(numero(contacto.telefono))
 }
+
+export function waUrl(numeroInternacional: string) {
+  return 'https://wa.me/' + numeroInternacional
+}

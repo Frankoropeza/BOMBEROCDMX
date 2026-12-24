@@ -1,0 +1,44 @@
+---
+import Hero from '../components/Hero.astro'
+import SectionMenu from '../components/SectionMenu.astro'
+import SectionHeading from '../components/SectionHeading.astro'
+import CatalogoFichas from '../components/CatalogoFichas.astro'
+import CatalogoDetalle from '../components/CatalogoDetalle.astro'
+import CategoryCard from '../components/CategoryCard.astro'
+import PorQueElegirnos from '../components/PorQueElegirnos.astro'
+import ProcessSteps from '../components/ProcessSteps.astro'
+import CoberturaSeccion from '../components/CoberturaSeccion.astro'
+import ContenidoSeo from '../components/ContenidoSeo.astro'
+import FAQWithContact from '../components/FAQWithContact.astro'
+import ServiciosSeccion from '../components/ServiciosSeccion.astro'
+import CTABanner from '../components/CTABanner.astro'
+import BaseLayout from '../layouts/BaseLayout.astro'
+import { HERO_PORTADA, GUIAS_PORTADA, NAV } from '../config/site'
+import { FAMILIAS_PORTADA } from '../config/catalogo'
+import { publicables } from '../lib/rutas'
+import { buildMeta, nodosPagina } from '../lib/seo'
+const paginas = publicables()
+const entrada = paginas.find(p => p.ruta === '/')!
+const meta = buildMeta(entrada.ruta, entrada.modulos!, entrada.descripcion!)
+const h2 = entrada.preview!.secciones
+const menu = NAV.map(({href,text,sub}) => ({href,text,sub}))
+const lista = FAMILIAS_PORTADA.map(f => ({ruta:f.href, nombre:f.title}))
+const nodos = nodosPagina('/', meta, {lista, encabezado:entrada.consulta})
+---
+<BaseLayout {entrada}>
+  <Hero {...HERO_PORTADA} badge={HERO_PORTADA.badge} accent={HERO_PORTADA.accent} subtitle={HERO_PORTADA.subtitle} descRight={HERO_PORTADA.descRight}/>
+  <SectionMenu items={menu}/>
+  <CatalogoFichas/>
+  <CatalogoDetalle/>
+  <ServiciosSeccion portada/>
+  <PorQueElegirnos/>
+  <ProcessSteps/>
+  <CoberturaSeccion/>
+  <ContenidoSeo/>
+  <section data-modulo="guias" class="section"><div class="container"><SectionHeading modulo="guias"/><a href="/guias">Guías de decisión en CDMX</a>
+    <ul class="reticula">{GUIAS_PORTADA.map(card => <li><CategoryCard {card}/></li>)}</ul>
+  </div></section>
+  <FAQWithContact editorial={entrada.preview?.faq} titulo={h2.at(-1)} faqId={meta.canonical + '#faq'} {nodos}/>
+  <CTABanner/>
+  <SectionMenu items={menu} cierre/>
+</BaseLayout>

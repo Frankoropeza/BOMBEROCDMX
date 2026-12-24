@@ -1,0 +1,17 @@
+---
+interface Props { badge: string; title: string; accent: string; subtitle: string; descRight: readonly string[]; ctas: readonly (readonly string[])[] }
+const { badge, title, accent, subtitle, descRight, ctas } = Astro.props
+---
+<section data-modulo="hero" class="hero-portada"><div class="container hero__inner">
+  <div><p class="hero-badge">{badge}</p><h1>{title} <span>{accent}</span></h1><p>{subtitle}</p>
+    <div class="acciones">{ctas.map(([href,texto],i) => <a class:list={['btn', i ? 'secundario' : 'primario']} href={href}>{texto}</a>)}</div>
+  </div>
+  <div class="hero__right">{descRight.map(texto => <p>{texto}</p>)}</div>
+</div></section>
+<style>
+.hero-portada { background: var(--c-dark); color: var(--c-on-dark); padding-block: var(--space-fluid-48-80) }
+.hero__inner { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); align-items: center; gap: var(--space-fluid-32-80) }
+h1 { font-size: var(--text-fluid-40-68) }
+h1 span { color: var(--c-primary-on-dark) }
+@media (max-width: 768px) { .hero__inner { grid-template-columns: 1fr } }
+</style>

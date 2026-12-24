@@ -1,0 +1,14 @@
+---
+import { NAV } from '../config/site'
+import Marca from './Marca.astro'
+import Navegacion from './Navegacion.astro'
+interface Props { actual: string; publicadas: Set<string> }
+const { actual } = Astro.props
+const enlaces = NAV.filter(item => Astro.props.publicadas.has(item.href))
+---
+<header><div class="wrap cabecera">
+  <Marca/>
+  <div class="nav-escritorio"><Navegacion {enlaces} {actual}/></div>
+  <a class="btn primario" href="/cotizar" aria-current={actual === '/cotizar' ? 'page' : undefined}><span class="cta-larga">Cotización de equipo</span><span class="cta-corta">Cotizar</span></a>
+  <details class="nav-movil"><summary><span aria-hidden="true">☰</span> <span class="hdr-burger__txt">Menú</span></summary><Navegacion {enlaces} {actual}/></details>
+</div></header>
