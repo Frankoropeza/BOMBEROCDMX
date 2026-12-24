@@ -39,7 +39,7 @@
     "Portátil Gran Carga",
     "Bombero CDMX"
   ],
-  "descripcion": "Revisa el extintor PQS 12 kg portátil gran carga: criterios de la Guía VII NOM-002, colocación a 1.50 m y mantenimiento NOM-154 en Bombero CDMX.",
+  "descripcion": "Extintor PQS 12 kg, portátil de gran carga: criterios de la Guía VII de la NOM-002, colocación a 1.50 m y mantenimiento NOM-154 en Bombero CDMX.",
   "solucion": "/soluciones/industria-y-bodegas",
   "servicio": "/servicios/recarga-y-mantenimiento-de-extintores",
   "claseDeFuego": "Clases (Guía VII.1 orientativa): A, B, C o B, C",
@@ -161,5 +161,13 @@
     "licencia": "render-propio"
   },
   "publicable": true,
-  "fuente": "DATOS-BOMBEROCDMX-F2-L6"
+  "fuente": "DATOS-BOMBEROCDMX-F2-L6",
+  "actualizacion": "2026-12-23",
+  "variantesDescripcion": [
+    [],
+    [
+      "portátil de gran carga"
+    ],
+    []
+  ]
 }

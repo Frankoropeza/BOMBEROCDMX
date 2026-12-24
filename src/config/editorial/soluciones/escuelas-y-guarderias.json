@@ -11,7 +11,7 @@
       "Aulas y Evacuación",
       "Bombero CDMX"
     ],
-    "descripcion": "Orientación de seguridad escuelas CDMX para aulas y evacuación: señalización, lámparas de emergencia, botiquines y brigadas en Bombero CDMX.",
+    "descripcion": "Seguridad en escuelas de CDMX para aulas y evacuación: señalización, lámparas de emergencia, botiquines y brigadas, orientada por Bombero CDMX.",
     "secciones": [
       "Prioridades en planteles escolares: evacuación clara, pasillos libres y prevención",
       "Señalización de rutas de evacuación y lámparas de emergencia en aulas y escaleras",
@@ -99,9 +99,10 @@
   },
   "variantesDescripcion": [
     [
-      "seguridad contra incendio para escuelas en CDMX"
+      "Seguridad en escuelas de CDMX"
     ],
     [],
     []
-  ]
+  ],
+  "actualizacion": "2026-12-22"
 }

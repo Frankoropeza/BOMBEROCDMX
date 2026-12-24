@@ -1,5 +1,7 @@
 ---
 import type { Entrada } from '../lib/rutas'
+import { fichas } from '../lib/rutas'
+import VinculosEditoriales from './VinculosEditoriales.astro'
 import Preguntas from './Preguntas.astro'
 interface Props {
   entrada: Entrada
@@ -9,12 +11,14 @@ interface Props {
   nodos: Record<string, unknown>[]
 }
 const { entrada, relacionados, disponibles, canonical, nodos } = Astro.props
+const producto = fichas.find(f => f.ruta === entrada.ruta)
 const instalacion = '/servicios/instalacion-de-sistemas'
 const norma = '/normativa-cdmx/nom-154-scfi'
 ---
 {relacionados.length > 0 && <nav class="wrap relacionados" aria-label="Páginas relacionadas"><ul>{relacionados.map(([ruta, texto]) => <li><a href={ruta}>{texto}</a></li>)}</ul></nav>}
+<VinculosEditoriales ruta={entrada.ruta}/>
 <Preguntas enlace={entrada.ruta === '/deteccion-y-alarma' && disponibles.has(instalacion)
-  ? { frase: 'instalación de sistemas contra incendio', ruta: instalacion } : undefined} titulo={entrada.preview?.secciones.at(-1)} faqId={canonical + "#faq"} nodos={nodos} editorial={entrada.preview?.faq}>
+  ? { frase: 'instalación de sistemas contra incendio', ruta: instalacion } : undefined} titulo={entrada.preview?.secciones.at(-1) + (producto ? " · " + producto.tipo : "")} faqId={canonical + "#faq"} nodos={nodos} editorial={entrada.preview?.faq}>
   {entrada.ruta === norma && <ul>
     <li>Comprueba el número y la vigencia del dictamen del prestador.</li>
     <li>Coteja el número del dictamen con la etiqueta y revisa el mes y el año del servicio.</li>

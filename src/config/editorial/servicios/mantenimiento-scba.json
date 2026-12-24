@@ -11,7 +11,7 @@
       "Equipos Autónomos",
       "Bombero CDMX"
     ],
-    "descripcion": "Servicio de mantenimiento SCBA CDMX para equipos autónomos de respiración. Qué preparar para la revisión y qué reporte solicitar en Bombero CDMX.",
+    "descripcion": "Mantenimiento de SCBA en CDMX para equipos autónomos de respiración: qué preparar para la revisión y qué reporte solicitar, con Bombero CDMX.",
     "secciones": [
       "Alcance del servicio de mantenimiento SCBA en CDMX",
       "Componentes que se revisan: cilindro, arnés y máscara",
@@ -104,9 +104,10 @@
   },
   "variantesDescripcion": [
     [
-      "mantenimiento SCBA en CDMX"
+      "Mantenimiento de SCBA en CDMX"
     ],
     [],
     []
-  ]
+  ],
+  "actualizacion": "2026-12-22"
 }

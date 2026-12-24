@@ -11,7 +11,7 @@
       "Red Hidráulica",
       "Bombero CDMX"
     ],
-    "descripcion": "Consulta hidrantes y mangueras CDMX para la red hidráulica contra incendio: válvulas, boquillas, acoples y gabinetes técnicos en Bombero CDMX.",
+    "descripcion": "Hidrantes y mangueras en CDMX para la red hidráulica contra incendio: válvulas, boquillas, acoples y gabinetes con criterios técnicos en Bombero CDMX.",
     "faq": [
       [
         "¿Para qué sirve una estación de hidrante con manguera en un inmueble?",
@@ -93,9 +93,10 @@
   },
   "variantesDescripcion": [
     [
-      "hidrantes y mangueras en CDMX"
+      "Hidrantes y mangueras en CDMX"
     ],
     [],
     []
-  ]
+  ],
+  "actualizacion": "2026-12-22"
 }

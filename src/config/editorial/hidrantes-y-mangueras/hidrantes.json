@@ -11,7 +11,7 @@
       "Red Fija CDMX",
       "Bombero CDMX"
     ],
-    "descripcion": "Explora hidrantes y siamesas para red fija CDMX: tomas de pared, conexión de bomberos y criterios orientativos Guía V NOM-002 en Bombero CDMX.",
+    "descripcion": "Hidrantes y siamesas para red fija en CDMX: tomas de pared, conexión de bomberos y criterios orientativos de la Guía V de la NOM-002. Bombero CDMX.",
     "faq": [
       [
         "¿Cómo distingo un hidrante interior de una toma siamesa?",
@@ -90,5 +90,13 @@
       "direccion": "catalogo",
       "nombre": "hidrantes-y-mangueras"
     }
-  }
+  },
+  "actualizacion": "2026-12-23",
+  "variantesDescripcion": [
+    [],
+    [
+      "red fija en CDMX"
+    ],
+    []
+  ]
 }

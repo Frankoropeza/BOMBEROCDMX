@@ -11,7 +11,7 @@
       "Alarma e Incendio",
       "Bombero CDMX"
     ],
-    "descripcion": "Guía de detectores de humo CDMX y sistemas de alarma e incendio para oficinas, comercios e industria. Revisa criterios técnicos en Bombero CDMX.",
+    "descripcion": "Detectores de humo en CDMX y equipos de alarma de incendio para oficinas, comercios e industria: tipos, panel y criterios técnicos en Bombero CDMX.",
     "faq": [
       [
         "¿Qué elementos componen un sistema de detección y alarma contra incendio?",
@@ -94,9 +94,12 @@
   },
   "variantesDescripcion": [
     [
-      "detectores de humo en CDMX"
+      "Detectores de humo en CDMX"
     ],
-    [],
+    [
+      "alarma de incendio"
+    ],
     []
-  ]
+  ],
+  "actualizacion": "2026-12-22"
 }

@@ -11,6 +11,7 @@ import { ficha } from "../schemas/fichas.ts";
 
 export const fichas = ficha.array().parse(Object.values(registros));
 const editoriales = fichas.filter(f => f.publicable).map(f => ({
+  actualizacion: f.actualizacion, variantesDescripcion: f.variantesDescripcion,
   ruta: f.ruta, consulta: f.tipo, estado: "aprobada",
   preview: {
     fuente: f.fuente ?? "DATOS-BOMBEROCDMX-F2-L5", h1: f.h1, resumen: f.usoPrevisto,
@@ -22,6 +23,7 @@ const editoriales = fichas.filter(f => f.publicable).map(f => ({
 import { articulos } from "./articulos.ts";
 
 const guias = articulos.map(g => ({
+  actualizacion: g.actualizacion, publicacion: g.fecha, variantesDescripcion: g.variantesDescripcion,
   ruta: g.ruta, consulta: g.title, estado: "aprobada",
   preview: {
     fuente: g.fuentes.map(f => f.titulo).join(" · "), h1: g.title, resumen: g.apertura,
@@ -73,3 +75,8 @@ export type Direccion = (typeof direcciones)[number];
 export const paginas = publicables();
 export const porRuta = new Map(paginas.map(p => [p.ruta, p]));
 export const disponibles = new Set(porRuta.keys());
+
+const serviciosPublicados = new Set(publicables(manifiesto, false).filter(p => p.ruta.startsWith('/servicios/')).map(p => p.ruta));
+for (const g of articulos) {
+  for (const ruta of g.relatedServices) if (!serviciosPublicados.has(ruta)) throw new Error(g.ruta + ': servicio no publicado ' + ruta);
+}

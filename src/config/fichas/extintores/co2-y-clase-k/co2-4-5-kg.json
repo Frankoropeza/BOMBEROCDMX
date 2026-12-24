@@ -129,10 +129,10 @@
   "servicio": "/servicios/recarga-y-mantenimiento-de-extintores",
   "modulos": [
     "Extintor CO2 4.5 kg",
-    "Riesgo Eléctrico B C",
+    "Fuegos Clase B y C",
     "Bombero CDMX"
   ],
-  "descripcion": "Consulta el extintor CO2 4.5 kg para riesgo eléctrico B C: criterios de selección sin residuo sólido, distancias NOM-002 y mantenimiento. Bombero CDMX.",
+  "descripcion": "Extintor CO2 4.5 kg para fuegos clase B y C: selección sin residuo sólido, distancias de la NOM-002 y mantenimiento, en la ficha de Bombero CDMX.",
   "publicable": true,
   "h1": "Extintor CO2 4.5 kg: ficha técnica para riesgo eléctrico en CDMX",
   "badges": [
@@ -165,5 +165,6 @@
       "/normativa-cdmx/nom-154-scfi",
       "guía de mantenimiento y etiqueta NOM-154-SCFI"
     ]
-  ]
+  ],
+  "actualizacion": "2026-12-23"
 }

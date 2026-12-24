@@ -1,7 +1,10 @@
 ---
 title: "Programa Interno de Protección Civil en CDMX: quién está obligado y qué documentos reunir"
 tripleta: ["Quién Requiere PIPC", "Obligados CDMX", "Bombero CDMX"]
-description: "Verifica quién requiere PIPC entre los obligados CDMX conforme a la Ley de Gestión Integral de Riesgos y trámite SGIRPC 1727 en Bombero CDMX."
+description: "Quién requiere PIPC en CDMX: obligados según la Ley de Gestión Integral de Riesgos y documentos para el trámite SGIRPC 1727. Guía de Bombero CDMX."
+actualizacion: "2026-12-23"
+relatedServices: ["/servicios/programa-interno-proteccion-civil", "/servicios/capacitacion-de-brigadas"]
+variantesDescripcion: [[], ["CDMX: obligados"], []]
 fecha: "2026-12-23"
 grupo: "Protección civil"
 pregunta: "¿Quién está obligado y qué documentos?"

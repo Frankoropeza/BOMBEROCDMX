@@ -11,7 +11,7 @@
       "EPP y Protección",
       "Bombero CDMX"
     ],
-    "descripcion": "Conoce el equipo para bomberos CDMX: EPP y protección estructural, trajes, cascos y respiración autónoma para brigadas e inmuebles en Bombero CDMX.",
+    "descripcion": "Equipo para bomberos en CDMX: EPP y protección estructural con trajes, cascos y equipos de respiración autónoma para brigadas. Catálogo de Bombero CDMX.",
     "faq": [
       [
         "¿Qué piezas integran el equipo de protección personal para bomberos?",
@@ -94,9 +94,10 @@
   },
   "variantesDescripcion": [
     [
-      "equipo para bomberos en CDMX"
+      "Equipo para bomberos en CDMX"
     ],
     [],
     []
-  ]
+  ],
+  "actualizacion": "2026-12-22"
 }

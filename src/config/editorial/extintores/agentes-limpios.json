@@ -11,7 +11,7 @@
       "Salas de Cómputo",
       "Bombero CDMX"
     ],
-    "descripcion": "Información sobre extintores agentes limpios para salas de cómputo y equipo electrónico sensible sin residuos sólidos en la capital con Bombero CDMX.",
+    "descripcion": "Extintores de agentes limpios para salas de cómputo y equipo electrónico sensible: descarga sin residuos sólidos y criterios de uso en Bombero CDMX.",
     "faq": [
       [
         "¿Qué caracteriza a un extintor de agente limpio?",
@@ -94,9 +94,10 @@
   },
   "variantesDescripcion": [
     [
-      "extintores de agentes limpios"
+      "Extintores de agentes limpios"
     ],
     [],
     []
-  ]
+  ],
+  "actualizacion": "2026-12-22"
 }

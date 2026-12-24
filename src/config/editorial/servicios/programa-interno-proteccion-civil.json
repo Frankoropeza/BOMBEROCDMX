@@ -11,7 +11,7 @@
       "Gestión Riesgos",
       "Bombero CDMX"
     ],
-    "descripcion": "Apoyo para programa interno PC CDMX en gestión riesgos de inmuebles. Consulta el trámite oficial de la SGIRPC y las guías técnicas de Bombero CDMX.",
+    "descripcion": "Apoyo para el Programa Interno de PC en CDMX y la gestión de riesgos del inmueble: trámite oficial de la SGIRPC y guías técnicas de Bombero CDMX.",
     "secciones": [
       "Qué es el Programa Interno de Protección Civil en CDMX",
       "Marco oficial de la SGIRPC y trámite de registro",
@@ -109,11 +109,12 @@
   },
   "variantesDescripcion": [
     [
-      "programa interno de protección civil en CDMX"
+      "Programa Interno de PC en CDMX"
     ],
     [
       "gestión de riesgos"
     ],
     []
-  ]
+  ],
+  "actualizacion": "2026-12-22"
 }

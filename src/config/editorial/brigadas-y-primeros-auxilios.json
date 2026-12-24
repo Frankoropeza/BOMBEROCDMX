@@ -11,7 +11,7 @@
       "Primeros Auxilios",
       "Bombero CDMX"
     ],
-    "descripcion": "Reúne equipo para brigadas CDMX y primeros auxilios: chalecos, botiquines y camillas para centros de trabajo, escuelas y edificios en Bombero CDMX.",
+    "descripcion": "Equipo para brigadas en CDMX y primeros auxilios: chalecos, botiquines y camillas para centros de trabajo, escuelas y edificios, en Bombero CDMX.",
     "faq": [
       [
         "¿Qué incluye el equipamiento habitual de una brigada de emergencia?",
@@ -93,9 +93,10 @@
   },
   "variantesDescripcion": [
     [
-      "equipo para brigadas en CDMX"
+      "Equipo para brigadas en CDMX"
     ],
     [],
     []
-  ]
+  ],
+  "actualizacion": "2026-12-22"
 }

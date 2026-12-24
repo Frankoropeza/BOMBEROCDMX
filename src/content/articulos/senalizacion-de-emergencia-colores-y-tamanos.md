@@ -2,6 +2,8 @@
 title: "Señalización de emergencia en CDMX: colores, tamaños y materiales (NOM-003)"
 tripleta: ["Señalización de Emergencia", "Colores NOM", "Bombero CDMX"]
 description: "Consulta señalización de emergencia y colores NOM de la NOM-003-SEGOB-2011: tamaños, fotoluminiscente y requisitos mercantiles en Bombero CDMX."
+actualizacion: "2026-12-23"
+relatedServices: ["/servicios/asesoria-tecnica", "/servicios/programa-interno-proteccion-civil"]
 fecha: "2026-12-23"
 grupo: "Protección civil"
 pregunta: "¿Qué color, tamaño y material?"

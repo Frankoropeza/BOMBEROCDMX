@@ -1,0 +1,7 @@
+---
+import { bloquesEditoriales } from '../lib/relaciones'
+interface Props { ruta: string }
+const bloques = bloquesEditoriales(Astro.props.ruta)
+---
+{bloques.map(b => <section class="relacionados" aria-label={b.titulo}><strong>{b.titulo}</strong>
+  <ul>{b.enlaces.map(e => <li><a href={e.ruta}>{e.texto}</a></li>)}</ul></section>)}

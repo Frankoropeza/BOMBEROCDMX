@@ -2,6 +2,8 @@
 title: "PQS, CO2 o agente limpio: cómo elegir el extintor adecuado por área en CDMX"
 tripleta: ["PQS, CO2 o Agente Limpio", "Qué Extintor", "Bombero CDMX"]
 description: "Compara PQS, CO2 o agente limpio y decide qué extintor conviene según el área con tablas orientativas NOM-002 y etiqueta NOM-154 en Bombero CDMX."
+actualizacion: "2026-12-23"
+relatedServices: ["/servicios/asesoria-tecnica", "/servicios/recarga-y-mantenimiento-de-extintores"]
 fecha: "2026-12-23"
 grupo: "Extintores"
 pregunta: "¿Qué extintor conviene por tipo de área?"

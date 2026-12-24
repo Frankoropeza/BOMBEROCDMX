@@ -122,7 +122,7 @@
     "Ficha Técnica CDMX",
     "Bombero CDMX"
   ],
-  "descripcion": "Consulta el extintor PQS 4.5 kg en esta ficha técnica CDMX: alcance, descarga y mantenimiento con referencias NOM-002 y NOM-154 en Bombero CDMX.",
+  "descripcion": "Extintor PQS 4.5 kg: ficha técnica para CDMX con alcance, descarga y mantenimiento referidos a la NOM-002 y la NOM-154, publicada por Bombero CDMX.",
   "publicable": true,
   "h1": "Extintor PQS 4.5 kg: ficha técnica y criterios de selección en CDMX",
   "badges": [
@@ -155,5 +155,13 @@
       "/normativa-cdmx/nom-002-stps",
       "guía de distancias y dotación NOM-002-STPS"
     ]
+  ],
+  "actualizacion": "2026-12-23",
+  "variantesDescripcion": [
+    [],
+    [
+      "ficha técnica para CDMX"
+    ],
+    []
   ]
 }

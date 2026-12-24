@@ -7,7 +7,7 @@
     "h1": "Cómo preparar tu solicitud para cotizar equipo y servicios en CDMX",
     "resumen": "Prepara una lista por área del inmueble. Así podrás distinguir qué equipo necesitas, cuántas piezas son y qué servicio quieres solicitar.",
     "modulos": [
-      "Cotizar equipo",
+      "Cotizar Equipo",
       "Datos Previos",
       "Bombero CDMX"
     ],
@@ -93,5 +93,6 @@
       "direccion": "catalogo",
       "nombre": "cotizar"
     }
-  }
+  },
+  "actualizacion": "2026-12-22"
 }

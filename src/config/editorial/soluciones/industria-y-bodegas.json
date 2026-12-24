@@ -11,7 +11,7 @@
       "Naves y Bodegas",
       "Bombero CDMX"
     ],
-    "descripcion": "Orientación de protección industria CDMX para naves y bodegas: hidrantes, gabinetes, detección temprana y brigadas contra incendio en Bombero CDMX.",
+    "descripcion": "Protección para industria en CDMX, naves y bodegas: hidrantes, gabinetes, detección temprana y brigadas contra incendio, orientada por Bombero CDMX.",
     "secciones": [
       "Riesgos en almacenes, racks, muelles de carga y áreas de proceso",
       "Hidrantes, gabinetes y extintores de mayor capacidad para naves",
@@ -99,9 +99,10 @@
   },
   "variantesDescripcion": [
     [
-      "protección contra incendio para industria en CDMX"
+      "Protección para industria en CDMX"
     ],
     [],
     []
-  ]
+  ],
+  "actualizacion": "2026-12-22"
 }

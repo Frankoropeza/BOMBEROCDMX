@@ -31,7 +31,8 @@
     "node-html-parser": "9.0.23",
     "sharp": "^0.35.5",
     "typescript": "^5.9.3",
-    "yaml": "2.9.1"
+    "yaml": "2.9.1",
+    "@astrojs/markdown-satteri": "0.4.10"
   },
   "overrides": {
     "fast-xml-parser": "^5.12.1",

@@ -11,7 +11,7 @@
       "NOM-003 CDMX",
       "Bombero CDMX"
     ],
-    "descripcion": "Consulta señales fotoluminiscentes bajo NOM-003 CDMX: contraste amarillo verdoso, tamaños por distancia y rutas de evacuación en Bombero CDMX.",
+    "descripcion": "Señales fotoluminiscentes conforme a la NOM-003 en CDMX: contraste amarillo verdoso, tamaños por distancia y rutas de evacuación, en Bombero CDMX.",
     "faq": [
       [
         "¿Qué representa el verde en una placa de evacuación?",
@@ -90,5 +90,13 @@
       "direccion": "catalogo",
       "nombre": "senalizacion-proteccion-civil"
     }
-  }
+  },
+  "actualizacion": "2026-12-23",
+  "variantesDescripcion": [
+    [],
+    [
+      "NOM-003 en CDMX"
+    ],
+    []
+  ]
 }

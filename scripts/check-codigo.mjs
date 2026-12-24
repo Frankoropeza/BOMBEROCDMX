@@ -218,7 +218,7 @@ if (html.length && !temaColor) fallos['COD-14'].push('ninguna página emite <met
 // URLs sin archivo fuente confiable (mejor omitir que mentir); no se exige el 100 %.
 const tieneGit = fs.existsSync('.git') && !fs.existsSync('.git/shallow') && AJUSTES.lastmod !== 'parcial';
 if (tieneGit) {
-  for (const sm of fs.readdirSync(DIST).filter((n) => /^sitemap-\d+\.xml$/.test(n))) {
+  for (const sm of fs.readdirSync(DIST).filter((n) => /^sitemap(?:-\d+)?\.xml$/.test(n))) {
     const xml = fs.readFileSync(path.join(DIST, sm), 'utf8');
     // Un sitio que decidió no emitir lastmod (ninguna <url> lo trae) no falla:
     // la regla exige que, si hay fechas, estén en todas las URLs.

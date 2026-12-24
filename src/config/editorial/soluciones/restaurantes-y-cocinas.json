@@ -11,7 +11,7 @@
       "Cocinas en CDMX",
       "Bombero CDMX"
     ],
-    "descripcion": "Orientación de extintores restaurantes y cocinas en CDMX: clase K, polvo químico seco, señalización de emergencia y servicios técnicos en Bombero CDMX.",
+    "descripcion": "Extintores para restaurantes y cocinas en CDMX: clase K, polvo químico seco, señalización de emergencia y servicios técnicos, con Bombero CDMX.",
     "secciones": [
       "Riesgos térmicos en cocinas, freidoras, campanas y áreas de comensales",
       "Extintores clase K para aceites y grasas y PQS para áreas generales",
@@ -99,9 +99,10 @@
   },
   "variantesDescripcion": [
     [
-      "extintores para restaurantes"
+      "Extintores para restaurantes"
     ],
     [],
     []
-  ]
+  ],
+  "actualizacion": "2026-12-22"
 }

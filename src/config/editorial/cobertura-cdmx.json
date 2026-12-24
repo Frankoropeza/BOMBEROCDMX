@@ -11,7 +11,7 @@
       "Las 16 Alcaldías",
       "Bombero CDMX"
     ],
-    "descripcion": "La cobertura en CDMX de Bombero CDMX reúne guías de equipo y servicios para inmuebles. Ubica las 16 alcaldías en el texto de la Constitución local.",
+    "descripcion": "Cobertura en CDMX de Bombero CDMX: catálogo, servicios y guías de equipo contra incendio pensados para inmuebles de las 16 alcaldías de la ciudad.",
     "secciones": [
       "Enfoque exclusivo en la Ciudad de México",
       "Las 16 demarcaciones territoriales conforme a la Constitución de la CDMX",
@@ -105,5 +105,6 @@
       "direccion": "catalogo",
       "nombre": "cobertura-cdmx"
     }
-  }
+  },
+  "actualizacion": "2026-12-22"
 }

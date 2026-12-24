@@ -39,7 +39,7 @@
     "Protección Cabeza",
     "Bombero CDMX"
   ],
-  "descripcion": "Conoce el casco estructural de protección cabeza para bomberos: referencia NFPA 1971, componentes y qué confirmar con el fabricante en Bombero CDMX.",
+  "descripcion": "Casco estructural para protección de cabeza del bombero: referencia NFPA 1971, componentes y qué confirmar con el fabricante, en Bombero CDMX.",
   "solucion": "/soluciones/industria-y-bodegas",
   "servicio": "/servicios/capacitacion-nfpa",
   "claseDeFuego": null,
@@ -110,5 +110,13 @@
     "licencia": "render-propio"
   },
   "publicable": true,
-  "fuente": "DATOS-BOMBEROCDMX-F2-L6"
+  "fuente": "DATOS-BOMBEROCDMX-F2-L6",
+  "actualizacion": "2026-12-23",
+  "variantesDescripcion": [
+    [],
+    [
+      "protección de cabeza"
+    ],
+    []
+  ]
 }

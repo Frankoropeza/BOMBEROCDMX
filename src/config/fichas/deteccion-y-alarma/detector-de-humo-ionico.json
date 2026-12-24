@@ -37,10 +37,10 @@
   ],
   "modulos": [
     "Detector de Humo Iónico",
-    "Sensor Óptico",
+    "Frente al Óptico",
     "Bombero CDMX"
   ],
-  "descripcion": "Revisa el detector de humo iónico frente al sensor óptico: espaciamiento orientativo Guía IV NOM-002 y compatibilidad de panel en Bombero CDMX.",
+  "descripcion": "Detector de humo iónico frente al óptico o fotoeléctrico: espaciamiento orientativo de la Guía IV de la NOM-002 y compatibilidad de panel. Bombero CDMX.",
   "solucion": "/soluciones/oficinas-y-corporativos",
   "servicio": "/servicios/instalacion-de-sistemas",
   "claseDeFuego": null,
@@ -146,5 +146,6 @@
     "origen": "ia",
     "licencia": "render-propio"
   },
-  "publicable": true
+  "publicable": true,
+  "actualizacion": "2026-12-23"
 }

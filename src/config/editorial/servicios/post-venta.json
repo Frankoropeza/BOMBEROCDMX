@@ -11,7 +11,7 @@
       "Soporte de Equipo",
       "Bombero CDMX"
     ],
-    "descripcion": "Servicio post-venta CDMX con soporte de equipo contra incendio. Qué documentos reunir y cómo identificar el modelo en una consulta con Bombero CDMX.",
+    "descripcion": "Servicio post-venta en CDMX con soporte de equipo contra incendio: qué documentos reunir y cómo identificar el modelo en una consulta. Bombero CDMX.",
     "secciones": [
       "Qué incluye el servicio post-venta de Bombero CDMX",
       "Seguimiento técnico para inmuebles y brigadas",
@@ -102,9 +102,10 @@
   },
   "variantesDescripcion": [
     [
-      "servicio post-venta en CDMX"
+      "Servicio post-venta en CDMX"
     ],
     [],
     []
-  ]
+  ],
+  "actualizacion": "2026-12-22"
 }

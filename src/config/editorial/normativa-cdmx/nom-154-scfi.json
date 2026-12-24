@@ -11,7 +11,7 @@
       "Mantenimiento Extintores",
       "Bombero CDMX"
     ],
-    "descripcion": "Guía de Bombero CDMX sobre la NOM-154-SCFI-2005 de mantenimiento extintores: etiqueta, collarín, evaluación anual y dictamen favorable del prestador.",
+    "descripcion": "NOM-154-SCFI-2005 de mantenimiento de extintores: etiqueta, collarín, evaluación anual y dictamen favorable del prestador. Guía de Bombero CDMX.",
     "faq": [
       [
         "¿Cuál es el objetivo oficial de la NOM-154-SCFI-2005?",
@@ -79,5 +79,7 @@
       "mantenimiento de extintores"
     ],
     []
-  ]
+  ],
+  "actualizacion": "2026-12-22",
+  "publicacion": "2026-12-22"
 }

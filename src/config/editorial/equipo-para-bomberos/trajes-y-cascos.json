@@ -11,7 +11,7 @@
       "EPP Estructural",
       "Bombero CDMX"
     ],
-    "descripcion": "Revisa trajes y cascos bombero de EPP estructural: chaquetón, pantalón, visera, guantes y botas de intervención en Ciudad de México con Bombero CDMX.",
+    "descripcion": "Trajes y cascos de bombero, EPP estructural completo: chaquetón, pantalón, visera, guantes y botas de intervención en CDMX. Catálogo de Bombero CDMX.",
     "faq": [
       [
         "¿Qué prendas forman un traje estructural para bombero?",
@@ -93,9 +93,10 @@
   },
   "variantesDescripcion": [
     [
-      "trajes y cascos de bombero"
+      "Trajes y cascos de bombero"
     ],
     [],
     []
-  ]
+  ],
+  "actualizacion": "2026-12-22"
 }

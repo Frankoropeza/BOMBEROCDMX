@@ -2,6 +2,8 @@
 title: "Brigadas contra incendio en CDMX: cómo integrarlas y capacitarlas (NOM-002)"
 tripleta: ["Brigadas Contra Incendio", "Integración", "Bombero CDMX"]
 description: "Conoce cómo organizar brigadas contra incendio: integración, funciones y capacitación conforme a numerales 9.1, 10.1 y 11.1 NOM-002 en Bombero CDMX."
+actualizacion: "2026-12-23"
+relatedServices: ["/servicios/capacitacion-de-brigadas", "/servicios/programa-interno-proteccion-civil"]
 fecha: "2026-12-23"
 grupo: "Brigadas"
 pregunta: "¿Cómo se integra y capacita una brigada?"

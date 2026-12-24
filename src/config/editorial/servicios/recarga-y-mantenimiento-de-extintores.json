@@ -11,7 +11,7 @@
       "NOM-154-SCFI",
       "Bombero CDMX"
     ],
-    "descripcion": "Recarga de extintores CDMX y mantenimiento técnico. Bombero CDMX explica qué pedir al prestador según la NOM-154-SCFI y qué revisar en etiqueta.",
+    "descripcion": "Recarga de extintores en CDMX y mantenimiento conforme a la NOM-154-SCFI: qué pedir al prestador y qué revisar en la etiqueta, con Bombero CDMX.",
     "faq": [
       [
         "¿Qué norma regula el servicio de mantenimiento y recarga de extintores en México?",
@@ -79,9 +79,10 @@
   },
   "variantesDescripcion": [
     [
-      "recarga de extintores en CDMX"
+      "Recarga de extintores en CDMX"
     ],
     [],
     []
-  ]
+  ],
+  "actualizacion": "2026-12-22"
 }

@@ -1,6 +1,6 @@
 ---
 import { getEntry, render } from "astro:content";
-import { fechaArticulo } from "../lib/fecha-articulo";
+
 
 interface Props { ruta: string }
 const { ruta } = Astro.props;
@@ -8,7 +8,7 @@ const slug = ruta.slice(ruta.lastIndexOf("/") + 1);
 const guia = await getEntry("articulos", slug);
 if (!guia) throw new Error("Guía ausente en la colección: " + ruta);
 const { Content, headings } = await render(guia);
-const fecha = fechaArticulo(slug) ?? guia.data.fecha;
+const fecha = guia.data.actualizacion;
 ---
 <div class="con-lateral cuerpo-guia">
   <aside class="tarjeta indice-guia" aria-label="Índice del artículo">
@@ -17,7 +17,7 @@ const fecha = fechaArticulo(slug) ?? guia.data.fecha;
       <li><a href="#preguntas">{guia.data.faqTitulo}</a></li></ul>
   </aside>
   <article class="principal lectura prosa prosa--medida">
-    <p>Fecha de edición <time datetime={fecha}>{fecha}</time></p>
+    <p><time datetime={fecha}>Actualizada el {new Intl.DateTimeFormat("es-MX", {dateStyle:"long", timeZone:"UTC"}).format(new Date(fecha))}</time></p>
     <Content/>
   </article>
 </div>

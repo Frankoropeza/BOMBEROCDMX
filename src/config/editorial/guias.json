@@ -11,7 +11,7 @@
       "Criterios CDMX",
       "Bombero CDMX"
     ],
-    "descripcion": "Explora las guías de decisión con criterios CDMX: selección de extintores, inspección, PIPC, brigadas y prueba hidrostática en Bombero CDMX.",
+    "descripcion": "Guías de decisión con criterios para CDMX: selección de extintores, inspección, PIPC, brigadas y prueba hidrostática, con fuentes oficiales. Bombero CDMX.",
     "secciones": [
       "Guías sobre selección y mantenimiento de extintores",
       "Guías sobre inspección, PIPC y señalización en CDMX",
@@ -70,5 +70,13 @@
         "La guía de prueba hidrostática distingue los intervalos de la tabla orientativa y los supuestos de mantenimiento de la NOM-154."
       ]
     ]
-  }
+  },
+  "actualizacion": "2026-12-23",
+  "variantesDescripcion": [
+    [],
+    [
+      "criterios para CDMX"
+    ],
+    []
+  ]
 }

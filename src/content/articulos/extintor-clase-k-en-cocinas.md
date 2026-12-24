@@ -1,7 +1,9 @@
 ---
 title: "Extintor clase K en cocinas comerciales de CDMX: ubicación, distancia y equipo complementario"
 tripleta: ["Extintor Clase K", "Cocinas Comerciales", "Bombero CDMX"]
-description: "Aprende sobre el extintor clase K en cocinas comerciales: químico húmedo orientativo NOM-002, distancia de 10 m y mantenimiento en Bombero CDMX."
+description: "Extintor clase K en cocinas comerciales: agente de químico húmedo, distancia máxima de 10 m según la NOM-002 y mantenimiento. Guía de Bombero CDMX."
+actualizacion: "2026-12-23"
+relatedServices: ["/servicios/recarga-y-mantenimiento-de-extintores", "/servicios/asesoria-tecnica"]
 fecha: "2026-12-23"
 grupo: "Extintores"
 pregunta: "¿Cuándo hace falta un extintor clase K, dónde va y qué más debe haber en una cocina?"

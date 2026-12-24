@@ -11,7 +11,7 @@
       "Cilindros Equipo",
       "Bombero CDMX"
     ],
-    "descripcion": "Servicio de prueba hidrostática CDMX para cilindros equipo contra incendio, con referencia del numeral 5.6 de la NOM-154-SCFI en Bombero CDMX.",
+    "descripcion": "Prueba hidrostática en CDMX para cilindros de equipo contra incendio, con referencia al numeral 5.6 de la NOM-154-SCFI. Servicio en Bombero CDMX.",
     "secciones": [
       "Qué es la prueba hidrostática en cilindros de extintores",
       "Referencia del numeral 5.6 de la NOM-154-SCFI-2005",
@@ -104,11 +104,12 @@
   },
   "variantesDescripcion": [
     [
-      "prueba hidrostática en CDMX"
+      "Prueba hidrostática en CDMX"
     ],
     [
       "cilindros de equipo"
     ],
     []
-  ]
+  ],
+  "actualizacion": "2026-12-22"
 }

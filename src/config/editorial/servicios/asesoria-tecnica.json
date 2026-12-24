@@ -11,7 +11,7 @@
       "Inmuebles CDMX",
       "Bombero CDMX"
     ],
-    "descripcion": "Servicio de asesoría técnica incendio para inmuebles CDMX: orientación en selección de equipo y revisión de necesidades técnicas en Bombero CDMX.",
+    "descripcion": "Asesoría técnica contra incendio para inmuebles de CDMX: orientación para seleccionar equipo y revisar necesidades técnicas, con Bombero CDMX.",
     "secciones": [
       "En qué consiste la asesoría técnica contra incendio",
       "Para qué inmuebles y organizaciones está pensada",
@@ -104,11 +104,12 @@
   },
   "variantesDescripcion": [
     [
-      "asesoría técnica contra incendio"
+      "Asesoría técnica contra incendio"
     ],
     [
-      "inmuebles en CDMX"
+      "inmuebles de CDMX"
     ],
     []
-  ]
+  ],
+  "actualizacion": "2026-12-22"
 }

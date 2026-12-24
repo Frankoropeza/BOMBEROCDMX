@@ -18,10 +18,13 @@ export const imagenDocumentada = z
   .strict();
 const texto = z.string().trim().min(1);
 export const ruta = z.string().regex(/^\/(?:[a-z0-9-]+(?:\/[a-z0-9-]+)*)?$/);
+export const variantes = z.tuple([z.array(texto), z.array(texto), z.array(texto)]);
 export const pagina = z
   .object({
     ruta,
     consulta: texto,
+    actualizacion: z.iso.date().optional(),
+    publicacion: z.iso.date().optional(),
     preview: z.object({
       fuente: texto,
       familia: z.object({ aplicacion: texto, cotizacion: texto, parrafos: z.array(texto).length(5), normas: z.array(z.enum(Object.keys(normasCatalogo) as [keyof typeof normasCatalogo, ...(keyof typeof normasCatalogo)[]])).min(1) }).strict().optional(),

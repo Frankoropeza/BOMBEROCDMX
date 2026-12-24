@@ -11,7 +11,7 @@
       "Equipo en CDMX",
       "Bombero CDMX"
     ],
-    "descripcion": "Apoyo en documentación licitaciones de equipo en CDMX: integración de fichas técnicas, manuales y especificaciones del catálogo en Bombero CDMX.",
+    "descripcion": "Documentación para licitaciones de equipo en CDMX: integración de fichas técnicas, manuales y especificaciones del catálogo, con Bombero CDMX.",
     "secciones": [
       "Qué abarca el apoyo en documentación para licitaciones",
       "Organizaciones y áreas de compras que lo utilizan",
@@ -102,9 +102,10 @@
   },
   "variantesDescripcion": [
     [
-      "documentación para licitaciones"
+      "Documentación para licitaciones"
     ],
     [],
     []
-  ]
+  ],
+  "actualizacion": "2026-12-22"
 }

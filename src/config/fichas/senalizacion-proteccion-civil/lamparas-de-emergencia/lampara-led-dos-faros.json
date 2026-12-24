@@ -97,7 +97,7 @@
     "Alumbrado Emergencia",
     "Bombero CDMX"
   ],
-  "descripcion": "Consulta la lámpara LED dos faros para alumbrado emergencia en pasillos y escaleras: relación con NOM-003-SEGOB y datos al cotizar en Bombero CDMX.",
+  "descripcion": "Lámpara LED de dos faros para alumbrado de emergencia en pasillos y escaleras: relación con la NOM-003-SEGOB y datos para cotizar en Bombero CDMX.",
   "publicable": true,
   "h1": "Lámpara de emergencia LED dos faros: ficha técnica para evacuación en CDMX",
   "badges": [
@@ -130,5 +130,15 @@
       "/servicios/instalacion-de-sistemas",
       "servicio de instalación de sistemas en CDMX"
     ]
+  ],
+  "actualizacion": "2026-12-23",
+  "variantesDescripcion": [
+    [
+      "Lámpara LED de dos faros"
+    ],
+    [
+      "alumbrado de emergencia"
+    ],
+    []
   ]
 }

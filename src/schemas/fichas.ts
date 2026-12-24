@@ -1,5 +1,5 @@
 import { z } from "astro/zod";
-import { fuente, imagenDocumentada, ruta } from "./editorial.ts";
+import { fuente, imagenDocumentada, ruta, variantes } from "./editorial.ts";
 
 const texto = z.string().trim().min(1);
 export const especificacion = z.object({
@@ -14,6 +14,8 @@ export const especificacion = z.object({
 export const ficha = z.object({
   fuente: texto.optional(),
   ruta,
+  actualizacion: z.iso.date(),
+  variantesDescripcion: variantes.optional(),
   familiaPadre: ruta,
   tipo: texto,
   h1: texto,

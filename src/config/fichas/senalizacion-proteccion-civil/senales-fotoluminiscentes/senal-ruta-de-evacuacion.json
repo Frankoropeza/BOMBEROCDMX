@@ -40,7 +40,7 @@
     "Fotoluminiscente",
     "Bombero CDMX"
   ],
-  "descripcion": "Revisa la señal ruta evacuación en material fotoluminiscente: verde NOM-003, 125 cm² a 5 m y fórmula de tamaño por distancia en Bombero CDMX.",
+  "descripcion": "Señal de ruta de evacuación fotoluminiscente: verde conforme a la NOM-003, 125 cm² a 5 m y fórmula de tamaño por distancia, en Bombero CDMX.",
   "solucion": "/soluciones/oficinas-y-corporativos",
   "servicio": "/servicios/instalacion-de-sistemas",
   "claseDeFuego": null,
@@ -146,5 +146,13 @@
     "origen": "ia",
     "licencia": "render-propio"
   },
-  "publicable": true
+  "publicable": true,
+  "actualizacion": "2026-12-23",
+  "variantesDescripcion": [
+    [
+      "Señal de ruta de evacuación"
+    ],
+    [],
+    []
+  ]
 }

@@ -76,7 +76,8 @@ if (superior) {
 }
 migas.push({ ruta: entrada.ruta, nombre: fichaCatalogo ? nombreFicha(entrada) : entrada.consulta })
 const esFamilia = (p: typeof entrada) => p.ruta !== '/catalogo' && p.ruta.lastIndexOf('/') === 0 && (p.ruta === '/extintores' || !!p.preview?.familia)
-const coleccion = indice || indiceServicios || entrada.ruta === '/catalogo' || esFamilia(entrada)
+const hijas = fichas.filter(f => f.familiaPadre === entrada.ruta && disponibles.has(f.ruta))
+const coleccion = hijas.length > 0 || indice || indiceServicios || entrada.ruta === '/catalogo' || esFamilia(entrada)
 const elementos = entrada.ruta === '/catalogo' ? paginas.filter(esFamilia) : paginas.filter(p => p.ruta.startsWith(entrada.ruta + '/'))
 const lista = coleccion ? elementos.map(p => ({ ruta: p.ruta, nombre: fichaCatalogo ? nombreFicha(p) : p.consulta })) : []
 const nodos = nodosPagina(entrada.ruta, meta, { migas, lista, coleccion, encabezado: entrada.consulta })
@@ -87,7 +88,7 @@ if (ficha) {
   if (!web) throw new Error('Falta el nodo WebPage de ' + entrada.ruta)
   web.mainEntity = { '@id': productId }
   nodos.push({
-    '@type': 'Product', '@id': productId, name: ficha.tipo, description: ficha.usoPrevisto,
+    '@type': 'Product', '@id': productId, name: ficha.tipo, description: ficha.descripcion,
     category: superior?.consulta,
     ...(social && { image: new URL(rutaSocial(social), SITE.url).href }),
     additionalProperty: ficha.specs.flatMap(s => typeof s.fuente === 'object' ? [{
@@ -95,7 +96,7 @@ if (ficha) {
     }] : []),
   })
 }
-const hijas = fichas.filter(f => f.familiaPadre === entrada.ruta && disponibles.has(f.ruta))
+
 
 ---
 <BaseLayout {entrada} {meta} {migas}>

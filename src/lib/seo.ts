@@ -1,4 +1,5 @@
-import { execFileSync } from "node:child_process";
+import { fotoSocial, rutaSocial } from './foto-social';
+import { porRuta } from './rutas';
 import { CONTACT, SITE } from "../config/site";
 export function buildMeta({ ruta, modulos, descripcion }: { ruta: string; modulos?: string[]; descripcion?: string }) {
   if (!modulos?.length || !descripcion) throw new Error('Metadatos incompletos en ' + ruta);
@@ -26,24 +27,15 @@ type OpcionesPagina = {
 const organizacion = { "@id": SITE.url + "/#organization" };
 const sitio = { "@id": SITE.url + "/#website" };
 const ciudad = { "@type": "City", name: SITE.ciudad };
-let fechaManifiesto: string | undefined;
-
-function fechaGuia() {
-  fechaManifiesto ??= execFileSync("git", [
-    // La división del manifiesto no es una revisión editorial. Sigue sus modificaciones en ambos formatos.
-    "log", "--no-renames", "--diff-filter=M", "-1", "--format=%cI", "--", "src/config/mapa-keywords.json", "src/config/editorial",
-  ], { encoding: "utf8" }).trim();
-  // En un clon superficial puede faltar el historial anterior a la separación por rutas.
-  // Fecha editorial comprobada con git log -1 en el manifiesto publicado en 3b2112e.
-  return fechaManifiesto || "2026-12-23T15:20:18-06:00";
-}
-
 export function nodosPagina(ruta: string, meta: { title: string; description: string }, opciones: OpcionesPagina = {}) {
   const url = new URL(ruta, SITE.url).href;
+  const entrada = porRuta.get(ruta);
+  const imagen = entrada && new URL(rutaSocial(fotoSocial(entrada)), SITE.url).href;
   const id = (fragmento: string) => ({ "@id": url + "#" + fragmento });
   const tipo = opciones.coleccion ? "CollectionPage" : ruta === "/nosotros" ? "AboutPage" : ruta === "/contacto" ? "ContactPage" : "WebPage";
   const pagina: Record<string, unknown> = {
     "@type": tipo, ...id("webpage"), url, name: meta.title, description: meta.description,
+    ...(entrada && { dateModified: entrada.actualizacion, primaryImageOfPage: imagen }),
     inLanguage: "es-MX", isPartOf: sitio, about: organizacion,
   };
   const nodos: Record<string, unknown>[] = [
@@ -75,15 +67,15 @@ export function nodosPagina(ruta: string, meta: { title: string; description: st
   if (ruta.startsWith("/servicios/")) {
     pagina.mainEntity = id("service");
     nodos.push({
-      "@type": "Service", ...id("service"), name: opciones.encabezado,
+      "@type": "Service", ...id("service"), name: opciones.encabezado, description: meta.description, url,
       serviceType: opciones.encabezado?.replace(/ en CDMX$/i, ""), provider: organizacion, areaServed: ciudad,
     });
   }
-  if (ruta.startsWith("/normativa-cdmx/")) {
+  if (entrada && (ruta.startsWith("/normativa-cdmx/") || ruta.startsWith("/guias/"))) {
     pagina.mainEntity = id("article");
     nodos.push({
       "@type": "TechArticle", ...id("article"), headline: opciones.encabezado, inLanguage: "es-MX",
-      author: organizacion, publisher: organizacion, dateModified: fechaGuia(), mainEntityOfPage: id("webpage"),
+      author: organizacion, publisher: organizacion, datePublished: entrada.publicacion, dateModified: entrada.actualizacion, image: imagen, mainEntityOfPage: id("webpage"),
     });
   }
   return nodos;

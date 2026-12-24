@@ -11,7 +11,7 @@
       "Artículos 58 y 62",
       "Bombero CDMX"
     ],
-    "descripcion": "Guía de la Ley Protección Civil CDMX: artículos 58 y 62 sobre Programa Interno, vigencias y póliza de seguro explicados en detalle por Bombero CDMX.",
+    "descripcion": "Ley de Protección Civil de la CDMX: artículos 58 y 62 sobre Programa Interno, vigencias y póliza de seguro, explicados en detalle por Bombero CDMX.",
     "secciones": [
       "Versión consultada y alcance de esta guía en la CDMX",
       "Artículo 58: inmuebles que implementan Programa Interno y vigencias",
@@ -107,9 +107,11 @@
   },
   "variantesDescripcion": [
     [
-      "Ley de Protección Civil en CDMX"
+      "Ley de Protección Civil de la CDMX"
     ],
     [],
     []
-  ]
+  ],
+  "actualizacion": "2026-12-22",
+  "publicacion": "2026-12-22"
 }

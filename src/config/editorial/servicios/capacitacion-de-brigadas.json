@@ -11,7 +11,7 @@
       "Prevención CDMX",
       "Bombero CDMX"
     ],
-    "descripcion": "Servicio de capacitación de brigadas y prevención CDMX: preparación práctica de personal interno con referencia NOM-002-STPS en Bombero CDMX.",
+    "descripcion": "Capacitación de brigadas y prevención en CDMX: preparación práctica del personal interno con referencia a la NOM-002-STPS-2010, en Bombero CDMX.",
     "secciones": [
       "Objetivo de la capacitación para brigadas internas",
       "Referencia NOM-002-STPS-2010 (numerales 9.1 y 11.1)",
@@ -108,5 +108,6 @@
       "prevención en CDMX"
     ],
     []
-  ]
+  ],
+  "actualizacion": "2026-12-22"
 }

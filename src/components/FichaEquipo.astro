@@ -5,7 +5,8 @@ import AsideConsulta from './AsideConsulta.astro'
 interface Props { ficha: typeof fichas[number]; servicio: string[] }
 const { ficha, servicio } = Astro.props
 const solucion = ficha.enlaces.find(([ruta]) => ruta === ficha.solucion)
-const [specs, aplicaciones, cotizacion, mantenimiento] = ficha.secciones
+const titulos = ficha.secciones.map(t => t + " · " + ficha.tipo)
+const [specs, aplicaciones, cotizacion, mantenimiento] = titulos
 ---
 <div class="con-lateral cuerpo-ficha">
   <article class="principal lectura">
@@ -22,9 +23,9 @@ const [specs, aplicaciones, cotizacion, mantenimiento] = ficha.secciones
       <ul>{ficha.normas.map(n => <li><a data-fuente href={n.url}>{n.id}</a> · {n.texto}</li>)}</ul>
     </section>
   </article>
-  <AsideConsulta guia={false} titulos={ficha.secciones} normaEspecial={false} relacionado={servicio} resumen={ficha.badges}/>
+  <AsideConsulta guia={false} titulos={titulos} normaEspecial={false} relacionado={servicio} resumen={ficha.badges}/>
 </div>
-<h2 id="seccion-5">{ficha.secciones[4]}</h2>
+<h2 id="seccion-5">{titulos[4]}</h2>
 <style>
 .tabla-desplazable { max-width:100%; overflow-x:auto }
 .lista-cotizacion { list-style:none; padding-inline-start:0 }

@@ -1,8 +1,11 @@
 import { z } from "astro/zod";
-import { ruta } from "./editorial.ts";
+import { ruta, variantes } from "./editorial.ts";
 
 const texto = z.string().trim().min(1);
 export const articulo = z.object({
+  relatedServices: z.array(ruta).min(1),
+  actualizacion: z.iso.date(),
+  variantesDescripcion: variantes.optional(),
   title: texto,
   tripleta: z.tuple([texto, texto, texto]),
   description: texto.min(110).max(155),
