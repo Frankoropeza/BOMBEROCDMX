@@ -16,7 +16,7 @@ export const ENCABEZADOS = {
     desc: "Criterios técnicos, componentes incluidos y accesos directos a cada línea publicada para comparar antes de cotizar.",
     body: [
       "Conocer el nombre general de un equipo rara vez basta para especificar una compra correcta. Un extintor de polvo químico seco, uno de dióxido de carbono y una unidad clase K responden a fuegos distintos; del mismo modo, un sistema de alarma convencional exige verificar compatibilidad con el panel existente antes de añadir detectores o estaciones manuales. Aquí resumimos qué distingue a cada familia y qué conviene revisar por área.",
-      "Cada bloque enlaza a su índice de familia y a una ficha o subfamilia concreta para que avances directo al nivel de detalle que necesita tu proyecto. En la columna derecha se muestran tres escenas técnicas diferenciadas de la línea correspondiente; todas las fotografías tienen carácter ilustrativo y los parámetros de modelo se confirman en la ficha del fabricante al preparar la cotización.",
+      "Cada bloque enlaza a su índice de familia y a una ficha o subfamilia concreta para que avances directo al nivel de detalle que necesita tu proyecto. En la columna derecha se muestran tres escenas técnicas diferenciadas de la línea correspondiente; los parámetros de modelo se confirman en la ficha del fabricante al preparar la cotización.",
     ],
   },
   servicios: {
