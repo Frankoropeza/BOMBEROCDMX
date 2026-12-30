@@ -1,0 +1,14 @@
+---
+// Crédito de diseño del sitio, visible en el pie de todas las páginas.
+// Solo la portada lleva el enlace; las demás muestran el mismo texto.
+const ruta = Astro.url.pathname.replace(/index\.html$/, '');
+const esPortada = ruta === '/' || ruta === '';
+---
+<span class="credito-web">Diseño web: {esPortada
+  ? <a href="https://origenlab.com" rel="noopener external">OrigenLab</a>
+  : <span translate="no">OrigenLab</span>}</span>
+
+<style>
+  .credito-web { display: block; margin-top: 0.25rem; color: inherit; }
+  .credito-web a { display: inline-block; padding-block: 0.25rem; color: inherit; text-decoration: underline; text-underline-offset: 0.2em; }
+</style>
