@@ -61,7 +61,6 @@ if (hoja) {
       salida.textContent = 'Selecciona y copia esta lista:\n' + lista;
     }
   });
-  hoja.querySelector('[data-partidas]').hidden = false;
   acciones.hidden = false;
 }
 
