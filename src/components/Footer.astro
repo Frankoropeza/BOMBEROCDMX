@@ -14,7 +14,7 @@ import Marca from './Marca.astro'
   {SOCIAL.length > 0 && <nav aria-label="Redes sociales">{SOCIAL.map(r => <a href={r.href}>{r.nombre}</a>)}</nav>}
   <div class="normas-pie"><strong>Referencias normativas consultadas:</strong> {PIE.refs.map(n => <span translate="no">{n}</span>)}</div>
   <div class="footer__bottom"><p>© {new Date().getFullYear()} <span translate="no">{SITE.nombreSocial}</span>. Todos los derechos reservados. <CreditoWeb /></p>
-    <p>{PIE.tagline}</p>{LEGAL.map(r => <a href={r.href}>{r.nombre}</a>)}<a href="#inicio">Volver arriba</a></div>
+    <p>{PIE.tagline}</p>{LEGAL.map(r => <a href={r.href}>{r.nombre}</a>)}<a href="#inicio">Inicio de la página</a></div>
 </div></footer>
 <style>
 footer { background: var(--c-bg); color: var(--c-ink) }

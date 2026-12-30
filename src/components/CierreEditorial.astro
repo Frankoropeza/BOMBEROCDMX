@@ -13,7 +13,7 @@ interface Props {
 const { entrada, disponibles, canonical, nodos } = Astro.props
 const producto = fichas.find(f => f.ruta === entrada.ruta)
 const faqPrimero = entrada.ruta === '/preguntas-frecuentes'
-const vinculos = {ruta:entrada.ruta, titulo:producto && producto.secciones[4] + ' · ' + producto.tipo, enlaces:producto?.enlaces ?? entrada.preview?.enlaces}
+const vinculos = {ruta:entrada.ruta, titulo:producto?.secciones[4], tipo:producto?.tipo, enlaces:producto?.enlaces ?? entrada.preview?.enlaces}
 const instalacion = '/servicios/instalacion-de-sistemas'
 const norma = '/normativa-cdmx/nom-154-scfi'
 ---

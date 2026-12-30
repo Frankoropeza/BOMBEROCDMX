@@ -9,13 +9,17 @@ export const marcarCitas = {
   },
 };
 
+function texto(nodo) {
+  return nodo.value ?? (nodo.children ?? []).map(texto).join(' ').trim();
+}
+
 export const tablasAccesibles = {
   name: 'tablas-accesibles',
   element: {
     filter: ['table'],
     visit(nodo) {
       return { type:'element', tagName:'div', properties:{
-        className:['tabla-desplazable'], role:'region', tabIndex:0, ariaLabel:'Tabla comparativa desplazable',
+        className:['tabla-desplazable'], role:'region', tabIndex:0, ariaLabel:'Tabla de ' + texto(nodo.children.find(hijo => hijo.tagName === 'thead') ?? nodo.children[0]),
       }, children:[nodo] };
     },
   },

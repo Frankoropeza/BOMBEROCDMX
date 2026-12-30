@@ -8,16 +8,14 @@ const slug = ruta.slice(ruta.lastIndexOf("/") + 1);
 const guia = await getEntry("articulos", slug);
 if (!guia) throw new Error("Guía ausente en la colección: " + ruta);
 const { Content, headings } = await render(guia);
-const fecha = guia.data.actualizacion;
 ---
 <div class="con-lateral cuerpo-guia">
+  <article class="principal lectura prosa prosa--medida">
+    <Content/>
+  </article>
   <aside class="tarjeta indice-guia" aria-label="Índice del artículo">
     <details class="toc-card" open><summary>En esta guía</summary>
     <ul>{headings.filter(h => h.depth === 2).map(h => <li><a href={'#'+h.slug}>{h.text}</a></li>)}
       <li><a href="#preguntas">{guia.data.faqTitulo}</a></li></ul></details>
   </aside>
-  <article class="principal lectura prosa prosa--medida">
-    <p><time datetime={fecha}>Actualizada el {new Intl.DateTimeFormat("es-MX", {dateStyle:"long", timeZone:"UTC"}).format(new Date(fecha))}</time></p>
-    <Content/>
-  </article>
 </div>

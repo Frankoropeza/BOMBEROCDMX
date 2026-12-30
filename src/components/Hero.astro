@@ -6,7 +6,7 @@ const { badge, title, accent, subtitle, descRight, ctas } = Astro.props
   <div><p class="hero-badge">{badge}</p><h1>{title} <span>{accent}</span></h1><p>{subtitle}</p>
     <div class="acciones">{ctas.map(([href,texto],i) => <a class:list={['btn', i ? 'secundario' : 'primario']} href={href}>{texto}</a>)}</div>
   </div>
-  <div class="hero__right">{descRight.map(texto => <p>{texto}</p>)}</div>
+  <div class="hero__right"><p>{descRight[0]}</p><details class="pliegue" open><summary>Cobertura y servicios técnicos</summary><p>{descRight[1]}</p></details></div>
 </div></section>
 <style>
 .hero-portada { background: var(--c-dark); color: var(--c-on-dark); padding-block: var(--space-fluid-48-80) }
@@ -19,11 +19,11 @@ h1 span { color: var(--c-primary-on-dark) }
 }
 @media (max-width: 768px) {
   .hero-portada { padding-block: .5rem }
-  .hero__inner { grid-template-columns: 1fr; gap: .375rem }
+  .hero__inner { grid-template-columns: 1fr; gap: 1rem }
   h1 { font-size: var(--text-fluid-32-52); margin-block-end: .25em }
   .hero__inner p { margin-block: 0 .2em }
   .hero__right { font-size: .9375rem; line-height: 1.32 }
   .hero__right p:last-child { margin-bottom: 0 }
-  .acciones { margin-top: .25rem; gap: .5rem }
+  .acciones { margin-top: 1rem; gap: .5rem }
 }
 </style>

@@ -14,11 +14,11 @@ const { items, cierre } = Astro.props
   display: flex; flex-direction: column; align-items: center; justify-content: center;
   gap: .25rem; text-align: center; text-decoration: none; line-height: 1.35; color: var(--c-ink); }
 .secbtn__top { min-width: 0; font-weight: 600 }
-.secbtn small { color: var(--c-muted) }
+.secbtn small { font-size: var(--text-sm); color: var(--c-muted) }
 .secbtn:hover .secbtn__top { text-decoration: underline }
 .secbtn--cta small { color: inherit }
 .secbtn--cta { background: var(--c-primary); color: var(--c-on-primary) }
 @media (min-width: 769px) { .menu-interior.secmenu .container { grid-template-columns:none; grid-auto-flow:column; grid-auto-columns:minmax(0,1fr) } }
 @media (max-width: 768px) {
-.secmenu .container { grid-template-columns: 1fr 1fr } .secbtn { border-bottom: 1px solid var(--c-border) } }
+.secmenu .container { grid-template-columns: repeat(2,minmax(0,1fr)) } .secbtn { border-bottom: 1px solid var(--c-border) } }
 </style>

@@ -25,7 +25,7 @@ export function pliegue(e: Entrada, servicioFicha?: string) {
     const servicio = bloquesEditoriales(e.ruta).find(b => b.titulo === 'Servicios relacionados')?.enlaces[0];
     if (!servicio) throw new Error('Falta el servicio de cierre de ' + e.ruta);
     cta1 = [corto(servicio.ruta),servicio.ruta];
-  } else if (raiz === '/servicios') cta2 = ['Qué preparar para ' + temasPreparacion[e.ruta.split('/')[2]],'#preparar'];
+  } else if (raiz === '/servicios') cta2 = ['Requisitos para ' + temasPreparacion[e.ruta.split('/')[2]],'#preparar'];
   else if (raiz === '/soluciones') cta2 = ['Equipo recomendado para ' + girosPliegue[e.ruta.split('/')[2]],'#equipo'];
   else {
     const nombre = FAMILIAS_PORTADA.find(f => f.href === raiz)?.title.replace(/ en CDMX$/, '');

@@ -8,7 +8,7 @@ import CTABanner from '../components/CTABanner.astro'
 import SectionMenu from '../components/SectionMenu.astro'
 const ruta = '/404'
 const entrada = {ruta, consulta:'Página no encontrada', estado:'cerrada' as const, draft:false}
-const meta = {title:'Error 404 | Página no encontrada | BOMBERO CDMX', description:'Error 404. Página no encontrada en BOMBERO CDMX.', canonical:new URL(ruta, SITE.url).href}
+const meta = {title:'Error 404 | Página no encontrada | BOMBERO CDMX', description:'Error 404 en Bombero CDMX. Desde esta página puedes encontrar el catálogo de equipo contra incendio, los servicios técnicos y las guías de decisión.', canonical:new URL(ruta, SITE.url).href}
 ---
 <BaseLayout {entrada} {meta} noindex>
   <section class="e404"><div class="container"><b aria-hidden="true">404</b><h1>{error404.titulo}</h1>

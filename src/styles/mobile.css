@@ -23,5 +23,64 @@
 }
 
 @media (max-width: 480px) {
-  .topbar .wrap { font-size: .625rem; white-space: normal; text-wrap: balance; letter-spacing: .035em }
+  .topbar .wrap { font: 700 .875rem/1.2 var(--font-display); text-transform: none; letter-spacing: 0; width: 100%; white-space: nowrap }
+}
+
+.pliegue > summary { min-height: 44px; align-content: center }
+@media (min-width: 1024px) {
+  .pliegue[open] > summary, .toc-card[open] > summary { display: none }
+}
+@media (min-width: 1025px) and (max-width: 1279px) {
+  .nav-escritorio nav { flex-wrap: nowrap; gap: .65rem }
+  .cabecera .marca svg { width: 128px }
+  .cabecera .btn { padding-inline: .65rem }
+}
+@media (max-width: 1023px) {
+  .pliegue { margin-block: .5rem }
+  .pliegue:has(.detalle-familia) > summary { font-family: var(--font-display); font-size: var(--text-xl) }
+  .pliegue[open]:has(.detalle-familia) > summary { border-bottom: 1px solid var(--border) }
+  .detalle-familia { padding-block: 1rem }
+  .portada .reticula .btn { border-radius: 12px }
+}
+@media (min-width: 390px) and (max-width: 639px) {
+  .reticula:not(:has(> :only-child)), .cuerpo-interior .rejilla:not(:has(> :only-child)),
+  .vinculos .relacionados-grid:not(:has(> :only-child)), .familias.catalogo:not(:has(> :only-child)) {
+    grid-template-columns: repeat(2,minmax(0,1fr)); gap: .5rem
+  }
+  .card-body, .cuerpo-interior .rejilla > .tarjeta:not(:has(> .category-card)) { padding: .5rem }
+  .card-body :is(h3,h4), .reticula .criterio h3 { font-size: 1rem }
+  .portada .category-card img, .cuerpo-interior .category-card img { aspect-ratio: 4/3 }
+  .reticula .btn { border-radius: 12px; padding-inline: .4rem }
+
+}
+@media (max-width: 1023px) {
+  .pliegue[open] .detalle-familia .kicker { display: none }
+}
+@media (max-width: 768px) {
+  .portada .section, .portada .preguntas, .cuerpo-interior.section { padding-block: 1.25rem }
+  .section-heading { margin-bottom: 1rem; padding-bottom: .5rem }
+  .section-heading--duo { gap: .25rem }
+}
+
+@media (min-width: 390px) and (max-width: 639px) {
+  :is(.reticula,.familias.catalogo) > :last-child:nth-child(odd) { grid-column: 1/-1 }
+}
+@media (max-width: 380px) {
+  .topbar .wrap { letter-spacing: -.015em }
+  .topbar .wrap::before { display: none }
+}
+
+@media (max-width: 767px) {
+  .card-body ul {
+    display: grid;
+    gap: 6px;
+    list-style: none;
+    padding: 0;
+    margin-block: 0 .75rem;
+    text-align: start;
+  }
+  .card-body li > a { display: flex; align-items: center; min-height: 44px; line-height: 1.25 }
+  .portada [data-modulo="guias"] .reticula { grid-template-columns: minmax(0,1fr) }
+  .portada [data-modulo="guias"] .category-card { display: grid; grid-template-columns: 4.5rem minmax(0,1fr); align-items: start }
+  .portada [data-modulo="guias"] .category-card img { aspect-ratio: 4/3 }
 }

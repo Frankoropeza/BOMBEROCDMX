@@ -110,11 +110,13 @@ const indexable = pages.filter((pg) => !pg.noindex && !pg.is404);
 // title / description: presencia y unicidad entre indexables
 for (const pg of pages) {
   if (!pg.title) err('seo-title', pg, 'sin <title>');
-  if (!pg.description && !pg.is404) err('seo-desc', pg, 'sin meta description');
+  if (pg.description.length < 120 || pg.description.length > 160 || !pg.description.endsWith('.')) {
+    err('seo-desc', pg, 'la descripción debe tener de 120 a 160 caracteres y punto final');
+  }
 }
 for (const [field, code] of [['title', 'seo-title'], ['description', 'seo-desc'], ['h1', 'seo-h1']]) {
   const seen = new Map();
-  for (const pg of indexable) {
+  for (const pg of field === 'description' ? pages : indexable) {
     const k = field === 'h1' ? clave(pg.h1[0] ?? '')
       : field === 'title' ? clave(sinMarca(pg.title, pg.brand)) : pg.description.toLowerCase();
     if (!k) continue;
@@ -131,7 +133,6 @@ for (const [field, code] of [['title', 'seo-title'], ['description', 'seo-desc']
 // palabras del H1: la semejanza léxica orienta la revisión, nunca condiciona el formato.
 for (const pg of indexable) {
   if (pg.title.length > 60) err('seo-title', pg, `título publicado de ${pg.title.length} caracteres, máximo editorial 60`);
-  if (pg.description.length > 160) err('seo-desc', pg, `descripción publicada de ${pg.description.length} caracteres, máximo editorial 160`);
   if (pg.description && pg.description.length < 140) warnings.push(`seo-desc ${pg.path}: descripción de ${pg.description.length} caracteres, revisa el objetivo editorial de 140–160`);
   const title = sinMarca(pg.title, pg.brand);
   const h1 = pg.h1[0] ?? '';
