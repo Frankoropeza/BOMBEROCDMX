@@ -2,6 +2,7 @@ import { cargarPaginas, crearResultado, esNoindex, reportar } from './lib.mjs';
 import { SITE } from '../../src/config/site.ts';
 import { publicables } from '../../src/lib/rutas.ts';
 import {tripletaValida} from './tripleta.mjs';
+import TITULOS from '../../src/config/titulos.json' with { type: 'json' };
 const ORIGEN = SITE.url;
 /** Valida metadatos, encabezados y canónicas del sitio. */
 export default function ejecutar({ dir } = {}) {
@@ -34,7 +35,7 @@ export default function ejecutar({ dir } = {}) {
     const canonical = raiz.querySelectorAll('link[rel~="canonical" i]');
     const textoTitulo = title[0]?.text.trim() ?? '';
     const textoDescripcion = description[0]?.getAttribute('content')?.trim() ?? '';
-    if (!tripletaValida(textoTitulo,textoDescripcion,publicables().find(e=>e.ruta===ruta)))
+    if (!tripletaValida(textoTitulo,textoDescripcion,publicables().find(e=>e.ruta===ruta),TITULOS[ruta]))
       reportar(resultado, 'errores', ruta, 'Tripleta editorial o cobertura de descripción incorrecta');
     if (title.length !== 1)
       reportar(resultado, 'errores', ruta, `debe haber exactamente un title; hay ${title.length}`);

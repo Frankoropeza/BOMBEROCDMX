@@ -2,10 +2,16 @@ import { FAMILIAS_PORTADA } from '../config/familias-portada';
 import { fotoSocial, rutaSocial } from './foto-social';
 import { porRuta } from './rutas';
 import { CONTACT, SITE } from "../config/site";
+// Título visible por ruta: una frase con la búsqueda real de la gente, hasta 60
+// caracteres y sin barras (decisión de Frank, 2026-12-29). Los módulos siguen
+// gobernando la descripción; scripts/gates/tripleta.mjs comprueba las dos cosas.
+import TITULOS from "../config/titulos.json";
 export function buildMeta({ ruta, modulos, descripcion }: { ruta: string; modulos?: string[]; descripcion?: string }) {
   if (!modulos?.length || !descripcion) throw new Error('Metadatos incompletos en ' + ruta);
+  const title = (TITULOS as Record<string, string>)[ruta];
+  if (!title) throw new Error('Falta el título de ' + ruta + ' en src/config/titulos.json');
   return {
-    title: modulos.join(" | "),
+    title,
     description: descripcion,
     canonical: new URL(ruta, SITE.url).href,
   };

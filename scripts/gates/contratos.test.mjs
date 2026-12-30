@@ -47,19 +47,21 @@ test("un hijo solo se emite con el padre publicable", () => {
   assert.equal(publicables([hijo]).length, 0);
   assert.equal(publicables([entrada, hijo]).length, 2);
 });
-test("la tripleta exige los tres módulos aprobados en título y descripción", () => {
-  const titulo = modulos.join(" | ");
-  assert.ok(tripletaValida(titulo, descripcion, entrada));
+test("exige el título aprobado y los tres módulos en la descripción", () => {
+  const titulo = "Extintores y equipo para brigadas en CDMX";
+  assert.ok(tripletaValida(titulo, descripcion, entrada, titulo));
   for (const t of [
-    modulos.slice(0, 2).join(" | "),
+    "",
     titulo + " | CDMX",
-    modulos.join(" · "),
-    titulo.replace("Servicios", "Venta"),
+    modulos.join(" | "),
+    titulo.replace("brigadas", "empresas"),
   ])
-    assert.equal(tripletaValida(t, descripcion, entrada), false);
+    assert.equal(tripletaValida(t, descripcion, entrada, titulo), false);
+  const conBarras = modulos.join(" | ");
+  assert.equal(tripletaValida(conBarras, descripcion, entrada, conBarras), false);
   const corta = "Extintores y servicios.";
   assert.equal(
-    tripletaValida(titulo, corta, { ...entrada, descripcion: corta }),
+    tripletaValida(titulo, corta, { ...entrada, descripcion: corta }, titulo),
     false,
   );
 });
