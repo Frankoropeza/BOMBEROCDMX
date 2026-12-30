@@ -9,6 +9,10 @@ test('la hoja de requerimiento funciona como lista local imprimible', () => {
   const raiz = pagina('/cotizar');
   const hoja = raiz.querySelector('[data-hoja]');
   assert.deepEqual(hoja.querySelectorAll('fieldset').map(g => g.querySelectorAll('input[type=checkbox]').length), [6, 10, 5]);
+  for (const casilla of hoja.querySelectorAll('input[type=checkbox]')) {
+    assert.ok(!casilla.closest('[hidden], [inert], [disabled]'), 'Cada partida debe poder marcarse sin JavaScript');
+    assert.ok(!casilla.hasAttribute('form') && !casilla.hasAttribute('name'), 'La selección se mantiene local');
+  }
   assert.equal(raiz.querySelector('form, textarea, select, input:not([type=checkbox])'), null);
   assert.ok(hoja.querySelector('[data-acciones][hidden] [data-imprimir]'));
   assert.ok(hoja.querySelector('[data-acciones][hidden] [data-copiar]'));

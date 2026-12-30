@@ -20,7 +20,14 @@ export function validarPagina(grafo, fecha, tipos, ruta) {
   for (const tipo of tipos) {
     const nodo = nodos.find(n => n['@type'] === tipo);
     assert.ok(nodo, ruta + ': falta ' + tipo);
-    if (tipo === 'TechArticle') assert.ok(nodo.dateModified === fecha && nodo.datePublished && nodo.image && nodo.headline, ruta + ': artículo incompleto');
+    if (tipo === 'TechArticle') {
+      assert.ok(nodo.image && nodo.headline, ruta + ': artículo incompleto');
+      if (ruta.startsWith('/guias/')) {
+        assert.ok(['datePublished','dateModified','dateCreated'].every(campo => !(campo in nodo)), ruta + ': fecha editorial publicada');
+      } else {
+        assert.ok(nodo.dateModified === fecha && nodo.datePublished, ruta + ': fechas del documento normativo');
+      }
+    }
     if (tipo === 'Service') assert.ok(nodo.description === web.description && nodo.url === web.url, ruta + ': servicio incompleto');
   }
 }

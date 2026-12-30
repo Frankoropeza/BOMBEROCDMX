@@ -6,7 +6,7 @@ export const agentes = [
 ]
 
 export const consulta = {
-  preparar: "Preparar cotización",
+  preparar: "Hoja de cotización",
   datos: ["Tipo de inmueble", "Equipo o servicio requerido", "Cantidad aproximada"],
   sinFoto: "Fotografía del equipo pendiente.",
   titulo: "Datos para preparar tu consulta",

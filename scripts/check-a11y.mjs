@@ -14,6 +14,13 @@ for (const { ruta, raiz } of paginas) {
     assert.ok(enlace.text.trim() || enlace.getAttribute('aria-label')?.trim() ||
       enlace.querySelector('img')?.getAttribute('alt')?.trim(), ruta + ': enlace sin nombre');
   }
+  const nombres = new Set();
+  for (const tabla of raiz.querySelectorAll('table')) {
+    const marco = tabla.parentNode;
+    const nombre = marco.getAttribute('aria-label')?.trim();
+    assert.ok(marco.matches('[role=region][tabindex="0"]') && nombre && !nombres.has(nombre), ruta + ': región de tabla sin nombre único o foco');
+    nombres.add(nombre);
+  }
   for (const detalle of raiz.querySelectorAll('details')) {
     assert.ok(detalle.querySelector('summary')?.text.trim(), ruta + ': control sin nombre');
   }

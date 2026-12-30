@@ -31,12 +31,13 @@
 .section-heading h2 span { display: block; color: var(--c-primary) }
 .kicker { font: 600 var(--text-sm)/1.5 var(--font-mono); letter-spacing: .06em }
 .kicker { text-transform: uppercase; color: var(--c-primary) }
-.category-card { height: 100%; display: flex; flex-direction: column; background: var(--c-card); border: 1px solid var(--c-line); border-radius: var(--radius-md); overflow: hidden }
+.category-card { height: 100%; display: flex; flex-direction: column; background: var(--c-card); border: 1px solid var(--c-line); border-radius: var(--radius-md) }
 .card-body { padding: var(--space-fluid-16-32); flex: 1; display: flex; flex-direction: column; align-items: stretch }
 .card-body ul { padding-inline-start: 1.2em }
 .card-body :is(h3,h4) { margin-block: .6em; font: 600 var(--text-lg)/1.35 var(--font-heading); text-wrap: balance }
 .card-body :is(h3,h4) a,.criterio a { color: var(--c-ink) }
 .card-link { margin-top: auto }
+.card-body ul { margin-bottom: max(.75rem,1em) }
 .portada :is(.card-body,.detalle-familia,.resumen) .primario { width: 100%; background: var(--c-primary); color: var(--c-on-primary); text-align: center; font-size: var(--text-sm) }
 .portada :is(.card-body,.detalle-familia,.resumen) .primario:hover { background: var(--c-primary-dark) }
 .lista-criterios { list-style: none; padding: 0 }

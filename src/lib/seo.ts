@@ -84,7 +84,9 @@ export function nodosPagina(ruta: string, meta: { title: string; description: st
     pagina.mainEntity = id("article");
     nodos.push({
       "@type": "TechArticle", ...id("article"), headline: opciones.encabezado, inLanguage: "es-MX",
-      author: organizacion, publisher: organizacion, datePublished: entrada.publicacion, dateModified: entrada.actualizacion, image: imagen, mainEntityOfPage: id("webpage"),
+      author: organizacion, publisher: organizacion,
+      ...(ruta.startsWith("/normativa-cdmx/") && { datePublished: entrada.publicacion, dateModified: entrada.actualizacion }),
+      image: imagen, mainEntityOfPage: id("webpage"),
     });
   }
   return nodos;

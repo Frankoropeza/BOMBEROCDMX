@@ -44,7 +44,7 @@ p { margin: .5rem 0 1rem }
 .faq__item,.lectura section { border-top: 1px solid var(--border); padding-block: 1rem }
 .lectura { max-width: 72ch; margin-top: 2rem }
 .lectura aside { padding: 1.25rem; border-left: 4px solid var(--accent) }
-.lectura [data-fuente] { font: 500 .85rem var(--font-mono) }
+.lectura [data-fuente] { font: 500 var(--text-sm) var(--font-mono) }
 .faq__a { padding-top: .6rem; color: var(--muted); max-width: 72ch }
 footer { background: var(--ink); color: var(--c-white); padding-block: 2rem }
 .contacto-movil { display: none }
@@ -108,7 +108,7 @@ footer nav a { color: inherit }
 .portada .primario { background: var(--accent-dark) }
 .portada .primario:hover { background: var(--accent-hover) }
 .secundario { color: inherit; border: 1.5px solid currentColor }
-.etiqueta { display: inline-flex; align-items: center; gap: 8px; font: 600 .75rem/1.2 var(--font-body); letter-spacing: .1em; text-transform: uppercase; margin-bottom: 12px }
+.etiqueta { display: inline-flex; align-items: center; gap: 8px; font: 600 var(--text-sm)/1.2 var(--font-body); letter-spacing: .1em; text-transform: uppercase; margin-bottom: 12px }
 .migas { font-size: .875rem; color: var(--muted); margin-bottom: 20px }
 .foto-interior { margin: 0 }
 .foto-interior img { aspect-ratio: 4/3; object-fit: cover; border-radius: var(--radius-md) }

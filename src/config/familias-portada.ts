@@ -58,7 +58,7 @@ export const FAMILIAS_PORTADA = [
       ],
       cta: {text: "Equipo para bomberos en CDMX", href: "/equipo-para-bomberos"},
       link: {
-        text: "Equipos de respiración autónoma SCBA",
+        text: "Equipo de respiración autónoma SCBA",
         href: "/equipo-para-bomberos/respiracion-autonoma-scba/equipo-scba",
       },
       gallery: ["catalogo/fam-bomberos-1", "catalogo/fam-bomberos-2", "catalogo/fam-bomberos-3"],

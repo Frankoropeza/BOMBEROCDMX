@@ -89,6 +89,9 @@ const familia = entrada.preview?.familia
 const aplicacionEnFaq = familia && entrada.preview?.faq?.some(([,a]) => a.includes(familia.aplicacion))
 const coleccion = hijas.length > 0 || indice || indiceServicios || entrada.ruta === '/catalogo' || esFamilia(entrada)
 const elementos = entrada.ruta === '/catalogo' ? paginas.filter(esFamilia) : paginas.filter(p => p.ruta.startsWith(entrada.ruta + '/'))
+const alcaldias = entrada.ruta === '/cobertura-cdmx'
+  ? entrada.preview?.bloques?.[1]?.texto.replace(/\.$/,'').split(/, | y /) ?? []
+  : []
 const lista = coleccion ? elementos.map(p => ({ ruta: p.ruta, nombre: fichaCatalogo ? nombreFicha(p) : p.consulta })) : []
 const nodos = nodosPagina(entrada.ruta, meta, { migas, lista, coleccion, encabezado: entrada.consulta })
 const social = fotoSocial(entrada)
@@ -113,7 +116,7 @@ if (ficha) {
 <Interior {entrada} badges={ficha?.badges} servicioFicha={ficha?.servicio} menu={menuInterior(entrada)}>
   <Fragment slot="faq">{entrada.ruta === '/preguntas-frecuentes' && <CierreEditorial {entrada} {disponibles} canonical={meta.canonical} {nodos}/>}</Fragment>
   <Fragment slot="coleccion">
-  {['/normativa-cdmx','/soluciones'].includes(entrada.ruta) && <section><h2>{contenidoHero.cta1[0]}</h2>
+  {['/normativa-cdmx','/soluciones'].includes(entrada.ruta) && <section><h2>{entrada.ruta === "/soluciones" ? "Soluciones por tipo de inmueble" : contenidoHero.cta1[0]}</h2>
     <ul class="reticula rejilla">{elementos.map(p => p.preview?.foto && <li><CategoryCard nivel="strong" card={{title:p.consulta,href:p.ruta,foto:p.preview.foto.direccion+'/'+p.preview.foto.nombre}}/></li>)}</ul>
   </section>}
 
@@ -123,7 +126,6 @@ if (ficha) {
   {indiceServicios && <ServiciosSeccion indice titulo={h2[0]}/>}
   </Fragment>
   <div class:list={[{'con-lateral': guia || esServicio}]}>
-  {(guia || esServicio) && <AsideConsulta {guia} titulos={h2} encabezados={guia ? documento?.getHeadings().filter(h => h.depth === 2) : undefined} normaEspecial={entrada.ruta === norma} relacionado={secundario}/>}
   <div class="principal">
   {esArticulo && <ArticuloGuia ruta={entrada.ruta}/>}
   {ficha && <FichaEquipo {ficha} servicio={secundario}/>}
@@ -135,7 +137,12 @@ if (ficha) {
     {entrada.preview.bloques.map((bloque, i) => <section>
       <h2 id={guia ? 'seccion-' + (i+1) : entrada.ruta.startsWith('/soluciones/') && i === 1 ? 'equipo' : entrada.ruta === '/cobertura-cdmx' && i === 1 ? 'alcaldias' : entrada.ruta === '/nosotros' && i === 4 ? 'como-trabajamos' : undefined}>{h2[i]}</h2>
       {entrada.ruta === '/cobertura-cdmx' && i === 1
-        ? <ul class="reticula rejilla reticula--alcaldias">{bloque.texto.replace(/\.$/,'').split(/, | y /).map(a => <li class="tarjeta">{a}</li>)}</ul>
+        ? <>
+          <ul class="reticula rejilla reticula--alcaldias">{alcaldias.slice(0,12).map(a => <li class="tarjeta">{a}</li>)}</ul>
+          <details class="pliegue" open><summary>Otras alcaldías</summary>
+            <ul class="reticula rejilla reticula--alcaldias">{alcaldias.slice(12).map(a => <li class="tarjeta">{a}</li>)}</ul>
+          </details>
+        </>
         : <p>{bloque.texto}</p>}
       {bloque.continuacion?.map(p => <p>{p}</p>)}
       <ParrafoEditorial {entrada} h2={h2[i]}/>
@@ -178,7 +185,9 @@ if (ficha) {
     <section><h2>{h2[3]}</h2><p>El catálogo reúne extintores, detección y alarma, señalización y equipo para bomberos y brigadas.</p></section>
     <section><h2>{h2[4]}</h2><p>Entre los servicios se encuentran la asesoría técnica, el mantenimiento de equipos SCBA y la capacitación de brigadas.</p></section>
   </article>}
-  </div></div>
+  </div>
+  {(guia || esServicio) && <AsideConsulta {guia} titulos={h2} encabezados={guia ? documento?.getHeadings().filter(h => h.depth === 2) : undefined} normaEspecial={entrada.ruta === norma} relacionado={secundario}/>}
+</div>
 </Interior>
   {entrada.ruta !== '/preguntas-frecuentes' && <CierreEditorial {entrada} {disponibles} canonical={meta.canonical} {nodos}/>}
   <CTABanner acciones={[contenidoHero.cta1,contenidoHero.cta2]}/>

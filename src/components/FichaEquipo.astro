@@ -6,23 +6,23 @@ interface Props { ficha: typeof fichas[number]; servicio: string[] }
 const { ficha, servicio } = Astro.props
 const solucion = ficha.enlaces.find(([ruta]) => ruta === ficha.solucion)
 const titulos = ficha.secciones.map((t, i) => i === ficha.secciones.length - 1 ? t : t + " · " + ficha.tipo)
-const [specs, aplicaciones, cotizacion, mantenimiento] = titulos
+const [specs, aplicaciones, cotizacion, mantenimiento] = ficha.secciones
 ---
 <div class="con-lateral cuerpo-ficha">
   <article class="principal lectura">
-    <h2 id="seccion-1">{specs}</h2>
+    <h2 id="seccion-1">{specs} <span class="tipo-ficha">· {ficha.tipo}</span></h2>
     <div class="tabla-desplazable" role="region" aria-label={'Especificaciones de ' + ficha.tipo} tabindex="0">
       <table><thead><tr><th scope="col">Parámetro</th><th scope="col">Valor o criterio</th><th scope="col">Fuente</th></tr></thead>
         <tbody>{ficha.specs.map(s => <tr><th scope="row">{s.nombre}</th><td>{s.valor}</td>
           <td>{typeof s.fuente === 'object' ? <a data-fuente href={s.fuente.url}>{s.fuente.documento}, pág. {s.fuente.pagina}</a> : 'Ficha del fabricante'}</td></tr>)}</tbody>
       </table>
     </div>
-    <section><h2 id="seccion-2">{aplicaciones}</h2>{ficha.aplicaciones.map(t => <p data-solo-cuerpo={ficha.aplicacionesSoloEnCuerpo}>{t}</p>)}{solucion && <a href={solucion[0]}>{solucion[1]}</a>}</section>
-    <section><h2 id="seccion-3">{cotizacion}</h2><ul class="lista-cotizacion">{ficha.cotizacion.map(t => {
+    <section><h2 id="seccion-2">{aplicaciones} <span class="tipo-ficha">· {ficha.tipo}</span></h2>{ficha.aplicaciones.map(t => <p data-solo-cuerpo={ficha.aplicacionesSoloEnCuerpo}>{t}</p>)}{solucion && <a href={solucion[0]}>{solucion[1]}</a>}</section>
+    <section><h2 id="seccion-3">{cotizacion} <span class="tipo-ficha">· {ficha.tipo}</span></h2><ul class="lista-cotizacion">{ficha.cotizacion.map(t => {
       const i = ficha.faq.findIndex(([,a]) => a === t)
-      return <li><Icono nombre="util-verificacion"/> {i < 0 ? t : <a href={'#faq-' + (i+1)}>{ficha.secciones[2]} · {ficha.tipo}</a>}</li>
+      return <li><Icono nombre="util-verificacion"/> {i < 0 ? t : <a href={'#faq-' + (i+1)}>Datos de cotización de {ficha.tipo}</a>}</li>
     })}</ul></section>
-    <section><h2 id="seccion-4">{mantenimiento}</h2><p>{ficha.mantenimiento}</p>
+    <section><h2 id="seccion-4">{mantenimiento} <span class="tipo-ficha">· {ficha.tipo}</span></h2><p>{ficha.mantenimiento}</p>
       <ul>{ficha.normas.map(n => <li><a data-fuente href={n.url}>{n.id}</a> · {n.texto}</li>)}</ul>
     </section>
   </article>
@@ -33,7 +33,7 @@ const [specs, aplicaciones, cotizacion, mantenimiento] = titulos
 .tabla-desplazable { max-width:100%; overflow-x:auto }
 .lista-cotizacion { list-style:none; padding-inline-start:0 }
 .tabla-desplazable table { width:100%; min-width:520px; border-collapse:collapse; font-size:var(--text-base) }
-th,td { text-align:left; vertical-align:top; padding:12px; border-bottom:1px solid var(--dark-muted); overflow-wrap:break-word }
+th,td { text-align:left; vertical-align:top; padding:12px; border-bottom:1px solid var(--dark-muted) }
 tbody tr:nth-child(odd) { background:var(--c-surface) }
 @media(max-width:480px){ th,td { font-size:1rem; padding:8px 10px } }
 </style>

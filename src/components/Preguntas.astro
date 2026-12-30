@@ -18,9 +18,7 @@ const faq = {
     '@type': 'Question', name, acceptedAnswer: { '@type': 'Answer', text }
   }))
 }
-const schema = nodos
-  ? grafo([...nodos, faq])
-  : { '@context': 'https://schema.org', ...faq }
+const schema = grafo([...(nodos ?? []), faq])
 ---
 <section data-modulo="faq" data-fwc-modulo class="preguntas">
   <div class:list={[portada || Astro.props.interior ? "container" : "wrap bloque"]}>
