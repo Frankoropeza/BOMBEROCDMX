@@ -1,0 +1,64 @@
+---
+// Banner de la barra lateral: foto completa, una idea y un solo enlace a otra
+// página del sitio. Imagen fija, sin JavaScript. Datos en src/data/banners-laterales.ts.
+import registros from '../config/imagenes.json';
+import { elegirBanner } from '../data/banners-laterales';
+
+interface Props {
+  /** Destinos que la página ya muestra cerca y no conviene repetir. */
+  excluir?: string[];
+  /** Ancho hasta el que la barra queda debajo del contenido. */
+  apilaHasta?: number;
+}
+
+const { excluir = [], apilaHasta = 1023 } = Astro.props;
+const b = elegirBanner(Astro.url.pathname, excluir);
+const foto = b && registros[`banners/${b.id}` as keyof typeof registros];
+---
+
+{b && foto && (
+  <div class="banl">
+    <div class="banl__caja">
+      <picture class="banl__foto">
+        <source media={`(min-width: 640px) and (max-width: ${apilaHasta}px)`} srcset={`/images/banners/banner-${b.id}-h.avif`} width="1200" height="600" />
+        <img src={`/images/banners/banner-${b.id}-v.avif`} alt={foto.alt} data-foto={`banners/${b.id}`} data-origen={foto.origen} data-licencia={foto.licencia} width="600" height="900" loading="lazy" decoding="async" />
+      </picture>
+      <span class="banl__velo" aria-hidden="true"></span>
+      <div class="banl__txt">
+        <p class="banl__t">{b.titular}</p>
+        <p class="banl__s">{b.apoyo}</p>
+        <a class="banl__a" href={b.href}>{b.ancla}<i aria-hidden="true"></i></a>
+      </div>
+    </div>
+  </div>
+)}
+
+<style>
+  .banl { container: banl / inline-size; }
+  .banl__caja { position: relative; isolation: isolate; overflow: hidden; display: flex; flex-direction: column; min-height: 30rem; border-radius: 12px; background: var(--c-dark); color: var(--c-on-dark); }
+  .banl__foto, .banl__foto img { position: absolute; inset: 0; width: 100%; height: 100%; }
+  .banl__foto { z-index: -2; }
+  .banl__foto img { object-fit: cover; object-position: 50% 0; max-width: none; border-radius: 0; }
+  .banl__velo { position: absolute; inset: 0; z-index: -1; background: linear-gradient(to top, var(--ref-overlay-95) 0, var(--ref-overlay-85) 50%, transparent 74%); }
+  .banl__t { margin: 0; font-family: inherit; font-size: 2rem; font-weight: 800; line-height: 1.12; letter-spacing: -.025em; text-wrap: balance; color: var(--c-on-dark); }
+  @container banl (min-width: 20rem) { .banl__t { font-size: 2.375rem; } }
+  .banl__s { margin: 0; font-size: 1rem; font-weight: 400; line-height: 1.45; text-wrap: pretty; color: var(--c-on-dark); }
+  .banl .banl__a { display: inline-flex; align-items: center; gap: .6em; min-height: 48px; font-size: 1rem; line-height: 1.2; font-weight: 700; text-decoration: none; }
+  .banl__a::after { content: ''; position: absolute; inset: 0; }
+  .banl__a i { flex: none; width: 1.1em; height: .7em; background: currentColor; clip-path: polygon(0 42%, 72% 42%, 50% 8%, 62% 0, 100% 50%, 62% 100%, 50% 92%, 72% 58%, 0 58%); }
+  .banl__caja:has(.banl__a:focus-visible) { outline: 3px solid var(--c-primary); outline-offset: 3px; }
+  .banl .banl__a:focus-visible { outline: none; }
+  .banl__txt { margin-top: auto; padding: 1.25rem; display: grid; justify-items: start; gap: .75rem; }
+  .banl .banl__a, .banl .banl__a:hover { padding: .7em 1.1em; border-radius: 4px; background: var(--c-card); color: var(--c-primary); }
+  @media (min-width: 640px) {
+    @container banl (min-width: 34rem) {
+      .banl__caja { min-height: 23rem; justify-content: center; }
+      .banl__velo { background: linear-gradient(90deg, var(--ref-overlay-95) 0, var(--ref-overlay-80) 44%, transparent 76%); }
+      .banl__txt { margin-block: auto; max-width: 26rem; padding: 2rem; }
+    }
+  }
+  @media screen and (prefers-reduced-motion: no-preference) {
+    .banl__a i { transition: transform .25s; }
+    .banl__caja:hover .banl__a i { transform: translateX(5px); }
+  }
+</style>

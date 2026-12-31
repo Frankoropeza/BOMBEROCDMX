@@ -116,5 +116,17 @@
   "catalogo/manguera-contra-incendio-38-mm": {"alt": "Manguera contra incendio plana blanca tejida enrollada en espiral con coples metálicos roscados macho y hembra visibles sobre fondo neutro", "origen": "ia", "licencia": "render-propio"},
   "catalogo/piton-chorro-niebla": {"alt": "Pitón regulable tipo chorro-niebla de bronce con empuñadura ergonómica, aro frontal de goma negra y conexión trasera roscada sobre fondo neutro", "origen": "ia", "licencia": "render-propio"},
   "catalogo/lampara-led-dos-faros": {"alt": "Lámpara de emergencia LED blanca de dos faros superiores orientables montada sobre muro neutro claro sin logotipos ni textos visibles", "origen": "ia", "licencia": "render-propio"},
-  "catalogo/senal-ruta-de-evacuacion": {"alt": "Señal rígida rectangular verde con pictograma fotoluminiscente amarillo verdoso de persona corriendo hacia puerta y flecha direccional sin letras", "origen": "ia", "licencia": "render-propio"}
+  "catalogo/senal-ruta-de-evacuacion": {"alt": "Señal rígida rectangular verde con pictograma fotoluminiscente amarillo verdoso de persona corriendo hacia puerta y flecha direccional sin letras", "origen": "ia", "licencia": "render-propio"},
+  "banners/extintores": {"alt": "Dos extintores rojos montados en el muro de una oficina", "origen": "ia", "licencia": "generada-para-BOMBEROCDMX"},
+  "banners/recarga": {"alt": "Técnico revisa la válvula de un extintor rojo en un taller", "origen": "ia", "licencia": "generada-para-BOMBEROCDMX"},
+  "banners/hidrostatica": {"alt": "Extintor dentro de una jaula de prueba frente a un técnico", "origen": "ia", "licencia": "generada-para-BOMBEROCDMX"},
+  "banners/deteccion": {"alt": "Estación manual y sirena roja en el pasillo de una oficina", "origen": "ia", "licencia": "generada-para-BOMBEROCDMX"},
+  "banners/hidrantes": {"alt": "Manguera enrollada con boquilla y válvula de latón sobre una mesa", "origen": "ia", "licencia": "generada-para-BOMBEROCDMX"},
+  "banners/senalizacion": {"alt": "Señal verde de ruta de evacuación junto a una puerta de emergencia", "origen": "ia", "licencia": "generada-para-BOMBEROCDMX"},
+  "banners/bomberos": {"alt": "Bombero con casco rojo y traje revisa sus guantes en una estación", "origen": "ia", "licencia": "generada-para-BOMBEROCDMX"},
+  "banners/scba": {"alt": "Técnico revisa un equipo de respiración autónoma en el taller", "origen": "ia", "licencia": "generada-para-BOMBEROCDMX"},
+  "banners/brigadas": {"alt": "Dos brigadistas con chaleco rojo revisan un botiquín", "origen": "ia", "licencia": "generada-para-BOMBEROCDMX"},
+  "banners/capacitacion": {"alt": "Instructor muestra un extintor a tres brigadistas al aire libre", "origen": "ia", "licencia": "generada-para-BOMBEROCDMX"},
+  "banners/programa": {"alt": "Dos personas con tabla recorren el pasillo de un edificio", "origen": "ia", "licencia": "generada-para-BOMBEROCDMX"},
+  "banners/cotizar": {"alt": "Planos de un inmueble y libreta sobre una mesa con un extintor al fondo", "origen": "ia", "licencia": "generada-para-BOMBEROCDMX"}
 }

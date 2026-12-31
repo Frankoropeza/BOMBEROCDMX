@@ -1,6 +1,7 @@
 ---
-interface Props { resumen?: string[]; guia: boolean; titulos: string[]; encabezados?: { slug: string; text: string }[]; normaEspecial: boolean; relacionado: string[] }
-const { guia, resumen, titulos, encabezados = [], normaEspecial, relacionado } = Astro.props
+import BannerLateral from './BannerLateral.astro'
+interface Props { resumen?: string[]; guia: boolean; titulos: string[]; encabezados?: { slug: string; text: string }[]; normaEspecial: boolean; relacionado: string[]; banner?: boolean }
+const { guia, resumen, titulos, encabezados = [], normaEspecial, relacionado, banner = true } = Astro.props
 ---
 <aside class="lateral">
   {resumen && <nav class="tarjeta" aria-label="En esta página"><details class="toc-card" open><summary>En esta página</summary><ul>{titulos.map((t,i) => <li><a href={i === 5 ? "#preguntas" : "#seccion-" + (i+1)}>{t}</a></li>)}</ul></details></nav>}
@@ -14,4 +15,5 @@ const { guia, resumen, titulos, encabezados = [], normaEspecial, relacionado } =
     <div class="tarjeta tarjeta-fuentes"><strong>Fuentes verificadas</strong><a href="#fuentes">Fuentes del documento</a></div>
   </> : null}
   <a href={relacionado[0]}>{relacionado[1]}</a>
+  {banner && <BannerLateral excluir={[relacionado[0]]} />}
 </aside>

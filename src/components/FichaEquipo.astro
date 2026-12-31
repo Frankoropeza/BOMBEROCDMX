@@ -1,4 +1,5 @@
 ---
+import BannerLateral from './BannerLateral.astro';
 import type { fichas } from '../lib/rutas'
 import Icono from './Icono.astro'
 import AsideConsulta from './AsideConsulta.astro'
@@ -25,8 +26,9 @@ const [specs, aplicaciones, cotizacion, mantenimiento] = ficha.secciones
     <section><h2 id="seccion-4">{mantenimiento} <span class="tipo-ficha">· {ficha.tipo}</span></h2><p>{ficha.mantenimiento}</p>
       <ul>{ficha.normas.map(n => <li><a data-fuente href={n.url}>{n.id}</a> · {n.texto}</li>)}</ul>
     </section>
+    <BannerLateral apilaHasta={9999} excluir={[servicio[0]]} />
   </article>
-  <AsideConsulta guia={false} titulos={titulos} normaEspecial={false} relacionado={servicio} resumen={ficha.badges}/>
+  <AsideConsulta banner={false} guia={false} titulos={titulos} normaEspecial={false} relacionado={servicio} resumen={ficha.badges}/>
 </div>
 
 <style>
